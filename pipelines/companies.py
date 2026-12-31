@@ -1,0 +1,83 @@
+"""Company names in official records: one display name per company, and who makes what in each country.
+
+Sources print the same firm many ways ("Lonza AG", "Lonza Biologics Tuas Pte. Ltd."). Names are
+joined only when they differ in spelling, punctuation or legal form, or when
+`data/curated/company_names.csv` says that names starting a certain way are one company. A blank
+company in that file leaves the name out. Never join on a shared first word: Merck KGaA and
+Merck Sharp & Dohme are unrelated.
+
+A record names a maker. It does not show that the plant is running, how much it makes or who owns it.
+"""
+from __future__ import annotations
+
+import re
+import unicodedata
+from collections import Counter, defaultdict
+from collections.abc import Iterable, Iterator
+
+from ema_sites import DOCUMENT
+
+LEGAL = (r"limited liability company|unlimited company|designated activity company|joint[- ]stock company|public limited company|"
+         r"co\.?,? ?ltd|company|corporation|corp|limited|ltd|incorporated|inc|llc|l\.l\.c|lp|plc|gmbh|kgaa|kg|ag|se|dac|uc|ulc|"
+         r"private|pvt|pte|pty|sdn\.? ?bhd|bhd|s\.? ?p\.? ?a|s\.? ?r\.? ?l|s\.? ?a\.? ?r\.? ?l|s\.? ?à\.? ?r\.? ?l|s\.? ?a\.? ?s|s\.? ?a\.? ?u|"
+         r"s\.? ?l\.? ?u|s\.? ?l|s\.? ?a|n\.? ?v|b\.? ?v|a/s|as|ab|oy|kft|d\.? ?o\.? ?o|hf|ehf|zrt|jsc|co|tbk|persero|m/s|uab|pt")
+TAIL = re.compile(rf"[\s,.&(]+(?:{LEGAL})[.)]*$", re.I)
+HEAD = re.compile(r"^(?:m/s|pt|uab|jsc|as|nv|n\.v)\b\.?\s+|^joint[- ]stock company\s+", re.I)
+EXAMPLES = 3
+
+
+def fold(name: str) -> str:
+    """Lower case, no accents or punctuation, for comparing names."""
+    plain = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower().replace("&", " and ")
+    return " ".join(re.sub(r"[^a-z0-9]+", " ", plain).split())
+
+
+def tidy(name: str) -> str:
+    """The name without notes in brackets, a trailing address, or its legal form."""
+    name = re.split(r"\s+\((?!p\)|pvt|pty|india|israel|china|australia|shenzhen|mumbai)|\s+t/a\s", " ".join(name.split()), flags=re.I)[0]
+    name = re.split(r",\s+(?=[^,]*\d)", name)[0]
+    short = HEAD.sub("", name).strip(" ,.")
+    while (cut := TAIL.sub("", short).strip(" ,.&-")) != short and cut:
+        short = cut
+    return short
+
+
+class Names:
+    def __init__(self, table: Iterable[dict[str, str]]):
+        self.starts = sorted(((fold(r["starts_with"]), r["company"].strip()) for r in table), key=lambda x: -len(x[0]))
+
+    def company(self, name: str) -> str | None:
+        """The display name, or None if the name is to be left out. The longest matching start wins."""
+        keys = {fold(name) + " ", fold(tidy(name)) + " "}
+        for start, company in self.starts:
+            if any(key.startswith(start + " ") for key in keys):
+                return company or None
+        return tidy(name)
+
+
+def ema_records(snap: dict) -> Iterator[tuple]:
+    for slug, m in snap["medicines"].items():
+        for name, iso3 in m.get("makers", ()):
+            for item in m["items"]:
+                yield iso3, name, item, "commercial_ds", "official", snap["source_id"], (slug.replace("-", " ").capitalize(), DOCUMENT.format(slug))
+
+
+def by_country(records: Iterable[tuple], names: Names) -> dict[str, list[dict]]:
+    """Companies per country, in alphabetical order, each with what records say it makes."""
+    spelt: dict[str, Counter] = defaultdict(Counter)
+    held: dict[tuple, dict[tuple, dict]] = defaultdict(lambda: defaultdict(dict))
+    for iso3, name, item, step, cls, source, product in records:
+        company = names.company(name)
+        if not company:
+            continue
+        key = fold(company)
+        spelt[key][company] += 1
+        held[iso3, key][item, step, cls, source].setdefault(*product)
+    # The commonest spelling; on a tie, the one with fewer capitals.
+    shown = {k: min(c, key=lambda s: (-c[s], sum(x.isupper() for x in s), s)) for k, c in spelt.items()}
+    out: dict[str, list[dict]] = defaultdict(list)
+    for (iso3, key), makes in sorted(held.items()):
+        out[iso3].append({"name": shown[key], "makes": [
+            {"item": item, "axis": step, "evidence_class": cls, "source_id": source, "products": len(found), "examples": [[p, found[p]] for p in sorted(found, key=lambda p: (len(p), p))[:EXAMPLES]]}
+            for (item, step, cls, source), found in sorted(makes.items())]})
+    return dict(out)
