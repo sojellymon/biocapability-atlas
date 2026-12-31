@@ -54,4 +54,17 @@ Each modality and therapeutic area also has a band for open drug and biologic tr
 
 A trial counts if ClinicalTrials.gov lists at least one drug, biological, genetic or combination-product intervention. Other interventional trials (devices, surgery, behaviour, radiation alone, supplements) are totalled separately in the panel and feed no band.
 
-This is the low-resolution layer. It covers most countries, updates itself, and shows clinical research only. It never feeds a tier or creates an evidence cell. Tags are keyword matches whose accuracy has not been measured yet (roadmap step 7). "Not tracked" means no keyword rule exists for that item. "None listed" means no matching trial.
+This is the low-resolution layer. It covers most countries, updates itself, and shows clinical research only. It never feeds a tier or creates an evidence cell. Tags are keyword matches on the registry's condition and intervention names.
+
+**Tag accuracy, checked 31 December 2026.** Claude read 100 randomly drawn drug and biologic trials that had not been used to write the rules, and compared its reading with the tags. No person has checked that reading.
+
+| | Right | Wrong | Missed | Precision | Recall |
+|---|---|---|---|---|---|
+| Area tags | 77 | 0 | 14 | 100% | 85% |
+| Modality tags | 32 | 1 | 15 | 97% | 68% |
+
+So a tag that appears is usually right, but counts are too low, modality most of all: trials often list a company code (such as JS001) instead of the type of product. Compare countries on shares, not on exact counts. The sample is small and too thin to report each area or modality. A few rules were fixed after this check, so the figures describe the rules just before those fixes. They are kept in `tag_check` in `taxonomy.json`; measure again on new trials whenever the rules change much.
+
+Conventions: stroke counts as cardiovascular, inflammatory bowel disease as immunology, and FDG scans are not counted as radiopharmaceuticals.
+
+"Not tracked" means no keyword rule exists for that item. "None listed" means no matching trial.

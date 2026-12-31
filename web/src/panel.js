@@ -36,6 +36,13 @@ function matrix(atlas, c, dimension, items, axes) {
     ${rest.length ? `<details><summary class="muted">${rest.length === all.length ? `All ${rest.length}` : `${rest.length} more`} with nothing recorded yet</summary><p class="muted">${rest.map((i) => esc(items[i].label)).join(', ')}</p></details>` : ''}`;
 }
 
+// How often the keyword tags miss a trial, from the last check (docs/scoring.md)
+const missed = (check) => {
+  if (!check) return '';
+  const pct = ({ right, missed: m }) => Math.round((100 * m) / (right + m));
+  return ` In a check of ${check.trials} trials on ${day(check.date)}, almost every tag was right but ${pct(check.areas)}% of area tags and ${pct(check.modalities)}% of modality tags were missed, so read the counts as low.`;
+};
+
 function bars(counts, label, total, order) {
   const list = Object.entries(counts).sort(order ? (a, b) => order.indexOf(a[0]) - order.indexOf(b[0]) : (a, b) => b[1] - a[1]);
   if (!list.length) return '<p class="muted">None matched.</p>';
@@ -68,7 +75,7 @@ export function renderPanel(el, atlas, iso3, onClose) {
       <details open><summary>By phase</summary>${bars(t.phase, (k) => PHASES[k] ?? k, t.total, Object.keys(PHASES))}</details>
       <details><summary>By therapeutic area</summary>${bars(t.area, (k) => tax.areas[k].label, t.total)}</details>
       <details><summary>By modality</summary>${bars(t.modality, (k) => tax.modalities[k].label, t.total)}</details>
-      <p class="muted">ClinicalTrials.gov only. Area and modality are keyword matches: a trial can fall in several or none, and a trial site does not show local manufacturing.${others}</p>`
+      <p class="muted">ClinicalTrials.gov only. Area and modality are keyword matches: a trial can fall in several or none.${missed(tax.tag_check)} A trial site does not show local manufacturing.${others}</p>`
       : `<p class="muted">${sources.ctgov.data_as_of ? `No open drug or biologic trials listed on ClinicalTrials.gov.${others}` : 'Arrives with the first data refresh.'}</p>`}
     ${c.uhc ? `<h3>Health system context</h3><p>WHO service coverage index: ${c.uhc.value} out of 100 (${c.uhc.year}).</p>` : ''}
     <h3>Sources</h3>

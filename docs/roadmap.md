@@ -11,7 +11,7 @@ UK, Ireland, South Korea, India, Saudi Arabia, Egypt, with the US as the referen
 4. "Add haematological cancer delivery evidence for the seven countries from FACT, JACIE and national lists."
 5. "Add the FDA CGT product list and the EMA ATMP list as approved-axis evidence for the US, and for the EU member states in scope."
 6. Done: DECRS site counts by country, shown as US-registered sites with no modality. The file is downloaded by hand.
-7. "Take 100 random trials and compare the keyword tags in `taxonomy.json` with your own reading. Report precision and recall by modality and area, then propose fixes."
+7. Done: keyword tags checked on 100 unseen random trials (`docs/scoring.md`). Repeat when the rules change much.
 
 **Gate.** Continue only if at least 60% of the cells you assessed for these seven countries land above "No public evidence", not counting cells that rest on announcements alone.
 

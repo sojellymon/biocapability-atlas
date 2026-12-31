@@ -18,7 +18,7 @@ import openalex  # noqa: E402
 import who_ncd  # noqa: E402
 import who_pq  # noqa: E402
 import who_uhc  # noqa: E402
-from common import rows, taxonomy  # noqa: E402
+from common import matcher, rows, taxonomy  # noqa: E402
 
 TODAY = date(2026, 12, 31)
 SHELF = taxonomy()["shelf_life_months"]
@@ -96,6 +96,41 @@ class Trials(unittest.TestCase):
         self.assertEqual((egypt["total"], egypt["industry"], egypt["other"]), (2, 1, 1))
         self.assertEqual(egypt["modality"], {"cell_auto": 1})
         self.assertEqual(sum(egypt["phase"].values()), 2)
+
+
+class Tags(unittest.TestCase):
+    def tags(self, group, text):
+        return {k for k, rx in matcher(taxonomy()[group]).items() if rx.search(text)}
+
+    def test_areas(self):
+        for text, want in [
+            ("Essential Thrombocythemia", {"haem_onc"}),
+            ("Respiratory Depression", set()),
+            ("Retinoblastoma", set()),
+            ("Differentiated Thyroid Carcinoma", {"solid_onc"}),
+            ("NSCLC", {"solid_onc"}),
+            ("Hepatitis B", {"infect"}),
+            ("Hepatitis, Autoimmune", {"immuno"}),
+            ("Bronchopulmonary Dysplasia", {"resp"}),
+            ("Healthy Volunteers", set()),
+        ]:
+            with self.subTest(text):
+                self.assertEqual(self.tags("areas", text), want)
+
+    def test_modalities(self):
+        for text, want in [
+            ("Trastuzumab deruxtecan", {"mab_mamm", "adc"}),
+            ("Tabelecleucel", {"cell_allo"}),
+            ("Ciltacabtagene, cilta-cel", {"cell_auto"}),
+            ("Autologous Tolerogenic Dendritic cells", {"cell_auto"}),
+            ("177Lu-PSMA-617", {"radio"}),
+            ("18F-FDG", set()),
+            ("Fludeoxyglucose F-18", set()),
+            ("Pembrolizumab", {"mab_mamm"}),
+            ("Metformin", set()),
+        ]:
+            with self.subTest(text):
+                self.assertEqual(self.tags("modalities", text), want)
 
 
 class Activity(unittest.TestCase):
