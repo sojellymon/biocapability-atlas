@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+eurostat,Eurostat: surgical operations and procedures,https://ec.europa.eu/eurostat/databrowser/view/hlth_co_proc3/default/table?lang=en,yearly,monthly automated,live,"Eurostat copyright notice: free to reuse with credit to Eurostat and a note of any change. Figures for countries outside the EU, EFTA and EU candidates are for non-commercial use only",
