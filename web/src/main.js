@@ -66,6 +66,7 @@ function choose(theme, item, axis) {
   welcome(false);
   menus();
   draw();
+  if (selected) sidebar();
   share();
 }
 $('names').innerHTML = list.map(([, c]) => `<option value="${esc(c.name)}">`).join('');
@@ -147,12 +148,21 @@ function refocus(where) {
   e.focus({ preventScroll: true });
 }
 
+// The sidebar shows the chosen country on the chosen subject.
+function sidebar() {
+  renderPanel($('panel'), atlas, selected, layer, {
+    onClose: close, onProfile: () => showPage('profile'), onCompare: () => showPage('compare'),
+    onItem: (item) => { choose(layer.theme, item, layer.axis); $('panel').focus({ preventScroll: true }); },
+    onAxis: (axis) => { choose(layer.theme, layer.item, axis); $('panel').focus({ preventScroll: true }); },
+  });
+}
+
 function select(iso3) {
   if (!selected) from.panel = mark();
   selected = iso3;
   $('miss').textContent = '';
   welcome(false);
-  renderPanel($('panel'), atlas, iso3, close, () => showPage('profile'), () => showPage('compare'));
+  sidebar();
   if (page) showPage(page === 'compare' ? page : 'profile');
   document.body.classList.add('open');
   map?.resize();
@@ -247,7 +257,7 @@ let sort = { by: 'name', down: false }; // by name until the reader asks, so the
 
 function fillTable() {
   // The chosen map joins the headings unless one of them already shows it, so the table matches the globe.
-  const extra = ['regulatory', 'trials'].includes(layer.id) ? [] : [{ ...layer, sub: `as of ${layer.asOf}`, words: layer.text }];
+  const extra = ['overview', 'regulatory', 'trials'].includes(layer.id) ? [] : [{ ...layer, sub: `as of ${layer.asOf}`, words: layer.text }];
   const cols = [{ id: 'name', label: 'Country' }, ...extra, ...headings];
   const only = extra[0]?.id ?? $('col').value; // a phone shows one column at a time
   $('col').parentElement.classList.toggle('mapped', extra.length > 0);

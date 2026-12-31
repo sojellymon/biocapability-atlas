@@ -199,9 +199,9 @@ def focus(c: dict, avg: dict, tax: dict, rules: dict) -> dict:
     found = standouts(t, avg, rules)
     if not found:
         return {"status": "ok", "headline": "Broad mix", "note": "No area or modality is far above its usual share.", "lines": [
-            (f"No area or modality has {rules['standout_trials']} trials and {rules['standout_times']} times its average share.", ["ctgov"])]}
+            (f"No area or modality has {rules['standout_trials']} trials and {rules['standout_times']} times its usual share.", ["ctgov"])]}
     name = lambda s: tax["areas" if s["group"] == "area" else "modalities"][s["key"]]["label"]  # noqa: E731
-    lines = [(f"{name(s)}: {s['trials']:,} trials, {pct(s['share'])} of those here against an average of {pct(avg[s['group']][s['key']])}. That is {s['times']} times the average share.", ["ctgov"]) for s in found]
+    lines = [(f"{name(s)}: {s['trials']:,} trials, {pct(s['share'])} of those here against {pct(avg[s['group']][s['key']])} of all trials worldwide. That is {s['times']} times the usual share.", ["ctgov"]) for s in found]
     more = f" {len(found) - 1} more stand{'s' if len(found) == 2 else ''} out." if len(found) > 1 else ""
     return {"status": "ok", "headline": name(found[0]), "note": f"{found[0]['times']} times its usual share of trials worldwide.{more}", "lines": lines}
 

@@ -86,8 +86,9 @@ function recordDates(countries, keys) {
   return !d.length ? 'no dated records' : d[0] === d.at(-1) ? day(d[0]) : `${day(d[0])} to ${day(d.at(-1))}, by record`;
 }
 
-// The five things the globe can show. Everything else lives in the country panel.
+// What the globe can show. The country sidebar follows the choice.
 export const GLOBE = {
+  overview: 'Overview',
   regulatory: 'Regulatory standing', trials: 'Drug and biologic trials', manufacturing: 'Manufacturing evidence',
   treatment: 'Treatment evidence', coverage: 'Evidence coverage',
 };
@@ -97,14 +98,17 @@ export function makeLayers(atlas) {
   const asOf = (id) => day(atlas.sources[id]?.data_as_of) || 'not loaded';
   const words = { 2: 'WHO-Listed Authority', 1: 'WHO maturity level 4', 0: 'WHO maturity level 3', '-1': 'On neither WHO list' };
   const known = (c) => c.coverage ?? [];
+  const standing = {
+    id: 'regulatory', theme: 'regulatory', label: 'Regulatory standing', ready: true, overview: true,
+    asOf: `${asOf('who_wla')} (WHO-Listed Authorities), ${asOf('who_ml')} (maturity levels)`,
+    bin: regulatory, order: regulatory, text: (c) => words[regulatory(c)],
+    legend: [2, 1, 0, -1].map((b) => [b, words[b]]),
+    note: 'Shows the first match, top to bottom. The two lists use separate frameworks, and absence from both is not a finding of weakness.',
+  };
   return [
-    {
-      id: 'regulatory', theme: 'regulatory', label: 'Regulatory standing', ready: true, overview: true,
-      asOf: `${asOf('who_wla')} (WHO-Listed Authorities), ${asOf('who_ml')} (maturity levels)`,
-      bin: regulatory, order: regulatory, text: (c) => words[regulatory(c)],
-      legend: [2, 1, 0, -1].map((b) => [b, words[b]]),
-      note: 'Shows the first match, top to bottom. The two lists use separate frameworks, and absence from both is not a finding of weakness.',
-    },
+    // The sidebar shows the summary card here. The map keeps regulatory standing until an overview measure is agreed.
+    { ...standing, id: 'overview', theme: 'overview', label: 'Overview, coloured by regulatory standing' },
+    standing,
     {
       ...numeric(atlas, 'trials', 'Open drug and biologic trials', (c) => c.trials?.total || null, 'open trials',
         'Trials testing a drug, biologic, gene therapy or combination product. Countries split into three equal groups. ClinicalTrials.gov only, which leans towards the US.', 'None listed', asOf('ctgov')),

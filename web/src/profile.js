@@ -59,18 +59,22 @@ function behind(atlas, c, q) {
   return '';
 }
 
+const cite = (atlas, ids) => ids.map((id) => `<a href="${esc(atlas.sources[id].url)}" target="_blank" rel="noopener">${esc(atlas.sources[id].name)}</a>, data as of ${esc(day(atlas.sources[id].data_as_of))}`).join('; ');
+
+// One answer in full: headline, sentences with their sources, and the folded counts. The profile and the sidebar share it.
+export function answer(atlas, c, q) {
+  const s = c.profile[q];
+  const cites = s.lines.map((l) => (l.sources.length ? cite(atlas, l.sources) : `Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}`));
+  // Neighbouring lines with the same source share one citation, under the last of them.
+  return `<p class="headline">${esc(s.headline)}</p>${s.lines.map((l, i) => `<p>${esc(l.text)}${cites[i] === cites[i + 1] ? '' : `<span class="cite">${cites[i]}</span>`}</p>`).join('')}${behind(atlas, c, q)}`;
+}
+
 export function renderProfile(el, atlas, iso3, onBack) {
   const c = atlas.countries[iso3];
-  const { sources, taxonomy: tax } = atlas;
-  const cite = (ids) => ids.map((id) => `<a href="${esc(sources[id].url)}" target="_blank" rel="noopener">${esc(sources[id].name)}</a>, data as of ${esc(day(sources[id].data_as_of))}`).join('; ');
-  const sections = c.profile && tax.profile_questions ? Object.entries(tax.profile_questions).map(([q, label]) => {
-    const s = c.profile[q];
-    const cites = s.lines.map((l) => (l.sources.length ? cite(l.sources) : `Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}`));
-    // Neighbouring lines with the same source share one citation, under the last of them.
-    return `<section><h3>${esc(label)}</h3><p class="headline">${esc(s.headline)}</p>${s.lines.map((l, i) => `<p>${esc(l.text)}${cites[i] === cites[i + 1] ? '' : `<span class="cite">${cites[i]}</span>`}</p>`).join('')}${behind(atlas, c, q)}</section>`;
-  }).join('') : '<p>The profile arrives with the next data build.</p>';
+  const { taxonomy: tax } = atlas;
+  const sections = c.profile && tax.profile_questions ? Object.entries(tax.profile_questions).map(([q, label]) => `<section><h3>${esc(label)}</h3>${answer(atlas, c, q)}</section>`).join('') : '<p>The profile arrives with the next data build.</p>';
   const ids = [...new Set([...Object.values(c.profile ?? {}).flatMap(used), ...Object.values(c.cells ?? {}).flatMap((x) => x.evidence.map((e) => e.source_id))])];
-  const every = ids.length ? `<h3>Sources</h3><details><summary>${ids.length} source${ids.length === 1 ? '' : 's'} used for this country</summary><ul>${ids.map((id) => `<li>${cite([id])}</li>`).join('')}</ul></details>` : '';
+  const every = ids.length ? `<h3>Sources</h3><details><summary>${ids.length} source${ids.length === 1 ? '' : 's'} used for this country</summary><ul>${ids.map((id) => `<li>${cite(atlas, [id])}</li>`).join('')}</ul></details>` : '';
   el.innerHTML = `<div><button id="back">Back</button><h2>${esc(c.name)}</h2>
     <p class="muted">Every country gets the same questions, answered by fixed rules from public sources. This is an indicative picture, not a score or a ranking. It sharpens as sources are added.</p>${sections}${every}</div>`;
   el.querySelector('#back').onclick = onBack;
