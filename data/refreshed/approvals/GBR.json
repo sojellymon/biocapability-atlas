@@ -1,0 +1,119 @@
+{
+ "countries": {
+  "GBR": {
+   "area": {
+    "cardio": 86,
+    "gastro": 24,
+    "haem_onc": 27,
+    "immuno": 35,
+    "infect": 88,
+    "maternal": 3,
+    "mental": 48,
+    "metabolic": 39,
+    "neuro": 68,
+    "ophth": 15,
+    "rare": 42,
+    "renal": 6,
+    "resp": 11,
+    "solid_onc": 59
+   },
+   "examples": {
+    "cardio": [
+     "rivaroxaban",
+     "apixaban",
+     "ticagrelor"
+    ],
+    "gastro": [
+     "esomeprazole",
+     "loperamide",
+     "omeprazole"
+    ],
+    "haem_onc": [
+     "imatinib",
+     "pomalidomide",
+     "dasatinib"
+    ],
+    "immuno": [
+     "ustekinumab",
+     "fexofenadine",
+     "cetirizine"
+    ],
+    "infect": [
+     "daptomycin",
+     "caspofungin",
+     "voriconazole"
+    ],
+    "maternal": [
+     "oxytocin",
+     "carbetocin",
+     "carboprost"
+    ],
+    "mental": [
+     "aripiprazole",
+     "atomoxetine",
+     "quetiapine"
+    ],
+    "metabolic": [
+     "rosuvastatin",
+     "metformin",
+     "sitagliptin"
+    ],
+    "neuro": [
+     "pregabalin",
+     "lacosamide",
+     "levetiracetam"
+    ],
+    "ophth": [
+     "bimatoprost",
+     "travoprost",
+     "latanoprost"
+    ],
+    "rare": [
+     "deferasirox",
+     "icatibant",
+     "sapropterin"
+    ],
+    "renal": [
+     "cinacalcet",
+     "sevelamer carbonate",
+     "roxadustat"
+    ],
+    "resp": [
+     "pirfenidone",
+     "nintedanib",
+     "montelukast"
+    ],
+    "solid_onc": [
+     "sunitinib",
+     "erlotinib",
+     "pemetrexed"
+    ]
+   },
+   "matched": 899,
+   "newest": {
+    "cardio": "2026-12-11",
+    "gastro": "2026-11-20",
+    "haem_onc": "2026-11-12",
+    "immuno": "2026-12-14",
+    "infect": "2026-12-14",
+    "maternal": "2026-10-16",
+    "mental": "2026-12-11",
+    "metabolic": "2026-12-10",
+    "neuro": "2026-12-04",
+    "ophth": "2026-12-14",
+    "rare": "2026-10-30",
+    "renal": "2025-10-30",
+    "resp": "2026-12-02",
+    "solid_onc": "2026-11-26"
+   },
+   "placed": 546,
+   "total": 1165
+  }
+ },
+ "data_as_of": "2026-12-14",
+ "inferred": true,
+ "page": "https://www.gov.uk/government/collections/marketing-authorisations-lists-of-granted-licences",
+ "regulator": "MHRA",
+ "retrieved_at": "2026-12-31T23:56:43Z",
+ "source_id": "mhra_grants"
+}

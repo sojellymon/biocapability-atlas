@@ -501,7 +501,7 @@ def build(today: date) -> dict:
         if trade and iso3 in trade["countries"]:
             c["trade"] = trade["countries"][iso3]  # beside the evidence, never in it
         if iso3 in national:
-            c["approvals"] = national[iso3]["countries"][iso3] | {k: national[iso3][k] for k in ("source_id", "regulator")}
+            c["approvals"] = national[iso3]["countries"][iso3] | {k: national[iso3][k] for k in ("source_id", "regulator", "inferred") if k in national[iso3]}
         if iso3 in interim:
             c["transitional"] = interim[iso3]
         c["coverage"] = coverage(c, tax["coverage_min_trials"])

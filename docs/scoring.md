@@ -61,6 +61,17 @@ Some official records are written by a connector, not by hand. EMA's list of cen
 
 Anvisa's open data gives no ATC code, only a drug class in Portuguese. `pipelines/anvisa_classes.py` reads words in the class name. Active registrations count; homeopathic and low-risk products do not. Two salts of one ingredient count as two. **Cancer is left out**, because the class does not separate blood cancers from solid tumours, so those two areas stay "Not assessed" rather than guessed. Claude read every class name against its area on 31 December 2026 and corrected four rules; no person has checked.
 
+### UK approvals, inferred from the ingredient
+
+MHRA's lists of licences granted name the ingredient but no disease, class or code. `pipelines/uk_approvals.py` gives each ingredient the ATC codes Health Canada and EMA give it, and places it only in areas that all of its codes share. So timolol, used in the eye and for blood pressure, is not placed.
+
+- **Class:** `proxy`, because the area is inferred. One such record reads "Signal".
+- **What counts:** products with one active ingredient, granted since January 2014. Each ingredient counts once.
+- **Missing:** older licences, EU-wide ones and combinations. That leaves out many newer medicines licensed through the EU before 2021.
+- **May be out of date:** the lists do not show later withdrawals. A record carries the date of the latest licence in its area.
+- **Coverage on 31 December 2026:** the lines of 206 lists were read, 98% of them successfully.
+- Run by hand each quarter, because reading the PDFs needs `pdftotext`.
+
 ## Evidence coverage
 
 The globe's evidence coverage layer counts how many of four themes have data for a country. It measures how much is known, not how capable the country is, and it never feeds a tier.

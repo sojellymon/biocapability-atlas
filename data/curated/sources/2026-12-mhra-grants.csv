@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+mhra_grants,"Marketing authorisations granted, MHRA (contains public sector information licensed under the Open Government Licence v3.0)",https://www.gov.uk/government/collections/marketing-authorisations-lists-of-granted-licences,twice a month,quarterly manual,live,"Open Government Licence v3.0, as each page states: any use, with credit. Covers these GOV.UK lists only, not products.mhra.gov.uk or MHRA's manufacturing licences",
