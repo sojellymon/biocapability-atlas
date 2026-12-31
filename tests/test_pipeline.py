@@ -20,6 +20,7 @@ import insight  # noqa: E402
 import openalex  # noqa: E402
 import overview  # noqa: E402
 import population  # noqa: E402
+import trade  # noqa: E402
 import trends  # noqa: E402
 import who_ncd  # noqa: E402
 import who_pq  # noqa: E402
@@ -571,6 +572,41 @@ class Uhc(unittest.TestCase):
         recs = [{"SpatialDim": "GBR", "TimeDim": y, "NumericValue": v} for y, v in ((2021, 80.4), (2019, 70.0))]
         recs.append({"SpatialDim": "EUR", "TimeDim": 2021, "NumericValue": 79})
         self.assertEqual(who_uhc.latest(recs, {"GBR"}), {"GBR": {"value": 80, "year": 2021}})
+
+
+class Trade(unittest.TestCase):
+    GROUPS = {"all": {"codes": ["30"]}, "vaccine": {"codes": ["300241"]}, "antibiotic": {"codes": ["2941"]}}
+    CODES = {"56": "BEL", "58": "BEL", "826": "GBR", "490": "S19"}
+
+    def tally(self, *flows):
+        return trade.tally(flows, self.GROUPS, self.CODES, {"BEL", "GBR"})
+
+    def test_each_flow_counts_once_each_way_and_in_every_group_it_fits(self):
+        out, years = self.tally(["2023", "56", "826", "300241", "50", "1"], ["2024", "56", "826", "300241", "100", "2"],
+                                ["2024", "58", "826", "300490", "300", "5"], ["2024", "826", "56", "294110", "7", "1"])
+        self.assertEqual(years, ["2023", "2024"])
+        self.assertEqual(out["BEL"]["all"]["exports"]["years"]["2024"], {"value": 400, "tonnes": 7}, "both Belgian codes are one country")
+        self.assertEqual(out["GBR"]["vaccine"]["imports"]["years"], {"2023": {"value": 50, "tonnes": 1}, "2024": {"value": 100, "tonnes": 2}})
+        self.assertEqual(out["GBR"]["all"]["imports"]["partners"], [{"iso3": "BEL", "value": 400, "tonnes": 7}])
+        self.assertNotIn("exports", out["GBR"]["all"], "antibiotics in bulk are outside chapter 30")
+
+    def test_missing_weights_hide_the_tonnes_not_the_value(self):
+        out, _ = self.tally(["2024", "56", "826", "300490", "90", "3"], ["2024", "56", "826", "300410", "10", ""])
+        self.assertEqual(out["BEL"]["all"]["exports"]["years"]["2024"], {"value": 100, "tonnes": None})
+
+    def test_a_tiny_flow_is_not_zero(self):
+        out, _ = self.tally(["2024", "56", "826", "300490", "0.02", "0.001"])
+        self.assertEqual(out["BEL"]["all"]["exports"]["years"]["2024"], {"value": 0.02, "tonnes": 0.001})
+
+    def test_a_place_outside_the_atlas_is_a_partner_only(self):
+        out, _ = self.tally(["2024", "490", "56", "300490", "5", "1"])
+        self.assertEqual(set(out), {"BEL"})
+        self.assertEqual(out["BEL"]["all"]["imports"]["partners"][0]["iso3"], "S19")
+
+    def test_newest_release(self):
+        self.assertEqual(trade.newest("BACI_HS22_V202501.zip BACI_HS22_V202601.zip BACI_HS17_V202701.zip"), "202601")
+        with self.assertRaises(SystemExit):
+            trade.newest("nothing here")
 
 
 class Build(unittest.TestCase):

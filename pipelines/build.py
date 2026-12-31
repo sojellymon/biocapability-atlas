@@ -316,7 +316,9 @@ def build(today: date) -> dict:
     for r in listed_interim:
         if r["iso3"] not in countries or sources.get(r["source_id"], {}).get("status") != "live":
             raise SystemExit(f"{row_label('transitional', r)}: unknown country or source not live")
-    for name, snap in snapshots.items():
+    path = REFRESHED / "trade.json"  # checked here, but not on the site yet
+    trade = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+    for name, snap in (snapshots | {"trade": trade}).items():
         if snap and sources.get(snap["source_id"], {}).get("status") != "live":
             raise SystemExit(f"{name}.json: source {snap['source_id']!r} is not live")
 
