@@ -19,11 +19,20 @@ export function renderCompare(el, atlas, picked, { find, onChange, onBack }) {
   // Shares need enough trials; the average has a value on every such row.
   const share = (label, get, usual) => [label, ...all.map((c) => (enough(c) ? pc(get(c.trials)) : muted('Too few trials'))), usual == null ? '' : pc(usual)];
   const early = (p) => (p.PHASE1 ?? 0) + (p.EARLY_PHASE1 ?? 0);
+  const years = atlas.trend_years;
+  const sum3 = (c, from) => c.trends.started.slice(from, from + 3 || undefined).reduce((a, b) => a + b, 0);
+  const yearly = (c, from) => Math.round(sum3(c, from) / 3);
+  const signed = (r) => `${r >= 1 ? '+' : '−'}${Math.abs(Math.round(100 * (r - 1)))}%`;
   const trials = !average ? '' : table('Trials', [
     ['Open drug and biologic trials', ...all.map((c) => n(c.trials?.total ?? 0)), ''],
     share('Led by industry', (t) => t.industry / t.total, average.industry),
     share('Phase 1 or earlier', (t) => early(t.phase) / t.total, early(average.phase)),
     share('Phase 3', (t) => (t.phase.PHASE3 ?? 0) / t.total, average.phase.PHASE3),
+    ...(years?.length ? [
+      [`Started a year, ${years[0]} to ${years[2]}`, ...all.map((c) => (c.trends ? n(yearly(c, 0)) : '0')), ''],
+      [`Started a year, ${years.at(-3)} to ${years.at(-1)}`, ...all.map((c) => (c.trends ? n(yearly(c, -3)) : '0')), ''],
+      ['Change between the two', ...all.map((c) => (c.trends && sum3(c, 0) >= tax.coverage_min_trials ? signed(sum3(c, -3) / sum3(c, 0)) : muted('Too few trials'))), signed(average.trend)],
+    ] : []),
   ], 'Average');
 
   // Rows where at least one country has enough trials in the area or modality to mean something.
