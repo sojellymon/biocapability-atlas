@@ -14,6 +14,7 @@ import common  # noqa: E402
 import ctgov  # noqa: E402
 import decrs  # noqa: E402
 import ema  # noqa: E402
+import ema_sites  # noqa: E402
 import fda_labels  # noqa: E402
 import insight  # noqa: E402
 import openalex  # noqa: E402
@@ -322,9 +323,9 @@ class Activity(unittest.TestCase):
         with_trials = [c for c in atlas["countries"].values() if c.get("activity")]
         self.assertGreater(len(with_trials), 100)
         curated = {r["iso3"] for r in rows("evidence.csv") + rows("searched.csv")}
-        snap = {n: json.loads((common.REFRESHED / f"{n}.json").read_text(encoding="utf-8")) for n in ("who_pq", "who_ncd", "fda_labels")}
+        snap = {n: json.loads((common.REFRESHED / f"{n}.json").read_text(encoding="utf-8")) for n in ("who_pq", "who_ncd", "fda_labels", "ema_sites")}
         surveyed = {r["iso3"] for r in build.who_ncd_evidence(snap["who_ncd"])}
-        self.assertEqual({k for k, c in atlas["countries"].items() if c.get("cells")}, curated | set(ema.EEA) | set(snap["who_pq"]["countries"]) | set(snap["fda_labels"]["countries"]) | surveyed)
+        self.assertEqual({k for k, c in atlas["countries"].items() if c.get("cells")}, curated | set(ema.EEA) | set(snap["who_pq"]["countries"]) | set(snap["fda_labels"]["countries"]) | set(snap["ema_sites"]["countries"]) | surveyed)
 
 
 class Coverage(unittest.TestCase):
@@ -447,6 +448,56 @@ class WhoPrequalification(unittest.TestCase):
         rows_ = build.who_pq_evidence({"source_id": "who_pq", "data_as_of": "2026-12-31", "countries": {
             "IND": {"vaccine/vaccine/commercial_dp": 2, "api/sm_api/commercial_ds": 1}}})
         self.assertEqual([r["evidence_class"] for r in rows_], ["proxy", "official"])
+
+
+class EmaSites(unittest.TestCase):
+    TEXT = """
+A.   MANUFACTURERS OF THE BIOLOGICAL ACTIVE SUBSTANCE AND MANUFACTURERS RESPONSIBLE FOR BATCH RELEASE
+
+Name and address of the manufacturers of the biological active substance(s)
+
+Maker One
+1 Road
+Morris Plains, New Jersey 07950, USA
+
+                    33
+Maker Two
+4332 Stein
+Switzerland.
+
+Name and address of the manufacturers responsible for batch release
+
+Maker Three
+90443 Nuremberg
+Germany
+"""
+
+    def test_only_active_substance_makers_count(self):
+        lookup = common.country_lookup() | ema_sites.SPELLINGS
+        self.assertEqual(ema_sites.countries_in(self.TEXT, lookup), ({"USA", "CHE"}, 0))
+        self.assertEqual(ema_sites.countries_in(self.TEXT.replace("Switzerland.", "Atlantis"), lookup), ({"USA"}, 1))
+
+    def test_country_at_end(self):
+        lookup = common.country_lookup() | ema_sites.SPELLINGS
+        for line, want in (("Singapore 637022", "SGP"), ("1300 Wavre Belgium", "BEL"), ("Incheon, South Korea 21987", "KOR"), ("Korea, Republic of", "KOR"),
+                           ("Taiwan (R.O.C.)", "TWN"), ("Fremont, California 94555 U.S.", "USA"), ("Athens, Georgia", None), ("New Jersey 07950", None), ("Lonza Biologics", None)):
+            self.assertEqual(ema_sites.country_at_end(line, lookup), want, line)
+
+    def test_puerto_rico_is_not_also_the_us(self):
+        text = self.TEXT.replace("Morris Plains, New Jersey 07950, USA", "Barceloneta\nPuerto Rico 00617\nUSA")
+        self.assertEqual(ema_sites.countries_in(text, common.country_lookup() | ema_sites.SPELLINGS), ({"PRI", "CHE"}, 0))
+
+    def test_modalities(self):
+        for name, atc, want in (
+                ("eptinezumab", "N02CD05", []), ("tisagenlecleucel", "L01XL04", ["cell_auto"]), ("tabelecleucel", "L01XL09", ["cell_allo"]),
+                ("onasemnogene abeparvovec", "M09AX09", ["vector", "gene"]), ("COVID-19 mRNA vaccine", "J07BN01", ["mrna"]),
+                ("trastuzumab deruxtecan", "L01FD04", ["adc"]), ("nirsevimab", "J06BD08", ["mab_mamm"]), ("ranibizumab", "S01LA04", ["protein_micro"]),
+                ("human normal immunoglobulin", "J06BA02", ["plasma"]), ("baclofen", "M03BX01", [])):
+            self.assertEqual(ema_sites.modalities(name, atc), want, name)
+
+    def test_official_drug_substance_only(self):
+        (row,) = build.ema_site_evidence({"source_id": "ema_sites", "data_as_of": "2026-12-31", "countries": {"CHE": {"adc": 1}}})
+        self.assertEqual((row["evidence_class"], row["axis"]), ("official", "commercial_ds"))
 
 
 class FdaLabels(unittest.TestCase):
