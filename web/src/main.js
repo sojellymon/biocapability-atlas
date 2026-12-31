@@ -1,7 +1,7 @@
-import '@fontsource/ibm-plex-sans/400.css';
-import '@fontsource/ibm-plex-sans/500.css';
-import '@fontsource/ibm-plex-sans/600.css';
-import '@fontsource/ibm-plex-mono/400.css';
+import '@fontsource/inria-serif/400.css';
+import '@fontsource/inria-serif/400-italic.css';
+import '@fontsource/inria-serif/700.css';
+import '@fontsource/inria-serif/700-italic.css';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import './style.css';
 import { Map as GlobeMap, NavigationControl, setWorkerUrl } from 'maplibre-gl';
@@ -358,11 +358,11 @@ try {
     style: {
       version: 8, projection: { type: 'globe' }, sources: { c: { type: 'geojson', data: shapes } },
       layers: [
-        { id: 'sea', type: 'background', paint: { 'background-color': '#142530' } },
+        { id: 'sea', type: 'background', paint: { 'background-color': '#fdfaf6' } },
         { id: 'land', type: 'fill', source: 'c', paint: { 'fill-color': paint(), 'fill-antialias': false } },
         { id: 'searched', type: 'fill', source: 'c', filter: searched(), paint: { 'fill-pattern': 'stripes' } },
-        { id: 'borders', type: 'line', source: 'c', paint: { 'line-color': '#0b1419', 'line-width': 0.7 } },
-        { id: 'selected', type: 'line', source: 'c', filter: ['==', ['get', 'iso3'], '-'], paint: { 'line-color': '#f28c28', 'line-width': 3 } },
+        { id: 'borders', type: 'line', source: 'c', paint: { 'line-color': '#8f8478', 'line-width': 0.7 } },
+        { id: 'selected', type: 'line', source: 'c', filter: ['==', ['get', 'iso3'], '-'], paint: { 'line-color': '#b00518', 'line-width': 3 } },
       ],
     },
     center: [30, 28], zoom: innerWidth > 720 ? 2.3 : 0.9, minZoom: 0.3, maxZoom: 6, attributionControl: false,

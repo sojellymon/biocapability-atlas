@@ -9,7 +9,7 @@ export function renderWelcome(el, atlas, { onClose, onFind }) {
   ].join('; ');
   const date = (h) => (h.sources.length ? asOf(atlas, h.sources) : day(atlas.built_at.slice(0, 10)));
   const found = atlas.highlights ?? [];
-  el.innerHTML = `<header><h2>What can each country research, make and treat?</h2><button id="dismiss">Close</button></header>
+  el.innerHTML = `<header><h2>What can each country <em>research, make and treat?</em></h2><button id="dismiss">Close</button></header>
     <p>This atlas gathers public evidence of pharma and biotech capability, country by country. It gives no scores or rankings.</p>
     <p class="start"><button id="start">Find a country</button> <span>or select one on the globe.</span></p>
     ${found.length ? `<h3>What the data shows</h3>${found.map((h) => `<div class="finding"><h4>${esc(h.theme)}</h4><p>${esc(h.text)} <a href="#${esc(h.link)}">${esc(h.see)}</a></p>
