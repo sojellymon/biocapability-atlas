@@ -1,9 +1,11 @@
 import json
 import sys
 import unittest
+from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipelines"))
+import anvisa_gmp  # noqa: E402
 import common  # noqa: E402
 import companies  # noqa: E402
 import ema_sites  # noqa: E402
@@ -57,12 +59,12 @@ class ByCountry(unittest.TestCase):
             self.assertEqual({iso3 for _, iso3 in m["makers"]}, set(m["countries"]), slug)
 
     def test_no_addresses_or_contacts(self):
-        for name in ("ema_sites", "who_makers", "us_labels"):
+        for name in ("ema_sites", "who_makers", "us_labels", "anvisa_gmp"):
             snap = json.loads((common.REFRESHED / f"{name}.json").read_text(encoding="utf-8"))
             printed = {x[-2] for p in (snap.get("medicines") or snap.get("products") or {}).values() for x in p.get("makers", p.get("sites", ()))}
             if name == "us_labels":
                 printed = {firm for firms in snap["countries"].values() for firm in firms}
-            for maker in printed:
+            for maker in printed | {c[0] for c in snap.get("certificates", ())}:
                 self.assertNotRegex(companies.tidy(maker), r"@|\d{4,}|\b(Street|Road|Avenue|Lane)\b", maker)
 
 
@@ -104,6 +106,33 @@ class WhoMakers(unittest.TestCase):
 
     def test_a_site_without_a_country_does_not_borrow_one(self):
         self.assertEqual(who_makers.sites(self.page("FPP Manufacturing Site(s)", ("A", ""), ("C", "Spain")), LOOKUP), [["commercial_dp", "C", "ESP"]])
+
+
+class AnvisaCertificates(unittest.TestCase):
+    API = {"NO_TIPO_CERTIFICADO": "CBPF", "STATUS": "VALIDO", "DT_VALIDADE": "02/01/2027 00:00:00", "NU_PROCESSO": "1", "RAZAOSOCIAL_INSPECIONADA": "ACME LTD. (UNIT 2) - B0001",
+           "NO_PAIS_INSPECIONADA": "CHINA, REPÚBLICA POPULAR", "ASSUNTO": "70158 - INSUMOS FARMACÊUTICOS - Certificação para Indústria Internacional - síntese química"}
+    DRUG = {"NO_TIPO_CERTIFICADO": "CBPF", "STATUS": "VALIDO", "DT_VALIDADE": "02/01/2027 00:00:00", "NU_PROCESSO": "2", "RAZAOSOCIAL": "ACME S/A", "PAIS": "BRASIL",
+            "ETAPASFABRICACAO": "Embalagem primária,Granel", "LINHACBPF": "Sólidos não estéreis", "TIPOPETICAO": "Medicamentos sintéticos"}
+
+    def read(self, step, **change):
+        row = (self.API if step == "commercial_ds" else self.DRUG) | change
+        return list(anvisa_gmp.certificates(step, [row], date(2027, 1, 1)))
+
+    def test_name_country_and_kind(self):
+        self.assertEqual(self.read("commercial_ds"), [["ACME LTD.", "CHN", "sm_api", "commercial_ds", "1", "2027-02-01"]])
+        self.assertEqual(self.read("commercial_dp"), [["ACME S/A", "BRA", "sm_dp", "commercial_dp", "2", "2027-02-01"]])
+        self.assertEqual(self.read("commercial_dp", LINHACBPF="Produtos estéreis", TIPOPETICAO="Medicamentos biológicos")[0][2], "fillfinish")
+
+    def test_what_is_left_out(self):
+        for change in ({"DT_VALIDADE": "12/31/2026 00:00:00"}, {"DT_VALIDADE": ""}, {"STATUS": "CANCELADO"}, {"NO_TIPO_CERTIFICADO": "CBPDA"}):
+            self.assertEqual(self.read("commercial_ds", **change), [], change)
+            self.assertEqual(self.read("commercial_dp", **change), [], change)
+        self.assertEqual(self.read("commercial_ds", ASSUNTO="70422 - INSUMOS FARMACÊUTICOS ATIVOS BIOLÓGICOS - Renovação"), [])
+        for change in ({"ETAPASFABRICACAO": "Embalagem secundária"}, {"LINHACBPF": "Gases Medicinais"}, {"TIPOPETICAO": "Medicamentos biológicos"}):
+            self.assertEqual(self.read("commercial_dp", **change), [], change)
+
+    def test_a_taiwan_address_beats_the_stated_country(self):
+        self.assertEqual(self.read("commercial_ds", RAZAOSOCIAL_INSPECIONADA="SCINOPHARM TAIWAN LTD. - B0244")[0][1], "TWN")
 
 
 class StatedCapacity(unittest.TestCase):

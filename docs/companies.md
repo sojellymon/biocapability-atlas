@@ -9,6 +9,7 @@ The atlas names companies that official records list as makers in a country. Cou
 | EMA product information, Annex II | Makers of the biological active substance | Official: commercial drug substance |
 | WHO prequalification, medicine and API pages | Sites making the finished product and its active ingredient | Official: drug product and drug substance |
 | US medicine labels on DailyMed, placed by FDA registration | Establishments the label lists for manufacture or API manufacture | Indirect: the modality is read from the medicine's name, and NLM does not check labels |
+| GMP certificates from Anvisa, Brazil's regulator | Plants, in Brazil and abroad, with a certificate still in date | Official: chemical active ingredients and finished medicines |
 | WHO prequalification, vaccine pages | The manufacturer. The country is its address or, failing that, its regulator's | Indirect: drug product |
 
 A record shows that a company is **named** as a maker for a product. It does not show that a plant is running now, how much it makes, or who owns the company. WHO's finished-product sites can include firms that only pack or test. Those we recognised are left out, as are sites WHO marks as suspended, intermediate only or diluent only.
@@ -24,6 +25,17 @@ A label gives each establishment's name, DUNS number and task, but no country. F
 - Labels from known repackers (`REPACKERS`) are not opened.
 - DECRS adds only the country. It never confirms a modality.
 - DUNS numbers, addresses and contacts are never published. The label cache and the FDA file stay outside the repository.
+
+## Brazil's GMP certificates
+
+Anvisa certifies plants in Brazil and plants abroad that supply Brazil. `anvisa_gmp.py` keeps certificates that are valid and in date.
+
+- The active-ingredient file is updated daily. The finished-medicine file had no certificate newer than June 2025 when read in December 2026, so newer finished-medicine plants are missing, and a certificate cancelled since then would still show. Its last certificates run out in June 2027.
+- "Granel" (bulk) must be among the certified steps. Plants certified only for packing are left out, as are medical gases.
+- Sterile lines are shown as sterile fill-finish. Biological active ingredients and non-sterile biologicals are left out, because the certificate does not say which modality they are.
+- Five firms listed under China have a Taiwan address on the certificate, and are placed in Taiwan (`IN_TAIWAN`).
+- Each certificate is shown by its process number and last valid day. The link opens the folder of files, because Anvisa gives no page per certificate that we could link to.
+- Addresses and tax numbers are never stored.
 
 ## Joining names
 
@@ -45,4 +57,4 @@ A label gives each establishment's name, DUNS number and task, but no country. F
 
 ## Refresh
 
-`who_makers.py` runs monthly. It opens pages for new products and the 60 pages read longest ago. `ema_sites.py` and `us_labels.py` are run by hand each quarter.
+`who_makers.py` and `anvisa_gmp.py` run monthly. `who_makers.py` opens pages for new products and the 60 pages read longest ago. `ema_sites.py` and `us_labels.py` are run by hand each quarter.
