@@ -1,0 +1,12 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+SWZ,modality,sm_dp,commercial_dp,2026-12-31,"Eswatini Observer (19 Oct 2025), which says no medicines are made locally; web search in English"
+LSO,modality,sm_dp,commercial_dp,2026-12-31,"Public Eye (23 Sep 2025), which says local production had ended by 2007; web search in English"
+SLE,modality,sm_dp,commercial_dp,2026-12-31,"J Pharm Policy Pract 2022 (10.1186/s40545-022-00444-w), which says there is no manufacturer; web search in English"
+GMB,modality,sm_dp,commercial_dp,2026-12-31,"West African Health Organisation GMP roadmap 2019, which says there is no active manufacturer; web search in English"
+BDI,modality,sm_dp,commercial_dp,2026-12-31,Web search in French and English; OpenAlex paper search
+CAF,modality,sm_dp,commercial_dp,2026-12-31,Web search in French; OpenAlex paper search
+GNB,modality,sm_dp,commercial_dp,2026-12-31,Web search in Portuguese and English; OpenAlex paper search
+GNQ,modality,sm_dp,commercial_dp,2026-12-31,Web search in Spanish and English; OpenAlex paper search
+MRT,modality,sm_dp,commercial_dp,2026-12-31,Financial Afrik (14 Jul 2026); web search in French; OpenAlex paper search
+COG,modality,sm_dp,commercial_dp,2026-12-31,Les Dépêches de Brazzaville (4 Aug 2026); web search in French; OpenAlex paper search
+SSD,modality,sm_dp,commercial_dp,2026-12-31,Web search in English; OpenAlex paper search
