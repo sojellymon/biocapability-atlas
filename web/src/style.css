@@ -103,3 +103,8 @@ summary { cursor: pointer; padding: 6px 0; }
 #page ul { padding-left: 20px; }
 #page li { margin: 6px 0; }
 #page h4 { font-size: 15px; font-weight: 600; margin: 20px 0 6px; }
+#page > .wide { max-width: 1040px; }
+.compare { table-layout: fixed; min-width: 560px; margin-bottom: 18px; }
+.compare th:first-child { width: 24%; }
+.compare td, .compare th { padding-right: 14px; overflow-wrap: break-word; }
+#add { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0; }

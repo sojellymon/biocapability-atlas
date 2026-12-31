@@ -2,12 +2,12 @@
 import { day, esc } from './text.js';
 
 // "31 Dec 2026", or a range when a section draws on sources of different ages.
-function asOf(atlas, ids) {
+export function asOf(atlas, ids) {
   const dates = [...new Set(ids)].map((id) => atlas.sources[id]?.data_as_of).filter((d) => /^\d{4}/.test(d)).sort();
   const a = dates[0] ?? atlas.built_at.slice(0, 10), b = dates.at(-1) ?? a;
   return a === b ? day(a) : `${day(a)} to ${day(b)}`;
 }
-const used = (s) => s.lines.flatMap((l) => l.sources);
+export const used = (s) => s.lines.flatMap((l) => l.sources);
 
 // Short form at the top of the panel. An atlas saved before profiles existed simply has none.
 export function glance(atlas, c) {
@@ -16,7 +16,7 @@ export function glance(atlas, c) {
   return `<h3>At a glance</h3><dl class="glance">${Object.entries(questions).map(([q, label]) => {
     const s = c.profile[q];
     return `<dt>${esc(label)}</dt><dd class="${s.status}">${esc(s.short)} <span class="muted">Data as of ${esc(asOf(atlas, q === 'research' ? s.lines[0].sources : used(s)))}.</span></dd>`;
-  }).join('')}</dl><button id="full">Read the full profile</button>`;
+  }).join('')}</dl><button id="full">Read the full profile</button> <button id="versus">Compare</button>`;
 }
 
 // Every area and modality with enough trials, so the reader can see what falls short of standing out.

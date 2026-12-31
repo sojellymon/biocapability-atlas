@@ -46,7 +46,7 @@ function bars(counts, label, total, order) {
   return list.map(([k, n]) => `<div class="bar"><span>${esc(label(k))}</span><b style="width:${(100 * n) / total}%"></b><span>${n.toLocaleString('en-GB')}</span></div>`).join('');
 }
 
-export function renderPanel(el, atlas, iso3, onClose, onProfile) {
+export function renderPanel(el, atlas, iso3, onClose, onProfile, onCompare) {
   const c = atlas.countries[iso3];
   const { taxonomy: tax, sources } = atlas;
   const link = (id) => `<a href="${esc(sources[id].url)}" target="_blank" rel="noopener">${esc(sources[id].name)}</a>`;
@@ -83,6 +83,7 @@ export function renderPanel(el, atlas, iso3, onClose, onProfile) {
   el.scrollTop = 0;
   el.querySelector('#close').onclick = onClose;
   el.querySelector('#full')?.addEventListener('click', onProfile);
+  el.querySelector('#versus')?.addEventListener('click', onCompare);
   for (const b of el.querySelectorAll('button.chip')) {
     b.onclick = () => {
       const wasOpen = b.getAttribute('aria-expanded') === 'true';
