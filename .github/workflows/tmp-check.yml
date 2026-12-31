@@ -1,0 +1,28 @@
+name: Temporary check of the failed-source rule
+on:
+  push:
+    branches: [claude/project-thread-anur4g]
+permissions: {}
+jobs:
+  one_fails:
+    runs-on: ubuntu-latest
+    steps:
+      - id: good
+        continue-on-error: true
+        run: "true"
+      - id: bad
+        continue-on-error: true
+        run: "false"
+      - run: echo a later step still runs
+      - name: Report failed sources
+        if: contains(steps.*.outcome, 'failure')
+        run: echo reported && exit 1
+  none_fails:
+    runs-on: ubuntu-latest
+    steps:
+      - id: good
+        continue-on-error: true
+        run: "true"
+      - name: Report failed sources
+        if: contains(steps.*.outcome, 'failure')
+        run: echo reported && exit 1
