@@ -84,5 +84,5 @@ jobs:
           # A push made with the job's own token does not trigger the deploy workflow.
           gh workflow run deploy.yml --ref main
       - name: Report failed sources
-        if: contains(steps.*.outcome, 'failure') # any source above
+        if: contains(steps.*.outcome, 'failure') # any source step above, so a new one needs no edit here
         run: echo "::error::A source failed; see the steps above. Its previous snapshot was kept." && exit 1

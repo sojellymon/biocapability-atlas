@@ -21,7 +21,7 @@
 | MHRA-GMDP, EudraGMDP | Licensed manufacturing activity | Capacity, utilisation, often the exact modality |
 | Egyptian Drug Authority reports | Licensed or inspected manufacturing activity in Egypt | Capacity; often the exact modality, or whether supply is clinical or commercial |
 | FDA DECRS | How many sites in a country are registered with FDA to make drugs or APIs for the US | Modality, scale, FDA approval, or sites that do not supply the US |
-| US medicine labels (DailyMed), placed by FDA registration | Companies a current US label lists as makers, by country | Scale, current output, or medicines not sold in the US. Labels rarely name the API maker |
+| US medicine labels (DailyMed), placed by FDA registration | Companies a current US label lists as makers, by country, and so that the country makes that type of medicine | Scale, current output, or medicines not sold in the US. Labels rarely name the API maker |
 | GMP certificates from Anvisa, Brazil's regulator | Companies whose plants, in Brazil or abroad, hold a certificate still in date | Scale, current output, plants that do not supply Brazil, or the modality of a biological active ingredient |
 | ClinicalTrials.gov, ICTRP | Clinical research activity | Local manufacturing |
 | OpenAlex | Research articles by modality and author country, last 24 months | Manufacturing, treatment or clinical activity; phrase matches, not checked for accuracy |

@@ -64,12 +64,12 @@ function research(atlas, c, layer) {
 }
 
 // Records on one modality or area, at the stage or for the question chosen.
-const SCANS = { openfda_labels: 'US drug labels', ema_sites: 'EMA product documents', who_pq: 'WHO’s prequalification lists' };
+const SCANS = { openfda_labels: 'US drug labels', dailymed: 'US drug labels', ema_sites: 'EMA product documents', who_pq: 'WHO’s prequalification lists' };
 // The automatic scans that would have filled these entries, had they found a maker.
 function scanned(atlas, iso3, item, stages) {
   const { sources, not_covered: skip } = atlas.scans ?? { sources: {}, not_covered: {} };
   const ids = new Set(stages.flatMap((a) => sources[`${item}/${a}`] ?? []));
-  return Object.keys(SCANS).filter((id) => ids.has(id) && !skip[id]?.includes(iso3)).map((id) => SCANS[id]);
+  return [...new Set(Object.keys(SCANS).filter((id) => ids.has(id) && !skip[id]?.includes(iso3)).map((id) => SCANS[id]))];
 }
 
 function evidence(atlas, c, layer, iso3) {

@@ -48,6 +48,7 @@ def activity(trials: dict, bands: list[dict]) -> dict[str, dict]:
     return out
 
 
+READ_WHOLE = {"ema_sites", "dailymed"}  # run by hand, but read the same way for every country, so not targeted searching
 SHARED = {"ema_medicines"}  # one authorisation covers all 30 EU and EEA countries
 TRADE = {"baci"}  # goods crossing a border: never evidence of where they were made, or of what patients get
 THEMES = ("regulator", "research", "manufacturing", "treatment")
@@ -79,6 +80,9 @@ def scans() -> dict[str, list[str]]:
     special = [*fda_labels.NAMES, "plasma"]
     for item, axis in [(i, a) for a in PHRASES for i in special] + [("sm_api", "commercial_ds"), ("sm_dp", "commercial_dp"), ("fillfinish", "commercial_dp")]:
         out[f"modality/{item}/{axis}"].append("openfda_labels")
+    for item, axis in [(i, a) for i in (*special, "vaccine", "mrna", "radio") for a in ("commercial_ds", "commercial_dp")] + [("sm_api", "commercial_ds"), ("sm_dp", "commercial_dp"), ("fillfinish", "commercial_dp")]:
+        if (item, axis) not in OTHER_STEP:
+            out[f"modality/{item}/{axis}"].append("dailymed")
     for item in [i for i, *_ in ema_sites.RULES] + [i for also in ema_sites.ALSO.values() for i in also]:
         out[f"modality/{item}/commercial_ds"].append("ema_sites")
     for key in ("vaccine/commercial_dp", "sm_api/commercial_ds", "peptide/commercial_ds", "peptide/commercial_dp", "sm_dp/commercial_dp", "fillfinish/commercial_dp"):
@@ -241,6 +245,36 @@ def fda_label_evidence(snap: dict) -> list[dict]:
     return out
 
 
+# Listed makers whose medicine does not show the modality of their step. Left out of the grades, though the company list still names them.
+OTHER_STEP = {("radio", "commercial_ds"), ("adc", "commercial_ds")}  # often the maker of a precursor, an isotope or the attached small molecule
+NOT_SHOWN = re.compile(r"^water$|^anticoagulant|voretigene")  # diluent, blood-bag fluid, and a kit whose listed maker may only make the diluent
+
+
+def us_label_evidence(snap: dict) -> list[dict]:
+    """Manufacturing records from the makers listed on US labels, placed by FDA registration. No company names, and always proxies."""
+    out = []
+    for iso3, firms in snap["countries"].items():
+        held: dict[str, dict[str, str]] = defaultdict(dict)
+        for makes in firms.values():
+            for cell, medicines in makes.items():
+                item = cell.split("/")[0]
+                if tuple(cell.split("/")) not in OTHER_STEP:
+                    held[cell] |= {m: label for m, label in medicines.items() if not NOT_SHOWN.search(m) and not (item == "plasma" and "recombinant)" in m)}
+        for cell, medicines in sorted(held.items()):
+            if not medicines:
+                continue
+            item, axis = cell.split("/")
+            n, shown = len(medicines), sorted(medicines, key=lambda m: (len(m), m))[:3]
+            step = "the active ingredient of" if axis == "commercial_ds" else "the finished product for"
+            out.append({
+                "iso3": iso3, "dimension": "modality", "item": item, "axis": axis, "evidence_class": "proxy",
+                "source_id": snap["source_id"], "record_url": companies.LABEL + medicines[shown[0]], "record_date": snap["data_as_of"], "reviewed_on": "",
+                "summary": f"Current US labels list a maker here of {step} {n} medicine{'s' * (n != 1)} in this group{', such as' if n > len(shown) else ':'} {insight.join(shown)}. "
+                           f"The type is read from the medicine's name. The link opens the label for {shown[0]}.",
+            })
+    return out
+
+
 def ema_site_evidence(snap: dict) -> list[dict]:
     """Official drug-substance records from EMA product information, one per country and modality."""
     return [{
@@ -249,6 +283,10 @@ def ema_site_evidence(snap: dict) -> list[dict]:
         "summary": f"EMA product information names a maker of the active substance in this country for {n} EU-authorised medicine{'s' * (n != 1)} "
                    f"of this type. It does not show current output.",
     } for iso3, items in snap["countries"].items() for item, n in items.items()]
+
+
+# Two readings of the same US labels are one source when counting agreement.
+SAME_ORIGIN = {"dailymed": "us labels", "openfda_labels": "us labels"}
 
 
 def score(items: list[dict], searched: bool, today: date, shelf: dict[str, int]) -> dict:
@@ -262,7 +300,7 @@ def score(items: list[dict], searched: bool, today: date, shelf: dict[str, int])
         age = min(months_since(e["record_date"], today) for e in official)
         return {"tier": "T1", "confidence": "High" if age <= 12 else "Medium"}
     lapsed_official = any(e["evidence_class"] == "official" for e in dated)
-    if lapsed_official or len({e["source_id"] for e in in_date}) >= 2:
+    if lapsed_official or len({SAME_ORIGIN.get(e["source_id"], e["source_id"]) for e in in_date}) >= 2:
         return {"tier": "T2", "confidence": "Medium"}
     return {"tier": "T3", "confidence": "Low"}
 
@@ -412,6 +450,8 @@ def build(today: date) -> dict:
         if path.exists():
             snapshots[name] = json.loads(path.read_text(encoding="utf-8"))
             evidence = evidence + to_evidence(snapshots[name])
+    if refreshed["us_labels"]:
+        evidence = evidence + us_label_evidence(refreshed["us_labels"])
     if refreshed["fda_approvals"]:
         evidence = evidence + fda_approval_evidence(refreshed["fda_approvals"])
     evidence = evidence + fda_biologic_evidence(refreshed["fda_vaccines"], refreshed["fda_cgt"])
@@ -461,7 +501,7 @@ def build(today: date) -> dict:
         c["coverage"] = coverage(c, tax["coverage_min_trials"])
         out[iso3] = c
 
-    automated = {k for k, s in sources.items() if s["refresh_mode"] == "monthly automated"}
+    automated = {k for k, s in sources.items() if s["refresh_mode"] == "monthly automated"} | READ_WHOLE
     avg = insight.average(out)
     years = (refreshed["trends"] or {}).get("years", [])
     typ = insight.typical(out, tax["profile_rules"] | {"min_trials": tax["coverage_min_trials"]})
