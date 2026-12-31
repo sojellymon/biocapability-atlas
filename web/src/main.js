@@ -25,7 +25,9 @@ let layer = layers[0];
 let map = null;
 let selected = null;
 
-$('layer').innerHTML = layers.map((l) => `<option value="${l.id}" ${l.ready ? '' : 'disabled'}>${l.label}${l.ready ? '' : ' (after first refresh)'}</option>`).join('');
+const option = (l) => `<option value="${l.id}" ${l.ready ? '' : 'disabled'}>${esc(l.option ?? l.label)}${l.ready ? '' : ' (after first refresh)'}</option>`;
+const groups = [...new Set(layers.map((l) => l.group ?? 'Overview'))];
+$('layer').innerHTML = groups.map((g) => `<optgroup label="${g}">${layers.filter((l) => (l.group ?? 'Overview') === g).map(option).join('')}</optgroup>`).join('');
 $('names').innerHTML = list.map(([, c]) => `<option value="${esc(c.name)}">`).join('');
 const dates = Object.values(atlas.sources).map((s) => s.data_as_of).filter((d) => /^\d{4}/.test(d)).sort();
 $('asof').textContent = `Data as of ${day(dates[0])} to ${day(dates.at(-1))}, depending on source. Site built ${day(atlas.built_at.slice(0, 10))}.`;
@@ -81,7 +83,9 @@ const paint = () => ['match', ['get', 'iso3'], ...list.flatMap(([k, c]) => [k, c
 
 function draw() {
   $('legend').innerHTML = `<h2>${layer.label}</h2><ul>${layer.legend.map(([b, t]) => `<li><i style="background:${colour(b)}"></i>${t}</li>`).join('')}</ul><p>${layer.note}</p>`;
-  $('table').innerHTML = `<table><thead><tr><th scope="col">Country</th>${layers.filter((l) => l.ready).map((l) => `<th scope="col">${l.label}</th>`).join('')}<th scope="col">Cells with evidence</th></tr></thead><tbody>${list.map(([k, c]) => `<tr><td><button data-iso="${k}">${esc(c.name)}</button></td>${layers.filter((l) => l.ready).map((l) => `<td>${l.text(c)}</td>`).join('')}<td class="n">${Object.values(c.cells ?? {}).filter((x) => x.evidence.length).length}</td></tr>`).join('')}</tbody></table>`;
+  // Overview columns always show; the chosen arena joins them, so the table matches the globe.
+  const cols = [...(layer.group ? [layer] : []), ...layers.filter((l) => l.ready && !l.group)];
+  $('table').innerHTML = `<table><thead><tr><th scope="col">Country</th>${cols.map((l) => `<th scope="col">${esc(l.label)}</th>`).join('')}<th scope="col">Cells with evidence</th></tr></thead><tbody>${list.map(([k, c]) => `<tr><td><button data-iso="${k}">${esc(c.name)}</button></td>${cols.map((l) => `<td>${l.text(c)}</td>`).join('')}<td class="n">${Object.values(c.cells ?? {}).filter((x) => x.evidence.length).length}</td></tr>`).join('')}</tbody></table>`;
   if (map?.getLayer('land')) map.setPaintProperty('land', 'fill-color', paint());
 }
 

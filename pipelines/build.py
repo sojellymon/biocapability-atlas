@@ -17,17 +17,30 @@ def months_since(iso: str, today: date) -> int:
     return (today.year - d.year) * 12 + today.month - d.month - (today.day < d.day)
 
 
+def lapsed(e: dict, today: date, shelf: dict[str, int]) -> bool:
+    return bool(e["record_date"]) and months_since(e["record_date"], today) > shelf[e["evidence_class"]]
+
+
+def activity(trials: dict, bands: list[dict]) -> dict[str, dict]:
+    """Open-trial count and band per modality and area. Research activity only: it never feeds a tier."""
+    out = {}
+    for dimension, group in (("modality", "modality"), ("treatment", "area")):
+        for item, n in trials[group].items():
+            out[f"{dimension}/{item}"] = {"trials": n, "band": max(i for i, b in enumerate(bands) if n >= b["from"])}
+    return out
+
+
 def score(items: list[dict], searched: bool, today: date, shelf: dict[str, int]) -> dict:
     """Tier for one cell. The rules are written out in docs/scoring.md; keep the two in step."""
     if not items:
         return {"tier": "T0" if searched else "NA", "confidence": None}
-    checked = [e for e in items if e["reviewed_on"] and e["record_date"]]
-    in_date = [e for e in checked if months_since(e["record_date"], today) <= shelf[e["evidence_class"]]]
+    dated = [e for e in items if e["record_date"]]
+    in_date = [e for e in dated if not lapsed(e, today, shelf)]
     official = [e for e in in_date if e["evidence_class"] == "official"]
     if official:
         age = min(months_since(e["record_date"], today) for e in official)
         return {"tier": "T1", "confidence": "High" if age <= 12 else "Medium"}
-    lapsed_official = any(e["evidence_class"] == "official" for e in checked)
+    lapsed_official = any(e["evidence_class"] == "official" for e in dated)
     if lapsed_official or len({e["source_id"] for e in in_date}) >= 2:
         return {"tier": "T2", "confidence": "Medium"}
     return {"tier": "T3", "confidence": "Low"}
@@ -95,11 +108,14 @@ def build(today: date) -> dict:
         for key, snap in refreshed.items():
             if snap and iso3 in snap["countries"]:
                 c[key] = snap["countries"][iso3]
+        if "trials" in c:
+            c["activity"] = activity(c["trials"], tax["activity_bands"])
         if iso3 in cells:
             c["cells"] = {}
             for key, items in sorted(cells[iso3].items()):
                 cell = score(items, (iso3, key) in looked, today, tax["shelf_life_months"])
-                cell["evidence"] = [{k: e[k] for k in ("summary", "source_id", "record_url", "record_date", "evidence_class", "reviewed_on")} for e in items]
+                cell["evidence"] = [{k: e[k] for k in ("summary", "source_id", "record_url", "record_date", "evidence_class", "reviewed_on")}
+                                    | {"lapsed": lapsed(e, today, tax["shelf_life_months"])} for e in items]
                 if (iso3, key) in looked:
                     cell["searched_on"] = looked[iso3, key]
                 c["cells"][key] = cell
@@ -122,7 +138,7 @@ if __name__ == "__main__":
     atlas = build(date.today())
     for group in ("modalities", "areas"):
         for v in atlas["taxonomy"][group].values():
-            v.pop("match", None)
+            v["tracked"] = bool(v.pop("match", None))
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(atlas, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"atlas.json: {len(atlas['countries'])} countries, {OUT.stat().st_size // 1024} KB")

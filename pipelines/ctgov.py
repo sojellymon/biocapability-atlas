@@ -107,7 +107,7 @@ def main() -> None:
         "data_as_of": version["dataTimestamp"][:10],
         "retrieved_at": now(),
         "countries": countries,
-    })
+    }, size=lambda cs: sum(c["total"] for c in cs.values()))
 
 
 if __name__ == "__main__":

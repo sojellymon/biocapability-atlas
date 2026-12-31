@@ -11,9 +11,9 @@ You are the engineer and data-methodology partner for a non-commercial website: 
 
 ## Data rules
 1. Every claim in `evidence.csv` has a source, a link to the record, a record date and a one-sentence summary. If you cannot open the record, do not add the row.
-2. You never fill in `reviewed_on`. Only the owner does, after opening the record. Unreviewed evidence cannot rise above Signal.
+2. Confidence comes from source type, independent agreement and age. Owner review is optional. Low-confidence evidence is shown and clearly labelled. You never fill in `reviewed_on`; only the owner does.
 3. "Not assessed" (nobody has looked) and "No public evidence" (searched, found nothing) are different. Log fruitless searches in `searched.csv`. Never write "no capability".
-4. Trial sites show clinical research activity. They never count as manufacturing evidence.
+4. Trial sites show clinical research activity. They never count as manufacturing evidence. The site shows them as a separate Research activity column that never feeds a tier.
 5. FDA establishment registration (DECRS) carries no modality. Use it for site counts, not to confirm a modality.
 6. Approved, available and deliverable are separate questions. Evidence for one says nothing about the others.
 7. A source needs its terms checked and `status` set to `live` in `sources.csv` before use. The build rejects anything else. IHME GBD stays blocked.

@@ -14,11 +14,10 @@ An interactive globe of public evidence on each country's pharma and biotech cap
    git push -u origin main
    ```
 3. **Settings > Pages > Source**: choose **GitHub Actions**.
-4. **Settings > Actions > General > Workflow permissions**: tick **Allow GitHub Actions to create and approve pull requests**.
-5. **Actions > Deploy site > Run workflow**. The site appears at `https://YOUR-USERNAME.github.io/biocapability-atlas/`.
-6. **Actions > Monthly data refresh > Run workflow**. Merge the pull request it opens, and the trial and coverage layers switch on.
+4. **Actions > Deploy site > Run workflow**. The site appears at `https://YOUR-USERNAME.github.io/biocapability-atlas/`.
+5. **Actions > Monthly data refresh > Run workflow**. It updates the trial and coverage layers and redeploys the site. After that it runs itself on the 3rd of each month.
 
-GitHub pauses scheduled jobs in public repositories after 60 days without activity. Merging the monthly pull request keeps it running.
+GitHub pauses scheduled jobs in public repositories after 60 days without activity. The monthly refresh commit counts as activity.
 
 ## Set up the Claude Project
 
@@ -42,7 +41,7 @@ cd web && npm install && npm run dev
 
 ## Add evidence
 
-Add a row to `data/curated/evidence.csv`. Valid items and axes are in `taxonomy.json`. Leave `reviewed_on` blank until you have opened the record yourself; until then the cell shows Signal. `docs/scoring.md` has the rules.
+Add a row to `data/curated/evidence.csv`. Valid items and axes are in `taxonomy.json`. The tier comes from the record's class, age and agreement with other sources. `reviewed_on` is optional: date it if you have opened the record yourself. `docs/scoring.md` has the rules.
 
 ## Layout
 

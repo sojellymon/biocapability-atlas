@@ -41,6 +41,7 @@ table { border-collapse: collapse; width: 100%; font-size: 13px; }
 th, td { text-align: left; padding: 6px 8px 6px 0; border-bottom: 1px solid var(--line); vertical-align: middle; }
 th { font-weight: 500; }
 thead th { color: var(--muted); font-size: 12px; vertical-align: bottom; }
+.scroll { overflow-x: auto; }
 td.n { font-family: 'IBM Plex Mono', monospace; text-align: right; }
 .chip { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; font-size: 12px; padding: 0; border: 0; background: none; color: var(--text); }
 button.chip { text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: 3px; padding: 4px 0; }

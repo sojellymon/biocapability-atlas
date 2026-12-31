@@ -15,15 +15,16 @@ function matrix(atlas, c, dimension, items, axes) {
   const tax = atlas.taxonomy;
   const cell = (item, axis) => c.cells?.[`${dimension}/${item}/${axis}`];
   const all = Object.keys(items);
-  const seen = all.filter((i) => Object.keys(axes).some((a) => cell(i, a)));
+  const trials = (i) => c.activity?.[`${dimension}/${i}`];
+  const seen = all.filter((i) => trials(i) || Object.keys(axes).some((a) => cell(i, a)));
   const rest = all.filter((i) => !seen.includes(i));
-  const head = `<thead><tr><th></th>${Object.values(axes).map((a) => `<th scope="col">${esc(a)}</th>`).join('')}</tr></thead>`;
-  const body = seen.map((i) => `<tr><th scope="row">${esc(items[i].label)}</th>${Object.keys(axes).map((a) => {
+  const head = `<thead><tr><th></th><th scope="col">Research activity</th>${Object.values(axes).map((a) => `<th scope="col">${esc(a)}</th>`).join('')}</tr></thead>`;
+  const body = seen.map((i) => `<tr><th scope="row">${esc(items[i].label)}</th><td>${trials(i) ? `${esc(tax.activity_bands[trials(i).band].label)} <span class="muted">(${trials(i).trials.toLocaleString('en-GB')})</span>` : `<span class="muted">${dimension === 'modality' && !items[i].tracked ? 'Not tracked' : 'None listed'}</span>`}</td>${Object.keys(axes).map((a) => {
     const x = cell(i, a);
     return `<td>${x ? chip(tax, x.tier, `${dimension}/${i}/${a}`) : '<span class="muted">Not assessed</span>'}</td>`;
   }).join('')}</tr>`).join('');
-  return `${seen.length ? `<table>${head}<tbody>${body}</tbody></table>` : ''}
-    ${rest.length ? `<details><summary class="muted">${seen.length ? `${rest.length} more` : `All ${rest.length}`} not assessed yet</summary><p class="muted">${rest.map((i) => esc(items[i].label)).join(', ')}</p></details>` : ''}`;
+  return `${seen.length ? `<div class="scroll"><table>${head}<tbody>${body}</tbody></table></div>` : ''}
+    ${rest.length ? `<details><summary class="muted">${seen.length ? `${rest.length} more` : `All ${rest.length}`} with nothing recorded yet</summary><p class="muted">${rest.map((i) => esc(items[i].label)).join(', ')}</p></details>` : ''}`;
 }
 
 function bars(counts, label, total, order) {
@@ -44,6 +45,7 @@ export function renderPanel(el, atlas, iso3, onClose) {
   el.innerHTML = `<header><h2>${esc(c.name)}</h2><button id="close">Close</button></header>
     <h3>Regulator</h3>
     ${reg || '<p>On neither WHO list (WHO-Listed Authorities, or maturity levels 3 and 4).</p><p class="muted">WHO lists only the regulators it has assessed or designated. This is not a finding that the regulator is weak.</p>'}
+    <p class="muted">This is an indicative picture built from public sources. It sharpens as sources are added and refreshed. Records are not individually checked by a person unless marked. Research activity counts open trials with a site here (in brackets); it shows neither manufacturing nor access to treatment.</p>
     <h3>Manufacturing</h3>
     ${matrix(atlas, c, 'modality', tax.modalities, tax.modality_axes)}
     <h3>Treatment</h3>
@@ -74,7 +76,7 @@ export function renderPanel(el, atlas, iso3, onClose) {
       box.innerHTML = `<strong>${esc(items[item].label)}, ${esc(axes[axis])}: ${esc(tax.tiers[x.tier].label)}</strong>
         <div class="muted">${esc(tax.tiers[x.tier].meaning)}.${x.confidence ? ` Confidence: ${x.confidence.toLowerCase()}.` : ''}</div>
         ${x.evidence.length ? `<ul>${x.evidence.map((e) => `<li>${esc(e.summary)} <a href="${esc(e.record_url)}" target="_blank" rel="noopener">Record</a>
-          <div class="muted">${e.record_date ? `Dated ${esc(day(e.record_date))}` : 'Undated'}. ${e.reviewed_on ? `Checked ${esc(day(e.reviewed_on))}` : 'Not yet checked by a person'}.</div></li>`).join('')}</ul>` : `<p>Searched ${esc(day(x.searched_on))}; nothing found.</p>`}`;
+          <div class="muted">${e.record_date ? `Dated ${esc(day(e.record_date))}${e.lapsed ? ', past its shelf life' : ''}` : 'Undated'}. ${{ official: 'Official record', proxy: 'Indirect evidence', announcement: 'Announcement' }[e.evidence_class]}.${e.reviewed_on ? ` Checked by a person ${esc(day(e.reviewed_on))}.` : ''}</div></li>`).join('')}</ul>` : `<p>Searched ${esc(day(x.searched_on))}; nothing found.</p>`}`;
       box.hidden = false;
       box.scrollIntoView({ block: 'nearest' });
     };

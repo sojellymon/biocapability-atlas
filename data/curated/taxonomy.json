@@ -1,11 +1,12 @@
 {
   "tiers": {
-    "T1": {"label": "Confirmed", "meaning": "In-date official record, checked by a person"},
-    "T2": {"label": "Likely", "meaning": "Two or more independent, checked proxies, or an official record past its shelf life"},
-    "T3": {"label": "Signal", "meaning": "One proxy, an announcement, or anything not yet checked by a person"},
+    "T1": {"label": "Official record", "meaning": "At least one official record, dated and in shelf life"},
+    "T2": {"label": "Likely", "meaning": "Two or more in-date records from different sources, or an official record past its shelf life"},
+    "T3": {"label": "Signal", "meaning": "A single proxy or announcement, or records that are undated or past their shelf life"},
     "T0": {"label": "No public evidence", "meaning": "Searched, nothing found in the sources covered. Not proof of absence"},
     "NA": {"label": "Not assessed", "meaning": "Nobody has looked yet"}
   },
+  "activity_bands": [{"label": "Low", "from": 1}, {"label": "Medium", "from": 10}, {"label": "High", "from": 100}],
   "shelf_life_months": {"official": 36, "proxy": 24, "announcement": 12},
   "modality_axes": {"clinical_ds": "Clinical DS", "commercial_ds": "Commercial DS", "clinical_dp": "Clinical DP", "commercial_dp": "Commercial DP"},
   "treatment_axes": {"approved": "Approved", "available": "Available", "deliverable": "Deliverable"},

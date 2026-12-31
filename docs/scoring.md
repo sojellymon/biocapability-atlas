@@ -13,18 +13,26 @@ One cell is one country, one item and one axis.
 | `proxy` | Industry survey, company filing, trade figure, peer-reviewed paper | 24 months |
 | `announcement` | Press release, planned or unlicensed facility | 12 months |
 
-The record must name the activity and place it in the country. A GMP certificate that does not state the modality is not official evidence for that modality.
+The record must name the activity and place it in the country. A GMP certificate that does not state the modality is not official evidence for that modality. Where the modality or axis is inferred, class the row as `proxy`. One convention on stage: a manufacturing licence or GMP report counts as commercial unless it says the activity is for investigational products.
+
+Nobody has to review a record. `reviewed_on` is an optional note that the owner has opened it. The panel shows it, and it does not change a tier.
 
 ## Tiers
 
 | Tier | Label | Rule |
 |---|---|---|
-| T1 | Confirmed | At least one official record, dated, in shelf life and checked by a person |
-| T2 | Likely | A checked official record past its shelf life, or two checked, in-date records from different sources |
-| T3 | Signal | Any other evidence, including anything unchecked or undated |
+| T1 | Official record | At least one official record, dated and in shelf life |
+| T2 | Likely | An official record past its shelf life, or two in-date records from different sources |
+| T3 | Signal | Any other evidence: a single proxy or announcement, or undated or lapsed records |
 | T0 | No public evidence | Logged in `searched.csv`, nothing found |
 | NA | Not assessed | Nobody has looked |
 
 Confidence is high for a T1 record up to 12 months old, medium for an older T1 and for T2, and low for T3.
 
-Tiers are recalculated at each build, so evidence ages without anyone editing it.
+Tiers are recalculated at each build, so evidence ages without anyone editing it. The panel marks records past their shelf life.
+
+## Research activity
+
+Each modality and therapeutic area also has a band for open trials with a site in the country: Low (1 to 9), Medium (10 to 99) or High (100 or more). The bands are fixed so that a country's band does not move because another country changed. They are set in `activity_bands` in `taxonomy.json`.
+
+This is the low-resolution layer. It covers most countries, updates itself, and shows clinical research only. It never feeds a tier or creates an evidence cell. Tags are keyword matches whose accuracy has not been measured yet (roadmap step 7). "Not tracked" means no keyword rule exists for that item. "None listed" means no matching trial.

@@ -2,6 +2,7 @@
 // Ramp steps are validated for the dark surface; the lightest means most.
 const RAMP = ['#1757ac', '#338ced', '#9dc8f7'];
 const NONE = '#33454f';
+const EMPTY = '#6b7d86'; // searched, nothing found
 
 function regulatory(c) {
   const has = (s) => c.regulatory.some((r) => r.status === s);
@@ -27,6 +28,42 @@ function numeric(atlas, id, label, get, unit, note, empty) {
   };
 }
 
+// One layer per modality and therapeutic area with matched trials.
+function research(atlas) {
+  const { activity_bands: bands, modalities, areas } = atlas.taxonomy;
+  const range = (i) => (bands[i + 1] ? `${bands[i].from} to ${bands[i + 1].from - 1}` : `${bands[i].from} or more`);
+  return [['modality', modalities, 'Research activity by modality'], ['treatment', areas, 'Research activity by therapeutic area']].flatMap(([dim, items, group]) =>
+    Object.entries(items).map(([item, { label }]) => {
+      const get = (c) => c.activity?.[`${dim}/${item}`];
+      return {
+        id: `research/${dim}/${item}`, label: `${label}: research activity`, option: label, group,
+        ready: Object.values(atlas.countries).some(get),
+        bin: (c) => get(c)?.band ?? -1,
+        text: (c) => (get(c) ? `${bands[get(c).band].label}: ${get(c).trials.toLocaleString('en-GB')} open trial${get(c).trials === 1 ? '' : 's'}` : 'None listed'),
+        legend: [...[2, 1, 0].map((b) => [b, `${bands[b].label}: ${range(b)} open trials`]), [-1, 'None listed']],
+        note: 'Trials with a site in the country, tagged by keyword. An indicative picture of clinical research, not of manufacturing or access to treatment. ClinicalTrials.gov only, which leans towards the US.',
+      };
+    })).filter((l) => l.ready);
+}
+
+// One layer per cell that has been looked at anywhere. Axes stay separate: approved says nothing about deliverable.
+function evidence(atlas) {
+  const { tiers, modalities, areas, modality_axes: ma, treatment_axes: ta } = atlas.taxonomy;
+  const bins = { T1: 2, T2: 1, T3: 0, T0: -2, NA: -1 };
+  const keys = [...new Set(Object.values(atlas.countries).flatMap((c) => Object.keys(c.cells ?? {})))].sort();
+  return keys.map((key) => {
+    const [dim, item, axis] = key.split('/');
+    const name = `${(dim === 'modality' ? modalities : areas)[item].label}, ${(dim === 'modality' ? ma : ta)[axis]}`;
+    const tier = (c) => c.cells?.[key]?.tier ?? 'NA';
+    return {
+      id: `evidence/${key}`, label: `${name}: evidence`, option: name, group: dim === 'modality' ? 'Manufacturing evidence' : 'Treatment evidence', ready: true,
+      bin: (c) => bins[tier(c)], text: (c) => tiers[tier(c)].label,
+      legend: Object.keys(bins).map((t) => [bins[t], tiers[t].label]),
+      note: 'Tiers come from the type, age and number of records. Open a country to read them.',
+    };
+  });
+}
+
 export function makeLayers(atlas) {
   const words = { 2: 'WHO-Listed Authority', 1: 'WHO maturity level 4', 0: 'WHO maturity level 3', '-1': 'On neither WHO list' };
   return [
@@ -40,7 +77,9 @@ export function makeLayers(atlas) {
       'Countries split into three equal groups. ClinicalTrials.gov only, which leans towards the US.', 'None listed'),
     numeric(atlas, 'uhc', 'Health service coverage', (c) => c.uhc?.value ?? null, 'out of 100',
       'WHO index of essential services. Context, not biotech capability.', 'No figure'),
+    ...evidence(atlas),
+    ...research(atlas),
   ];
 }
 
-export const colour = (bin) => (bin < 0 ? NONE : RAMP[bin]);
+export const colour = (bin) => (bin === -2 ? EMPTY : bin < 0 ? NONE : RAMP[bin]);
