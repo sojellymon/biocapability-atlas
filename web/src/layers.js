@@ -54,12 +54,13 @@ function evidence(atlas) {
   return keys.map((key) => {
     const [dim, item, axis] = key.split('/');
     const name = `${(dim === 'modality' ? modalities : areas)[item].label}, ${(dim === 'modality' ? ma : ta)[axis]}`;
+    const shared = Object.values(atlas.countries).some((c) => c.cells?.[key]?.shared);
     const tier = (c) => c.cells?.[key]?.tier ?? 'NA';
     return {
       id: `evidence/${key}`, label: `${name}: evidence`, option: name, group: dim === 'modality' ? 'Manufacturing evidence' : 'Treatment evidence', ready: true,
-      bin: (c) => bins[tier(c)], text: (c) => tiers[tier(c)].label,
+      bin: (c) => bins[tier(c)], text: (c) => `${tiers[tier(c)].label}${c.cells?.[key]?.shared ? ', EU-wide approval' : ''}`,
       legend: Object.keys(bins).map((t) => [bins[t], tiers[t].label]),
-      note: 'Tiers come from the type, age and number of records. Open a country to read them.',
+      note: `Tiers come from the type, age and number of records. Open a country to read them.${shared ? ' The 30 EU and EEA countries share one approval system, so they show the same result. Other regulators are mostly not covered yet.' : ''}`,
     };
   });
 }

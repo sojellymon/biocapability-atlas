@@ -81,11 +81,14 @@ function close() {
 
 const paint = () => ['match', ['get', 'iso3'], ...list.flatMap(([k, c]) => [k, colour(layer.bin(c))]), colour(-1)];
 
+// Cells with at least one record of the country's own.
+const entries = (c, dim) => Object.entries(c.cells ?? {}).filter(([k, x]) => k.startsWith(dim) && x.evidence.length && !x.shared).length;
+
 function draw() {
   $('legend').innerHTML = `<h2>${layer.label}</h2><ul>${layer.legend.map(([b, t]) => `<li><i style="background:${colour(b)}"></i>${t}</li>`).join('')}</ul><p>${layer.note}</p>`;
   // Overview columns always show; the chosen arena joins them, so the table matches the globe.
   const cols = [...(layer.group ? [layer] : []), ...layers.filter((l) => l.ready && !l.group)];
-  $('table').innerHTML = `<table><thead><tr><th scope="col">Country</th>${cols.map((l) => `<th scope="col">${esc(l.label)}</th>`).join('')}<th scope="col">Cells with evidence</th></tr></thead><tbody>${list.map(([k, c]) => `<tr><td><button data-iso="${k}">${esc(c.name)}</button></td>${cols.map((l) => `<td>${l.text(c)}</td>`).join('')}<td class="n">${Object.values(c.cells ?? {}).filter((x) => x.evidence.length).length}</td></tr>`).join('')}</tbody></table>`;
+  $('table').innerHTML = `<table><thead><tr><th scope="col">Country</th>${cols.map((l) => `<th scope="col">${esc(l.label)}</th>`).join('')}<th scope="col">Manufacturing entries</th><th scope="col">Treatment entries, excluding EU-wide approvals</th></tr></thead><tbody>${list.map(([k, c]) => `<tr><td><button data-iso="${k}">${esc(c.name)}</button></td>${cols.map((l) => `<td>${l.text(c)}</td>`).join('')}<td class="n">${entries(c, 'modality')}</td><td class="n">${entries(c, 'treatment')}</td></tr>`).join('')}</tbody></table>`;
   if (map?.getLayer('land')) map.setPaintProperty('land', 'fill-color', paint());
 }
 
