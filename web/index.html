@@ -10,17 +10,25 @@
 </head>
 <body>
   <header>
-    <h1>BioCapability Atlas</h1>
-    <label>Show <select id="theme"></select></label>
-    <label hidden>For <select id="item"></select></label>
-    <label hidden><span id="axisname">Stage</span> <select id="axis"></select></label>
+    <h1><a href="#">BioCapability Atlas</a></h1>
+    <nav aria-label="Main">
+      <button id="to-globe" data-view="">Globe</button>
+      <button id="to-table" data-view="table">Table</button>
+      <button id="to-compare" data-view="compare">Compare</button>
+      <button id="to-modality" data-view="modality">Modalities</button>
+      <button id="to-methods" data-view="methods">Methods</button>
+    </nav>
     <label>Country <input id="search" list="names" placeholder="Type a name" autocomplete="off" aria-describedby="miss"></label>
     <span id="miss" role="status"></span>
+    <div id="show">
+      <label>Show <select id="theme"></select></label>
+      <label hidden>For <select id="item"></select></label>
+      <label hidden><span id="axisname">Stage</span> <select id="axis"></select></label>
+    </div>
     <datalist id="names"></datalist>
-    <button id="view" aria-pressed="false">Table</button>
   </header>
   <main>
-    <div id="map" aria-hidden="true"></div>
+    <div id="map"></div>
     <div id="table" hidden>
       <div id="filters">
         <label>Region <select id="region"></select></label>
@@ -35,7 +43,7 @@
     <div id="tip" hidden></div>
   </main>
   <footer>
-    <span><span id="asof"></span> <button id="about">Methods and sources</button></span>
+    <span id="asof"></span>
     <span>Industry landscape tool, not medical advice. Boundaries imply no view on legal status.</span>
   </footer>
   <script type="module" src="/src/main.js"></script>
