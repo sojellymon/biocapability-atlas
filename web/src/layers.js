@@ -77,6 +77,8 @@ export function makeLayers(atlas) {
       'Countries split into three equal groups. ClinicalTrials.gov only, which leans towards the US.', 'None listed'),
     numeric(atlas, 'uhc', 'Health service coverage', (c) => c.uhc?.value ?? null, 'out of 100',
       'WHO index of essential services. Context, not biotech capability.', 'No figure'),
+    numeric(atlas, 'decrs', 'US-registered manufacturing sites', (c) => c.decrs?.sites ?? null, 'registered site(s)',
+      'Sites registered with FDA to supply the US. Shows no modality and is not FDA approval. Sites serving only other markets are not counted.', 'None listed'),
     ...evidence(atlas),
     ...research(atlas),
   ];

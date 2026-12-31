@@ -1,0 +1,412 @@
+{
+ "countries": {
+  "ABW": {
+   "api": 0,
+   "other": 1,
+   "sites": 1
+  },
+  "ARE": {
+   "api": 0,
+   "other": 6,
+   "sites": 6
+  },
+  "ARG": {
+   "api": 9,
+   "other": 6,
+   "sites": 13
+  },
+  "ARM": {
+   "api": 0,
+   "other": 1,
+   "sites": 1
+  },
+  "AUS": {
+   "api": 6,
+   "other": 28,
+   "sites": 30
+  },
+  "AUT": {
+   "api": 15,
+   "other": 16,
+   "sites": 24
+  },
+  "BEL": {
+   "api": 16,
+   "other": 25,
+   "sites": 34
+  },
+  "BGD": {
+   "api": 0,
+   "other": 12,
+   "sites": 12
+  },
+  "BGR": {
+   "api": 2,
+   "other": 5,
+   "sites": 5
+  },
+  "BOL": {
+   "api": 0,
+   "other": 1,
+   "sites": 1
+  },
+  "BRA": {
+   "api": 11,
+   "other": 8,
+   "sites": 18
+  },
+  "BRB": {
+   "api": 0,
+   "other": 1,
+   "sites": 1
+  },
+  "CAN": {
+   "api": 42,
+   "other": 142,
+   "sites": 169
+  },
+  "CHE": {
+   "api": 39,
+   "other": 59,
+   "sites": 85
+  },
+  "CHL": {
+   "api": 1,
+   "other": 1,
+   "sites": 2
+  },
+  "CHN": {
+   "api": 549,
+   "other": 676,
+   "sites": 1137
+  },
+  "COG": {
+   "api": 1,
+   "other": 0,
+   "sites": 1
+  },
+  "COL": {
+   "api": 0,
+   "other": 9,
+   "sites": 9
+  },
+  "CRI": {
+   "api": 1,
+   "other": 2,
+   "sites": 3
+  },
+  "CZE": {
+   "api": 10,
+   "other": 7,
+   "sites": 15
+  },
+  "DEU": {
+   "api": 86,
+   "other": 101,
+   "sites": 166
+  },
+  "DNK": {
+   "api": 21,
+   "other": 17,
+   "sites": 27
+  },
+  "DOM": {
+   "api": 2,
+   "other": 6,
+   "sites": 6
+  },
+  "ECU": {
+   "api": 0,
+   "other": 2,
+   "sites": 2
+  },
+  "EGY": {
+   "api": 0,
+   "other": 4,
+   "sites": 4
+  },
+  "ESP": {
+   "api": 57,
+   "other": 59,
+   "sites": 110
+  },
+  "EST": {
+   "api": 1,
+   "other": 1,
+   "sites": 2
+  },
+  "FIN": {
+   "api": 5,
+   "other": 7,
+   "sites": 12
+  },
+  "FRA": {
+   "api": 64,
+   "other": 92,
+   "sites": 145
+  },
+  "GBR": {
+   "api": 46,
+   "other": 73,
+   "sites": 104
+  },
+  "GRC": {
+   "api": 1,
+   "other": 5,
+   "sites": 6
+  },
+  "GTM": {
+   "api": 0,
+   "other": 1,
+   "sites": 1
+  },
+  "HKG": {
+   "api": 5,
+   "other": 24,
+   "sites": 26
+  },
+  "HND": {
+   "api": 0,
+   "other": 2,
+   "sites": 2
+  },
+  "HRV": {
+   "api": 3,
+   "other": 2,
+   "sites": 4
+  },
+  "HUN": {
+   "api": 10,
+   "other": 3,
+   "sites": 10
+  },
+  "IDN": {
+   "api": 0,
+   "other": 5,
+   "sites": 5
+  },
+  "IND": {
+   "api": 580,
+   "other": 373,
+   "sites": 906
+  },
+  "IRL": {
+   "api": 34,
+   "other": 50,
+   "sites": 68
+  },
+  "ISL": {
+   "api": 2,
+   "other": 1,
+   "sites": 2
+  },
+  "ISR": {
+   "api": 21,
+   "other": 25,
+   "sites": 38
+  },
+  "ITA": {
+   "api": 90,
+   "other": 83,
+   "sites": 157
+  },
+  "JOR": {
+   "api": 1,
+   "other": 4,
+   "sites": 5
+  },
+  "JPN": {
+   "api": 85,
+   "other": 66,
+   "sites": 135
+  },
+  "KHM": {
+   "api": 0,
+   "other": 1,
+   "sites": 1
+  },
+  "KOR": {
+   "api": 47,
+   "other": 127,
+   "sites": 160
+  },
+  "LTU": {
+   "api": 3,
+   "other": 2,
+   "sites": 5
+  },
+  "LVA": {
+   "api": 2,
+   "other": 0,
+   "sites": 2
+  },
+  "MAC": {
+   "api": 1,
+   "other": 2,
+   "sites": 3
+  },
+  "MCO": {
+   "api": 0,
+   "other": 1,
+   "sites": 1
+  },
+  "MEX": {
+   "api": 21,
+   "other": 56,
+   "sites": 75
+  },
+  "MLT": {
+   "api": 3,
+   "other": 3,
+   "sites": 6
+  },
+  "MMR": {
+   "api": 0,
+   "other": 1,
+   "sites": 1
+  },
+  "MYS": {
+   "api": 3,
+   "other": 11,
+   "sites": 13
+  },
+  "NLD": {
+   "api": 25,
+   "other": 22,
+   "sites": 40
+  },
+  "NOR": {
+   "api": 5,
+   "other": 5,
+   "sites": 8
+  },
+  "NZL": {
+   "api": 4,
+   "other": 9,
+   "sites": 11
+  },
+  "OMN": {
+   "api": 0,
+   "other": 1,
+   "sites": 1
+  },
+  "PAK": {
+   "api": 0,
+   "other": 7,
+   "sites": 7
+  },
+  "PER": {
+   "api": 0,
+   "other": 1,
+   "sites": 1
+  },
+  "PHL": {
+   "api": 0,
+   "other": 3,
+   "sites": 3
+  },
+  "POL": {
+   "api": 8,
+   "other": 7,
+   "sites": 15
+  },
+  "PRT": {
+   "api": 3,
+   "other": 12,
+   "sites": 14
+  },
+  "PRY": {
+   "api": 1,
+   "other": 0,
+   "sites": 1
+  },
+  "ROU": {
+   "api": 2,
+   "other": 6,
+   "sites": 7
+  },
+  "RWA": {
+   "api": 1,
+   "other": 0,
+   "sites": 1
+  },
+  "SAU": {
+   "api": 0,
+   "other": 1,
+   "sites": 1
+  },
+  "SGP": {
+   "api": 12,
+   "other": 18,
+   "sites": 27
+  },
+  "SLV": {
+   "api": 0,
+   "other": 1,
+   "sites": 1
+  },
+  "SRB": {
+   "api": 0,
+   "other": 1,
+   "sites": 1
+  },
+  "SVK": {
+   "api": 4,
+   "other": 1,
+   "sites": 5
+  },
+  "SVN": {
+   "api": 2,
+   "other": 5,
+   "sites": 5
+  },
+  "SWE": {
+   "api": 10,
+   "other": 15,
+   "sites": 21
+  },
+  "THA": {
+   "api": 3,
+   "other": 10,
+   "sites": 12
+  },
+  "TUR": {
+   "api": 5,
+   "other": 28,
+   "sites": 32
+  },
+  "TWN": {
+   "api": 21,
+   "other": 42,
+   "sites": 56
+  },
+  "UKR": {
+   "api": 0,
+   "other": 1,
+   "sites": 1
+  },
+  "URY": {
+   "api": 0,
+   "other": 1,
+   "sites": 1
+  },
+  "USA": {
+   "api": 530,
+   "other": 3352,
+   "sites": 3627
+  },
+  "VNM": {
+   "api": 0,
+   "other": 7,
+   "sites": 7
+  },
+  "ZAF": {
+   "api": 5,
+   "other": 7,
+   "sites": 9
+  }
+ },
+ "data_as_of": "2026-12-31",
+ "retrieved_at": "2026-12-31T16:48:19Z",
+ "source_id": "fda_decrs"
+}
