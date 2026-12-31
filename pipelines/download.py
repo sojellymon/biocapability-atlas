@@ -29,6 +29,7 @@ UNCLEAR = {
     "ada_derana", "beninwebtv", "business_in_cameroon", "el_peruano", "financial_afrik", "gulf_news", "gulf_times", "jw_therapeutics",
     "kuwait_times", "lusaka_times", "manila_bulletin", "marcopolis", "morocco_world_news", "myanmar_itv", "namibian", "news_of_bahrain",
     "pharmvestnik", "phnom_penh_post", "times_of_oman", "vientiane_times",
+    "jamaica_observer", "tt_parliament",
     "eleven_myanmar", "nbc_png", "pun_hlaing", "the_national_png", "who_timorleste",
     "alkaloid", "bm_ge", "ca_light", "caliber_az", "cyprus_mail", "eciks", "icosagen", "kg24", "moldpres", "uzdaily",
     "eju_tv", "eldinero_do", "la_prensa_hn", "le_nouvelliste", "north38", "pajhwok", "revista_mercado",
