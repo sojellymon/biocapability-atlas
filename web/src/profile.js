@@ -1,6 +1,7 @@
 // The country profile: the same questions for every country. The sentences come from pipelines/insight.py.
 import { bars, chip, matrix, missed, openRecords, PHASES } from './records.js';
 import { day, esc } from './text.js';
+import { tradeProfile } from './trade.js';
 
 // "31 Dec 2026", or a range when a section draws on sources of different ages.
 export function asOf(atlas, ids) {
@@ -69,14 +70,16 @@ export function answer(atlas, c, q) {
   return `<p class="headline">${esc(s.headline)}</p>${s.lines.map((l, i) => `<p>${esc(l.text)}${cites[i] === cites[i + 1] ? '' : `<span class="cite">${cites[i]}</span>`}</p>`).join('')}${behind(atlas, c, q)}`;
 }
 
-export function renderProfile(el, atlas, iso3, onBack) {
+export function renderProfile(el, atlas, iso3, onBack, { onTrade, onCountry }) {
   const c = atlas.countries[iso3];
   const { taxonomy: tax } = atlas;
   const sections = c.profile && tax.profile_questions ? Object.entries(tax.profile_questions).map(([q, label]) => `<section><h3>${esc(label)}</h3>${answer(atlas, c, q)}</section>`).join('') : '<p>The profile arrives with the next data build.</p>';
-  const ids = [...new Set([...Object.values(c.profile ?? {}).flatMap(used), ...Object.values(c.cells ?? {}).flatMap((x) => x.evidence.map((e) => e.source_id))])];
+  const ids = [...new Set([...Object.values(c.profile ?? {}).flatMap(used), ...Object.values(c.cells ?? {}).flatMap((x) => x.evidence.map((e) => e.source_id)), ...(c.trade ? ['baci'] : [])])];
   const every = ids.length ? `<h3>Sources</h3><details><summary>${ids.length} source${ids.length === 1 ? '' : 's'} used for this country</summary><ul>${ids.map((id) => `<li>${cite(atlas, [id])}</li>`).join('')}</ul></details>` : '';
   el.innerHTML = `<div><button id="back">Back</button><h2>${esc(c.name)}</h2>
-    <p class="muted">Every country gets the same questions, answered by fixed rules from public sources. This is an indicative picture, with no scores or positions. It sharpens as sources are added.</p>${sections}${every}</div>`;
+    <p class="muted">Every country gets the same questions, answered by fixed rules from public sources. This is an indicative picture, with no scores or positions. It sharpens as sources are added.</p>${sections}${tradeProfile(atlas, c)}${every}</div>`;
   el.querySelector('#back').onclick = onBack;
+  for (const b of el.querySelectorAll('[data-trade]')) b.onclick = () => onTrade(b.dataset.trade);
+  for (const b of el.querySelectorAll('[data-iso]')) b.onclick = () => onCountry(b.dataset.iso);
   openRecords(el, atlas, c);
 }

@@ -51,6 +51,9 @@ In entries.csv, records_left_out counts the records behind a grade that are miss
 from evidence.csv for this reason. Get them from WHO:
 {held}
 
+Trade figures are not in this download yet. They come from CEPII's BACI, which publishes
+them openly: https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37
+
 LICENCE
 The atlas's own work (grades, bands, summaries, selection and arrangement) is under
 {licence}: {licence_url}

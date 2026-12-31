@@ -318,7 +318,7 @@ def build(today: date) -> dict:
     for r in listed_interim:
         if r["iso3"] not in countries or sources.get(r["source_id"], {}).get("status") != "live":
             raise SystemExit(f"{row_label('transitional', r)}: unknown country or source not live")
-    path = REFRESHED / "trade.json"  # checked here, but not on the site yet
+    path = REFRESHED / "trade.json"
     trade = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
     for name, snap in (snapshots | {"trade": trade}).items():
         if snap and sources.get(snap["source_id"], {}).get("status") != "live":
@@ -353,6 +353,8 @@ def build(today: date) -> dict:
                 if (iso3, key) in looked:
                     cell["searched_on"] = looked[iso3, key]
                 c["cells"][key] = cell
+        if trade and iso3 in trade["countries"]:
+            c["trade"] = trade["countries"][iso3]  # beside the evidence, never in it
         if iso3 in interim:
             c["transitional"] = interim[iso3]
         c["coverage"] = coverage(c, tax["coverage_min_trials"])
@@ -371,18 +373,21 @@ def build(today: date) -> dict:
     as_of = {r["source_id"]: r["data_as_of"] for r in regulatory}
     as_of |= {r["source_id"]: r["data_as_of"] for r in listed_interim if interim}
     as_of |= {s["source_id"]: s["data_as_of"] for s in snapshots.values() if s}
+    if trade:
+        as_of[trade["source_id"]] = trade["data_as_of"]
     for e in evidence:
         as_of[e["source_id"]] = max(as_of.get(e["source_id"], ""), e["record_date"]) or "undated"
     return {
         "built_at": now(),
         "taxonomy": tax,
-        "changes": rows("changes.csv"),
+        "changes": sorted(rows("changes.csv"), key=lambda r: r["date"], reverse=True),  # newest first, whichever file each is in
         "sources": {k: {"name": v["name"], "url": v["url"], "cadence": v["cadence"], "data_as_of": as_of.get(k, "")}
                     for k, v in sources.items() if v["status"] == "live"},
         "scans": {"sources": scans(), "not_covered": {"openfda_labels": sorted(fda_labels.SKIP)}},
         "average": avg,
         "typical": typ,
         "trend_years": years,
+        "trade": trade and {k: trade[k] for k in ("years", "released", "other_places")},
         "highlights": insight.highlights(out, avg, tax, years),
         "countries": out,
         # Shared look-ups by name, each published as index/NAME.json. The trial tag rules also let the search box place a product or disease.

@@ -55,6 +55,7 @@ export function renderMethods(el, atlas, onBack) {
     <ul>
       <li>Clinical trials show research activity. They never count as evidence of manufacturing or treatment.</li>
       <li>Approved, available and deliverable are separate questions. Evidence for one says nothing about the others.</li>
+      <li>Trade shows goods crossing a border, not where they were made. It never counts as evidence, and it is shown one country at a time so that it does not act as a ranking.</li>
       <li>US-registered sites are counted, but registration names no modality and is not approval.</li>
       <li>EU-wide approvals are shared by 30 countries, so they are labelled and left out of a country’s own evidence.</li>
       <li>Everything is at country level. No cities, site names or site capacity are shown.</li>
@@ -63,6 +64,10 @@ export function renderMethods(el, atlas, onBack) {
     <h3>How trials are counted</h3>
     <p>A trial counts if it is open on ClinicalTrials.gov, tests a drug or biologic, and lists a site in the country. A trial with sites in ten countries counts once in each. Keyword rules tag it by area and modality.</p>
     ${tags(tax.tag_check)}
+
+    ${atlas.trade ? `<h3>How trade is shown</h3>
+    <p>Trade figures come from BACI, which the French institute CEPII builds from customs reports to the UN. The two countries in a trade rarely report the same amount, so BACI weighs both and publishes one estimate. Either country’s own figure can be very different, above all for trading hubs such as Belgium and the Netherlands. Figures are yearly, and the latest year can still be revised.</p>
+    <p>Customs codes do not match the modalities on this site. Only human vaccines have a code of their own. Oligonucleotides, viral vectors, gene therapies and fill-finish cannot be separated. Tonnes are left out where flows with a weight cover less than 95% of the value.</p>` : ''}
 
     ${rules ? `<h3>How the country profiles work</h3>
     <p>Fixed rules write every sentence, so two countries with the same data get the same words. Percentages need at least ${tax.coverage_min_trials} open trials. An area or modality stands out when it has at least ${rules.standout_trials} trials and ${rules.standout_times} times its usual share of trials, which pools every country’s listings.</p>
@@ -75,7 +80,7 @@ export function renderMethods(el, atlas, onBack) {
     <ul>
       <li>The atlas’s own work, meaning its grades, bands, summaries and selection, is under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>. Reuse it with credit, but not commercially.</li>
       <li>Facts and figures from the sources stay under each source’s own terms, which the download lists.</li>
-      <li>As we read them, WHO’s terms do not let us pass on its datasets. Its service coverage index, treatment survey and prequalification counts are shown here but left out of the download.</li>
+      <li>As we read them, WHO’s terms do not let us pass on its datasets. Its service coverage index, treatment survey and prequalification counts are shown here but left out of the download. Trade figures are not in it yet.</li>
     </ul>
 
     <h3>Report a mistake or suggest a source</h3>

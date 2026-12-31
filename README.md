@@ -48,7 +48,7 @@ cd web && npm install && npm run dev
 
 ## Add evidence
 
-Put each batch of rows in a new file of its own, such as `data/curated/evidence/2026-12-europe.csv`, with the same header as `data/curated/evidence.csv`. New sources and empty searches work the same way, in `sources/` and `searched/`. The build reads the main file and every batch file together. Do not add rows to the end of the main files: two pull requests that do so conflict. To correct a row, edit it where it is.
+Put each batch of rows in a new file of its own, such as `data/curated/evidence/2026-12-europe.csv`, with the same header as `data/curated/evidence.csv`. New sources and empty searches work the same way, in `sources/` and `searched/`. So does a line for "What changed" on the methods page: give each pull request its own file, such as `changes/2026-12-31-download.csv`. The build reads the main file and every batch file together. Do not add rows to the end of the main files: two pull requests that do so conflict. To correct a row, edit it where it is.
 
 Valid items and axes are in `taxonomy.json`. The tier comes from the record's class, age and agreement with other sources. `reviewed_on` is optional: date it if you have opened the record yourself. `docs/scoring.md` has the rules.
 

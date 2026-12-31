@@ -14,6 +14,7 @@ import { renderPanel } from './panel.js';
 import { asOf, renderProfile } from './profile.js';
 import { makeSearch, makeTopics } from './search.js';
 import { day, DOWNLOAD, esc } from './text.js';
+import { lines, partnerTable, tip as tradeTip } from './trade.js';
 import { renderWelcome } from './welcome.js';
 
 setWorkerUrl(workerUrl);
@@ -71,7 +72,7 @@ function menus() {
   $('item').innerHTML = groups.map((g) => (g ? `<optgroup label="${g}">${list(g)}</optgroup>` : list(g))).join('');
   $('axis').innerHTML = options(axes.map((l) => [l.axis, l.axisLabel]), layer.axis);
   $('item').parentElement.hidden = !items.length;
-  $('axisname').textContent = layer.theme === 'treatment' ? 'Question' : 'Stage';
+  $('axisname').textContent = { treatment: 'Question', trade: 'Direction' }[layer.theme] ?? 'Stage';
   $('axis').parentElement.hidden = axes.length < 2;
 }
 
@@ -79,6 +80,7 @@ function menus() {
 function choose(theme, item, axis) {
   const mine = layers.filter((l) => l.theme === theme && l.ready);
   const same = mine.filter((l) => l.item === item);
+  const reframe = selected && (theme === 'trade') !== (layer.theme === 'trade');
   // A new theme opens on its fullest map, not on whichever comes first.
   layer = same.find((l) => l.axis === axis) ?? same[0] ?? mine.reduce((a, b) => ((b.reach ?? 0) > (a.reach ?? 0) ? b : a));
   $('miss').textContent = '';
@@ -86,6 +88,7 @@ function choose(theme, item, axis) {
   menus();
   draw();
   if (selected) sidebar();
+  if (reframe) turnTo(selected);
   share();
 }
 $('names').innerHTML = list.map(([, c]) => `<option value="${esc(c.name)}">`).join('');
@@ -191,11 +194,27 @@ function refocus(where) {
 
 // The sidebar shows the chosen country on the chosen subject.
 function sidebar() {
-  withDetail($('panel'), [selected], () => renderPanel($('panel'), atlas, selected, layer, {
+  flows(); // clears the last country's lines while this one loads
+  withDetail($('panel'), [selected], () => { flows(); if (layer.theme === 'trade' && !$('table').hidden) fillTable(); renderPanel($('panel'), atlas, selected, layer, {
     onClose: close, onProfile: () => showPage('profile'), onCompare: () => showPage('compare'),
     onItem: (item) => { choose(layer.theme, item, layer.axis); $('panel').focus({ preventScroll: true }); },
     onAxis: (axis) => { choose(layer.theme, layer.item, axis); $('panel').focus({ preventScroll: true }); },
-  }));
+    onTrade: seeTrade, onCountry: select,
+  }); });
+}
+
+// From a trade summary to its lines on the globe, or its table.
+function seeTrade(way) {
+  if (page) showPage('');
+  choose('trade', 'trade/all', way);
+  $('panel').focus({ preventScroll: true });
+}
+
+const centre = (iso3) => { const b = bounds(iso3); return b && [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2]; };
+const trading = () => layer.theme === 'trade' && selected && atlas.countries[selected].trade;
+function flows() {
+  if (!drawn) return;
+  map.getSource('flows').setData(trading() ? lines(atlas, atlas.countries[selected], selected, layer, centre) : { type: 'FeatureCollection', features: [] });
 }
 
 function select(iso3) {
@@ -221,7 +240,7 @@ function turnTo(iso3) {
     map.setFilter('selected', ['==', ['get', 'iso3'], iso3]);
     map.easeTo({
       center: [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2],
-      zoom: Math.min(4, Math.max(wide ? 1.6 : 0.6, Math.log2((wide ? 300 : 60) / Math.max(b[2] - b[0], b[3] - b[1], 1)))),
+      zoom: layer.theme === 'trade' ? (wide ? 1.7 : 0.6) : Math.min(4, Math.max(wide ? 1.6 : 0.6, Math.log2((wide ? 300 : 60) / Math.max(b[2] - b[0], b[3] - b[1], 1)))),
       padding: { right: wide ? 500 : 0 },
       duration: matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 900,
     });
@@ -235,7 +254,7 @@ function showPage(kind) {
   const closing = page && !kind;
   page = kind;
   const back = leave;
-  if (kind === 'profile') withDetail($('page'), [selected], () => renderProfile($('page'), atlas, selected, back));
+  if (kind === 'profile') withDetail($('page'), [selected], () => renderProfile($('page'), atlas, selected, back, { onTrade: seeTrade, onCountry: select }));
   if (kind === 'compare') {
     others = others.filter((k) => k !== selected);
     const picked = selected ? [selected, ...others] : [];
@@ -265,6 +284,8 @@ function close() {
   document.body.classList.remove('open');
   map?.resize();
   $('search').value = '';
+  flows();
+  if (layer.theme === 'trade' && !$('table').hidden) fillTable();
   if (!page) refocus(from.panel);
   share();
   if (!drawn) return;
@@ -316,8 +337,15 @@ function passes(c) {
 let sort = { by: 'name', down: false }; // by name until the reader asks, so the table never opens as a ranking
 
 function fillTable() {
+  const one = layer.theme === 'trade' && selected && whole.has(selected) ? atlas.countries[selected] : null;
+  $('filters').hidden = Boolean(one);
+  if (one) { // the same partners as the lines on the globe
+    const [, group, way] = layer.id.split('/');
+    $('rows').innerHTML = `<div class="partnerlist"><h2>${esc(one.name)}</h2><p>${layer.label}, ${esc(layer.asOf)}. Trade does not show where goods were made.</p>${partnerTable(atlas, one, group, way)}</div>`;
+    return;
+  }
   // The chosen map joins the headings unless one of them already shows it, so the table matches the globe.
-  const extra = ['regulatory', 'trials'].includes(layer.id) || (layer.id === 'overview' && !layer.ramp) ? [] : [{ ...layer, label: layer.id === 'overview' ? 'Overview' : layer.label, sub: `as of ${layer.asOf}`, words: layer.text, quiet: (c) => layer.bin(c) < 0 }];
+  const extra = ['regulatory', 'trials'].includes(layer.id) || layer.theme === 'trade' || (layer.id === 'overview' && !layer.ramp) ? [] : [{ ...layer, label: layer.id === 'overview' ? 'Overview' : layer.label, sub: `as of ${layer.asOf}`, words: layer.text, quiet: (c) => layer.bin(c) < 0 }];
   // Filtering by a modality shows the evidence for it, unless the map's own column already does.
   const made = $('makes').value && layers.find((l) => l.id === `evidence/modality/${$('makes').value}/any`);
   if (made && made !== layer) extra.push({ ...made, sub: `as of ${made.asOf}`, words: made.text, quiet: (c) => made.bin(c) < 0 });
@@ -344,7 +372,7 @@ function fillTable() {
   const off = (x) => (x.id === 'name' || x.id === only ? '' : 'off');
   const head = (x) => `<th scope="col" class="${off(x)}" aria-sort="${state(x)}"><button data-sort="${esc(x.id)}">${esc(x.label)}<i aria-hidden="true">${arrow(x)}</i></button>${x.sub ? `<span>${esc(x.sub)}</span>` : ''}</th>`;
   const value = (x, c) => `<td class="${off(x)} ${x.quiet?.(c) ? 'quiet' : ''}">${x.profile ? esc(x.words(c)) : x.words(c)}</td>`;
-  $('rows').innerHTML = `<table><thead><tr>${cols.map(head).join('')}</tr></thead><tbody>${rows.map(([k, c]) => `<tr><td><button data-iso="${k}">${esc(c.name)}</button></td>${cols.slice(1).map((x) => value(x, c)).join('')}</tr>`).join('')}</tbody></table>`;
+  $('rows').innerHTML = `${layer.theme === 'trade' ? '<p>Choose a country to list its trade partners.</p>' : ''}<table><thead><tr>${cols.map(head).join('')}</tr></thead><tbody>${rows.map(([k, c]) => `<tr><td><button data-iso="${k}">${esc(c.name)}</button></td>${cols.slice(1).map((x) => value(x, c)).join('')}</tr>`).join('')}</tbody></table>`;
   $('shown').textContent = `Showing ${rows.length} of ${list.length} countries and territories.${['manufacturing', 'treatment', 'certainty', 'coverage', 'overview'].includes(sort.by) ? ' More entries can mean more searching, not more capability.' : ''}${filtered ? ' A country can be missing because this site lacks evidence, not because it lacks the capability.' : ''}`;
 }
 
@@ -359,7 +387,7 @@ function sortBy(id) {
 const topic = () => (layer.item?.startsWith('modality/') ? layer.item.split('/')[1] : null);
 
 function draw() {
-  $('legend').innerHTML = `<h2>${layer.label}</h2><ul>${layer.legend.map(([b, t]) => `<li><i class="${b === -2 ? 'hatch' : ''}" style="background-color:${colour(b, layer.ramp)}"></i>${t}</li>`).join('')}</ul><p class="date">Data as of ${esc(layer.asOf)}.</p><p>${layer.note}</p>${topic() ? '<button id="both">Research next to manufacturing</button>' : ''}`;
+  $('legend').innerHTML = `<h2>${layer.label}</h2><ul>${layer.key ?? layer.legend.map(([b, t]) => `<li><i class="${b === -2 ? 'hatch' : ''}" style="background-color:${colour(b, layer.ramp)}"></i>${t}</li>`).join('')}</ul><p class="date">Data as of ${esc(layer.asOf)}.</p><p>${layer.note}</p>${topic() ? '<button id="both">Research next to manufacturing</button>' : ''}`;
   $('both')?.addEventListener('click', () => { modality = topic(); showPage('modality'); });
   if (!$('table').hidden) fillTable();
   if (drawn) {
@@ -442,6 +470,21 @@ addEventListener('popstate', () => {
   share();
 });
 
+function overTrade(iso3) {
+  if (!selected) return 'Choose a country to see its trade';
+  if (iso3 === selected) return 'Chosen country';
+  return tradeTip(atlas, atlas.countries[selected], layer, iso3) || 'Not among the ten largest partners';
+}
+
+// An arrowhead pointing along the line, with a pale edge so it shows over a line of any width.
+function arrowhead() {
+  const n = 36, g = Object.assign(document.createElement('canvas'), { width: n, height: n }).getContext('2d');
+  g.fillStyle = '#1c1a18'; g.strokeStyle = '#fdfaf6'; g.lineWidth = 3; g.lineJoin = 'round';
+  g.moveTo(4, 5); g.lineTo(33, n / 2); g.lineTo(4, n - 5); g.lineTo(11, n / 2); g.closePath();
+  g.stroke(); g.fill();
+  return g.getImageData(0, 0, n, n);
+}
+
 // Diagonal stripes, so "searched, nothing found" does not rest on colour alone.
 function stripes() {
   const n = 8, c = Object.assign(document.createElement('canvas'), { width: n, height: n }), g = c.getContext('2d');
@@ -455,13 +498,15 @@ try {
   map = new GlobeMap({
     container: 'map',
     style: {
-      version: 8, projection: { type: 'globe' }, sources: { c: { type: 'geojson', data: shapes } },
+      version: 8, projection: { type: 'globe' }, sources: { c: { type: 'geojson', data: shapes }, flows: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } } },
       layers: [
         { id: 'sea', type: 'background', paint: { 'background-color': '#fdfaf6' } },
         { id: 'land', type: 'fill', source: 'c', paint: { 'fill-color': paint(), 'fill-antialias': false } },
         { id: 'searched', type: 'fill', source: 'c', filter: searched(), paint: { 'fill-pattern': 'stripes' } },
         { id: 'borders', type: 'line', source: 'c', paint: { 'line-color': '#8f8478', 'line-width': 0.7 } },
         { id: 'selected', type: 'line', source: 'c', filter: ['==', ['get', 'iso3'], '-'], paint: { 'line-color': '#b00518', 'line-width': 3 } },
+        { id: 'flows', type: 'line', source: 'flows', filter: ['==', ['get', 'kind'], 'line'], layout: { 'line-cap': 'round' }, paint: { 'line-color': '#1c1a18', 'line-width': ['get', 'width'], 'line-opacity': 0.75 } },
+        { id: 'heads', type: 'symbol', source: 'flows', filter: ['==', ['get', 'kind'], 'head'], layout: { 'symbol-placement': 'line-center', 'icon-image': 'arrow', 'icon-allow-overlap': true, 'icon-size': ['+', 0.8, ['/', ['get', 'width'], 10]] } },
       ],
     },
     center: [30, 28], zoom: innerWidth > 720 ? 2.3 : 0.9, minZoom: 0.3, maxZoom: 6, attributionControl: false,
@@ -469,15 +514,17 @@ try {
   });
   map.addControl(new NavigationControl({ showCompass: false }), 'top-left');
   map.on('styleimagemissing', (e) => e.id === 'stripes' && !map.hasImage('stripes') && map.addImage('stripes', stripes()));
+  map.on('styleimagemissing', (e) => e.id === 'arrow' && !map.hasImage('arrow') && map.addImage('arrow', arrowhead(), { pixelRatio: 2 }));
   map.on('load', () => {
     drawn = true;
+    flows();
     draw(); // the layer may have changed while loading
     if (selected) turnTo(selected);
   });
   map.on('mousemove', 'land', (e) => {
     const p = e.features[0].properties, c = atlas.countries[p.iso3], tip = $('tip');
     map.getCanvas().style.cursor = c ? 'pointer' : '';
-    tip.innerHTML = `<strong>${esc(p.name)}</strong><br>${c ? layer.text(c) : 'Not reported separately by the sources used'}`;
+    tip.innerHTML = `<strong>${esc(p.name)}</strong><br>${c ? (layer.theme === 'trade' ? overTrade(p.iso3) : layer.text(c)) : 'Not reported separately by the sources used'}`;
     tip.style.left = `${Math.min(e.point.x + 14, $('map').clientWidth - 250)}px`;
     tip.style.top = `${e.point.y + 14}px`;
     tip.hidden = false;

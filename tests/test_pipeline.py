@@ -605,6 +605,13 @@ class Trade(unittest.TestCase):
         self.assertEqual(set(out), {"BEL"})
         self.assertEqual(out["BEL"]["all"]["imports"]["partners"][0]["iso3"], "S19")
 
+    def test_trade_reaches_the_country_file_and_nothing_else(self):
+        atlas = build.build(TODAY)
+        belgium = atlas["countries"]["BEL"]
+        self.assertIn("exports", belgium["trade"]["all"])
+        self.assertNotIn("trade", build.summary(belgium), "the shared file would let the map rank countries by trade")
+        self.assertFalse([e for c in atlas["countries"].values() for x in c.get("cells", {}).values() for e in x["evidence"] if e["source_id"] in build.TRADE])
+
     def test_newest_release(self):
         self.assertEqual(trade.newest("BACI_HS22_V202501.zip BACI_HS22_V202601.zip BACI_HS17_V202701.zip"), "202601")
         with self.assertRaises(SystemExit):
@@ -684,6 +691,13 @@ class BatchFiles(unittest.TestCase):
         for bad in ("a,c\n3,4\n", "a,b\n3,4,5\n", "a,b\n3\n"):
             with self.subTest(bad), self.assertRaises(SystemExit):
                 self.read({"t/1.csv": bad})
+
+
+class Changes(unittest.TestCase):
+    def test_changes_are_newest_first_across_files(self):
+        listed = [r["date"] for r in build.build(date(2026, 12, 31))["changes"]]
+        self.assertEqual(listed, sorted(listed, reverse=True))
+        self.assertEqual(len(listed), len(common.rows("changes.csv")))
 
 
 class Download(unittest.TestCase):
