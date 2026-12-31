@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+health_canada_dpd,"Health Canada Drug Product Database (contains information licensed under the Open Government Licence - Canada)",https://health-products.canada.ca/dpd-bdpp/,daily,monthly automated,live,"Open Government Licence - Canada 2.0: any use, with credit: Contains information licensed under the Open Government Licence - Canada. No endorsement implied",

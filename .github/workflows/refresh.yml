@@ -57,6 +57,9 @@ jobs:
       - id: fda_biologics
         continue-on-error: true
         run: python pipelines/fda_biologics.py
+      - id: national_approvals
+        continue-on-error: true
+        run: python pipelines/national_approvals.py
       - id: openalex
         continue-on-error: true
         run: python pipelines/openalex.py
