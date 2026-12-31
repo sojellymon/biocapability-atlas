@@ -1,4 +1,5 @@
-import { day } from './text.js';
+import { day, esc } from './text.js';
+import { WAYS, WIDTHS } from './trade.js';
 
 // Each layer maps a country to a colour, a legend, a plain-words value and a sort key for the table (`order`).
 // The darkest means most. Every step has at least 3:1 contrast with NONE.
@@ -88,11 +89,23 @@ function recordDates(countries, keys) {
   return !d.length ? 'no dated records' : d[0] === d.at(-1) ? day(d[0]) : `${day(d[0])} to ${day(d.at(-1))}, by record`;
 }
 
+// One country's trade at a time. No country is coloured by what it trades, because that would act as a ranking.
+function trade(atlas) {
+  if (!atlas.trade) return [];
+  const key = WIDTHS.map(([, w, label]) => `<li><svg width="26" height="10" aria-hidden="true"><path d="M0 5H26" stroke="#1c1a18" stroke-width="${w}"/></svg>${label}</li>`).join('');
+  return Object.entries(atlas.taxonomy.trade_groups).flatMap(([group, { label }]) => Object.keys(WAYS).map((way) => ({
+    id: `trade/${group}/${way}`, theme: 'trade', item: `trade/${group}`, itemLabel: label, axis: way, axisLabel: WAYS[way],
+    label: `${WAYS[way]}: ${esc(label)}`, asOf: atlas.sources.baci.data_as_of, ready: true,
+    bin: () => -1, order: () => 0, text: () => '', legend: [], key,
+    note: `Choose a country to draw its ten largest partners. Lines run from seller to buyer, and wider means a larger share of that country’s ${way}. Trade does not show where goods were made.`,
+  })));
+}
+
 // What the globe can show. The country sidebar follows the choice.
 export const GLOBE = {
   overview: 'Overview',
   regulatory: 'Regulatory standing', trials: 'Drug and biologic trials', manufacturing: 'Manufacturing evidence',
-  treatment: 'Treatment evidence', coverage: 'Evidence coverage',
+  treatment: 'Treatment evidence', trade: 'Trade', coverage: 'Evidence coverage',
 };
 
 // `overview` layers are always in the table; the chosen one joins them.
@@ -125,6 +138,7 @@ export function makeLayers(atlas) {
     },
     ...research(atlas),
     ...evidence(atlas),
+    ...trade(atlas),
     {
       id: 'coverage', theme: 'coverage', label: 'Evidence coverage', ready: true, overview: true, asOf: day(atlas.built_at.slice(0, 10)),
       bin: (c) => [-1, 0, 1, 1, 2][known(c).length], order: (c) => known(c).length,

@@ -61,7 +61,11 @@ th { font-weight: 700; }
 thead th { color: #fff; background: var(--green); font-size: 13px; vertical-align: bottom; }
 tbody th, #rows td:first-child { background: var(--peach); }
 .scroll { overflow-x: auto; }
-td.n { text-align: right; }
+td.n, th.n { text-align: right; }
+:is(.partners, .traded) .n { white-space: nowrap; }
+.partners tbody tr:last-child { font-weight: 700; }
+.partnerlist { max-width: 620px; padding-top: 14px; }
+.partnerlist h2 { font-size: 30px; margin: 0; }
 .chip { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; font-size: 12px; padding: 0; border: 0; background: none; color: var(--text); }
 button.chip { text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: 3px; padding: 4px 0; }
 .chip i { width: 32px; height: 9px; flex: none; --on: var(--green); --off: #cfc4b7; background: linear-gradient(90deg, var(--on) 0 9px, transparent 9px 11.5px, var(--b) 11.5px 20.5px, transparent 20.5px 23px, var(--c) 23px 32px); }
@@ -182,5 +186,6 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
 .band dl div { display: grid; grid-template-columns: 128px 1fr; gap: 0 14px; padding: 3px 0; font-size: 15px; }
 .band dt { font-style: italic; }
 .band dd { margin: 0; }
+#legend svg { flex: none; }
 #panel .band .headline { color: var(--red); margin: 0; }
 #panel .band .quiet { color: var(--muted); }
