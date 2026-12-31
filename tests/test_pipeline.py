@@ -11,6 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipelines"))
 import build  # noqa: E402
 import common  # noqa: E402
 import ctgov  # noqa: E402
+import decrs  # noqa: E402
 import ema  # noqa: E402
 import who_uhc  # noqa: E402
 from common import rows, taxonomy  # noqa: E402
@@ -120,6 +121,28 @@ class Snapshots(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 common.save_refreshed("x.json", snap(70), size=size)
             common.save_refreshed("x.json", snap(90), size=size)
+
+
+class Decrs(unittest.TestCase):
+    HEAD = "FIRM_NAME\tADDRESS\tOPERATIONS\n"
+
+    def test_counts_sites_that_make_something(self):
+        lines = [self.HEAD] + [f"Firm\t 1 Road, Town (OLD), Country ({c}) \t {ops} \n" for c, ops in (
+            ("JOR", "API MANUFACTURE; MANUFACTURE"), ("JOR", "MANUFACTURE; PACK"), ("JOR", "ANALYSIS; LABEL"),
+            ("ISR", "API MANUFACTURE"), ("USA", "MEDICATED ANIMAL FEED MANUFACTURE"))]
+        self.assertEqual(decrs.tally(lines, {"JOR", "ISR", "USA"}), {
+            "JOR": {"sites": 2, "api": 1, "other": 2}, "ISR": {"sites": 1, "api": 1, "other": 0}})
+
+    def test_an_unknown_country_stops_the_import(self):
+        with self.assertRaises(SystemExit):
+            decrs.tally([self.HEAD, "Firm\tTown (XXX)\tMANUFACTURE\n"], {"JOR"})
+
+    def test_counts_never_touch_a_cell(self):
+        atlas = build.build(TODAY)
+        self.assertGreater(atlas["countries"]["JOR"]["decrs"]["sites"], 0)
+        for c in atlas["countries"].values():
+            for cell in c.get("cells", {}).values():
+                self.assertNotIn("fda_decrs", [e["source_id"] for e in cell["evidence"]])
 
 
 class Uhc(unittest.TestCase):

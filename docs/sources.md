@@ -15,7 +15,7 @@
 | WHO-Listed Authorities; ML3 and ML4 lists | Regulator standing, by product scope | Any manufacturing or treatment capability |
 | MHRA-GMDP, EudraGMDP | Licensed manufacturing activity | Capacity, utilisation, often the exact modality |
 | Egyptian Drug Authority reports | Licensed or inspected manufacturing activity in Egypt | Capacity; often the exact modality, or whether supply is clinical or commercial |
-| FDA DECRS | A site is registered to supply the US | Modality or scale |
+| FDA DECRS | How many sites in a country are registered with FDA to make drugs or APIs for the US | Modality, scale, FDA approval, or sites that do not supply the US |
 | ClinicalTrials.gov, ICTRP | Clinical research activity | Local manufacturing |
 | EMA centrally authorised medicines | Medicines approved across the EU and EEA, by area | National authorisations, availability, delivery or manufacturing |
 | FACT, JACIE, health-service lists | Centres designated or accredited for cell therapy | Patient throughput |

@@ -101,7 +101,7 @@ def build(today: date) -> dict:
     evidence, searched, regulatory = rows("evidence.csv"), rows("searched.csv"), rows("regulatory.csv")
 
     refreshed = {}
-    for key in ("trials", "uhc"):
+    for key in ("trials", "uhc", "decrs"):
         path = REFRESHED / f"{key}.json"
         refreshed[key] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 

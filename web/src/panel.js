@@ -40,7 +40,7 @@ export function renderPanel(el, atlas, iso3, onClose) {
   const reg = c.regulatory.map((r) => `<div class="reg"><strong>${r.status === 'WLA' ? 'WHO-Listed Authority' : `WHO maturity level ${esc(r.status.slice(2))}`}: ${esc(r.authority)}</strong>
     ${esc(r.scope)}<div class="muted">Announced ${esc(day(r.listed))}.${r.note ? ` ${esc(r.note)}.` : ''}</div></div>`).join('');
   const t = c.trials;
-  const used = new Set([...c.regulatory.map((r) => r.source_id), ...Object.values(c.cells ?? {}).flatMap((x) => x.evidence.map((e) => e.source_id)), ...(t ? ['ctgov'] : []), ...(c.uhc ? ['who_uhc'] : [])]);
+  const used = new Set([...c.regulatory.map((r) => r.source_id), ...Object.values(c.cells ?? {}).flatMap((x) => x.evidence.map((e) => e.source_id)), ...(t ? ['ctgov'] : []), ...(c.uhc ? ['who_uhc'] : []), ...(sources.fda_decrs?.data_as_of ? ['fda_decrs'] : [])]);
 
   el.innerHTML = `<header><h2>${esc(c.name)}</h2><button id="close">Close</button></header>
     <h3>Regulator</h3>
@@ -48,6 +48,8 @@ export function renderPanel(el, atlas, iso3, onClose) {
     <p class="muted">This is an indicative picture built from public sources. It sharpens as sources are added and refreshed. Records are not individually checked by a person unless marked. Research activity counts open trials with a site here (in brackets); it shows neither manufacturing nor access to treatment.</p>
     <h3>Manufacturing</h3>
     ${matrix(atlas, c, 'modality', tax.modalities, tax.modality_axes)}
+    ${sources.fda_decrs?.data_as_of ? `<p><strong>US-registered manufacturing sites: ${c.decrs ? c.decrs.sites.toLocaleString('en-GB') : 'none listed'}.</strong>${c.decrs ? ` ${c.decrs.api.toLocaleString('en-GB')} list API manufacture and ${c.decrs.other.toLocaleString('en-GB')} list other drug manufacture; a site can list both.` : ''}</p>
+      <p class="muted">Sites registered with FDA to supply the US, human or animal drugs. Registration is not FDA approval and shows no modality. Sites serving only other markets are not in this list.</p>` : ''}
     <h3>Treatment</h3>
     ${matrix(atlas, c, 'treatment', tax.areas, tax.treatment_axes)}
     <div id="evidence" hidden></div>
