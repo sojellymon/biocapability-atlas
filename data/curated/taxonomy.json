@@ -20,6 +20,11 @@
       "sites": [1, 10, 50, 150],
       "health": [40, 60, 80]
     },
+    "per_million": {
+      "trials": [0.2, 5.4, 46, 88],
+      "articles": [1.2, 4.6, 20, 43],
+      "sites": [0.01, 0.6, 2.2, 3.8]
+    },
     "regulator": {"WLA": 4, "ML4": 4, "ML3": 3},
     "cuts": [1.5, 2.0, 2.8, 3.4],
     "unbanded": {"PRI": "FDA's register lists no sites under Puerto Rico separately from the US, so its manufacturing cannot be placed."}

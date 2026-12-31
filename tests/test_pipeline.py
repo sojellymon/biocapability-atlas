@@ -229,6 +229,25 @@ class Overview(unittest.TestCase):
         self.assertEqual(overview.modalities({"modality/a/x": cell("T3"), "modality/a/y": cell("T1"), "modality/b/x": cell("T3")}), 1.5)
         self.assertEqual(overview.modalities({"modality/a/x": cell("T1", shared=True), "treatment/infect/approved": cell("T1"), "modality/c/x": {"tier": "T0", "evidence": []}}), 0)
 
+    def test_size_can_raise_a_step_but_never_lower_one(self):
+        step = lambda people, theme, **more: self.band(self.make(500, 10, openalex={"modality": {"a": 400}}, **more, **({"population": {"value": people}} if people else {})))["themes"][theme]  # noqa: E731
+        self.assertEqual((step(None, "research")["step"], step(None, "manufacturing")["step"]), (3, 2))
+        self.assertEqual((step(10**6, "research")["step"], step(10**6, "manufacturing")["step"]), (3.5, 3))
+        self.assertTrue(step(10**6, "research")["raised"])
+        for theme, plain in (("research", 3), ("manufacturing", 2)):
+            self.assertEqual(step(10**10, theme)["step"], plain, "a large population takes nothing away")
+            self.assertNotIn("raised", step(10**10, theme))
+
+    def test_a_band_resting_on_searches_by_hand_is_marked(self):
+        def both(source, sites):
+            cell = build.score([ev()], False, TODAY, SHELF) | {"evidence": [ev(src=source)]}
+            c = self.make(500, sites, {f"modality/{m}/x": cell for m in "abcde"})
+            return overview.rests_on_searching(self.band(c), self.band(build.evenly_gathered(c, {"auto"}, TODAY, SHELF)))
+        self.assertNotIn("without_searches", both("auto", 0))
+        self.assertIsNone(both("hand", 0)["without_searches"])
+        self.assertLess(both("hand", 1)["without_searches"], both("hand", 1)["band"])
+        self.assertNotIn("without_searches", both("hand", 999), "sites alone give the same band")
+
     def test_every_band_can_be_reached_and_no_total_is_published(self):
         low = self.make(20, 1, uhc={"value": 30, "year": 2023})
         top = self.make(9999, 999, regulatory=[{"status": "WLA"}], uhc={"value": 90, "year": 2023}, openalex={"modality": {"a": 9999}})

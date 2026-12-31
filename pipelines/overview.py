@@ -22,18 +22,34 @@ def modalities(cells: dict) -> float:
     return sum(best.values())
 
 
+def credit(plain: float, by_rate: float) -> dict:
+    """The step after allowing for population: the mean of the step on the count and the step per million, if that is higher.
+
+    It can only raise a step, so no country is marked down for being large.
+    """
+    raised = (plain + by_rate) / 2
+    return {"step": raised, "raised": True} if raised > plain else {"step": plain}
+
+
 def themes(c: dict, rules: dict, min_trials: int) -> dict[str, dict]:
     """The step from 0 to 4 on each theme that has enough evidence, with the figures behind it."""
-    out, floors = {}, rules["steps"]
+    out, floors, rates = {}, rules["steps"], rules["per_million"]
+    people = (c.get("population") or {}).get("value")
+
+    def per_million(n: int, kind: str) -> int:
+        return step(n / people * 1e6, rates[kind]) if people else 0  # no population figure, no credit
+
     trials = (c.get("trials") or {"total": 0})["total"]
     articles = sum((c.get("openalex", {}).get("modality") or {}).values())
     if trials >= min_trials:
-        out["research"] = {"step": (step(trials, floors["trials"]) + step(articles, floors["articles"])) / 2, "trials": trials, "articles": articles}
+        out["research"] = credit((step(trials, floors["trials"]) + step(articles, floors["articles"])) / 2,
+                                 (per_million(trials, "trials") + per_million(articles, "articles")) / 2) | {"trials": trials, "articles": articles}
     held, sites = modalities(c.get("cells", {})), c.get("decrs", {}).get("sites", 0)
     if held or sites:
         # The higher of the two: a maker that does not supply the US is not registered there, and records are still being gathered.
         count = len({k.split("/")[1] for k, x in c["cells"].items() if k.startswith("modality/") and x["evidence"] and not x.get("shared")}) if held else 0
-        out["manufacturing"] = {"step": max(step(held, floors["modalities"]), step(sites, floors["sites"])), "modalities": count, "sites": sites}
+        on_sites, on_records = credit(step(sites, floors["sites"]), per_million(sites, "sites")), {"step": step(held, floors["modalities"])}
+        out["manufacturing"] = max(on_records, on_sites, key=lambda x: x["step"]) | {"modalities": count, "sites": sites}
     if c["regulatory"]:
         out["regulator"] = {"step": max(rules["regulator"][r["status"]] for r in c["regulatory"])}
     if c.get("uhc"):
@@ -53,3 +69,10 @@ def band(iso3: str, c: dict, rules: dict, min_trials: int) -> dict:
     # A theme with no evidence is left out, not counted as zero.
     value = sum(weights[t] * x["step"] for t, x in found.items()) / sum(weights[t] for t in found)
     return {"band": step(round(value, 6), rules["cuts"]), "themes": found}
+
+
+def rests_on_searching(found: dict, evenly: dict) -> dict:
+    """Mark a band that changes when only automated sources count. They cover every country by the same rule; searches by hand do not."""
+    if found["band"] is None or found["band"] == evenly["band"]:
+        return found
+    return found | {"without_searches": evenly["band"]}
