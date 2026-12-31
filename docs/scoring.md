@@ -71,7 +71,7 @@ Conventions: stroke counts as cardiovascular, inflammatory bowel disease as immu
 
 ## Country profile
 
-Every country gets the same seven questions in the same order. The country panel shows one headline and one line for each; the sentences, counts and records are on the full profile page. `pipelines/insight.py` writes the answers from fixed rules, so two countries with the same data get the same words. Nothing in a profile feeds a tier. It gives no overall score and compares a country with the typical one, never with a rank.
+Every country gets the same seven questions in the same order. The country sidebar shows one headline and one line for each when "Show" is on Overview, and otherwise the details held on the chosen subject; the sentences, counts and records are on the full profile page. `pipelines/insight.py` writes the answers from fixed rules, so two countries with the same data get the same words. Nothing in a profile feeds a tier. It gives no overall score and compares a country with the typical one, never with a rank.
 
 | Question | Enough data means |
 |---|---|
