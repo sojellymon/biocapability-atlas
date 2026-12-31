@@ -7,8 +7,10 @@ The atlas names companies that official records list as makers in a country. Cou
 | Source | Names | Class |
 |---|---|---|
 | EMA product information, Annex II | Makers of the biological active substance | Official: commercial drug substance |
+| WHO prequalification, medicine and API pages | Sites making the finished product and its active ingredient | Official: drug product and drug substance |
+| WHO prequalification, vaccine pages | The manufacturer. The country is its address or, failing that, its regulator's | Indirect: drug product |
 
-A record shows that a company is **named** as a maker for a product. It does not show that a plant is running now, how much it makes, or who owns the company.
+A record shows that a company is **named** as a maker for a product. It does not show that a plant is running now, how much it makes, or who owns the company. WHO's finished-product sites can include firms that only pack.
 
 Names do not feed tiers or the Overview bands. The same records already do, so counting names would count them twice.
 
@@ -26,4 +28,4 @@ Not built yet. A figure may be shown only where the company has published it its
 
 ## Refresh
 
-`ema_sites.py` is run by hand each quarter.
+`who_makers.py` runs monthly. It opens pages for new products and the 60 pages read longest ago. `ema_sites.py` is run by hand each quarter.

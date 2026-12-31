@@ -23,7 +23,7 @@
 | FDA DECRS | How many sites in a country are registered with FDA to make drugs or APIs for the US | Modality, scale, FDA approval, or sites that do not supply the US |
 | ClinicalTrials.gov, ICTRP | Clinical research activity | Local manufacturing |
 | OpenAlex | Research articles by modality and author country, last 24 months | Manufacturing, treatment or clinical activity; phrase matches, not checked for accuracy |
-| WHO prequalification lists | Manufacturing of prequalified medicines and APIs, by country; vaccine makers' home country or regulator | Capacity; products outside WHO's priority list; every site of a maker, because one product page is read per maker |
+| WHO prequalification lists | Manufacturing of prequalified medicines and APIs, by country; vaccine makers' home country or regulator | Capacity; products outside WHO's priority list; every site of a maker in the country counts, because they read one product page per maker. Company names come from every product page |
 | EMA product information, Annex II | Countries where the active substances of EU-authorised biologics are made, and the companies named as makers | Drug product, scale, current output, or anything about small molecules, oligonucleotides and radiopharmaceuticals |
 | FDA drug labels (openFDA) | That a current US prescription label names a country as where a medicine is made or originates | Which manufacturing step, scale, or anything about medicines not sold in the US. Many labels name no country, so absence means nothing |
 | EMA centrally authorised medicines | Medicines approved across the EU and EEA, by area | National authorisations, availability, delivery or manufacturing |
