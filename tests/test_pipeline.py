@@ -417,6 +417,35 @@ class Build(unittest.TestCase):
         with self.assertRaises(SystemExit):
             build.validate([], [], [bad], taxonomy(), {"GBR"}, {"ihme_gbd": {"status": "blocked"}})
 
+    def test_repeated_source_is_rejected(self):
+        with self.assertRaises(SystemExit):
+            build.by_source_id([{"source_id": "a"}, {"source_id": "a"}])
+
+
+class BatchFiles(unittest.TestCase):
+    def read(self, batches):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(common, "CURATED", Path(d)):
+            for name, text in {"t.csv": "a,b\n1,2\n", **batches}.items():
+                (Path(d) / name).parent.mkdir(exist_ok=True)
+                (Path(d) / name).write_text(text, encoding="utf-8")
+            return [(r["a"], r["b"]) for r in common.rows("t.csv")]
+
+    def test_batches_follow_the_main_file_in_name_order(self):
+        self.assertEqual(self.read({}), [("1", "2")])
+        self.assertEqual(self.read({"t/2.csv": "a,b\n5,6\n", "t/1.csv": "a,b\n3,4\n"}), [("1", "2"), ("3", "4"), ("5", "6")])
+
+    def test_rows_know_their_file_and_line(self):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(common, "CURATED", Path(d)):
+            (Path(d) / "t").mkdir()
+            for name in ("t.csv", "t/1.csv"):
+                (Path(d) / name).write_text("a,b\n1,2\n", encoding="utf-8")
+            self.assertEqual([build.row_label("t", r) for r in common.rows("t.csv")], ["t.csv line 2", "t/1.csv line 2"])
+
+    def test_wrong_columns_are_rejected(self):
+        for bad in ("a,c\n3,4\n", "a,b\n3,4,5\n", "a,b\n3\n"):
+            with self.subTest(bad), self.assertRaises(SystemExit):
+                self.read({"t/1.csv": bad})
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -151,14 +151,26 @@ def score(items: list[dict], searched: bool, today: date, shelf: dict[str, int])
     return {"tier": "T3", "confidence": "Low"}
 
 
+def row_label(table: str, r: dict) -> str:
+    """Give a curated row's file and line, or what an imported row says."""
+    return getattr(r, "where", "") or " ".join([table, *(r[k] for k in ("iso3", "item", "axis", "record_url") if r.get(k))])
+
+
+def by_source_id(table: list[dict]) -> dict[str, dict]:
+    ids = [r["source_id"] for r in table]
+    if repeated := sorted({i for i in ids if ids.count(i) > 1}):
+        raise SystemExit(f"sources: listed more than once: {', '.join(repeated)}")
+    return dict(zip(ids, table))
+
+
 def validate(evidence: list[dict], searched: list[dict], regulatory: list[dict], tax: dict,
              known: set[str], sources: dict[str, dict]) -> None:
     errors = []
     axes = {"modality": tax["modality_axes"], "treatment": tax["treatment_axes"]}
     things = {"modality": tax["modalities"], "treatment": tax["areas"]}
     for name, table in (("evidence", evidence), ("searched", searched)):
-        for n, r in enumerate(table, 2):
-            where = f"{name}.csv line {n}"
+        for r in table:
+            where = row_label(name, r)
             if r["iso3"] not in known:
                 errors.append(f"{where}: unknown country {r['iso3']!r}")
             if r["dimension"] not in axes:
@@ -168,8 +180,8 @@ def validate(evidence: list[dict], searched: list[dict], regulatory: list[dict],
                 errors.append(f"{where}: unknown item {r['item']!r}")
             if r["axis"] not in axes[r["dimension"]]:
                 errors.append(f"{where}: unknown axis {r['axis']!r}")
-    for n, r in enumerate(evidence, 2):
-        where = f"evidence.csv line {n}"
+    for r in evidence:
+        where = row_label("evidence", r)
         if r["evidence_class"] not in tax["shelf_life_months"]:
             errors.append(f"{where}: unknown evidence_class {r['evidence_class']!r}")
         if not r["record_url"].startswith("https://"):
@@ -178,10 +190,10 @@ def validate(evidence: list[dict], searched: list[dict], regulatory: list[dict],
             if r[col] and not ISO_DATE.fullmatch(r[col]):
                 errors.append(f"{where}: {col} must be YYYY-MM-DD")
     for name, table in (("evidence", evidence), ("regulatory", regulatory)):
-        for n, r in enumerate(table, 2):
+        for r in table:
             status = sources.get(r["source_id"], {}).get("status")
             if status != "live":
-                errors.append(f"{name}.csv line {n}: source {r['source_id']!r} is {status or 'not listed'}, not live")
+                errors.append(f"{row_label(name, r)}: source {r['source_id']!r} is {status or 'not listed'}, not live")
     if errors:
         raise SystemExit("\n".join(errors))
 
@@ -191,7 +203,7 @@ def build(today: date) -> dict:
     places = rows("countries.csv")
     countries = {r["iso3"]: r["name"] for r in places}
     region = {r["iso3"]: r["region"] for r in places}
-    sources = {r["source_id"]: r for r in rows("sources.csv")}
+    sources = by_source_id(rows("sources.csv"))
     evidence, searched, regulatory = rows("evidence.csv"), rows("searched.csv"), rows("regulatory.csv")
 
     refreshed = {}
