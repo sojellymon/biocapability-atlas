@@ -1,0 +1,29 @@
+# Sources
+
+`data/curated/sources.csv` is the register. Status is one of:
+
+- `live`: in use.
+- `next`: useful, but its terms or format still need checking.
+- `blocked`: must not be used.
+
+"Live" sources were chosen for low licence risk, but `terms_checked` is blank until you have read the terms and dated it.
+
+## What each source can prove
+
+| Source | Proves | Does not prove |
+|---|---|---|
+| WHO-Listed Authorities; ML3 and ML4 lists | Regulator standing, by product scope | Any manufacturing or treatment capability |
+| MHRA-GMDP, EudraGMDP | Licensed manufacturing activity | Capacity, utilisation, often the exact modality |
+| FDA DECRS | A site is registered to supply the US | Modality or scale |
+| ClinicalTrials.gov, ICTRP | Clinical research activity | Local manufacturing |
+| FACT, JACIE, health-service lists | Centres designated or accredited for cell therapy | Patient throughput |
+| EFPIA W.A.I.T. | Availability of new medicines in Europe | Anything outside Europe |
+| WHO service coverage index | General health-system context | Specialist or biotech capability |
+
+## IHME Global Burden of Disease: blocked
+
+Its free agreement asks the user to declare that they are not an employee of a for-profit entity. A non-commercial project does not remove that condition. It also bars hosting the datasets for others to download. Use WHO data for burden, or ask IHME for written permission.
+
+## Known bias
+
+ClinicalTrials.gov leans towards the US. China, India and much of MENA and Africa will look thinner than they are until ICTRP is added. The panel says so.

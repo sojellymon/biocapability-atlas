@@ -1,0 +1,62 @@
+iso3,status,authority,scope,listed,note,source_id,data_as_of
+AUS,WLA,TGA,Medicines; Vaccines,2025-12-16,,who_wla,2025-12
+AUT,WLA,BASG,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+BEL,WLA,FAMHP,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+BGR,WLA,BDA,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+CAN,WLA,Health Canada,Medicines; Vaccines,2025-07-21,,who_wla,2025-12
+CHE,WLA,Swissmedic,Medicines; Vaccines,2023-10-26,,who_wla,2025-12
+CHN,ML3,NMPA,Vaccines (producing),2022,,who_ml,2026-12
+CYP,WLA,PHS-MoH,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+CZE,WLA,SUKL,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+DEU,WLA,BfArM/PEI,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+DNK,WLA,DKMA,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+EGY,ML3,EDA,Medicines; Vaccines (producing),2022; 2024,"Vaccines 2022, medicines 2024",who_ml,2026-12
+ESP,WLA,AEMPS,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+EST,WLA,SAM,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+ETH,ML3,EFDA,Medicines; Vaccines (non-producing),2025,,who_ml,2026-12
+FIN,WLA,FIMEA,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+FRA,WLA,ANSM,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+GBR,WLA,MHRA,Medicines; Vaccines,2025-07-21,Market surveillance and control not in listed scope,who_wla,2025-12
+GHA,ML3,FDA Ghana,Medicines; Vaccines (non-producing),2020; 2025,Years not split by scope in this transcription,who_ml,2026-12
+GRC,WLA,EOF,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+HRV,WLA,HALMED,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+HUN,WLA,NNGYK,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+IDN,ML3,BPOM,Vaccines (producing),2019,,who_ml,2026-12
+IDN,WLA,BPOM,Vaccines,2025-12-16,Vigilance and market surveillance not in listed scope,who_wla,2025-12
+IND,ML3,CDSCO,Vaccines (producing),2017; 2024,Years not split by scope in this transcription,who_ml,2026-12
+IRL,WLA,HPRA,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+ISL,WLA,IMA,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+ITA,WLA,AIFA,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+JPN,WLA,MHLW/PMDA,Medicines,2025-07-21,Registration and vigilance functions only,who_wla,2025-12
+KAZ,ML3,CMPC / NCEM,Medicines; Vaccines (non-producing),2026,,who_ml,2026-12
+KEN,ML3,PPB,Medicines; Vaccines (non-producing),2026,,who_ml,2026-12
+KOR,ML4,MFDS,Medicines; Vaccines (producing),2022,,who_ml,2026-12
+KOR,WLA,MFDS,Medicines; Vaccines,2023-10-26,Scope extended 2025-07-21,who_wla,2025-12
+LIE,WLA,LLV,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+LTU,WLA,VVKT,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+LUX,WLA,Ministry of Health,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+LVA,WLA,ZVA,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+MLT,WLA,MMA,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+MOZ,ML3,ANARME,Medicines; Vaccines (non-producing),2026,,who_ml,2026-12
+NGA,ML3,NAFDAC,Medicines; Vaccines (non-producing),2022; 2025,Years not split by scope in this transcription,who_ml,2026-12
+NLD,WLA,CBG-MEB,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+NOR,WLA,NOMA,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+POL,WLA,URPL,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+PRT,WLA,INFARMED,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+ROU,WLA,NAMMDR,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+RWA,ML3,Rwanda FDA,Medicines; Vaccines (non-producing),2024,,who_ml,2026-12
+SAU,ML4,SFDA,Medicines; Vaccines (producing),2023,,who_ml,2026-12
+SEN,ML3,ARP,Medicines; Vaccines (non-producing),2024,,who_ml,2026-12
+SGP,ML4,HSA,Medicines; Vaccines (non-producing); Medical devices,2022; 2026,Years not split by scope in this transcription,who_ml,2026-12
+SGP,WLA,HSA,Medicines,2023-10-26,Scope extended 2024-05-13,who_wla,2025-12
+SRB,ML3,ALIMS,Vaccines (producing),2019,,who_ml,2026-12
+SVK,WLA,SUKL,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+SVN,WLA,JAZMP,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+SWE,WLA,SMPA,Medicines; Vaccines,2024-05-13,Assessed through the European Medicines Regulatory Network,who_wla,2025-12
+THA,ML3,Thai FDA,Vaccines (producing),2021,,who_ml,2026-12
+TUR,ML3,TİTCK,Medicines; Vaccines (producing),2023,,who_ml,2026-12
+TZA,ML3,TMDA,Medicines; Vaccines (non-producing),2018; 2025,Years not split by scope in this transcription,who_ml,2026-12
+USA,WLA,US FDA,Medicines; Vaccines,2024-05-13,,who_wla,2025-12
+VNM,ML3,DAV and partner agencies,Vaccines (producing),2020,,who_ml,2026-12
+ZAF,ML3,SAHPRA,Vaccines (producing),2022; 2026,Years not split by scope in this transcription,who_ml,2026-12
+ZWE,ML4,MCAZ,Medicines; Vaccines (non-producing),2026,,who_ml,2026-12

@@ -1,0 +1,83 @@
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (ch) => `&#${ch.charCodeAt(0)};`);
+// 2026-12-31 -> 31 Dec 2026; 2026-12 -> Dec 2026; anything else is left alone
+export const day = (s) => {
+  const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(s ?? '');
+  return m ? new Date(Date.UTC(m[1], m[2] - 1, m[3] ?? 1)).toLocaleDateString('en-GB', { day: m[3] ? 'numeric' : undefined, month: 'short', year: 'numeric', timeZone: 'UTC' }) : (s ?? '');
+};
+const PHASES = { EARLY_PHASE1: 'Early phase 1', PHASE1: 'Phase 1', PHASE2: 'Phase 2', PHASE3: 'Phase 3', PHASE4: 'Phase 4', NA: 'No phase given' };
+
+const chip = (tax, tier, key) => {
+  const inner = `<i></i>${esc(tier === 'NA' ? 'Not assessed' : tax.tiers[tier].label)}`;
+  return key ? `<button class="chip ${tier}" data-key="${esc(key)}">${inner}</button>` : `<span class="chip ${tier}">${inner}</span>`;
+};
+
+function matrix(atlas, c, dimension, items, axes) {
+  const tax = atlas.taxonomy;
+  const cell = (item, axis) => c.cells?.[`${dimension}/${item}/${axis}`];
+  const all = Object.keys(items);
+  const seen = all.filter((i) => Object.keys(axes).some((a) => cell(i, a)));
+  const rest = all.filter((i) => !seen.includes(i));
+  const head = `<thead><tr><th></th>${Object.values(axes).map((a) => `<th scope="col">${esc(a)}</th>`).join('')}</tr></thead>`;
+  const body = seen.map((i) => `<tr><th scope="row">${esc(items[i].label)}</th>${Object.keys(axes).map((a) => {
+    const x = cell(i, a);
+    return `<td>${x ? chip(tax, x.tier, `${dimension}/${i}/${a}`) : '<span class="muted">Not assessed</span>'}</td>`;
+  }).join('')}</tr>`).join('');
+  return `${seen.length ? `<table>${head}<tbody>${body}</tbody></table>` : ''}
+    ${rest.length ? `<details><summary class="muted">${seen.length ? `${rest.length} more` : `All ${rest.length}`} not assessed yet</summary><p class="muted">${rest.map((i) => esc(items[i].label)).join(', ')}</p></details>` : ''}`;
+}
+
+function bars(counts, label, total, order) {
+  const list = Object.entries(counts).sort(order ? (a, b) => order.indexOf(a[0]) - order.indexOf(b[0]) : (a, b) => b[1] - a[1]);
+  if (!list.length) return '<p class="muted">None matched.</p>';
+  return list.map(([k, n]) => `<div class="bar"><span>${esc(label(k))}</span><b style="width:${(100 * n) / total}%"></b><span>${n.toLocaleString('en-GB')}</span></div>`).join('');
+}
+
+export function renderPanel(el, atlas, iso3, onClose) {
+  const c = atlas.countries[iso3];
+  const { taxonomy: tax, sources } = atlas;
+  const link = (id) => `<a href="${esc(sources[id].url)}" target="_blank" rel="noopener">${esc(sources[id].name)}</a>`;
+  const reg = c.regulatory.map((r) => `<div class="reg"><strong>${r.status === 'WLA' ? 'WHO-Listed Authority' : `WHO maturity level ${esc(r.status.slice(2))}`}: ${esc(r.authority)}</strong>
+    ${esc(r.scope)}<div class="muted">Announced ${esc(day(r.listed))}.${r.note ? ` ${esc(r.note)}.` : ''}</div></div>`).join('');
+  const t = c.trials;
+  const used = new Set([...c.regulatory.map((r) => r.source_id), ...Object.values(c.cells ?? {}).flatMap((x) => x.evidence.map((e) => e.source_id)), ...(t ? ['ctgov'] : []), ...(c.uhc ? ['who_uhc'] : [])]);
+
+  el.innerHTML = `<header><h2>${esc(c.name)}</h2><button id="close">Close</button></header>
+    <h3>Regulator</h3>
+    ${reg || '<p>On neither WHO list (WHO-Listed Authorities, or maturity levels 3 and 4).</p><p class="muted">WHO lists only the regulators it has assessed or designated. This is not a finding that the regulator is weak.</p>'}
+    <h3>Manufacturing</h3>
+    ${matrix(atlas, c, 'modality', tax.modalities, tax.modality_axes)}
+    <h3>Treatment</h3>
+    ${matrix(atlas, c, 'treatment', tax.areas, tax.treatment_axes)}
+    <div id="evidence" hidden></div>
+    <div class="key">${['T1', 'T2', 'T3', 'T0'].map((k) => chip(tax, k)).join('')}</div>
+    <h3>Clinical trials</h3>
+    ${t ? `<p>${t.total.toLocaleString('en-GB')} open interventional trials list a site here; ${t.recruiting.toLocaleString('en-GB')} are recruiting.</p>
+      <details open><summary>By phase</summary>${bars(t.phase, (k) => PHASES[k] ?? k, t.total, Object.keys(PHASES))}</details>
+      <details><summary>By therapeutic area</summary>${bars(t.area, (k) => tax.areas[k].label, t.total)}</details>
+      <details><summary>By modality</summary>${bars(t.modality, (k) => tax.modalities[k].label, t.total)}</details>
+      <p class="muted">ClinicalTrials.gov only. Area and modality are keyword matches: a trial can fall in several or none, and a trial site does not show local manufacturing.</p>`
+      : `<p class="muted">${sources.ctgov.data_as_of ? 'No open trials listed on ClinicalTrials.gov.' : 'Arrives with the first data refresh.'}</p>`}
+    ${c.uhc ? `<h3>Health system context</h3><p>WHO service coverage index: ${c.uhc.value} out of 100 (${c.uhc.year}).</p>` : ''}
+    <h3>Sources</h3>
+    ${used.size ? `<table><thead><tr><th>Source</th><th>Data as of</th></tr></thead><tbody>${[...used].map((id) => `<tr><td>${link(id)}</td><td>${esc(day(sources[id].data_as_of))}</td></tr>`).join('')}</tbody></table>` : '<p class="muted">No source covers this country yet.</p>'}`;
+
+  el.hidden = false;
+  el.scrollTop = 0;
+  el.querySelector('#close').onclick = onClose;
+  const box = el.querySelector('#evidence');
+  for (const b of el.querySelectorAll('button.chip')) {
+    b.onclick = () => {
+      const x = c.cells[b.dataset.key];
+      const [dim, item, axis] = b.dataset.key.split('/');
+      const items = dim === 'modality' ? tax.modalities : tax.areas;
+      const axes = dim === 'modality' ? tax.modality_axes : tax.treatment_axes;
+      box.innerHTML = `<strong>${esc(items[item].label)}, ${esc(axes[axis])}: ${esc(tax.tiers[x.tier].label)}</strong>
+        <div class="muted">${esc(tax.tiers[x.tier].meaning)}.${x.confidence ? ` Confidence: ${x.confidence.toLowerCase()}.` : ''}</div>
+        ${x.evidence.length ? `<ul>${x.evidence.map((e) => `<li>${esc(e.summary)} <a href="${esc(e.record_url)}" target="_blank" rel="noopener">Record</a>
+          <div class="muted">${e.record_date ? `Dated ${esc(day(e.record_date))}` : 'Undated'}. ${e.reviewed_on ? `Checked ${esc(day(e.reviewed_on))}` : 'Not yet checked by a person'}.</div></li>`).join('')}</ul>` : `<p>Searched ${esc(day(x.searched_on))}; nothing found.</p>`}`;
+      box.hidden = false;
+      box.scrollIntoView({ block: 'nearest' });
+    };
+  }
+}
+export { esc };

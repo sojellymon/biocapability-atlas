@@ -1,0 +1,128 @@
+"""Score the evidence and write the single file the website reads."""
+from __future__ import annotations
+
+import json
+import re
+from collections import defaultdict
+from datetime import date
+
+from common import REFRESHED, ROOT, now, rows, taxonomy
+
+OUT = ROOT / "web" / "public" / "data" / "atlas.json"
+ISO_DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
+
+
+def months_since(iso: str, today: date) -> int:
+    d = date.fromisoformat(iso)
+    return (today.year - d.year) * 12 + today.month - d.month - (today.day < d.day)
+
+
+def score(items: list[dict], searched: bool, today: date, shelf: dict[str, int]) -> dict:
+    """Tier for one cell. The rules are written out in docs/scoring.md; keep the two in step."""
+    if not items:
+        return {"tier": "T0" if searched else "NA", "confidence": None}
+    checked = [e for e in items if e["reviewed_on"] and e["record_date"]]
+    in_date = [e for e in checked if months_since(e["record_date"], today) <= shelf[e["evidence_class"]]]
+    official = [e for e in in_date if e["evidence_class"] == "official"]
+    if official:
+        age = min(months_since(e["record_date"], today) for e in official)
+        return {"tier": "T1", "confidence": "High" if age <= 12 else "Medium"}
+    lapsed_official = any(e["evidence_class"] == "official" for e in checked)
+    if lapsed_official or len({e["source_id"] for e in in_date}) >= 2:
+        return {"tier": "T2", "confidence": "Medium"}
+    return {"tier": "T3", "confidence": "Low"}
+
+
+def validate(evidence: list[dict], searched: list[dict], regulatory: list[dict], tax: dict,
+             known: set[str], sources: dict[str, dict]) -> None:
+    errors = []
+    axes = {"modality": tax["modality_axes"], "treatment": tax["treatment_axes"]}
+    things = {"modality": tax["modalities"], "treatment": tax["areas"]}
+    for name, table in (("evidence", evidence), ("searched", searched)):
+        for n, r in enumerate(table, 2):
+            where = f"{name}.csv line {n}"
+            if r["iso3"] not in known:
+                errors.append(f"{where}: unknown country {r['iso3']!r}")
+            if r["dimension"] not in axes:
+                errors.append(f"{where}: unknown dimension {r['dimension']!r}")
+                continue
+            if r["item"] not in things[r["dimension"]]:
+                errors.append(f"{where}: unknown item {r['item']!r}")
+            if r["axis"] not in axes[r["dimension"]]:
+                errors.append(f"{where}: unknown axis {r['axis']!r}")
+    for n, r in enumerate(evidence, 2):
+        where = f"evidence.csv line {n}"
+        if r["evidence_class"] not in tax["shelf_life_months"]:
+            errors.append(f"{where}: unknown evidence_class {r['evidence_class']!r}")
+        if not r["record_url"].startswith("https://"):
+            errors.append(f"{where}: record_url must be an https link")
+        for col in ("record_date", "reviewed_on"):
+            if r[col] and not ISO_DATE.fullmatch(r[col]):
+                errors.append(f"{where}: {col} must be YYYY-MM-DD")
+    for name, table in (("evidence", evidence), ("regulatory", regulatory)):
+        for n, r in enumerate(table, 2):
+            status = sources.get(r["source_id"], {}).get("status")
+            if status != "live":
+                errors.append(f"{name}.csv line {n}: source {r['source_id']!r} is {status or 'not listed'}, not live")
+    if errors:
+        raise SystemExit("\n".join(errors))
+
+
+def build(today: date) -> dict:
+    tax = taxonomy()
+    countries = {r["iso3"]: r["name"] for r in rows("countries.csv")}
+    sources = {r["source_id"]: r for r in rows("sources.csv")}
+    evidence, searched, regulatory = rows("evidence.csv"), rows("searched.csv"), rows("regulatory.csv")
+    validate(evidence, searched, regulatory, tax, set(countries), sources)
+
+    refreshed = {}
+    for key in ("trials", "uhc"):
+        path = REFRESHED / f"{key}.json"
+        refreshed[key] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+
+    cells: dict[str, dict[str, list]] = defaultdict(lambda: defaultdict(list))
+    for e in evidence:
+        cells[e["iso3"]]["/".join((e["dimension"], e["item"], e["axis"]))].append(e)
+    looked = {(s["iso3"], "/".join((s["dimension"], s["item"], s["axis"]))): s["searched_on"] for s in searched}
+    for iso3, key in looked:
+        cells[iso3][key]  # creates the cell, so a fruitless search shows as T0
+
+    out = {}
+    for iso3, name in countries.items():
+        c: dict = {"name": name, "regulatory": [
+            {k: r[k] for k in ("status", "authority", "scope", "listed", "note", "source_id")}
+            for r in regulatory if r["iso3"] == iso3]}
+        for key, snap in refreshed.items():
+            if snap and iso3 in snap["countries"]:
+                c[key] = snap["countries"][iso3]
+        if iso3 in cells:
+            c["cells"] = {}
+            for key, items in sorted(cells[iso3].items()):
+                cell = score(items, (iso3, key) in looked, today, tax["shelf_life_months"])
+                cell["evidence"] = [{k: e[k] for k in ("summary", "source_id", "record_url", "record_date", "evidence_class", "reviewed_on")} for e in items]
+                if (iso3, key) in looked:
+                    cell["searched_on"] = looked[iso3, key]
+                c["cells"][key] = cell
+        out[iso3] = c
+
+    as_of = {r["source_id"]: r["data_as_of"] for r in regulatory}
+    as_of |= {s["source_id"]: s["data_as_of"] for s in refreshed.values() if s}
+    for e in evidence:
+        as_of[e["source_id"]] = max(as_of.get(e["source_id"], ""), e["record_date"]) or "undated"
+    return {
+        "built_at": now(),
+        "taxonomy": {k: v for k, v in tax.items() if k != "shelf_life_months"},
+        "sources": {k: {"name": v["name"], "url": v["url"], "cadence": v["cadence"], "data_as_of": as_of.get(k, "")}
+                    for k, v in sources.items() if v["status"] == "live"},
+        "countries": out,
+    }
+
+
+if __name__ == "__main__":
+    atlas = build(date.today())
+    for group in ("modalities", "areas"):
+        for v in atlas["taxonomy"][group].values():
+            v.pop("match", None)
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(json.dumps(atlas, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"atlas.json: {len(atlas['countries'])} countries, {OUT.stat().st_size // 1024} KB")

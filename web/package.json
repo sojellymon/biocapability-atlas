@@ -1,0 +1,23 @@
+{
+  "name": "biocapability-atlas",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "geo": "node scripts/make-geo.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^6.0.2",
+    "@fontsource/ibm-plex-sans": "^6.0.2",
+    "maplibre-gl": "^6.23.1"
+  },
+  "devDependencies": {
+    "i18n-iso-countries": "^7.14.0",
+    "topojson-client": "^3.1.0",
+    "vite": "^8.4.6",
+    "world-atlas": "^2.0.2"
+  }
+}

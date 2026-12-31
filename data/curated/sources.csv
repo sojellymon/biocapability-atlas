@@ -1,0 +1,18 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+who_wla,WHO-Listed Authorities list,https://cdn.who.int/media/docs/default-source/medicines/regulatory-systems/wla/list_of_wla.pdf,ad hoc,quarterly manual,live,WHO; cite and link,
+who_ml,WHO list of NRAs at ML3 and ML4,https://cdn.who.int/media/docs/default-source/medicines/regulatory-systems/wla/list-of-nras-operating-at-ml3-and-ml4.pdf,ad hoc,quarterly manual,live,WHO; cite and link,
+ctgov,ClinicalTrials.gov API v2,https://clinicaltrials.gov/data-api/api,weekdays,monthly automated,live,Attribute; show processed date; state modifications,
+who_uhc,WHO UHC service coverage index (SDG 3.8.1),https://www.who.int/data/gho/data/indicators/indicator-details/GHO/uhc-index-of-service-coverage,2-3 years,monthly automated,live,Attribute WHO GHO,
+nhse_cart,NHS England CAR-T service specification briefing note,https://www.england.nhs.uk/wp-content/uploads/2026/04/cart-service-specification-briefing-note.pdf,ad hoc,quarterly manual,live,Confirm Open Government Licence,
+hse_nccp,HSE NCCP designated CAR-T centres,https://hse.ie/eng/services/list/5/cancer/profinfo/medonc/chimeric-antigen-receptor-t-cell-car-t-,ad hoc,quarterly manual,live,Confirm HSE reuse terms,
+cgtc_gmp,CGT Catapult GMP Manufacturing Report 2024 (news release),https://ct.catapult.org.uk/news/cell-and-gene-therapy-industry-continues-to-expand-manufacturing-infrastructure-in-the-uk,annual,quarterly manual,live,Cite figures only,
+mhra_gmdp,MHRA-GMDP,https://cms.mhra.gov.uk/,continuous,quarterly manual,next,Public search with XLSX export; confirm reuse terms,
+eudragmdp,EudraGMDP,https://eudragmdp.ema.europa.eu/inspections/displayWelcome.do,continuous,quarterly manual,next,"No official bulk or API; look up, do not crawl",
+fact,FACT accredited organisations,https://accredited.factglobal.org/,continuous,quarterly manual,next,Confirm reuse terms,
+jacie,JACIE accredited centres (EBMT),,continuous,quarterly manual,next,Find official list URL; confirm reuse terms,
+fda_decrs,FDA drug establishments registration (DECRS),https://www.fda.gov/drugs/drug-approvals-and-databases/drug-establishments-current-registration-site-decrs,business days,monthly automated,next,Site counts only; carries no modality,
+fda_cgt,FDA approved cellular and gene therapy products,https://fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products,ad hoc,quarterly manual,next,Public,
+who_ictrp,WHO ICTRP,https://www.who.int/tools/clinical-trials-registry-platform,weekly to monthly,quarterly manual,next,Portal export; full export needs a data-use agreement,
+efpia_wait,EFPIA Patients W.A.I.T. indicator,https://www.iqvia.com/library/publications/efpia-patients-wait-indicator-2025-survey,annual,annual manual,next,"Copyright IQVIA/EFPIA; cite individual figures, never republish tables",
+globocan,IARC GLOBOCAN,https://gco.iarc.who.int/,periodic,annual manual,next,Confirm reuse terms,
+ihme_gbd,IHME Global Burden of Disease,https://www.healthdata.org/,annual,none,blocked,"Agreement excludes employees of for-profit entities, even for non-commercial projects",2026-12-31

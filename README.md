@@ -1,0 +1,57 @@
+# BioCapability Atlas
+
+An interactive globe of public evidence on each country's pharma and biotech capability: regulator standing, manufacturing by modality, treatment by therapeutic area, and clinical trials. Non-commercial, country level, refreshed monthly.
+
+## Put it on GitHub
+
+1. Create an empty **public** repository, for example `biocapability-atlas`. No README, no licence.
+2. In this folder:
+   ```
+   git init -b main
+   git add .
+   git commit -m "Initial build"
+   git remote add origin https://github.com/YOUR-USERNAME/biocapability-atlas.git
+   git push -u origin main
+   ```
+3. **Settings > Pages > Source**: choose **GitHub Actions**.
+4. **Settings > Actions > General > Workflow permissions**: tick **Allow GitHub Actions to create and approve pull requests**.
+5. **Actions > Deploy site > Run workflow**. The site appears at `https://YOUR-USERNAME.github.io/biocapability-atlas/`.
+6. **Actions > Monthly data refresh > Run workflow**. Merge the pull request it opens, and the trial and coverage layers switch on.
+
+GitHub pauses scheduled jobs in public repositories after 60 days without activity. Merging the monthly pull request keeps it running.
+
+## Set up the Claude Project
+
+- **Name:** BioCapability Atlas
+- **Description:** Builds and maintains a non-commercial globe of public evidence on national pharma and biotech capability. Country level, monthly refresh, every claim sourced and dated.
+- **Instructions:** paste `docs/project-instructions.md`.
+- **Knowledge:** add this repository from GitHub and select `docs/`, `data/curated/` and `pipelines/`. Press sync after each merge.
+
+Start with the first prompt in `docs/roadmap.md`. To have Claude edit the repository directly, open it in Claude Code, which reads `CLAUDE.md`.
+
+## Run it locally
+
+Needs Python 3.11 or later and Node 22 or later.
+
+```
+python pipelines/ctgov.py       # optional: live trial counts
+python pipelines/who_uhc.py     # optional: WHO coverage index
+python pipelines/build.py
+cd web && npm install && npm run dev
+```
+
+## Add evidence
+
+Add a row to `data/curated/evidence.csv`. Valid items and axes are in `taxonomy.json`. Leave `reviewed_on` blank until you have opened the record yourself; until then the cell shows Signal. `docs/scoring.md` has the rules.
+
+## Layout
+
+| Path | Contents |
+|---|---|
+| `data/curated/` | Hand-kept tables: regulators, evidence, searches, sources, taxonomy |
+| `data/refreshed/` | Monthly snapshots written by the refresh job |
+| `pipelines/` | Source connectors and scoring |
+| `web/` | The site |
+| `docs/` | Instructions, scoring, sources, roadmap |
+
+Boundaries come from Natural Earth. No licence is set yet, so others have no right to reuse the code until you add one. The data stays under each source's own terms.

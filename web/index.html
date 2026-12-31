@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>BioCapability Atlas</title>
+  <meta name="description" content="Public evidence of pharma and biotech capability, country by country.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%23338ced'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header>
+    <h1>BioCapability Atlas</h1>
+    <label>Colour by <select id="layer"></select></label>
+    <label>Country <input id="search" list="names" placeholder="Type a name" autocomplete="off"></label>
+    <datalist id="names"></datalist>
+    <button id="view" aria-pressed="false">Table</button>
+  </header>
+  <main>
+    <div id="map" aria-hidden="true"></div>
+    <div id="table" hidden></div>
+    <aside id="legend"></aside>
+    <section id="panel" aria-live="polite" tabindex="-1" hidden></section>
+    <div id="tip" hidden></div>
+  </main>
+  <footer>
+    <span id="asof"></span>
+    <span>Industry landscape tool, not medical advice. Boundaries imply no view on legal status.</span>
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
