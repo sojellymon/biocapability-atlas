@@ -138,7 +138,7 @@ function address() {
   if (page === 'modality') p.set('modality', modality);
   if (page === 'compare' && selected && others.length) p.set('with', others.join());
   if (table) {
-    if ($('region').value) p.set('region', $('region').value);
+    for (const id of Object.keys(FILTERS)) if ($(id).value && (id !== 'least' || $('makes').value)) p.set(id, $(id).value);
     if ($('known').checked) p.set('known', '1');
     if (sort.by !== 'name' || sort.down) p.set('sort', `${sort.down ? '-' : ''}${sort.by}`);
   }
@@ -293,24 +293,49 @@ const headings = Object.entries(atlas.taxonomy.profile_headings ?? {}).map(([q, 
 const entries = (c, dim) => Object.entries(c.cells ?? {}).filter(([k, x]) => k.startsWith(dim) && x.records && !x.shared).length;
 
 const regions = [...new Set(list.map(([, c]) => c.region).filter(Boolean))].sort();
-$('region').innerHTML = `<option value="">All</option>${regions.map((r) => `<option>${esc(r)}</option>`).join('')}`;
 $('region').parentElement.hidden = !regions.length;
+
+// Table filters. A country must meet every one chosen. The address keeps each under its id.
+const listed = (c, ...s) => c.regulatory.some((r) => s.includes(r.status));
+const REG = { wla: ['WHO-Listed Authority', (c) => listed(c, 'WLA')], ml: ['WHO maturity level 3 or 4', (c) => listed(c, 'ML3', 'ML4')], any: ['On any WHO list', (c) => c.regulatory.length || c.transitional] };
+const LEAST = { '': 'Any record', T2: 'Likely or official', T1: 'Official record' };
+const FILTERS = {
+  region: [['', 'All'], ...regions.map((r) => [r, r])],
+  reg: [['', 'Any'], ...Object.entries(REG).map(([k, [label]]) => [k, label])],
+  makes: [['', 'Any or none'], ...Object.entries(atlas.taxonomy.modalities).map(([k, v]) => [k, v.label])],
+  least: Object.entries(LEAST),
+  open: [['', 'Any number'], ...[20, 100, 500].map((k) => [String(k), `${k} or more`])],
+};
+for (const [id, choices] of Object.entries(FILTERS)) $(id).innerHTML = options(choices, '');
+const bestTier = (c, item) => ['T1', 'T2', 'T3'].find((t) => Object.entries(c.cells ?? {}).some(([k, x]) => k.startsWith(`modality/${item}/`) && x.tier === t));
+function passes(c) {
+  const v = Object.fromEntries(Object.keys(FILTERS).map((id) => [id, $(id).value]));
+  return (!v.region || c.region === v.region) && (!v.reg || REG[v.reg][1](c)) && (!v.open || (c.trials?.total ?? 0) >= Number(v.open))
+    && (!v.makes || (bestTier(c, v.makes) ?? 'T9') <= (v.least || 'T3'));
+}
 let sort = { by: 'name', down: false }; // by name until the reader asks, so the table never opens as a ranking
 
 function fillTable() {
   // The chosen map joins the headings unless one of them already shows it, so the table matches the globe.
   const extra = ['regulatory', 'trials'].includes(layer.id) || (layer.id === 'overview' && !layer.ramp) ? [] : [{ ...layer, label: layer.id === 'overview' ? 'Overview' : layer.label, sub: `as of ${layer.asOf}`, words: layer.text, quiet: (c) => layer.bin(c) < 0 }];
+  // Filtering by a modality shows the evidence for it, unless the map's own column already does.
+  const made = $('makes').value && layers.find((l) => l.id === `evidence/modality/${$('makes').value}/any`);
+  if (made && made !== layer) extra.push({ ...made, sub: `as of ${made.asOf}`, words: made.text, quiet: (c) => made.bin(c) < 0 });
+  const filtered = Object.keys(FILTERS).filter((id) => id !== 'least' && $(id).value).length;
+  $('least').parentElement.hidden = !$('makes').value;
+  $('unfilter').hidden = !filtered;
   const cols = [{ id: 'name', label: 'Country' }, ...extra, ...headings];
   const pick = cols.slice(1).map((x) => [x.id, x.label]);
-  if ($('col').dataset.layer !== layer.id) { // a phone shows one column at a time, starting with the map's
-    $('col').innerHTML = options(pick, layer.id === 'trials' ? 'research' : pick[0]?.[0]);
-    $('col').dataset.layer = layer.id;
+  const columns = `${layer.id} ${made?.id ?? ''}`;
+  if ($('col').dataset.layer !== columns) { // a phone shows one column at a time, starting with the map's
+    $('col').innerHTML = options(pick, made ? made.id : layer.id === 'trials' ? 'research' : pick[0]?.[0]);
+    $('col').dataset.layer = columns;
   }
   const only = $('col').value;
   if (!cols.some((x) => x.id === sort.by)) sort = { by: 'name', down: false }; // a layer's column goes when another layer is chosen
   const by = cols.find((x) => x.id === sort.by);
   const blank = (c) => !(c.coverage ?? []).length && !c.trials?.total && !c.regulatory.length && !entries(c, '') && !c.decrs && !(extra[0] && extra[0].bin(c) !== -1);
-  const rows = list.filter(([, c]) => (!$('region').value || c.region === $('region').value) && !($('known').checked && blank(c)));
+  const rows = list.filter(([, c]) => passes(c) && !($('known').checked && blank(c)));
   if (by.order) rows.sort((a, b) => (sort.down ? -1 : 1) * (by.order(a[1]) - by.order(b[1]))); // equal values stay in name order
   else if (by.words) rows.sort((a, b) => by.quiet(a[1]) - by.quiet(b[1]) || (sort.down ? -1 : 1) * by.words(a[1]).localeCompare(by.words(b[1])));
   else if (sort.down) rows.reverse();
@@ -320,7 +345,7 @@ function fillTable() {
   const head = (x) => `<th scope="col" class="${off(x)}" aria-sort="${state(x)}"><button data-sort="${esc(x.id)}">${esc(x.label)}<i aria-hidden="true">${arrow(x)}</i></button>${x.sub ? `<span>${esc(x.sub)}</span>` : ''}</th>`;
   const value = (x, c) => `<td class="${off(x)} ${x.quiet?.(c) ? 'quiet' : ''}">${x.profile ? esc(x.words(c)) : x.words(c)}</td>`;
   $('rows').innerHTML = `<table><thead><tr>${cols.map(head).join('')}</tr></thead><tbody>${rows.map(([k, c]) => `<tr><td><button data-iso="${k}">${esc(c.name)}</button></td>${cols.slice(1).map((x) => value(x, c)).join('')}</tr>`).join('')}</tbody></table>`;
-  $('shown').textContent = `Showing ${rows.length} of ${list.length} countries and territories.${['manufacturing', 'treatment', 'certainty', 'coverage', 'overview'].includes(sort.by) ? ' More entries can mean more searching, not more capability.' : ''}`;
+  $('shown').textContent = `Showing ${rows.length} of ${list.length} countries and territories.${['manufacturing', 'treatment', 'certainty', 'coverage', 'overview'].includes(sort.by) ? ' More entries can mean more searching, not more capability.' : ''}${filtered ? ' A country can be missing because this site lacks evidence, not because it lacks the capability.' : ''}`;
 }
 
 function sortBy(id) {
@@ -378,13 +403,14 @@ $('rows').onclick = (e) => {
   if (b?.dataset.iso) select(b.dataset.iso);
   if (b?.dataset.sort) sortBy(b.dataset.sort);
 };
-$('col').onchange = $('region').onchange = $('known').onchange = () => { fillTable(); share(); };
+for (const id of ['col', 'known', ...Object.keys(FILTERS)]) $(id).onchange = () => { fillTable(); share(); };
+$('unfilter').onclick = () => { for (const id of Object.keys(FILTERS)) $(id).value = ''; fillTable(); share(); $('region').focus(); };
 addEventListener('keydown', (e) => e.key === 'Escape' && (page ? leave() : selected && close()));
 
 // Everything in the address except the country and view, which need the globe to be ready.
 function settings(asked) {
   layer = layers.find((l) => l.ready && l.id === asked.get('layer')) ?? layers[0];
-  $('region').value = regions.includes(asked.get('region')) ? asked.get('region') : '';
+  for (const [id, choices] of Object.entries(FILTERS)) $(id).value = choices.some(([v]) => v === asked.get(id)) ? asked.get(id) : '';
   $('known').checked = asked.get('known') === '1';
   const by = (asked.get('sort') ?? 'name').replace(/^-/, '');
   sort = { by: OLD[by] ?? by, down: (asked.get('sort') ?? '').startsWith('-') };
