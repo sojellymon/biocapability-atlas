@@ -59,11 +59,12 @@ class Scoring(unittest.TestCase):
         self.assertEqual(build.score([ev(when="2025-01-01")], False, TODAY, SHELF)["confidence"], "Medium")
 
 
-def study(countries, drug="Drug X", condition="Asthma", phases=("PHASE2",), status="RECRUITING"):
+def study(countries, drug="Drug X", condition="Asthma", phases=("PHASE2",), status="RECRUITING", kind="DRUG", sponsor="OTHER"):
     return {"protocolSection": {
         "statusModule": {"overallStatus": status}, "designModule": {"phases": list(phases)},
         "conditionsModule": {"conditions": [condition]},
-        "armsInterventionsModule": {"interventions": [{"name": drug}]},
+        "armsInterventionsModule": {"interventions": [{"name": drug, "type": kind}]},
+        "sponsorCollaboratorsModule": {"leadSponsor": {"class": sponsor}},
         "contactsLocationsModule": {"locations": [{"country": c} for c in countries]}}}
 
 
@@ -80,6 +81,17 @@ class Trials(unittest.TestCase):
         self.assertEqual(out["GBR"]["area"], {"haem_onc": 1})
         self.assertEqual(out["KOR"]["phase"]["PHASE3"], 1)
         self.assertEqual(unknown, {"Atlantis": 1})
+
+    def test_only_drug_and_biologic_trials_feed_the_counts(self):
+        out, _ = ctgov.tally([
+            study(["Egypt"], "CAR-T exercise class", kind="BEHAVIORAL", sponsor="INDUSTRY"),
+            study(["Egypt"], "Tisagenlecleucel", kind="BIOLOGICAL", sponsor="INDUSTRY"),
+            study(["Egypt"]),
+        ])
+        egypt = out["EGY"]
+        self.assertEqual((egypt["total"], egypt["industry"], egypt["other"]), (2, 1, 1))
+        self.assertEqual(egypt["modality"], {"cell_auto": 1})
+        self.assertEqual(sum(egypt["phase"].values()), 2)
 
 
 class Activity(unittest.TestCase):

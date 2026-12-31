@@ -40,12 +40,13 @@ export function renderPanel(el, atlas, iso3, onClose) {
   const reg = c.regulatory.map((r) => `<div class="reg"><strong>${r.status === 'WLA' ? 'WHO-Listed Authority' : `WHO maturity level ${esc(r.status.slice(2))}`}: ${esc(r.authority)}</strong>
     ${esc(r.scope)}<div class="muted">Announced ${esc(day(r.listed))}.${r.note ? ` ${esc(r.note)}.` : ''}</div></div>`).join('');
   const t = c.trials;
+  const others = t?.other ? ` Not counted above: ${t.other.toLocaleString('en-GB')} open trial${t.other === 1 ? '' : 's'} of devices, surgery, behaviour and other non-drug interventions.` : '';
   const used = new Set([...c.regulatory.map((r) => r.source_id), ...Object.values(c.cells ?? {}).flatMap((x) => x.evidence.map((e) => e.source_id)), ...(t ? ['ctgov'] : []), ...(c.uhc ? ['who_uhc'] : []), ...(sources.fda_decrs?.data_as_of ? ['fda_decrs'] : [])]);
 
   el.innerHTML = `<header><h2>${esc(c.name)}</h2><button id="close">Close</button></header>
     <h3>Regulator</h3>
     ${reg || '<p>On neither WHO list (WHO-Listed Authorities, or maturity levels 3 and 4).</p><p class="muted">WHO lists only the regulators it has assessed or designated. This is not a finding that the regulator is weak.</p>'}
-    <p class="muted">This is an indicative picture built from public sources. It sharpens as sources are added and refreshed. Records are not individually checked by a person unless marked. Research activity counts open trials with a site here (in brackets); it shows neither manufacturing nor access to treatment.</p>
+    <p class="muted">This is an indicative picture built from public sources. It sharpens as sources are added and refreshed. Records are not individually checked by a person unless marked. Research activity counts open drug and biologic trials with a site here (in brackets); it shows neither manufacturing nor access to treatment.</p>
     <h3>Manufacturing</h3>
     ${matrix(atlas, c, 'modality', tax.modalities, tax.modality_axes)}
     ${sources.fda_decrs?.data_as_of ? `<p><strong>US-registered manufacturing sites: ${c.decrs ? c.decrs.sites.toLocaleString('en-GB') : 'none listed'}.</strong>${c.decrs ? ` ${c.decrs.api.toLocaleString('en-GB')} list API manufacture and ${c.decrs.other.toLocaleString('en-GB')} list other drug manufacture; a site can list both.` : ''}</p>
@@ -55,12 +56,12 @@ export function renderPanel(el, atlas, iso3, onClose) {
     <div id="evidence" hidden></div>
     <div class="key">${['T1', 'T2', 'T3', 'T0'].map((k) => chip(tax, k)).join('')}</div>
     <h3>Clinical trials</h3>
-    ${t ? `<p>${t.total.toLocaleString('en-GB')} open interventional trials list a site here; ${t.recruiting.toLocaleString('en-GB')} are recruiting.</p>
+    ${t?.total ? `<p>${t.total.toLocaleString('en-GB')} open drug and biologic trials list a site here. ${t.recruiting.toLocaleString('en-GB')} are recruiting and ${t.industry.toLocaleString('en-GB')} (${Math.round((100 * t.industry) / t.total)}%) are led by industry.</p>
       <details open><summary>By phase</summary>${bars(t.phase, (k) => PHASES[k] ?? k, t.total, Object.keys(PHASES))}</details>
       <details><summary>By therapeutic area</summary>${bars(t.area, (k) => tax.areas[k].label, t.total)}</details>
       <details><summary>By modality</summary>${bars(t.modality, (k) => tax.modalities[k].label, t.total)}</details>
-      <p class="muted">ClinicalTrials.gov only. Area and modality are keyword matches: a trial can fall in several or none, and a trial site does not show local manufacturing.</p>`
-      : `<p class="muted">${sources.ctgov.data_as_of ? 'No open trials listed on ClinicalTrials.gov.' : 'Arrives with the first data refresh.'}</p>`}
+      <p class="muted">ClinicalTrials.gov only. Area and modality are keyword matches: a trial can fall in several or none, and a trial site does not show local manufacturing.${others}</p>`
+      : `<p class="muted">${sources.ctgov.data_as_of ? `No open drug or biologic trials listed on ClinicalTrials.gov.${others}` : 'Arrives with the first data refresh.'}</p>`}
     ${c.uhc ? `<h3>Health system context</h3><p>WHO service coverage index: ${c.uhc.value} out of 100 (${c.uhc.year}).</p>` : ''}
     <h3>Sources</h3>
     ${used.size ? `<table><thead><tr><th>Source</th><th>Data as of</th></tr></thead><tbody>${[...used].map((id) => `<tr><td>${link(id)}</td><td>${esc(day(sources[id].data_as_of))}</td></tr>`).join('')}</tbody></table>` : '<p class="muted">No source covers this country yet.</p>'}`;
