@@ -383,7 +383,9 @@ def build(today: date) -> dict:
         "trend_years": years,
         "highlights": insight.highlights(out, avg, tax, years),
         "countries": out,
-        "indexes": {},  # shared look-ups by name, each published as index/NAME.json
+        # Shared look-ups by name, each published as index/NAME.json. The trial tag rules also let the search box place a product or disease.
+        "indexes": {"topics": {f"{dimension}/{k}": v["match"] for dimension, group in (("modality", "modalities"), ("treatment", "areas"))
+                               for k, v in tax[group].items() if v.get("match")}},
     }
 
 

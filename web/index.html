@@ -18,7 +18,7 @@
       <button id="to-modality" data-view="modality">Modalities</button>
       <button id="to-methods" data-view="methods">Methods</button>
     </nav>
-    <label class="find"><span>Country</span> <input id="search" list="names" placeholder="Find a country" autocomplete="off" aria-describedby="miss"></label>
+    <label class="find"><span>Find</span> <input id="search" list="topics" placeholder="Country or product" autocomplete="off" aria-describedby="miss"></label>
     <span id="miss" role="status"></span>
     <div id="show">
       <label>Show <select id="theme"></select></label>
@@ -26,6 +26,7 @@
       <label hidden><span id="axisname">Stage</span> <select id="axis"></select></label>
     </div>
     <datalist id="names"></datalist>
+    <datalist id="topics"></datalist>
   </header>
   <main>
     <div id="map"></div>

@@ -12,7 +12,7 @@ import { renderMethods } from './methods.js';
 import { renderModality } from './modality.js';
 import { renderPanel } from './panel.js';
 import { asOf, renderProfile } from './profile.js';
-import { makeSearch } from './search.js';
+import { makeSearch, makeTopics } from './search.js';
 import { day, esc } from './text.js';
 import { renderWelcome } from './welcome.js';
 
@@ -45,6 +45,7 @@ function withDetail(el, iso3s, render) {
 const layers = makeLayers(atlas);
 const list = Object.entries(atlas.countries).sort((a, b) => a[1].name.localeCompare(b[1].name));
 const find = makeSearch(atlas.countries);
+const findTopic = makeTopics(atlas.taxonomy, () => load('index/topics.json'));
 // Links look like #country=EGY&layer=trials&view=table. The older #EGY still works.
 const read = () => {
   const hash = location.hash.slice(1);
@@ -80,6 +81,7 @@ function choose(theme, item, axis) {
   const same = mine.filter((l) => l.item === item);
   // A new theme opens on its fullest map, not on whichever comes first.
   layer = same.find((l) => l.axis === axis) ?? same[0] ?? mine.reduce((a, b) => ((b.reach ?? 0) > (a.reach ?? 0) ? b : a));
+  $('miss').textContent = '';
   welcome(false);
   menus();
   draw();
@@ -87,6 +89,28 @@ function choose(theme, item, axis) {
   share();
 }
 $('names').innerHTML = list.map(([, c]) => `<option value="${esc(c.name)}">`).join('');
+$('topics').innerHTML = $('names').innerHTML + ['modalities', 'areas'].flatMap((g) => Object.values(atlas.taxonomy[g])).map((x) => `<option value="${esc(x.label)}">`).join('');
+
+// A country opens its card. A product or disease shows its map, with the manufacturing or treatment evidence for it.
+let asked = 0;
+async function lookup(typed) {
+  const mine = ++asked, say = (t) => { $('miss').textContent = t; };
+  const k = find(typed);
+  say('');
+  if (k || !typed) return k && select(k);
+  let item = null;
+  try { item = await findTopic(typed); } catch { if (mine === asked) say('The search did not load. Check your connection and try again.'); return; }
+  if (mine !== asked) return;
+  if (!item) return say(`Nothing matches “${typed}”. Try a country, a type of product such as mAbs, or a disease.`);
+  if (page) showPage('');
+  const [dim, key] = item.split('/'), made = dim === 'modality';
+  const ways = layers.filter((l) => l.item === item && l.ready && l.theme !== 'trials');
+  const best = made ? ways[0] : ways.reduce((a, b) => (b.reach > (a?.reach ?? -1) ? b : a), null);
+  if (best) choose(best.theme, item, best.axis);
+  else choose('trials', item);
+  const what = atlas.taxonomy[made ? 'modalities' : 'areas'][key].label;
+  say(`Showing ${best ? (made ? 'manufacturing' : 'treatment') : 'trials'}${best ? ' evidence' : ''}: ${what}.`);
+}
 $('asof').textContent = `Each layer and source shows its own date. Site built ${day(atlas.built_at.slice(0, 10))}.`;
 
 function bounds(iso3) {
@@ -347,7 +371,7 @@ function go(to) {
 $('theme').onchange = (e) => choose(e.target.value, layer.item, layer.axis);
 $('item').onchange = (e) => choose(layer.theme, e.target.value, layer.axis);
 $('axis').onchange = (e) => choose(layer.theme, layer.item, e.target.value);
-$('search').onchange = (e) => { const typed = e.target.value.trim(), k = find(typed); if (k) select(k); else $('miss').textContent = typed ? `No country matches “${typed}”. Try the full name.` : ''; };
+$('search').onchange = (e) => lookup(e.target.value.trim());
 for (const x of document.querySelectorAll('nav [data-view]')) x.onclick = () => go(x.dataset.view);
 $('rows').onclick = (e) => {
   const b = e.target.closest('button');
@@ -414,7 +438,7 @@ try {
       ],
     },
     center: [30, 28], zoom: innerWidth > 720 ? 2.3 : 0.9, minZoom: 0.3, maxZoom: 6, attributionControl: false,
-    locale: { 'Map.Title': 'Globe. To open a country without a mouse, use the Country box or the table.' },
+    locale: { 'Map.Title': 'Globe. To open a country without a mouse, use the Find box or the table.' },
   });
   map.addControl(new NavigationControl({ showCompass: false }), 'top-left');
   map.on('styleimagemissing', (e) => e.id === 'stripes' && !map.hasImage('stripes') && map.addImage('stripes', stripes()));
