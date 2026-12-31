@@ -32,7 +32,7 @@
 | FDA lists of licensed vaccines, and of approved cell and gene therapies | That the product is licensed in the US; for therapies, the area named in its label or on its FDA page | Availability, manufacturing, or that it is still sold: older vaccines stay on the list |
 | EMA centrally authorised medicines | Medicines approved across the EU and EEA, by area | National authorisations, availability, delivery or manufacturing |
 | FACT, JACIE, health-service lists | Centres designated or accredited for cell therapy | Patient throughput |
-| National approvals lists (Health Canada, Singapore's HSA) | Medicines approved in that country, by area read from the ATC code | Availability, supply or manufacturing; every use a medicine is approved for |
+| National approvals lists (Health Canada, Singapore's HSA, INVIMA in Colombia) | Medicines approved in that country, by area read from the ATC code | Availability, supply or manufacturing; every use a medicine is approved for |
 | EFPIA W.A.I.T. | Availability of new medicines in Europe | Anything outside Europe |
 | Regional GMP roadmaps (West African Health Organisation, UNIDO) | That makers were producing medicines when the plan was written | Current output |
 | WHO regional office papers | Which countries make vaccines, as reported by WHO | Products, makers, scale or current output |

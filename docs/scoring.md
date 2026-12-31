@@ -55,6 +55,7 @@ Some official records are written by a connector, not by hand. EMA's list of cen
 - **Accuracy, checked 31 December 2026 against EMA**, whose list gives both a code and disease terms. For 828 codes the rules made 563 placements, and EMA's terms agreed with 503. Of the other 60, 24 are placed as rare diseases, mostly ones our keywords do not know, such as cystinosis. The rules missed 226 areas that EMA's terms give, mostly second uses. No person has checked the rules.
 - **Canada:** Health Canada's Drug Product Database, products with status Approved or Marketed, for human use, radiopharmaceuticals included. Dormant products, not sold for 12 months, are left out.
 - **Singapore:** the Health Sciences Authority's list of registered therapeutic products on data.gov.sg, which it updates every six months.
+- **Colombia:** INVIMA's list of current medicine codes, products with a current registration and an active presentation, samples left out. Products whose registration is being renewed are on another list and are not counted. Medicine names are in Spanish.
 
 ## Evidence coverage
 
