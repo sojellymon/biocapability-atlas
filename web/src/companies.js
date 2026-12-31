@@ -4,7 +4,7 @@ import { day, esc } from './text.js';
 const KIND = { official: 'Official record', proxy: 'Indirect evidence', announcement: 'Announcement' };
 const FEW = 12; // more than this folds away
 
-const NOTE = 'Being named does not show that a plant is running now, how much it makes, or who owns the company. So far only makers of biological active substances for EU-authorised medicines are named, so most companies are missing.';
+const NOTE = 'Being named does not show that a plant is running now, how much it makes, or who owns the company. So far the sources are EMA documents, which name makers of biological active substances, and WHO’s prequalification lists. WHO’s finished-product sites can include firms that only pack. Makers that sell only at home are mostly missing.';
 
 // `item` and `axes` narrow the list to one modality and the stages on show.
 export function companyList(atlas, c, { item = null, axes = null } = {}) {

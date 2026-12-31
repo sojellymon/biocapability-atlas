@@ -16,6 +16,7 @@ from collections import Counter, defaultdict
 from collections.abc import Iterable, Iterator
 
 from ema_sites import DOCUMENT
+from who_pq import BASE
 
 LEGAL = (r"limited liability company|unlimited company|designated activity company|joint[- ]stock company|public limited company|"
          r"co\.?,? ?ltd|company|corporation|corp|limited|ltd|incorporated|inc|llc|l\.l\.c|lp|plc|gmbh|kgaa|kg|ag|se|dac|uc|ulc|"
@@ -23,6 +24,7 @@ LEGAL = (r"limited liability company|unlimited company|designated activity compa
          r"s\.? ?l\.? ?u|s\.? ?l|s\.? ?a|n\.? ?v|b\.? ?v|a/s|as|ab|oy|kft|d\.? ?o\.? ?o|hf|ehf|zrt|jsc|co|tbk|persero|m/s|uab|pt")
 TAIL = re.compile(rf"[\s,.&(]+(?:{LEGAL})[.)]*$", re.I)
 HEAD = re.compile(r"^(?:m/s|pt|uab|jsc|as|nv|n\.v)\b\.?\s+|^joint[- ]stock company\s+", re.I)
+NOT_THE_MAKER = re.compile(r"\((?:diluent|suspended|intermediate)", re.I)  # WHO's own remarks beside a site
 EXAMPLES = 3
 
 
@@ -60,6 +62,15 @@ def ema_records(snap: dict) -> Iterator[tuple]:
         for name, iso3 in m.get("makers", ()):
             for item in m["items"]:
                 yield iso3, name, item, "commercial_ds", "official", snap["source_id"], (slug.replace("-", " ").capitalize(), DOCUMENT.format(slug))
+
+
+def who_records(snap: dict) -> Iterator[tuple]:
+    for link, p in snap["products"].items():
+        for step, name, iso3 in p["sites"]:
+            if NOT_THE_MAKER.search(name):
+                continue
+            product = re.split(r"\s+(?:tablet|capsule|solution|suspension|powder|granules|concentrate|lyophili[sz]ed)", p["product"], flags=re.I)[0]
+            yield iso3, name, p["items"][step], step, "proxy" if p["kind"] == "vaccine" else "official", snap["source_id"], (product.strip(" ,"), BASE + link)
 
 
 def by_country(records: Iterable[tuple], names: Names) -> dict[str, list[dict]]:
