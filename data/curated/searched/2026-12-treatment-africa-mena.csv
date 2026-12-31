@@ -1,0 +1,5 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+SWZ,treatment,renal,deliverable,2026-12-31,OpenAlex papers from June 2025; web searches in English
+SWZ,treatment,ophth,deliverable,2026-12-31,OpenAlex papers from June 2025; web searches in English
+CAF,treatment,solid_onc,deliverable,2026-12-31,OpenAlex papers from June 2025; web searches in French
+CAF,treatment,renal,deliverable,2026-12-31,"OpenAlex papers from June 2025; web searches in French, which found only reports from before 2024"
