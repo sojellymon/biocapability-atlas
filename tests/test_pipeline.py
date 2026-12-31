@@ -630,6 +630,28 @@ class FdaLabels(unittest.TestCase):
         self.assertIn("origin of 1 medicine in", row["summary"])
 
 
+class UsLabelMakers(unittest.TestCase):
+    @staticmethod
+    def records(**makes):
+        return build.us_label_evidence({"source_id": "dailymed", "data_as_of": "2026-12-31", "countries": {"IRL": {"Secret Name": {k.replace("__", "/"): v for k, v in makes.items()}}}})
+
+    def test_one_proxy_per_cell_without_company_names(self):
+        (row,) = self.records(mab_mamm__commercial_dp={"dupilumab": "a", "sarilumab": "b", "alirocumab": "c", "nirsevimab": "d"})
+        self.assertEqual((row["evidence_class"], row["item"], row["axis"]), ("proxy", "mab_mamm", "commercial_dp"))
+        self.assertIn("4 medicines", row["summary"])
+        self.assertTrue(row["record_url"].endswith("setid=a"), "the link opens the label the summary names")
+        self.assertNotIn("Secret", json.dumps(row))
+
+    def test_leaves_out_makers_of_another_step_or_a_diluent(self):
+        self.assertEqual(self.records(radio__commercial_ds={"piflufolastat f-18": "a"}, adc__commercial_ds={"tisotumab vedotin": "a"}, fillfinish__commercial_dp={"water": "a"},
+                                      plasma__commercial_ds={"coagulation factor ix (recombinant)": "a"}, vector__commercial_dp={"voretigene neparvovec-rzyl": "a"}), [])
+
+    def test_two_readings_of_us_labels_do_not_agree_with_each_other(self):
+        shelf = taxonomy()["shelf_life_months"]
+        self.assertEqual(build.score([ev("proxy", "dailymed"), ev("proxy", "openfda_labels")], False, TODAY, shelf)["tier"], "T3")
+        self.assertEqual(build.score([ev("proxy", "dailymed"), ev("proxy", "sec_edgar")], False, TODAY, shelf)["tier"], "T2")
+
+
 class WhoNcdSurvey(unittest.TestCase):
     def test_latest_round_only_and_unclear_answers_dropped(self):
         rec = lambda iso3, value, year=2021: {"SpatialDim": iso3, "Value": value, "TimeDim": year}  # noqa: E731
@@ -752,8 +774,8 @@ class Build(unittest.TestCase):
         atlas = build.build(TODAY)
         brazil = atlas["countries"]["BRA"]
         self.assertEqual((brazil["regulatory"], brazil["transitional"]["authority"], "regulator" in brazil["overview"]["themes"]), ([], "ANVISA", False))
-        self.assertEqual(atlas["scans"]["sources"]["modality/mab_mamm/commercial_ds"], ["openfda_labels", "ema_sites"])
-        self.assertNotIn("modality/radio/commercial_dp", atlas["scans"]["sources"])
+        self.assertEqual(atlas["scans"]["sources"]["modality/mab_mamm/commercial_ds"], ["openfda_labels", "dailymed", "ema_sites"])
+        self.assertNotIn("modality/radio/commercial_ds", atlas["scans"]["sources"])
         items = atlas["taxonomy"]["modalities"]
         self.assertTrue(all(k.split("/")[1] in items for k in atlas["scans"]["sources"]))
         self.assertIn("MHRA", [r["authority"] for r in atlas["countries"]["GBR"]["regulatory"]])
