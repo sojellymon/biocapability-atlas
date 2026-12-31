@@ -90,6 +90,11 @@ function share() {
   if (page === 'modality') p.set('modality', modality);
   if (page === 'compare' && others.length) p.set('with', others.join());
   else if (!$('table').hidden && map) p.set('view', 'table');
+  if (!$('table').hidden) {
+    if ($('region').value) p.set('region', $('region').value);
+    if ($('known').checked) p.set('known', '1');
+    if (sort.by !== 'name' || sort.down) p.set('sort', `${sort.down ? '-' : ''}${sort.by}`);
+  }
   history.replaceState(null, '', `${location.pathname}${location.search}${p.size ? `#${p}` : ''}`);
 }
 
@@ -161,10 +166,38 @@ const paint = () => ['match', ['get', 'iso3'], ...list.flatMap(([k, c]) => [k, c
 // Cells with at least one record of the country's own.
 const entries = (c, dim) => Object.entries(c.cells ?? {}).filter(([k, x]) => k.startsWith(dim) && x.evidence.length && !x.shared).length;
 
+const regions = [...new Set(list.map(([, c]) => c.region).filter(Boolean))].sort();
+$('region').innerHTML = `<option value="">All</option>${regions.map((r) => `<option>${esc(r)}</option>`).join('')}`;
+$('region').parentElement.hidden = !regions.length;
+let sort = { by: 'name', down: false }; // by name until the reader asks, so the table never opens as a ranking
+
 function fillTable() {
-  // Overview columns always show; the chosen arena joins them, so the table matches the globe.
-  const cols = [...(layer.overview ? [] : [layer]), ...layers.filter((l) => l.ready && l.overview)];
-  $('table').innerHTML = `<table><thead><tr><th scope="col">Country</th>${cols.map((l) => `<th scope="col">${esc(l.label)}<span>as of ${esc(l.asOf)}</span></th>`).join('')}<th scope="col">Manufacturing entries</th><th scope="col">Treatment entries, excluding EU-wide approvals</th></tr></thead><tbody>${list.map(([k, c]) => `<tr><td><button data-iso="${k}">${esc(c.name)}</button></td>${cols.map((l) => `<td>${l.text(c)}</td>`).join('')}<td class="n">${entries(c, 'modality')}</td><td class="n">${entries(c, 'treatment')}</td></tr>`).join('')}</tbody></table>`;
+  // Overview columns always show; the chosen layer joins them, so the table matches the globe.
+  const cols = [
+    { id: 'name', label: 'Country' },
+    ...[...(layer.overview ? [] : [layer]), ...layers.filter((l) => l.ready && l.overview)].map((l) => ({ ...l, sub: `as of ${l.asOf}` })),
+    { id: 'made', label: 'Manufacturing entries', order: (c) => entries(c, 'modality') },
+    { id: 'treated', label: 'Treatment entries, excluding EU-wide approvals', order: (c) => entries(c, 'treatment') },
+  ];
+  if (!cols.some((x) => x.id === sort.by)) sort = { by: 'name', down: false }; // a layer's column goes when another layer is chosen
+  const by = cols.find((x) => x.id === sort.by);
+  const blank = (c) => cols.every((x) => (x.bin ? x.bin(c) === -1 : !x.order?.(c)));
+  const rows = list.filter(([, c]) => (!$('region').value || c.region === $('region').value) && !($('known').checked && blank(c)));
+  if (by.order) rows.sort((a, b) => (sort.down ? -1 : 1) * (by.order(a[1]) - by.order(b[1]))); // equal values stay in name order
+  else if (sort.down) rows.reverse();
+  const arrow = (x) => (x !== by ? '↕' : sort.down ? '▼' : '▲');
+  const state = (x) => (x !== by ? 'none' : sort.down ? 'descending' : 'ascending');
+  const head = (x) => `<th scope="col" aria-sort="${state(x)}"><button data-sort="${esc(x.id)}">${esc(x.label)}<i aria-hidden="true">${arrow(x)}</i></button>${x.sub ? `<span>${esc(x.sub)}</span>` : ''}</th>`;
+  const value = (x, c) => (x.text ? `<td>${x.text(c)}</td>` : `<td class="n">${x.order(c)}</td>`);
+  $('rows').innerHTML = `<table><thead><tr>${cols.map(head).join('')}</tr></thead><tbody>${rows.map(([k, c]) => `<tr><td><button data-iso="${k}">${esc(c.name)}</button></td>${cols.slice(1).map((x) => value(x, c)).join('')}</tr>`).join('')}</tbody></table>`;
+  $('shown').textContent = `Showing ${rows.length} of ${list.length} countries and territories.${['made', 'treated', 'coverage'].includes(sort.by) ? ' More entries can mean more searching, not more capability.' : ''}`;
+}
+
+function sortBy(id) {
+  sort = { by: id, down: sort.by === id ? !sort.down : id !== 'name' }; // numbers and tiers start with the most
+  fillTable();
+  $('rows').querySelector(`[data-sort="${id}"]`).focus();
+  share();
 }
 
 // The modality the current layer is about, if any.
@@ -196,9 +229,17 @@ $('item').onchange = (e) => choose(layer.theme, e.target.value, layer.axis);
 $('axis').onchange = (e) => choose(layer.theme, layer.item, e.target.value);
 $('search').onchange = (e) => { const typed = e.target.value.trim(), k = find(typed); if (k) select(k); else $('miss').textContent = typed ? `No country matches “${typed}”. Try the full name.` : ''; };
 $('view').onclick = () => showTable($('table').hidden);
-$('table').onclick = (e) => e.target.dataset.iso && select(e.target.dataset.iso);
+$('rows').onclick = (e) => {
+  const b = e.target.closest('button');
+  if (b?.dataset.iso) select(b.dataset.iso);
+  if (b?.dataset.sort) sortBy(b.dataset.sort);
+};
+$('region').onchange = $('known').onchange = () => { fillTable(); share(); };
 addEventListener('keydown', (e) => e.key === 'Escape' && (page ? showPage('') : selected && close()));
 $('about').onclick = () => showPage('methods');
+if (regions.includes(asked.get('region'))) $('region').value = asked.get('region');
+$('known').checked = asked.get('known') === '1';
+if (asked.get('sort')) sort = { by: asked.get('sort').replace(/^-/, ''), down: asked.get('sort').startsWith('-') };
 menus();
 draw();
 

@@ -21,7 +21,14 @@
   </header>
   <main>
     <div id="map" aria-hidden="true"></div>
-    <div id="table" hidden></div>
+    <div id="table" hidden>
+      <div id="filters">
+        <label>Region <select id="region"></select></label>
+        <label><input type="checkbox" id="known"> Only places with data</label>
+        <span id="shown" role="status"></span>
+      </div>
+      <div id="rows"></div>
+    </div>
     <aside id="legend"></aside>
     <section id="panel" aria-live="polite" tabindex="-1" hidden></section>
     <article id="page" tabindex="-1" hidden></article>
