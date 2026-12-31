@@ -7,6 +7,7 @@ import './style.css';
 import { Map as GlobeMap, NavigationControl, setWorkerUrl } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { colour, GLOBE, HATCH, makeLayers } from './layers.js';
+import { renderMethods } from './methods.js';
 import { renderPanel } from './panel.js';
 import { renderProfile } from './profile.js';
 import { makeSearch } from './search.js';
@@ -30,6 +31,7 @@ const asked = new URLSearchParams(hash.includes('=') ? hash : { country: hash })
 let layer = layers.find((l) => l.ready && l.id === asked.get('layer')) ?? layers[0];
 let map = null;
 let selected = null;
+let page = ''; // the reading page on show: profile, methods or none
 let drawn = false; // the globe accepts changes only once it has loaded
 
 // Three menus: what to show, then for which modality or area, then at which stage. The last two hide when unused.
@@ -80,7 +82,7 @@ function share() {
   const p = new URLSearchParams();
   if (selected) p.set('country', selected);
   if (layer !== layers[0]) p.set('layer', layer.id);
-  if (!$('profile').hidden) p.set('view', 'profile');
+  if (page) p.set('view', page);
   else if (!$('table').hidden && map) p.set('view', 'table');
   history.replaceState(null, '', `${location.pathname}${location.search}${p.size ? `#${p}` : ''}`);
 }
@@ -88,8 +90,8 @@ function share() {
 function select(iso3) {
   selected = iso3;
   $('miss').textContent = '';
-  renderPanel($('panel'), atlas, iso3, close, () => showProfile(true));
-  if (!$('profile').hidden) showProfile(true);
+  renderPanel($('panel'), atlas, iso3, close, () => showPage('profile'));
+  if (page) showPage('profile');
   document.body.classList.add('open');
   map?.resize();
   $('panel').focus({ preventScroll: true });
@@ -113,12 +115,14 @@ function turnTo(iso3) {
   }
 }
 
-// The full profile covers the globe or table and the panel; going back shows them as they were.
-function showProfile(on) {
-  if (on) renderProfile($('profile'), atlas, selected, () => showProfile(false));
-  $('profile').hidden = !on;
-  document.body.classList.toggle('reading', on);
-  if (on) { $('profile').scrollTop = 0; $('profile').focus({ preventScroll: true }); } else { map?.resize(); $('full')?.focus(); }
+// Reading pages (a country's profile, or the methods) cover the globe or table; going back shows them as they were.
+function showPage(kind) {
+  page = kind;
+  const back = () => showPage('');
+  if (kind === 'profile') renderProfile($('page'), atlas, selected, back);
+  if (kind === 'methods') renderMethods($('page'), atlas, back);
+  $('page').hidden = !kind;
+  if (kind) { $('page').scrollTop = 0; $('page').focus({ preventScroll: true }); } else map?.resize();
   share();
 }
 
@@ -156,7 +160,7 @@ function draw() {
 }
 
 function showTable(on) {
-  if (!$('profile').hidden) showProfile(false);
+  if (page) showPage('');
   $('table').hidden = !on;
   $('map').hidden = $('legend').hidden = on;
   $('view').textContent = on ? 'Globe' : 'Table';
@@ -172,13 +176,15 @@ $('axis').onchange = (e) => choose(layer.theme, layer.item, e.target.value);
 $('search').onchange = (e) => { const typed = e.target.value.trim(), k = find(typed); if (k) select(k); else $('miss').textContent = typed ? `No country matches “${typed}”. Try the full name.` : ''; };
 $('view').onclick = () => showTable($('table').hidden);
 $('table').onclick = (e) => e.target.dataset.iso && select(e.target.dataset.iso);
-addEventListener('keydown', (e) => e.key === 'Escape' && selected && ($('profile').hidden ? close() : showProfile(false)));
+addEventListener('keydown', (e) => e.key === 'Escape' && (page ? showPage('') : selected && close()));
+$('about').onclick = () => showPage('methods');
 menus();
 draw();
 
 const start = (asked.get('country') ?? '').toUpperCase();
 
-const open = (iso3) => { const full = asked.get('view') === 'profile'; select(iso3); if (full) showProfile(true); };
+const wanted = asked.get('view'); // read now, because choosing a country rewrites the address
+const open = (iso3) => { select(iso3); if (wanted === 'profile') showPage('profile'); };
 
 // Diagonal stripes, so "searched, nothing found" does not rest on colour alone.
 function stripes() {
@@ -230,3 +236,4 @@ try {
   $('view').hidden = true;
   if (atlas.countries[start]) open(start);
 }
+if (wanted === 'methods') showPage('methods');
