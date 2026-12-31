@@ -6,6 +6,7 @@ The monthly refresh publishes itself. A source that fails, or whose countries or
 - [ ] Download the "annual registration status" file from the FDA DECRS page in a browser, then run `python pipelines/decrs.py path/to/drls_reg.txt YYYY-MM-DD` with the file's date. Commit only `data/refreshed/decrs.json`: the FDA file holds contact details. Registrations not renewed by 31 December drop out, so expect a lower count each January.
 - [ ] With the same FDA file, run `python pipelines/us_labels.py path/to/drls_reg.txt YYYY-MM-DD path/to/labels.jsonl`. Keep `labels.jsonl` outside the repository: with it, only new or revised labels are opened; without it, the run takes about an hour. Commit only `data/refreshed/us_labels.json`. Look for new company names that need joining in `company_names.csv`.
 - [ ] Run `python pipelines/ema_sites.py` (needs `pdftotext`). It downloads only the EMA documents revised since the last run. Read the medicines it lists as having no document, an address without a country, or a country without a named maker.
+- [ ] UK approvals: run `python pipelines/uk_approvals.py` (needs `pdftotext`, about three minutes) and commit `data/refreshed/approvals/GBR.json`.
 - [ ] Trade data (BACI) comes out each January, and the monthly job picks it up. Read CEPII's release notes: past years can change between releases.
 - [ ] Look for newer licence lists from Ghana and Rwanda, and replace their rows in `licensed_makers.csv`.
 - [ ] Reopen the company reports in `capacity.csv` and replace any figure that has a newer report.
