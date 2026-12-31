@@ -35,6 +35,7 @@ def activity(trials: dict, bands: list[dict]) -> dict[str, dict]:
 
 
 SHARED = {"ema_medicines"}  # one authorisation covers all 30 EU and EEA countries
+TRADE = {"baci"}  # goods crossing a border: never evidence of where they were made, or of what patients get
 THEMES = ("regulator", "research", "manufacturing", "treatment")
 
 
@@ -204,6 +205,8 @@ def validate(evidence: list[dict], searched: list[dict], regulatory: list[dict],
         where = row_label("evidence", r)
         if r["evidence_class"] not in tax["shelf_life_months"]:
             errors.append(f"{where}: unknown evidence_class {r['evidence_class']!r}")
+        if r["source_id"] in TRADE:
+            errors.append(f"{where}: {r['source_id']!r} is trade data, which is never evidence")
         if not r["record_url"].startswith("https://"):
             errors.append(f"{where}: record_url must be an https link")
         for col in ("record_date", "reviewed_on"):

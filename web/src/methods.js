@@ -39,7 +39,7 @@ function bands({ taxonomy: tax, countries }) {
 export function renderMethods(el, atlas, onBack) {
   const { taxonomy: tax, sources } = atlas;
   const rules = tax.profile_rules, shelf = tax.shelf_life_months;
-  const names = { official: ['Official record', 'A regulator’s licence or certificate, an accreditor’s listing, or a health service’s own designation'], proxy: ['Indirect evidence', 'A survey, company filing, trade figure or peer-reviewed paper'], announcement: ['Announcement', 'A press release or news report, or a planned facility'] };
+  const names = { official: ['Official record', 'A regulator’s licence or certificate, an accreditor’s listing, or a health service’s own designation'], proxy: ['Indirect evidence', 'A survey, company filing or peer-reviewed paper. Trade figures never count'], announcement: ['Announcement', 'A press release or news report, or a planned facility'] };
   const live = Object.values(sources).filter((s) => s.data_as_of).sort((a, b) => a.name.localeCompare(b.name));
   el.innerHTML = `<div><button id="back">Back</button><h2>Methods and sources</h2>
     <p>The atlas shows what public sources say about each country’s pharma and biotech capability. It is a low-resolution picture that sharpens as sources are added. It shows evidence, not capability itself, and gives no scores or positions.</p>
