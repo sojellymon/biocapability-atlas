@@ -28,6 +28,7 @@ import trade  # noqa: E402
 import trends  # noqa: E402
 import who_ncd  # noqa: E402
 import who_pq  # noqa: E402
+import who_stats  # noqa: E402
 import who_uhc  # noqa: E402
 from common import matcher, rows, taxonomy  # noqa: E402
 
@@ -349,9 +350,9 @@ class Activity(unittest.TestCase):
         with_trials = [c for c in atlas["countries"].values() if c.get("activity")]
         self.assertGreater(len(with_trials), 100)
         curated = {r["iso3"] for r in rows("evidence.csv") + rows("searched.csv")}
-        snap = {n: json.loads((common.REFRESHED / f"{n}.json").read_text(encoding="utf-8")) for n in ("who_pq", "who_ncd", "fda_labels", "ema_sites")}
+        snap = {n: json.loads((common.REFRESHED / f"{n}.json").read_text(encoding="utf-8")) for n in ("who_pq", "who_ncd", "who_stats", "fda_labels", "ema_sites")}
         surveyed = {r["iso3"] for r in build.who_ncd_evidence(snap["who_ncd"])}
-        self.assertEqual({k for k, c in atlas["countries"].items() if c.get("cells")}, curated | set(ema.EEA) | set(snap["who_pq"]["countries"]) | set(snap["fda_labels"]["countries"]) | set(snap["ema_sites"]["countries"]) | surveyed)
+        self.assertEqual({k for k, c in atlas["countries"].items() if c.get("cells")}, curated | set(ema.EEA) | set(snap["who_pq"]["countries"]) | set(snap["fda_labels"]["countries"]) | set(snap["ema_sites"]["countries"]) | set(snap["who_stats"]["countries"]) | surveyed)
 
 
 class Coverage(unittest.TestCase):
@@ -643,6 +644,32 @@ class WhoNcdSurvey(unittest.TestCase):
             "ophth/deliverable": {"yes": [], "no": ["retinal photocoagulation"]}}}})
         self.assertEqual([(r["item"], r["evidence_class"], r["record_date"]) for r in rows_], [("renal", "proxy", "2021-12-31")])
         self.assertIn("not generally available: kidney transplantation", rows_[0]["summary"])
+
+
+class WhoStats(unittest.TestCase):
+    @staticmethod
+    def rec(iso3, year, value, nature=None, note=None):
+        return {"SpatialDim": iso3, "TimeDim": year, "NumericValue": value, "Dim1": nature, "Comments": note}
+
+    def test_latest_figure_decides_and_a_zero_makes_no_record(self):
+        r = self.rec
+        got = who_stats.tally({"TB_c_mdr_tx": [r("KEN", 2024, 5), r("KEN", 2025, 7), r("PER", 2024, 9), r("PER", 2025, 0), r("FRA", 2020, 3), r("AFR", 2025, 8), r("GBR", 2025, None)]},
+                              {"KEN", "PER", "FRA", "GBR"}, 2026)
+        self.assertEqual(got, {"KEN": {"TB_c_mdr_tx": {"value": 7, "year": 2025}}})
+
+    def test_modelled_and_third_party_figures_are_left_out(self):
+        r = self.rec
+        got = who_stats.tally({"HEPATITIS_HBV_TREATMENT_NUM": [r("KEN", 2025, 7, "DATANATURE_MODELLED"), r("FRA", 2025, 4, "DATANATURE_COUNTRYREPORTED", "Source: ECDC 2025"),
+                                                              r("PER", 2025, 3, "DATANATURE_COUNTRYREPORTED")]}, {"KEN", "PER", "FRA"}, 2026)
+        self.assertEqual(set(got), {"PER"})
+
+    def test_several_figures_from_who_stay_a_signal(self):
+        figures = {"WHS4_100": {"value": 94.4, "year": 2025}, "WHS8_110": {"value": 90, "year": 2025}, "TB_c_mdr_tx": {"value": 1200, "year": 2025}}
+        found = build.who_stats_evidence({"source_id": "who_stats", "countries": {"KEN": figures}})
+        self.assertEqual({(r["item"], r["axis"], r["evidence_class"], r["record_date"]) for r in found}, {("infect", "deliverable", "proxy", "2025-12-31")})
+        self.assertIn("94.4%", found[0]["summary"])  # never rounded up to a full 100%
+        self.assertIn("1,200", found[2]["summary"])
+        self.assertEqual(build.score(found, False, TODAY, taxonomy()["shelf_life_months"])["tier"], "T3")
 
 
 class Uhc(unittest.TestCase):

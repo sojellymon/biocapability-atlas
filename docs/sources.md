@@ -39,6 +39,7 @@
 | Peer-reviewed papers (MDPI and single journals listed in `sources.csv`) | What the authors report, at the paper's date | A regulator's decision; reviews may repeat older figures |
 | Government country reports (Danish Immigration Service, UK Home Office) | Medicines in stock and services offered, as surveyed or compiled from hospital websites and other reports | National coverage, quality or patient numbers |
 | WHO NCD Country Capacity Survey | That a government reported a medicine or service as generally available in the public sector, in the survey year | Quality, reach, private provision, or that a "No" means absent |
+| WHO routine statistics (GHO) | That vaccination, treatment for HIV, tuberculosis, malaria or hepatitis, or skilled care at birth was given in the country in the year stated | Quality, reach beyond the figure shown, or access for any one patient. Vaccination figures are WHO and UNICEF estimates; the rest are country reports or national figures WHO compiled |
 | COFEPRIS factory licence list (Mexico) | Licensed medicine lines in Mexico at the list's date | Which steps a line covers, or current output |
 | Development bank, CHAI and South Centre reports | That a country has local medicine or vaccine makers, as reported | Products, stage or scale unless the summary says so |
 | Transplant activity survey (LABMT, 12 countries) | Blood stem cell transplants done in 2022 | Use for blood cancers alone, or access since |
