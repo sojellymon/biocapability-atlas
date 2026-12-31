@@ -41,8 +41,8 @@ export function renderMethods(el, atlas, onBack) {
     ${tags(tax.tag_check)}
 
     ${rules ? `<h3>How the country profiles work</h3>
-    <p>Fixed rules write every sentence, so two countries with the same data get the same words. Percentages need at least ${tax.coverage_min_trials} open trials. An area or modality stands out when it has at least ${rules.standout_trials} trials and ${rules.standout_times} times its average share of trials.</p>
-    <p>The average pools every country’s trial listings. Large multi-country trials, mostly led by industry, weigh more in it, so a country with many local academic trials will look low on industry share.</p>` : ''}
+    <p>Fixed rules write every sentence, so two countries with the same data get the same words. Percentages need at least ${tax.coverage_min_trials} open trials. An area or modality stands out when it has at least ${rules.standout_trials} trials and ${rules.standout_times} times its usual share of trials, which pools every country’s listings.</p>
+    <p>Rates are compared with the typical country in the region: the middle one when its countries are put in order, so a few very large countries do not set the mark. A region needs at least ${rules.region_countries ?? 5} countries with enough trials. Otherwise the comparison is worldwide.</p>` : ''}
 
     <h3>Known bias</h3>
     <ul>

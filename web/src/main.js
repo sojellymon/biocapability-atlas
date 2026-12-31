@@ -11,7 +11,7 @@ import { colour, GLOBE, HATCH, makeLayers } from './layers.js';
 import { renderMethods } from './methods.js';
 import { renderModality } from './modality.js';
 import { renderPanel } from './panel.js';
-import { renderProfile } from './profile.js';
+import { asOf, headlineSources, renderProfile } from './profile.js';
 import { makeSearch } from './search.js';
 import { day, esc } from './text.js';
 import { renderWelcome } from './welcome.js';
@@ -222,6 +222,21 @@ function close() {
 const searched = () => ['in', ['get', 'iso3'], ['literal', list.filter(([, c]) => layer.bin(c) === -2).map(([k]) => k)]];
 const paint = () => ['match', ['get', 'iso3'], ...list.flatMap(([k, c]) => [k, colour(layer.bin(c))]), colour(-1)];
 
+// The table has the country card's seven headings, so both tell the same story. Sort keys follow the headline shown.
+const started = (c, from) => (c.trends?.started ?? []).slice(from, from + 3 || undefined).reduce((a, b) => a + b, 0);
+const items = (c, dim) => new Set(Object.entries(c.cells ?? {}).filter(([k, x]) => k.startsWith(dim) && x.evidence.length && !x.shared).map(([k]) => k.split('/')[1])).size;
+const SORT = {
+  regulator: (c) => layers[0].order(c), research: (c) => c.trials?.total ?? 0,
+  trend: (c) => (started(c, 0) >= atlas.taxonomy.coverage_min_trials ? started(c, -3) / started(c, 0) : -1),
+  manufacturing: (c) => items(c, 'modality'), treatment: (c) => items(c, 'treatment'), certainty: (c) => entries(c, ''),
+};
+const OLD = { regulatory: 'regulator', trials: 'research', made: 'manufacturing', treated: 'treatment' }; // sort names in older links
+const headings = Object.entries(atlas.taxonomy.profile_headings ?? {}).map(([q, label]) => ({
+  id: q, label, order: SORT[q], profile: true, words: (c) => c.profile?.[q].headline ?? '', quiet: (c) => c.profile?.[q].status !== 'ok',
+  sub: `as of ${asOf(atlas, ['manufacturing', 'treatment', 'certainty'].includes(q) ? [] : list.flatMap(([, c]) => (c.profile ? headlineSources(q, c.profile[q]) : [])))}`,
+}));
+$('col').innerHTML = headings.map((h) => `<option value="${h.id}">${esc(h.label)}</option>`).join('');
+
 // Cells with at least one record of the country's own.
 const entries = (c, dim) => Object.entries(c.cells ?? {}).filter(([k, x]) => k.startsWith(dim) && x.evidence.length && !x.shared).length;
 
@@ -231,29 +246,29 @@ $('region').parentElement.hidden = !regions.length;
 let sort = { by: 'name', down: false }; // by name until the reader asks, so the table never opens as a ranking
 
 function fillTable() {
-  // Overview columns always show; the chosen layer joins them, so the table matches the globe.
-  const cols = [
-    { id: 'name', label: 'Country' },
-    ...[...(layer.overview ? [] : [layer]), ...layers.filter((l) => l.ready && l.overview)].map((l) => ({ ...l, sub: `as of ${l.asOf}` })),
-    { id: 'made', label: 'Manufacturing entries', order: (c) => entries(c, 'modality') },
-    { id: 'treated', label: 'Treatment entries, excluding EU-wide approvals', order: (c) => entries(c, 'treatment') },
-  ];
+  // The chosen map joins the headings unless one of them already shows it, so the table matches the globe.
+  const extra = ['regulatory', 'trials'].includes(layer.id) ? [] : [{ ...layer, sub: `as of ${layer.asOf}`, words: layer.text }];
+  const cols = [{ id: 'name', label: 'Country' }, ...extra, ...headings];
+  const only = extra[0]?.id ?? $('col').value; // a phone shows one column at a time
+  $('col').parentElement.classList.toggle('mapped', extra.length > 0);
   if (!cols.some((x) => x.id === sort.by)) sort = { by: 'name', down: false }; // a layer's column goes when another layer is chosen
   const by = cols.find((x) => x.id === sort.by);
-  const blank = (c) => cols.every((x) => (x.bin ? x.bin(c) === -1 : !x.order?.(c)));
+  const blank = (c) => !(c.coverage ?? []).length && !c.trials?.total && !c.regulatory.length && !entries(c, '') && !c.decrs && !(extra[0] && extra[0].bin(c) !== -1);
   const rows = list.filter(([, c]) => (!$('region').value || c.region === $('region').value) && !($('known').checked && blank(c)));
   if (by.order) rows.sort((a, b) => (sort.down ? -1 : 1) * (by.order(a[1]) - by.order(b[1]))); // equal values stay in name order
+  else if (by.words) rows.sort((a, b) => by.quiet(a[1]) - by.quiet(b[1]) || (sort.down ? -1 : 1) * by.words(a[1]).localeCompare(by.words(b[1])));
   else if (sort.down) rows.reverse();
   const arrow = (x) => (x !== by ? '↕' : sort.down ? '▼' : '▲');
   const state = (x) => (x !== by ? 'none' : sort.down ? 'descending' : 'ascending');
-  const head = (x) => `<th scope="col" aria-sort="${state(x)}"><button data-sort="${esc(x.id)}">${esc(x.label)}<i aria-hidden="true">${arrow(x)}</i></button>${x.sub ? `<span>${esc(x.sub)}</span>` : ''}</th>`;
-  const value = (x, c) => (x.text ? `<td>${x.text(c)}</td>` : `<td class="n">${x.order(c)}</td>`);
+  const off = (x) => (x.id === 'name' || x.id === only ? '' : 'off');
+  const head = (x) => `<th scope="col" class="${off(x)}" aria-sort="${state(x)}"><button data-sort="${esc(x.id)}">${esc(x.label)}<i aria-hidden="true">${arrow(x)}</i></button>${x.sub ? `<span>${esc(x.sub)}</span>` : ''}</th>`;
+  const value = (x, c) => `<td class="${off(x)} ${x.quiet?.(c) ? 'quiet' : ''}">${x.profile ? esc(x.words(c)) : x.words(c)}</td>`;
   $('rows').innerHTML = `<table><thead><tr>${cols.map(head).join('')}</tr></thead><tbody>${rows.map(([k, c]) => `<tr><td><button data-iso="${k}">${esc(c.name)}</button></td>${cols.slice(1).map((x) => value(x, c)).join('')}</tr>`).join('')}</tbody></table>`;
-  $('shown').textContent = `Showing ${rows.length} of ${list.length} countries and territories.${['made', 'treated', 'coverage'].includes(sort.by) ? ' More entries can mean more searching, not more capability.' : ''}`;
+  $('shown').textContent = `Showing ${rows.length} of ${list.length} countries and territories.${['manufacturing', 'treatment', 'certainty', 'coverage'].includes(sort.by) ? ' More entries can mean more searching, not more capability.' : ''}`;
 }
 
 function sortBy(id) {
-  sort = { by: id, down: sort.by === id ? !sort.down : id !== 'name' }; // numbers and tiers start with the most
+  sort = { by: id, down: sort.by === id ? !sort.down : !['name', 'focus'].includes(id) }; // numbers and tiers start with the most
   fillTable();
   $('rows').querySelector(`[data-sort="${id}"]`).focus();
   share();
@@ -307,7 +322,7 @@ $('rows').onclick = (e) => {
   if (b?.dataset.iso) select(b.dataset.iso);
   if (b?.dataset.sort) sortBy(b.dataset.sort);
 };
-$('region').onchange = $('known').onchange = () => { fillTable(); share(); };
+$('col').onchange = $('region').onchange = $('known').onchange = () => { fillTable(); share(); };
 addEventListener('keydown', (e) => e.key === 'Escape' && (page ? leave() : selected && close()));
 
 // Everything in the address except the country and view, which need the globe to be ready.
@@ -315,7 +330,8 @@ function settings(asked) {
   layer = layers.find((l) => l.ready && l.id === asked.get('layer')) ?? layers[0];
   $('region').value = regions.includes(asked.get('region')) ? asked.get('region') : '';
   $('known').checked = asked.get('known') === '1';
-  sort = { by: (asked.get('sort') ?? 'name').replace(/^-/, ''), down: (asked.get('sort') ?? '').startsWith('-') };
+  const by = (asked.get('sort') ?? 'name').replace(/^-/, '');
+  sort = { by: OLD[by] ?? by, down: (asked.get('sort') ?? '').startsWith('-') };
   if (atlas.taxonomy.modalities[asked.get('modality')]) modality = asked.get('modality');
   others = [...new Set((asked.get('with') ?? '').toUpperCase().split(','))].filter((k) => atlas.countries[k]).slice(0, MOST - 1);
   menus();

@@ -18,7 +18,7 @@
       <button id="to-modality" data-view="modality">Modalities</button>
       <button id="to-methods" data-view="methods">Methods</button>
     </nav>
-    <label>Country <input id="search" list="names" placeholder="Type a name" autocomplete="off" aria-describedby="miss"></label>
+    <label class="find"><span>Country</span> <input id="search" list="names" placeholder="Find a country" autocomplete="off" aria-describedby="miss"></label>
     <span id="miss" role="status"></span>
     <div id="show">
       <label>Show <select id="theme"></select></label>
@@ -31,6 +31,7 @@
     <div id="map"></div>
     <div id="table" hidden>
       <div id="filters">
+        <label class="col">Heading <select id="col"></select></label>
         <label>Region <select id="region"></select></label>
         <label><input type="checkbox" id="known"> Only places with data</label>
         <span id="shown" role="status"></span>
@@ -45,7 +46,7 @@
   </main>
   <footer>
     <span id="asof"></span>
-    <span>Industry landscape tool, not medical advice. Boundaries imply no view on legal status.</span>
+    <span id="legal">Industry landscape tool, not medical advice. Boundaries imply no view on legal status.</span>
   </footer>
   <script type="module" src="/src/main.js"></script>
 </body>

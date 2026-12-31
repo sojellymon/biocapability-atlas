@@ -8,7 +8,7 @@
   },
   "activity_bands": [{"label": "Low", "from": 1}, {"label": "Medium", "from": 10}, {"label": "High", "from": 100}],
   "coverage_min_trials": 20,
-  "profile_rules": {"standout_trials": 10, "standout_times": 1.5, "highlight_starts": 500},
+  "profile_rules": {"standout_trials": 10, "standout_times": 1.5, "highlight_starts": 500, "region_countries": 5},
   "profile_questions": {
     "regulator": "How is the regulator rated?",
     "research": "What is researched, and by whom?",
