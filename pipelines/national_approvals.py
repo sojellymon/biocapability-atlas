@@ -1,0 +1,80 @@
+"""Medicines approved by national regulators that publish ATC codes, tallied by therapeutic area.
+
+One reader per country. Each returns the date of the data and a pair of ATC code and medicine name for every
+approved product; atc.py does the rest. Approved says nothing about available or deliverable, or about where a
+medicine is made.
+"""
+from __future__ import annotations
+
+import json
+import sys
+from collections.abc import Callable
+
+import atc
+from common import REFRESHED, get_json, now, save_refreshed
+from insight import join
+
+FOLDER = "approvals"
+Products = tuple[str, list[tuple[str, str]]]
+
+CANADA = "https://health-products.canada.ca/api/drug/"
+
+
+def canada_products(products: list[dict], classes: list[dict]) -> Products:
+    held = {p["drug_code"] for p in products if p["class_name"] in ("Human", "Radiopharmaceutical")}
+    return (max(p["last_update_date"] for p in products),
+            [(c["tc_atc_number"] or "", c["tc_atc"] or "") for c in classes if c["drug_code"] in held])
+
+
+def canada() -> Products:
+    products = [p for status in (1, 2) for p in get_json(f"{CANADA}drugproduct/?status={status}&lang=en&type=json")]  # approved, marketed
+    return canada_products(products, get_json(f"{CANADA}therapeuticclass/?lang=en&type=json"))
+
+
+# iso3: reader, source id, regulator, page a reader can search
+COUNTRIES: dict[str, tuple[Callable[[], Products], str, str, str]] = {
+    "CAN": (canada, "health_canada_dpd", "Health Canada", "https://health-products.canada.ca/dpd-bdpp/"),
+}
+
+
+def snapshots() -> dict[str, dict]:
+    """Saved snapshots by country."""
+    found = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((REFRESHED / FOLDER).glob("*.json"))]
+    return {iso3: snap for snap in found for iso3 in snap["countries"]}
+
+
+def evidence(snaps: dict[str, dict]) -> list[dict]:
+    """One official record per country and area for the approved axis."""
+    out = []
+    for iso3, snap in snaps.items():
+        c = snap["countries"][iso3]
+        for area, n in c["area"].items():
+            named = c["examples"][area]
+            eg = f"{', such as' if n > len(named) else ':'} {join(named)}" if named else ""
+            out.append({
+                "iso3": iso3, "dimension": "treatment", "item": area, "axis": "approved", "evidence_class": "official",
+                "source_id": snap["source_id"], "record_url": snap["page"], "record_date": snap["data_as_of"], "reviewed_on": "",
+                "summary": f"{snap['regulator']} lists {n} approved medicine{'s' * (n != 1)} in this area{eg}. The area is read from the ATC code {snap['regulator']} gives. "
+                           "Each active ingredient or combination counts once. Approval does not show availability.",
+            })
+    return out
+
+
+def main() -> None:
+    failed = []
+    for iso3, (read, source_id, regulator, page) in COUNTRIES.items():
+        try:
+            as_of, products = read()
+            save_refreshed(f"{FOLDER}/{iso3}.json", {
+                "source_id": source_id, "regulator": regulator, "page": page, "data_as_of": as_of, "retrieved_at": now(),
+                "countries": {iso3: atc.tally(products)} if products else {},
+            }, size=lambda cs: sum(c["placed"] for c in cs.values()))
+        except (Exception, SystemExit) as e:  # one regulator's failure must not stop the others
+            print(f"{iso3}: {type(e).__name__}: {e}", file=sys.stderr)
+            failed.append(iso3)
+    if failed:
+        raise SystemExit(f"national_approvals: kept the previous snapshot for {', '.join(failed)}")
+
+
+if __name__ == "__main__":
+    main()

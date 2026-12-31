@@ -44,6 +44,17 @@ Some official records are written by a connector, not by hand. EMA's list of cen
 - **Only the United States gets the record.** US territories are not filled in.
 - **Tag accuracy, checked 31 December 2026.** Claude read the start of the label text for 100 random medicines not used to write the rules. Of 116 area tags, 105 were right and 11 wrong, and 11 were missed: about nine in ten on both counts. No person has checked that reading. One rule was fixed afterwards. Wrong tags mostly come from a condition that describes the patient, not the use. Every area holds more than 60 medicines, so such errors change a count, not a grade.
 
+### National approvals placed by ATC code
+
+`pipelines/national_approvals.py` reads regulators outside the EU and US that publish an ATC code for each medicine. ATC is WHO's classification: the first characters give the body system or type of treatment, and all seven name one active ingredient or fixed combination. `pipelines/atc.py` turns the code into our areas.
+
+- **What counts:** each full code once, however many products carry it. Generics and medicines sold without a prescription are included, unlike the US count. Never compare totals between regulators.
+- **Class:** `official`. The regulator's own record gives both the approval and the code. The step from code to area is ours, and the summary says so.
+- **Not placed:** broad groups that do not point to one disease, such as painkillers, steroids and older chemotherapy used for many cancers. Short codes that name only a group are left out. So a count is a floor, and an area can be missing while medicines for it are approved.
+- **Main use only:** a code gives one use. A medicine approved for several diseases is mostly counted under the first.
+- **Accuracy, checked 31 December 2026 against EMA**, whose list gives both a code and disease terms. For 828 codes the rules made 563 placements, and EMA's terms agreed with 503. Of the other 60, 24 are placed as rare diseases, mostly ones our keywords do not know, such as cystinosis. The rules missed 226 areas that EMA's terms give, mostly second uses. No person has checked the rules.
+- **Canada:** Health Canada's Drug Product Database, products with status Approved or Marketed, for human use, radiopharmaceuticals included. Dormant products, not sold for 12 months, are left out.
+
 ## Evidence coverage
 
 The globe's evidence coverage layer counts how many of four themes have data for a country. It measures how much is known, not how capable the country is, and it never feeds a tier.

@@ -1,0 +1,101 @@
+{
+ "countries": {
+  "CAN": {
+   "area": {
+    "cardio": 132,
+    "gastro": 65,
+    "haem_onc": 48,
+    "immuno": 69,
+    "infect": 219,
+    "maternal": 7,
+    "mental": 75,
+    "metabolic": 79,
+    "neuro": 93,
+    "ophth": 70,
+    "rare": 74,
+    "renal": 6,
+    "resp": 45,
+    "solid_onc": 93
+   },
+   "examples": {
+    "cardio": [
+     "rivaroxaban",
+     "ramipril",
+     "diltiazem"
+    ],
+    "gastro": [
+     "pantoprazole",
+     "esomeprazole",
+     "famotidine"
+    ],
+    "haem_onc": [
+     "lenalidomide",
+     "ruxolitinib",
+     "dasatinib"
+    ],
+    "immuno": [
+     "diphenhydramine",
+     "cetirizine",
+     "adalimumab"
+    ],
+    "infect": [
+     "ciprofloxacin",
+     "amoxicillin and beta-lactamase inhibitor",
+     "amoxicillin"
+    ],
+    "maternal": [
+     "carboprost",
+     "anti-d (rh) immunoglobulin",
+     "oxytocin"
+    ],
+    "mental": [
+     "olanzapine",
+     "quetiapine",
+     "risperidone"
+    ],
+    "metabolic": [
+     "atorvastatin",
+     "rosuvastatin",
+     "sitagliptin"
+    ],
+    "neuro": [
+     "pregabalin",
+     "gabapentin",
+     "levetiracetam"
+    ],
+    "ophth": [
+     "aflibercept",
+     "bimatoprost",
+     "olopatadine"
+    ],
+    "rare": [
+     "coagulation factor viii",
+     "deferasirox",
+     "coagulation factor ix"
+    ],
+    "renal": [
+     "cinacalcet",
+     "darbepoetin alfa",
+     "erythropoietin"
+    ],
+    "resp": [
+     "montelukast",
+     "fluticasone",
+     "pirfenidone"
+    ],
+    "solid_onc": [
+     "temozolomide",
+     "abiraterone",
+     "sunitinib"
+    ]
+   },
+   "placed": 1063,
+   "total": 1673
+  }
+ },
+ "data_as_of": "2026-12-30",
+ "page": "https://health-products.canada.ca/dpd-bdpp/",
+ "regulator": "Health Canada",
+ "retrieved_at": "2026-12-31T22:21:33Z",
+ "source_id": "health_canada_dpd"
+}

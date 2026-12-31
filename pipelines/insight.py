@@ -280,6 +280,9 @@ def treatment(c: dict, tax: dict, ema: dict | None) -> dict:
     if us := c.get("fda_approvals"):
         lines.append((f"Approved in the US: FDA lists {us['total']:,} prescription medicines, counting each active ingredient or combination once. {us['placed']:,} have a label that mentions one of these disease areas. "
                       "This says nothing about availability.", ["openfda_approvals"]))
+    if home := c.get("approvals"):
+        lines.append((f"Approved nationally: {home['regulator']} lists {home['total']:,} medicines, counting each active ingredient or combination once. {home['placed']:,} have a medicine code that points to one of these disease areas. "
+                      "This says nothing about availability.", [home["source_id"]]))
     if (jabs := c.get("fda_vaccines")) and (cgt := c.get("fda_cgt")):
         lines.append((f"FDA also lists {jabs['total']} licensed vaccines, some no longer sold, and {cgt['total']} approved cell and gene therapies. Some of the therapies are in the total above too, so do not add the figures up.", ["fda_vaccines", "fda_cgt"]))
     if not lines or not (items or ema):

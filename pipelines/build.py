@@ -20,6 +20,7 @@ import ema_sites
 import fda_biologics
 import fda_labels
 import insight
+import national_approvals
 import overview
 from common import REFRESHED, ROOT, now, rows, taxonomy
 from fda_labels import PHRASES, URL, naming, search, spellings
@@ -379,6 +380,9 @@ def build(today: date) -> dict:
     if refreshed["fda_approvals"]:
         evidence = evidence + fda_approval_evidence(refreshed["fda_approvals"])
     evidence = evidence + fda_biologic_evidence(refreshed["fda_vaccines"], refreshed["fda_cgt"])
+    national = national_approvals.snapshots()
+    snapshots |= national
+    evidence = evidence + national_approvals.evidence(national)
     validate(evidence, searched, regulatory, tax, set(countries), sources)
     for r in listed_interim:
         if r["iso3"] not in countries or sources.get(r["source_id"], {}).get("status") != "live":
@@ -420,6 +424,8 @@ def build(today: date) -> dict:
                 c["cells"][key] = cell
         if trade and iso3 in trade["countries"]:
             c["trade"] = trade["countries"][iso3]  # beside the evidence, never in it
+        if iso3 in national:
+            c["approvals"] = national[iso3]["countries"][iso3] | {k: national[iso3][k] for k in ("source_id", "regulator")}
         if iso3 in interim:
             c["transitional"] = interim[iso3]
         c["coverage"] = coverage(c, tax["coverage_min_trials"])
