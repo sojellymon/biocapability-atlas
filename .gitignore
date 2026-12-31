@@ -1,4 +1,6 @@
 node_modules/
 web/dist/
 web/public/data/atlas.json
+web/public/data/country/
+web/public/data/index/
 __pycache__/

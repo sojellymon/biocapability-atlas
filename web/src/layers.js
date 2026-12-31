@@ -72,7 +72,7 @@ function evidence(atlas) {
           id: `evidence/${dim}/${item}/${axis}`, theme, item: `${dim}/${item}`, itemLabel: items[item].label, axis, axisLabel,
           label: `${items[item].label}, ${axisLabel.toLowerCase().replace(/\b(ds|dp)\b/g, (x) => x.toUpperCase())}: evidence`,
           asOf: recordDates(countries, mine), ready: true,
-          reach: countries.filter((c) => mine.some((k) => c.cells?.[k]?.evidence.length && !c.cells[k].shared)).length, // countries with their own records
+          reach: countries.filter((c) => mine.some((k) => c.cells?.[k]?.records && !c.cells[k].shared)).length, // countries with their own records
           bin: (c) => bins[tier(c)], order: (c) => ['NA', 'T0', 'T3', 'T2', 'T1'].indexOf(tier(c)),
           text: (c) => `${tiers[tier(c)].label}${axis === 'any' && best(c).length ? ` (${best(c).map((k) => axes[k.split('/')[2]]).join(', ')})` : ''}${c.cells?.[mine[0]]?.shared ? ', EU-wide approval' : ''}`,
           legend: Object.keys(bins).map((t) => [bins[t], tiers[t].label]),
@@ -84,7 +84,7 @@ function evidence(atlas) {
 
 // Dates of the records behind one evidence layer.
 function recordDates(countries, keys) {
-  const d = countries.flatMap((c) => keys.flatMap((k) => c.cells?.[k]?.evidence ?? [])).map((e) => e.record_date).filter(Boolean).sort();
+  const d = countries.flatMap((c) => keys.flatMap((k) => c.cells?.[k]?.dates ?? [])).sort();
   return !d.length ? 'no dated records' : d[0] === d.at(-1) ? day(d[0]) : `${day(d[0])} to ${day(d.at(-1))}, by record`;
 }
 

@@ -589,6 +589,23 @@ class Build(unittest.TestCase):
         self.assertEqual(dates, sorted(dates, reverse=True))
         self.assertTrue(all(x["change"] and None not in x for x in atlas["changes"]))
 
+    def test_shared_file_is_a_summary_and_country_files_are_whole(self):
+        atlas = build.build(TODAY)
+        out = build.files(atlas | {"countries": {k: c | {"later": 1} for k, c in atlas["countries"].items()}, "indexes": {"names": {"a": 1}}})
+        shared = out["atlas.json"]["countries"]
+        self.assertEqual(set(shared), set(atlas["countries"]))
+        self.assertEqual(out["index/names.json"], {"a": 1})
+        for iso3, c in atlas["countries"].items():
+            self.assertEqual(out[f"country/{iso3}.json"], c | {"later": 1})
+            self.assertNotIn("later", shared[iso3], "new data stays out of the shared file unless added on purpose")
+            for key, x in shared[iso3].get("cells", {}).items():
+                self.assertNotIn("evidence", x)
+                self.assertEqual(x["records"], len(c["cells"][key]["evidence"]))
+            for q, a in shared[iso3]["profile"].items():
+                self.assertNotIn("lines", a)
+                self.assertEqual(a["headline"], c["profile"][q]["headline"])
+        self.assertNotIn("indexes", out["atlas.json"])
+
     def test_blocked_source_is_rejected(self):
         bad = {"iso3": "GBR", "source_id": "ihme_gbd"}
         with self.assertRaises(SystemExit):
