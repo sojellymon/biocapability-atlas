@@ -64,7 +64,7 @@ export function renderPanel(el, atlas, iso3, onClose) {
     ${matrix(atlas, c, 'treatment', tax.areas, tax.treatment_axes)}
     <div class="key">${['T1', 'T2', 'T3', 'T0', 'NA'].map((k) => chip(tax, k)).join('')}</div>
     <h3>Clinical trials</h3>
-    ${t?.total ? `<p>${t.total.toLocaleString('en-GB')} open drug and biologic trials list a site here. ${t.recruiting.toLocaleString('en-GB')} are recruiting and ${t.industry.toLocaleString('en-GB')} (${Math.round((100 * t.industry) / t.total)}%) are led by industry.</p>
+    ${t?.total ? `<p>${t.total.toLocaleString('en-GB')} open drug and biologic trials list a site here. ${t.recruiting.toLocaleString('en-GB')} are recruiting${t.industry == null ? '' : ` and ${t.industry.toLocaleString('en-GB')} (${Math.round((100 * t.industry) / t.total)}%) are led by industry`}.</p>
       <details open><summary>By phase</summary>${bars(t.phase, (k) => PHASES[k] ?? k, t.total, Object.keys(PHASES))}</details>
       <details><summary>By therapeutic area</summary>${bars(t.area, (k) => tax.areas[k].label, t.total)}</details>
       <details><summary>By modality</summary>${bars(t.modality, (k) => tax.modalities[k].label, t.total)}</details>
