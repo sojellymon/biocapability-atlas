@@ -10,7 +10,7 @@ export const HATCH = '#8a7f74'; // stripes over NONE: searched, nothing found
 
 function regulatory(c) {
   const has = (s) => c.regulatory.some((r) => r.status === s);
-  return has('WLA') ? 2 : has('ML4') ? 1 : has('ML3') ? 0 : -1;
+  return has('WLA') ? 3 : has('ML4') ? 2 : has('ML3') ? 1 : c.transitional ? 0 : -1;
 }
 
 function byThirds(atlas, get) {
@@ -98,16 +98,16 @@ export const GLOBE = {
 // `overview` layers are always in the table; the chosen one joins them.
 export function makeLayers(atlas) {
   const asOf = (id) => day(atlas.sources[id]?.data_as_of) || 'not loaded';
-  const words = { 2: 'WHO-Listed Authority', 1: 'WHO maturity level 4', 0: 'WHO maturity level 3', '-1': 'On neither WHO list' };
+  const words = { 3: 'WHO-Listed Authority', 2: 'WHO maturity level 4', 1: 'WHO maturity level 3', 0: 'WHO transitional list only', '-1': 'On none of these WHO lists' };
   const known = (c) => c.coverage ?? [];
   const bands = atlas.taxonomy.overview?.bands;
   const dates = OVERVIEW.map((id) => atlas.sources[id]?.data_as_of).filter(Boolean).sort();
   const standing = {
-    id: 'regulatory', theme: 'regulatory', label: 'Regulatory standing', ready: true, overview: true,
-    asOf: `${asOf('who_wla')} (WHO-Listed Authorities), ${asOf('who_ml')} (maturity levels)`,
+    id: 'regulatory', theme: 'regulatory', label: 'Regulatory standing', ready: true, overview: true, ramp: ['#568f57', '#3a7843', '#1f5a2a', '#0a3a16'],
+    asOf: `${asOf('who_wla')} (WHO-Listed Authorities), ${asOf('who_ml')} (maturity levels), ${asOf('who_twla')} (transitional list)`,
     bin: regulatory, order: regulatory, text: (c) => words[regulatory(c)],
-    legend: [2, 1, 0, -1].map((b) => [b, words[b]]),
-    note: 'Shows the first match, top to bottom. The two lists use separate frameworks, and absence from both is not a finding of weakness.',
+    legend: [3, 2, 1, 0, -1].map((b) => [b, words[b]]),
+    note: 'Shows the first match, top to bottom. The lists use separate frameworks. The transitional list holds regulators recognised under earlier WHO schemes, not yet evaluated as WHO-Listed Authorities, and runs until 31 March 2027. Absence is not a finding of weakness.',
   };
   return [
     // Older cached data has no bands, so the overview then falls back to regulatory standing.

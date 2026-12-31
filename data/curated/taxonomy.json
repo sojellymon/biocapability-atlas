@@ -4,7 +4,7 @@
     "T2": {"label": "Likely", "meaning": "Two or more in-date records from different sources, or an official record past its shelf life"},
     "T3": {"label": "Signal", "meaning": "A single proxy or announcement, or records that are undated or past their shelf life"},
     "T0": {"label": "No public evidence", "meaning": "Searched, nothing found in the sources covered. Not proof of absence"},
-    "NA": {"label": "Not assessed", "meaning": "Nobody has looked yet"}
+    "NA": {"label": "Not assessed", "meaning": "No record, and no search by hand logged"}
   },
   "activity_bands": [{"label": "Low", "from": 1}, {"label": "Medium", "from": 10}, {"label": "High", "from": 100}],
   "coverage_min_trials": 20,

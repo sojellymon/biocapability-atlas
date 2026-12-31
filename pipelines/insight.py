@@ -137,14 +137,22 @@ def low(label: str) -> str:
 
 
 def regulator(c: dict) -> dict:
+    interim = c.get("transitional")
+    if interim and not c["regulatory"]:
+        return {"status": "ok", "headline": "On WHO's transitional list", "note": f"{interim['authority']}. Not yet a WHO-Listed Authority.", "lines": [
+            (f"{interim['authority']} is on WHO's transitional list, which holds regulators WHO recognised under its earlier schemes. "
+             "It is not a WHO-Listed Authority: that needs a further WHO evaluation. The list runs until 31 March 2027.", [interim["source_id"]]),
+            ("Not on WHO's lists of WHO-Listed Authorities or of regulators at maturity level 3 or 4.", ["who_wla", "who_ml"])]}
     if not c["regulatory"]:
         return {"status": "none", "headline": "Not on a WHO list", "note": "That does not mean it is weak.", "lines": [
-            ("On neither WHO list (WHO-Listed Authorities, or maturity levels 3 and 4). WHO lists only the regulators it has assessed or designated, so this is not a finding that the regulator is weak.", ["who_wla", "who_ml"])]}
+            ("On none of the WHO lists used here (WHO-Listed Authorities, maturity levels 3 and 4, or the transitional list). WHO lists only the regulators it has assessed or designated, so this is not a finding that the regulator is weak.", ["who_wla", "who_ml"])]}
     lines = []
     for r in c["regulatory"]:
         scope = join([low(s) for s in r["scope"].split("; ")])
         rating = "is a WHO-Listed Authority" if r["status"] == "WLA" else f"is at WHO maturity level {r['status'][2:]}"
         lines.append((f"{r['authority']} {rating} for {scope}.", [r["source_id"]]))
+    if interim:
+        lines.append((f"{interim['authority']} is also on WHO's transitional list, which holds regulators recognised under earlier WHO schemes until they are evaluated.", [interim["source_id"]]))
     top = min(c["regulatory"], key=lambda r: ("WLA", "ML4", "ML3").index(r["status"]))
     scopes = join([low(s) for s in top["scope"].split("; ")])
     return {"status": "ok", "headline": "WHO-Listed Authority" if top["status"] == "WLA" else f"WHO maturity level {top['status'][2:]}",
@@ -251,9 +259,21 @@ def manufacturing(c: dict, tax: dict) -> dict:
 def treatment(c: dict, tax: dict, ema: dict | None) -> dict:
     cells = own(c)
     lines, items = by_tier(cells, tax, "treatment"), covered(cells, "treatment")
-    counts = [(label.lower(), len({k for k, x in cells.items() if k.startswith("treatment/") and k.endswith(f"/{axis}") and x["evidence"]})) for axis, label in tax["treatment_axes"].items()]
+    current = {k: x for k, x in cells.items() if any(e["record_date"] and not e.get("lapsed") for e in x["evidence"])}  # undated is not current
+    fresh = covered(current, "treatment")
+    old = items - fresh
+    aged = [e for k, x in cells.items() if k.startswith("treatment/") and k.split("/")[1] in old for e in x["evidence"]]
+    survey = [e["record_date"][:4] for e in aged if e["source_id"] == "who_ncd"]
+    mostly = f"{'from' if len(survey) == len(aged) else 'including'} WHO's {min(survey)} survey of governments" if survey else "undated or past their shelf life"
+    counts = [(label.lower(), len({k for k, x in current.items() if k.startswith("treatment/") and k.endswith(f"/{axis}")})) for axis, label in tax["treatment_axes"].items()]
     note = ", ".join(f"{label} in {n}" for label, n in counts if n)
     note = f"{note[0].upper()}{note[1:]}." if note else ""
+    if items:
+        said = f"Current records cover {len(fresh)} of {len(tax['areas'])} disease areas."
+        if old:
+            said += f" {len(old)} more {'rests' if len(old) == 1 else 'rest'} only on older records, {mostly}. Treat those as a picture of that time, not of today."
+            note = f"{note} {len(old)} more on older records only.".strip() if fresh else f"{len(old)} of {len(tax['areas'])} disease areas, {mostly}."
+        lines.insert(0, (said, sorted({e["source_id"] for k, x in cells.items() if k.startswith("treatment/") for e in x["evidence"]})))
     if ema:
         lines.append((f"Approved, EU-wide: EMA lists {ema['total']:,} centrally authorised medicines, valid in all 30 EU and EEA countries. This says nothing about local availability.", ["ema_medicines"]))
         note = f"{note} EU-wide approvals too.".strip() if items else "Shared by 30 countries; nothing local yet."
@@ -261,8 +281,8 @@ def treatment(c: dict, tax: dict, ema: dict | None) -> dict:
         lines.append(("No treatment record here yet. Anything not listed as searched has not been assessed.", []))
     if c.get("uhc"):
         lines.append((f"Context: WHO's service coverage index is {c['uhc']['value']} out of 100 ({c['uhc']['year']}).", ["who_uhc"]))
-    headline = f"Evidence for {len(items)} of {len(tax['areas'])} disease areas" if items else "EU-wide approvals only" if ema else "No record yet"
-    return {"status": "ok" if items or ema else "none", "headline": headline, "note": note or "A gap in this site, not a finding.", "lines": lines}
+    headline = f"Current evidence for {len(fresh)} of {len(tax['areas'])} disease areas" if fresh else ("EU-wide approvals; older local evidence" if ema else "Older evidence only") if items else "EU-wide approvals only" if ema else "No record yet"
+    return {"status": "ok" if fresh or (ema and not items) else "thin" if items else "none", "current": len(fresh), "older": len(old), "headline": headline, "note": note or "A gap in this site, not a finding.", "lines": lines}
 
 
 def certainty(c: dict, tax: dict) -> dict:

@@ -24,7 +24,7 @@ function bands({ taxonomy: tax, countries }) {
     ${table(['Theme', 'Counts for', 'What sets the step'], [
       [esc(o.labels.research), `${o.weights.research}%`, `Open drug and biologic trials (steps from ${from(s.trials)}) and research articles on the modalities tracked (steps from ${from(s.articles)}), averaged`],
       [esc(o.labels.manufacturing), `${o.weights.manufacturing}%`, `The higher of two: modalities with manufacturing records (steps from ${from(s.modalities)}, where a modality resting only on signals counts half) and US-registered sites (steps from ${from(s.sites)})`],
-      [esc(o.labels.regulator), `${o.weights.regulator}%`, 'WHO-Listed Authority or maturity level 4: very high. Maturity level 3: high. Not listed: left out, not marked down'],
+      [esc(o.labels.regulator), `${o.weights.regulator}%`, 'WHO-Listed Authority or maturity level 4: very high. Maturity level 3: high. On the transitional list only, or not listed: left out, not marked down'],
       [esc(o.labels.health), `${o.weights.health}%`, `WHO’s service coverage index (steps from ${from(s.health)}). It covers health services in general, because records on treatment are still too uneven to compare`],
     ])}
     <ul>
@@ -47,7 +47,7 @@ export function renderMethods(el, atlas, onBack) {
     <h3>How evidence is graded</h3>
     <p>Each entry is one country, one modality or disease area, and one stage or question. Its grade is worked out from the records behind it.</p>
     ${table(['Grade', 'Meaning'], Object.values(tax.tiers).map((t) => [esc(t.label), `${esc(t.meaning)}.`]))}
-    <p>“Not assessed” and “No public evidence” are different. The first means nobody has looked. The second means a search found nothing, which is not proof of absence.</p>
+    <p>“Not assessed” and “No public evidence” are different. The first means there is no record and no search by hand is logged, though an automatic scan may have looked and found nothing. The second means a search by hand found nothing, which is not proof of absence.</p>
     ${shelf ? table(['Kind of record', 'What counts', 'Shelf life'], Object.entries(names).filter(([k]) => shelf[k]).map(([k, [n, what]]) => [n, `${what}.`, `${shelf[k]} months`])) : ''}
     <p>Most records have not been checked by a person. Where one has, the record says so.</p>
 
@@ -75,7 +75,7 @@ export function renderMethods(el, atlas, onBack) {
       <li>ClinicalTrials.gov leans towards the US. China, India and much of the Middle East and Africa will look thinner than they are.</li>
       <li>Manufacturing evidence comes mostly from WHO’s prequalification lists, which favour makers that supply global health programmes. Large producers that do not take part are under-shown.</li>
       <li>FDA registration covers only sites that supply the US.</li>
-      <li>Much treatment evidence is what governments told WHO about themselves.</li>
+      <li>Much treatment evidence is what governments told WHO about themselves in 2021. It is past its shelf life, so profiles count it apart from current records.</li>
       <li>Some regions have been searched in more depth than others, so more evidence can mean more searching.</li>
     </ul>
 
