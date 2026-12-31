@@ -4,6 +4,7 @@ import { answer, asOf, headlineSources } from './profile.js';
 import { OVERVIEW } from './layers.js';
 import { chip, openRecords, recordList } from './records.js';
 import { day, esc, reportLink } from './text.js';
+import { tradeCard, tradeDetail } from './trade.js';
 
 const n = (x) => x.toLocaleString('en-GB');
 const pc = (x) => (x > 0 && x < 0.1 ? `${(100 * x).toFixed(1)}%` : `${Math.round(100 * x)}%`);
@@ -43,7 +44,7 @@ function summary(atlas, c) {
     const s = c.profile[q];
     return `<div class="fact ${s.status}"><dt>${esc(heading)}</dt><dd><strong>${esc(s.headline)}</strong><span>${esc(s.note)}</span><small>Data as of ${esc(asOf(atlas, headlineSources(q, s)))}</small></dd></div>`;
   };
-  return `${band(atlas, c)}<dl class="card">${Object.entries(headings).map(row).join('')}</dl>
+  return `${band(atlas, c)}<dl class="card">${Object.entries(headings).map(row).join('')}</dl>${tradeCard(atlas, c)}
     <p class="muted">Every country has the same headings. This is an indicative picture from public sources. A gap means this site has no evidence yet.</p>`;
 }
 
@@ -106,6 +107,7 @@ function detail(atlas, c, layer, iso3) {
   if (layer.theme === 'manufacturing' || layer.theme === 'treatment') return evidence(atlas, c, layer, iso3);
   if (layer.theme === 'trials' && layer.item !== 'all') return research(atlas, c, layer);
   if (layer.theme === 'coverage') return coverage(atlas, c);
+  if (layer.theme === 'trade') return tradeDetail(atlas, c, layer);
   if (!c.profile) return '<p>The country summary arrives with the next data build.</p>';
   if (layer.theme === 'regulatory') {
     const near = Object.values(atlas.countries).filter((x) => c.region && x.region === c.region);
@@ -115,10 +117,10 @@ function detail(atlas, c, layer, iso3) {
   return summary(atlas, c);
 }
 
-export function renderPanel(el, atlas, iso3, layer, { onClose, onProfile, onCompare, onItem, onAxis }) {
+export function renderPanel(el, atlas, iso3, layer, { onClose, onProfile, onCompare, onItem, onAxis, onTrade, onCountry }) {
   const c = atlas.countries[iso3];
   const stage = layer.axis && layer.axis !== 'any' ? `, ${layer.theme === 'treatment' ? layer.axisLabel.toLowerCase() : layer.axisLabel}` : '';
-  const title = { regulatory: 'Regulatory standing', coverage: 'Evidence coverage', trials: layer.item === 'all' ? 'Drug and biologic trials' : `Trials: ${layer.itemLabel}`, manufacturing: `Manufacturing: ${layer.itemLabel}${stage}`, treatment: `Treatment: ${layer.itemLabel}${stage}` }[layer.theme];
+  const title = { regulatory: 'Regulatory standing', coverage: 'Evidence coverage', trials: layer.item === 'all' ? 'Drug and biologic trials' : `Trials: ${layer.itemLabel}`, manufacturing: `Manufacturing: ${layer.itemLabel}${stage}`, treatment: `Treatment: ${layer.itemLabel}${stage}`, trade: layer.label }[layer.theme];
   el.innerHTML = `<header><h2>${esc(c.name)}</h2><button id="close">Close</button></header>
     ${title ? `<p class="subject">${esc(title)}</p>` : ''}${detail(atlas, c, layer, iso3)}
     <p class="actions"><button id="full">Full profile and records</button> <button id="versus">Compare</button></p>
@@ -131,4 +133,6 @@ export function renderPanel(el, atlas, iso3, layer, { onClose, onProfile, onComp
   el.querySelector('#versus').onclick = onCompare;
   for (const b of el.querySelectorAll('[data-pick]')) b.onclick = () => onItem(b.dataset.pick);
   for (const b of el.querySelectorAll('[data-axis]')) b.onclick = () => onAxis(b.dataset.axis);
+  for (const b of el.querySelectorAll('[data-trade]')) b.onclick = () => onTrade(b.dataset.trade);
+  for (const b of el.querySelectorAll('[data-iso]')) b.onclick = () => onCountry(b.dataset.iso);
 }
