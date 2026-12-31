@@ -6,7 +6,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import './style.css';
 import { Map as GlobeMap, NavigationControl, setWorkerUrl } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
-import { colour, HATCH, makeLayers } from './layers.js';
+import { colour, GLOBE, HATCH, makeLayers } from './layers.js';
 import { day, esc, renderPanel } from './panel.js';
 import { makeSearch } from './search.js';
 
@@ -30,9 +30,32 @@ let map = null;
 let selected = null;
 let drawn = false; // the globe accepts changes only once it has loaded
 
-const option = (l) => `<option value="${l.id}" ${l.ready ? '' : 'disabled'}>${esc(l.option ?? l.label)}${l.ready ? '' : ' (after first refresh)'}</option>`;
-const groups = [...new Set(layers.map((l) => l.group ?? 'Overview'))];
-$('layer').innerHTML = groups.map((g) => `<optgroup label="${g}">${layers.filter((l) => (l.group ?? 'Overview') === g).map(option).join('')}</optgroup>`).join('');
+// Three menus: what to show, then for which modality or area, then at which stage. The last two hide when unused.
+const options = (items, value) => items.map(([v, t]) => `<option value="${v}" ${v === value ? 'selected' : ''}>${esc(t)}</option>`).join('');
+function menus() {
+  const mine = layers.filter((l) => l.theme === layer.theme && l.ready);
+  const items = [...new Map(mine.filter((l) => l.item).map((l) => [l.item, l])).values()];
+  const groups = [...new Set(items.map((l) => l.group))];
+  const axes = mine.filter((l) => l.item === layer.item && l.axis);
+  const list = (g) => options(items.filter((l) => l.group === g).map((l) => [l.item, l.itemLabel]), layer.item);
+  $('theme').innerHTML = options(Object.entries(GLOBE).filter(([t]) => layers.some((l) => l.theme === t && l.ready)), layer.theme);
+  $('item').innerHTML = groups.map((g) => (g ? `<optgroup label="${g}">${list(g)}</optgroup>` : list(g))).join('');
+  $('axis').innerHTML = options(axes.map((l) => [l.axis, l.axisLabel]), layer.axis);
+  $('item').parentElement.hidden = !items.length;
+  $('axisname').textContent = layer.theme === 'treatment' ? 'Question' : 'Stage';
+  $('axis').parentElement.hidden = axes.length < 2;
+}
+
+// Keeps the modality, area or stage where the new choice also has it.
+function choose(theme, item, axis) {
+  const mine = layers.filter((l) => l.theme === theme && l.ready);
+  const same = mine.filter((l) => l.item === item);
+  const pool = same.length ? same : mine;
+  layer = pool.find((l) => l.axis === axis) ?? pool[0];
+  menus();
+  draw();
+  share();
+}
 $('names').innerHTML = list.map(([, c]) => `<option value="${esc(c.name)}">`).join('');
 $('asof').textContent = `Each layer and source shows its own date. Site built ${day(atlas.built_at.slice(0, 10))}.`;
 
@@ -104,11 +127,15 @@ const paint = () => ['match', ['get', 'iso3'], ...list.flatMap(([k, c]) => [k, c
 // Cells with at least one record of the country's own.
 const entries = (c, dim) => Object.entries(c.cells ?? {}).filter(([k, x]) => k.startsWith(dim) && x.evidence.length && !x.shared).length;
 
+function fillTable() {
+  // Overview columns always show; the chosen arena joins them, so the table matches the globe.
+  const cols = [...(layer.overview ? [] : [layer]), ...layers.filter((l) => l.ready && l.overview)];
+  $('table').innerHTML = `<table><thead><tr><th scope="col">Country</th>${cols.map((l) => `<th scope="col">${esc(l.label)}<span>as of ${esc(l.asOf)}</span></th>`).join('')}<th scope="col">Manufacturing entries</th><th scope="col">Treatment entries, excluding EU-wide approvals</th></tr></thead><tbody>${list.map(([k, c]) => `<tr><td><button data-iso="${k}">${esc(c.name)}</button></td>${cols.map((l) => `<td>${l.text(c)}</td>`).join('')}<td class="n">${entries(c, 'modality')}</td><td class="n">${entries(c, 'treatment')}</td></tr>`).join('')}</tbody></table>`;
+}
+
 function draw() {
   $('legend').innerHTML = `<h2>${layer.label}</h2><ul>${layer.legend.map(([b, t]) => `<li><i class="${b === -2 ? 'hatch' : ''}" style="background-color:${colour(b)}"></i>${t}</li>`).join('')}</ul><p class="date">Data as of ${esc(layer.asOf)}.</p><p>${layer.note}</p>`;
-  // Overview columns always show; the chosen arena joins them, so the table matches the globe.
-  const cols = [...(layer.group ? [layer] : []), ...layers.filter((l) => l.ready && !l.group)];
-  $('table').innerHTML = `<table><thead><tr><th scope="col">Country</th>${cols.map((l) => `<th scope="col">${esc(l.label)}<span>as of ${esc(l.asOf)}</span></th>`).join('')}<th scope="col">Manufacturing entries</th><th scope="col">Treatment entries, excluding EU-wide approvals</th></tr></thead><tbody>${list.map(([k, c]) => `<tr><td><button data-iso="${k}">${esc(c.name)}</button></td>${cols.map((l) => `<td>${l.text(c)}</td>`).join('')}<td class="n">${entries(c, 'modality')}</td><td class="n">${entries(c, 'treatment')}</td></tr>`).join('')}</tbody></table>`;
+  if (!$('table').hidden) fillTable();
   if (drawn) {
     map.setPaintProperty('land', 'fill-color', paint());
     map.setFilter('searched', searched());
@@ -120,16 +147,19 @@ function showTable(on) {
   $('map').hidden = $('legend').hidden = on;
   $('view').textContent = on ? 'Globe' : 'Table';
   $('view').setAttribute('aria-pressed', on);
-  if (!on) map?.resize();
+  if (on) fillTable();
+  else map?.resize();
   share();
 }
 
-$('layer').onchange = (e) => { layer = layers.find((l) => l.id === e.target.value); draw(); share(); };
+$('theme').onchange = (e) => choose(e.target.value, layer.item, layer.axis);
+$('item').onchange = (e) => choose(layer.theme, e.target.value, layer.axis);
+$('axis').onchange = (e) => choose(layer.theme, layer.item, e.target.value);
 $('search').onchange = (e) => { const typed = e.target.value.trim(), k = find(typed); if (k) select(k); else $('miss').textContent = typed ? `No country matches “${typed}”. Try the full name.` : ''; };
 $('view').onclick = () => showTable($('table').hidden);
 $('table').onclick = (e) => e.target.dataset.iso && select(e.target.dataset.iso);
 addEventListener('keydown', (e) => e.key === 'Escape' && selected && close());
-$('layer').value = layer.id;
+menus();
 draw();
 
 const start = (asked.get('country') ?? '').toUpperCase();

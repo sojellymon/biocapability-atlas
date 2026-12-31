@@ -33,6 +33,21 @@ Tiers are recalculated at each build, so evidence ages without anyone editing it
 
 Some official records are written by a connector, not by hand. EMA's list of centrally authorised medicines fills the approved axis for the 30 EU and EEA countries, with areas grouped by keyword from the disease terms EMA itself assigns. They stay `official` because the record names the disease. They are marked EU-wide and left out of the table's entry counts, because one shared authorisation says nothing particular to a country. The summary states how many are generics or biosimilars. WHO's prequalification lists fill manufacturing cells: medicines and APIs as `official`, because the pages state the manufacturing sites, and vaccines as `proxy`, because they state only the maker's country or, failing that, its regulator's.
 
+## Evidence coverage
+
+The globe's evidence coverage layer counts how many of four themes have data for a country. It measures how much is known, not how capable the country is, and it never feeds a tier.
+
+| Theme | Has data when |
+|---|---|
+| Regulator | The country is on a WHO list |
+| Research | At least 20 open drug and biologic trials (`coverage_min_trials` in `taxonomy.json`) |
+| Manufacturing | At least one manufacturing record, or one US-registered site |
+| Treatment | At least one treatment record; for EU and EEA countries this includes the shared EMA approvals |
+
+## The five globe layers
+
+Regulatory standing, drug and biologic trials, manufacturing evidence, treatment evidence, and evidence coverage. The manufacturing layer shows one modality at a time. Its "Any stage" view takes the highest tier across the four stages of that modality. Treatment has no such view, because approved, available and deliverable are separate questions. Other figures, such as US-registered sites and health service coverage, are in the country panel.
+
 ## Research activity
 
 Each modality and therapeutic area also has a band for open drug and biologic trials with a site in the country: Low (1 to 9), Medium (10 to 99) or High (100 or more). The bands are fixed so that a country's band does not move because another country changed. They are set in `activity_bands` in `taxonomy.json`.

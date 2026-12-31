@@ -31,6 +31,21 @@ def activity(trials: dict, bands: list[dict]) -> dict[str, dict]:
 
 
 SHARED = {"ema_medicines"}  # one authorisation covers all 30 EU and EEA countries
+THEMES = ("regulator", "research", "manufacturing", "treatment")
+
+
+def coverage(c: dict, min_trials: int) -> list[str]:
+    """Themes with enough data to describe. Measures how much is known, never how capable a country is."""
+    recorded = {key.split("/")[0] for key, cell in c.get("cells", {}).items() if cell["evidence"]}
+    has = {
+        "regulator": bool(c["regulatory"]),
+        "research": c.get("trials", {}).get("total", 0) >= min_trials,
+        "manufacturing": "modality" in recorded or bool(c.get("decrs", {}).get("sites")),
+        "treatment": "treatment" in recorded,
+    }
+    return [t for t in THEMES if has[t]]
+
+
 EMA_PAGE = "https://www.ema.europa.eu/en/medicines/download-medicine-data"
 
 
@@ -172,6 +187,7 @@ def build(today: date) -> dict:
                 if (iso3, key) in looked:
                     cell["searched_on"] = looked[iso3, key]
                 c["cells"][key] = cell
+        c["coverage"] = coverage(c, tax["coverage_min_trials"])
         out[iso3] = c
 
     as_of = {r["source_id"]: r["data_as_of"] for r in regulatory}

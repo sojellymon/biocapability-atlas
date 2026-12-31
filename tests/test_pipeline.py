@@ -111,6 +111,19 @@ class Activity(unittest.TestCase):
         self.assertEqual({k for k, c in atlas["countries"].items() if c.get("cells")}, curated | set(ema.EEA) | set(json.loads((common.REFRESHED / "who_pq.json").read_text(encoding="utf-8"))["countries"]))
 
 
+class Coverage(unittest.TestCase):
+    def test_each_theme_needs_its_own_data(self):
+        cell = {"evidence": [{}]}
+        self.assertEqual(build.coverage({"regulatory": []}, 20), [])
+        self.assertEqual(build.coverage({"regulatory": [], "trials": {"total": 19}}, 20), [])
+        self.assertEqual(build.coverage({"regulatory": [{}], "trials": {"total": 20}}, 20), ["regulator", "research"])
+        self.assertEqual(build.coverage({"regulatory": [], "decrs": {"sites": 1}}, 20), ["manufacturing"])
+        self.assertEqual(build.coverage({"regulatory": [], "cells": {"treatment/haem_onc/approved": cell}}, 20), ["treatment"])
+
+    def test_a_fruitless_search_is_not_coverage(self):
+        self.assertEqual(build.coverage({"regulatory": [], "cells": {"modality/vaccine/commercial_dp": {"evidence": []}}}, 20), [])
+
+
 class Ema(unittest.TestCase):
     def test_only_authorised_human_medicines_count(self):
         def med(area, status="Authorised", category="Human", generic="No", biosimilar="No"):
