@@ -14,6 +14,7 @@ import common  # noqa: E402
 import ctgov  # noqa: E402
 import decrs  # noqa: E402
 import ema  # noqa: E402
+import insight  # noqa: E402
 import openalex  # noqa: E402
 import who_ncd  # noqa: E402
 import who_pq  # noqa: E402
@@ -131,6 +132,51 @@ class Tags(unittest.TestCase):
         ]:
             with self.subTest(text):
                 self.assertEqual(self.tags("modalities", text), want)
+
+
+def country(total=0, industry=0, area=None, cells=None, **more):
+    return {"name": "X", "regulatory": [], "cells": cells or {}, **more,
+            "trials": {"total": total, "recruiting": 0, "industry": industry, "other": 0, "phase": {}, "modality": {}, "area": area or {}}}
+
+
+class Profile(unittest.TestCase):
+    TAX = taxonomy()
+    RULES = TAX["profile_rules"] | {"min_trials": TAX["coverage_min_trials"]}
+
+    def test_every_country_gets_every_question(self):
+        for c in (country(), country(500, 400, {"infect": 100}), {"name": "Y", "regulatory": []}):
+            p = insight.profile(c, insight.average({"A": country(100, 50, {"infect": 5})}), self.TAX)
+            self.assertEqual(list(p), list(self.TAX["profile_questions"]))
+            for answer in p.values():
+                self.assertTrue(answer["short"] and answer["lines"])
+
+    def test_average_pools_every_listing(self):
+        avg = insight.average({"A": country(90, 90, {"infect": 9}), "B": country(10, 0, {"infect": 1}), "C": {"name": "C"}})
+        self.assertEqual((avg["industry"], avg["area"]["infect"]), (0.9, 0.1))
+
+    def test_standing_out_needs_trials_and_share(self):
+        avg = {"area": {"infect": 0.1, "rare": 0.1}, "modality": {}}
+        found = lambda n, area: [s["key"] for s in insight.standouts(country(n, 0, area)["trials"], avg, self.RULES)]  # noqa: E731
+        self.assertEqual(found(60, {"infect": 10, "rare": 9}), ["infect"])  # 10 trials and 1.7 times; 9 is too few
+        self.assertEqual(found(100, {"infect": 14}), [])  # 1.4 times
+        self.assertEqual(found(19, {"infect": 19}), [])  # too few trials in all
+
+    def test_no_percentages_below_the_minimum(self):
+        answer = insight.research(country(19, 10), {"industry": 0.6, "phase": {}}, self.RULES)
+        self.assertEqual(answer["status"], "thin")
+        self.assertNotIn("%", " ".join(text for text, _ in answer["lines"]) + answer["short"])
+
+    def test_shared_approvals_are_not_a_countrys_own_evidence(self):
+        cell = {"tier": "T1", "shared": True, "evidence": [ev(src="ema_medicines")]}
+        c = country(cells={"treatment/infect/approved": cell})
+        self.assertEqual(insight.certainty(c, self.TAX)["status"], "none")
+        self.assertIn("EU-wide", insight.treatment(c, self.TAX, {"total": 5})["lines"][0][0])
+
+    def test_trials_and_empty_searches_are_not_manufacturing(self):
+        c = country(500, 1, cells={"modality/vaccine/commercial_dp": {"tier": "T0", "evidence": []}})
+        answer = insight.manufacturing(c, self.TAX)
+        self.assertEqual(answer["status"], "none")
+        self.assertIn("not proof of absence", answer["lines"][0][0])
 
 
 class Activity(unittest.TestCase):
