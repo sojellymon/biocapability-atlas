@@ -1,5 +1,6 @@
 import contextlib
 import io
+import json
 import sys
 import tempfile
 import unittest
@@ -13,6 +14,8 @@ import common  # noqa: E402
 import ctgov  # noqa: E402
 import decrs  # noqa: E402
 import ema  # noqa: E402
+import openalex  # noqa: E402
+import who_pq  # noqa: E402
 import who_uhc  # noqa: E402
 from common import rows, taxonomy  # noqa: E402
 
@@ -105,7 +108,7 @@ class Activity(unittest.TestCase):
         with_trials = [c for c in atlas["countries"].values() if c.get("activity")]
         self.assertGreater(len(with_trials), 100)
         curated = {r["iso3"] for r in rows("evidence.csv") + rows("searched.csv")}
-        self.assertEqual({k for k, c in atlas["countries"].items() if c.get("cells")}, curated | set(ema.EEA))
+        self.assertEqual({k for k, c in atlas["countries"].items() if c.get("cells")}, curated | set(ema.EEA) | set(json.loads((common.REFRESHED / "who_pq.json").read_text(encoding="utf-8"))["countries"]))
 
 
 class Ema(unittest.TestCase):
@@ -161,6 +164,59 @@ class Decrs(unittest.TestCase):
         for c in atlas["countries"].values():
             for cell in c.get("cells", {}).values():
                 self.assertNotIn("fda_decrs", [e["source_id"] for e in cell["evidence"]])
+
+
+class OpenAlex(unittest.TestCase):
+    def test_window_is_whole_months(self):
+        self.assertEqual(openalex.window(date(2026, 12, 31)), ("2024-12-01", "2026-11-30"))
+        self.assertEqual(openalex.window(date(2027, 1, 3)), ("2025-01-01", "2026-12-31"))
+
+    def test_counts_by_country(self):
+        groups = [{"key_display_name": n, "count": c} for n, c in (("Egypt", 3), ("Unknown", 9))]
+        self.assertEqual(openalex.counts(groups, {"egypt": "EGY"}), {"EGY": 3})
+
+    def test_articles_never_touch_a_cell(self):
+        for c in build.build(TODAY)["countries"].values():
+            for cell in c.get("cells", {}).values():
+                self.assertNotIn("openalex", [e["source_id"] for e in cell["evidence"]])
+
+
+class WhoPrequalification(unittest.TestCase):
+    LOOKUP = {"india": "IND", "china": "CHN"}
+
+    def test_table(self):
+        page = ('<table><tr><th>INN<!-- x --> <span>Sort descending</span></th><th>Applicant</th></tr>'
+                '<tr><td><a href="/prequal/medicines/x">Oxytocin</a></td><td>A &amp; B</td></tr></table>')
+        self.assertEqual(list(who_pq.table(page)), [({"INN": "Oxytocin", "Applicant": "A & B"}, "/prequal/medicines/x")])
+        self.assertEqual(list(who_pq.table("<p>moved</p>")), [])
+
+    def test_only_the_right_kind_of_site_counts(self):
+        site = '<div class="field field--name-field-country-tx field__item">{}</div>'
+        page = (site.format("Applicant land") + '<div class="site-details-activity-container"><div>API Manufacturing Site(s)</div>' + site.format("China")
+                + '<div class="site-details-activity-container"><div>FPP Manufacturing Site(s)</div>' + site.format("India"))
+        self.assertEqual(who_pq.countries_on(page, "api", self.LOOKUP), ["CHN"])
+        self.assertEqual(who_pq.countries_on(page, "fpp", self.LOOKUP), ["IND"])
+
+    def test_vaccine_country_falls_back_to_a_national_regulator(self):
+        def field(name, value):
+            return f'<div class="field field--name-field-vwa-{name} x"><div class="field__item">{value}</div></div>'
+        nra = field("nra", "CDSCO") + field("nra-country", "India")
+        self.assertEqual(who_pq.countries_on(field("manufacturer-country", "China") + nra, "vaccine", self.LOOKUP), ["CHN"])
+        self.assertEqual(who_pq.countries_on(nra, "vaccine", self.LOOKUP), ["IND"])
+        ema_led = field("nra", "European Medicines Agency") + field("nra-country", "India")
+        self.assertEqual(who_pq.countries_on(ema_led, "vaccine", self.LOOKUP), [])
+
+    def test_items(self):
+        fpp = {"Product Type": "Finished Pharmaceutical Product", "INN, Dosage Form and Strength": "Zidovudine", "Dosage Form": "Tablet"}
+        self.assertEqual(who_pq.item("fpp", fpp), "sm_dp")
+        self.assertEqual(who_pq.item("fpp", fpp | {"Dosage Form": "Solution for injection"}), "fillfinish")
+        self.assertIsNone(who_pq.item("fpp", fpp | {"Product Type": "Biotherapeutic Product"}))
+        self.assertIsNone(who_pq.item("vaccine", {"Commercial Name": "Comirnaty"}))
+
+    def test_vaccine_makers_are_proxies(self):
+        rows_ = build.who_pq_evidence({"source_id": "who_pq", "data_as_of": "2026-12-31", "countries": {
+            "IND": {"vaccine/vaccine/commercial_dp": 2, "api/sm_api/commercial_ds": 1}}})
+        self.assertEqual([r["evidence_class"] for r in rows_], ["proxy", "official"])
 
 
 class Uhc(unittest.TestCase):
