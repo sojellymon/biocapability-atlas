@@ -9,15 +9,17 @@ permissions:
   id-token: write
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false # let a deploy finish; only the newest waiting run follows it
 jobs:
   deploy:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.pages.outputs.page_url }}
+      url: ${{ steps.pages.outputs.page_url || steps.retry.outputs.page_url }}
     steps:
+      # Always build the newest main, so re-running an old run cannot put an older site back.
       - uses: actions/checkout@v7
+        with: { ref: main }
       - uses: actions/setup-python@v7
         with: { python-version: '3.13' }
       - uses: actions/setup-node@v7
@@ -27,7 +29,19 @@ jobs:
       - run: npm ci && npm run build
         working-directory: web
       - uses: actions/configure-pages@v6
+      # A re-run keeps the artifacts of earlier attempts, so each attempt needs its own name.
       - uses: actions/upload-pages-artifact@v5
-        with: { path: web/dist }
+        with:
+          name: github-pages-${{ github.run_attempt }}
+          path: web/dist
       - id: pages
+        continue-on-error: true
         uses: actions/deploy-pages@v5
+        with: { artifact_name: 'github-pages-${{ github.run_attempt }}' }
+      # GitHub sometimes does not list a new artifact straight away. Wait, then try once more.
+      - if: steps.pages.outcome == 'failure'
+        run: sleep 30
+      - id: retry
+        if: steps.pages.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        with: { artifact_name: 'github-pages-${{ github.run_attempt }}' }
