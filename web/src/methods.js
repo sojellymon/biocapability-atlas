@@ -76,11 +76,11 @@ export function renderMethods(el, atlas, onBack) {
     ${bands(atlas)}
 
     <h3 id="data">Download the data</h3>
-    <p><a href="${DOWNLOAD}" download>Download the data</a> (a zip of four spreadsheets and a README): countries, graded entries, the records behind them, and the sources. It holds every country, whatever filters are set on the table.</p>
+    <p><a href="${DOWNLOAD}" download>Download the data</a> (a zip of five spreadsheets and a README): countries, graded entries, the records behind them, trade, and the sources. It holds every country, whatever filters are set on the table.</p>
     <ul>
       <li>The atlas’s own work, meaning its grades, bands, summaries and selection, is under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>. Reuse it with credit, but not commercially.</li>
-      <li>Facts and figures from the sources stay under each source’s own terms, which the download lists.</li>
-      <li>As we read them, WHO’s terms do not let us pass on its datasets. Its service coverage index, treatment survey and prequalification counts are shown here but left out of the download. Trade figures are not in it yet.</li>
+      <li>Facts and figures from the sources stay under each source’s own terms, which the download lists. Trade figures are from CEPII’s BACI, under the <a href="https://www.data.gouv.fr/pages/legal/licences/etalab-2-0" target="_blank" rel="noopener">Etalab Open Licence 2.0</a>.</li>
+      <li>As we read them, WHO’s terms do not let us pass on its datasets. Its service coverage index, treatment survey and prequalification counts are shown here but left out of the download.</li>
     </ul>
 
     <h3>Report a mistake or suggest a source</h3>

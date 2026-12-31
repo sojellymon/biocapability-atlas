@@ -721,6 +721,14 @@ class Download(unittest.TestCase):
     def test_every_record_has_its_source_listed(self):
         self.assertLessEqual({r["source_id"] for r in self.sheets["evidence.csv"]}, {r["source_id"] for r in self.sheets["sources.csv"]})
 
+    def test_trade_matches_the_snapshot(self):
+        snap = json.loads((common.REFRESHED / "trade.json").read_text(encoding="utf-8"))
+        flows = [f for c in snap["countries"].values() for ways in c.values() for f in ways.values()]
+        sheet = self.sheets["trade.csv"]
+        self.assertEqual(len(sheet), sum(len(f["years"]) + len(f.get("partners", [])) for f in flows))
+        self.assertAlmostEqual(sum(r["value_usd_thousands"] for r in sheet), sum(t["value"] for f in flows for t in [*f["years"].values(), *f.get("partners", [])]), places=2)
+        self.assertNotIn("baci", {r["source_id"] for r in self.sheets["evidence.csv"]})
+
     def test_no_text_runs_as_a_formula(self):
         for name, sheet in self.sheets.items():
             for r in sheet:
@@ -733,7 +741,7 @@ class Download(unittest.TestCase):
             download.write(self.atlas, self.terms, path)
             with zipfile.ZipFile(path) as z:
                 self.assertIsNone(z.testzip())
-                self.assertEqual(len(z.namelist()), 5)
+                self.assertEqual(len(z.namelist()), 6)
                 self.assertIn(download.LICENCE_URL, z.read("biocapability-atlas/README.txt").decode("utf-8-sig"))
 
 
