@@ -17,6 +17,7 @@ import ema  # noqa: E402
 import fda_labels  # noqa: E402
 import insight  # noqa: E402
 import openalex  # noqa: E402
+import overview  # noqa: E402
 import population  # noqa: E402
 import trends  # noqa: E402
 import who_ncd  # noqa: E402
@@ -191,6 +192,48 @@ class Profile(unittest.TestCase):
         answer = insight.manufacturing(c, self.TAX)
         self.assertEqual(answer["status"], "none")
         self.assertIn("not proof of absence", answer["lines"][0][0])
+
+
+class Overview(unittest.TestCase):
+    TAX = taxonomy()
+    RULES = TAX["overview"]
+
+    def make(self, trials, sites=0, cells=None, **more):
+        return country(trials, 0, cells=cells, decrs={"sites": sites}, **more)
+
+    def band(self, c, iso3="X"):
+        return overview.band(iso3, c, self.RULES, self.TAX["coverage_min_trials"])
+
+    def test_settings_fit_together(self):
+        self.assertEqual(sum(self.RULES["weights"].values()), 100)
+        self.assertEqual(len(self.RULES["cuts"]) + 1, len(self.RULES["bands"]))
+        self.assertEqual(set(self.RULES["weights"]), set(self.RULES["labels"]))
+
+    def test_thin_evidence_gives_no_band_and_never_a_low_one(self):
+        for c in (self.make(19, 500), self.make(5000), self.make(0)):
+            found = self.band(c)
+            self.assertIsNone(found["band"])
+            self.assertTrue(found["why"])
+        self.assertIsNone(self.band(self.make(5000, 500), "PRI")["band"])
+
+    def test_trials_never_count_as_manufacturing(self):
+        self.assertNotIn("manufacturing", self.band(self.make(9999))["themes"])
+
+    def test_an_unlisted_regulator_is_left_out_not_counted_as_zero(self):
+        c = self.make(2000, 150, openalex={"modality": {"mab": 1500}})
+        self.assertEqual(self.band(c)["band"], 4)
+        self.assertNotIn("regulator", self.band(c)["themes"])
+
+    def test_signals_count_half_and_shared_approvals_not_at_all(self):
+        cell = lambda tier, **more: {"tier": tier, "evidence": [ev()], **more}  # noqa: E731
+        self.assertEqual(overview.modalities({"modality/a/x": cell("T3"), "modality/a/y": cell("T1"), "modality/b/x": cell("T3")}), 1.5)
+        self.assertEqual(overview.modalities({"modality/a/x": cell("T1", shared=True), "treatment/infect/approved": cell("T1"), "modality/c/x": {"tier": "T0", "evidence": []}}), 0)
+
+    def test_every_band_can_be_reached_and_no_total_is_published(self):
+        low = self.make(20, 1, uhc={"value": 30, "year": 2023})
+        top = self.make(9999, 999, regulatory=[{"status": "WLA"}], uhc={"value": 90, "year": 2023}, openalex={"modality": {"a": 9999}})
+        self.assertEqual((self.band(low)["band"], self.band(top)["band"]), (0, 4))
+        self.assertEqual(set(self.band(top)), {"band", "themes"})
 
 
 class Trends(unittest.TestCase):

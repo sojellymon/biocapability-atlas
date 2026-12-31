@@ -134,7 +134,7 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
 #panel .actions { margin: 14px 0; }
 #page .headline { font-size: 28px; line-height: 1.2; font-weight: 700; margin: 4px 0; }
 .quiet { color: var(--muted); }
-#filters .col { display: none; }
+#filters .col { display: none !important; }
 @media (max-width: 720px) {
   /* 16px inputs, or iPhones zoom in when one is tapped. */
   select, input { font-size: 16px; }
@@ -163,10 +163,9 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
   #page { padding: 14px 14px 40px; }
   #page h2 { font-size: 34px; }
   /* One table column at a time, chosen by heading. */
-  #filters .col:not(.mapped) { display: flex; }
   #filters label:has(select) { display: flex; align-items: center; flex: 1 1 100%; min-width: 0; }
   #filters select { flex: 1; min-width: 0; }
-  #filters .col { order: -1; }
+  #filters .col { display: flex !important; order: -1; }
   #table { padding: 0 12px 24px; }
   #table .off { display: none; }
   #rows td:first-child { width: 42%; }
@@ -178,3 +177,10 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
   .compare td { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 10px; }
   .compare td::before { content: attr(data-c); font-weight: 700; }
 }
+.band { padding: 12px 0 14px; border-top: 1px solid var(--line); }
+.band dl { margin: 8px 0 0; }
+.band dl div { display: grid; grid-template-columns: 128px 1fr; gap: 0 14px; padding: 3px 0; font-size: 15px; }
+.band dt { font-style: italic; }
+.band dd { margin: 0; }
+#panel .band .headline { color: var(--red); margin: 0; }
+#panel .band .quiet { color: var(--muted); }

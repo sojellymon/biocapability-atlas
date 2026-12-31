@@ -9,6 +9,21 @@
   "activity_bands": [{"label": "Low", "from": 1}, {"label": "Medium", "from": 10}, {"label": "High", "from": 100}],
   "coverage_min_trials": 20,
   "profile_rules": {"standout_trials": 10, "standout_times": 1.5, "highlight_starts": 500, "region_countries": 5},
+  "overview": {
+    "bands": ["Early", "Developing", "Established", "Strong", "Leading"],
+    "weights": {"research": 35, "manufacturing": 35, "regulator": 15, "health": 15},
+    "labels": {"research": "R&D", "manufacturing": "Manufacturing", "regulator": "Regulator", "health": "Health service coverage"},
+    "steps": {
+      "trials": [20, 100, 500, 2000],
+      "articles": [20, 100, 400, 1500],
+      "modalities": [0.5, 1.5, 3, 5],
+      "sites": [1, 10, 50, 150],
+      "health": [40, 60, 80]
+    },
+    "regulator": {"WLA": 4, "ML4": 4, "ML3": 3},
+    "cuts": [1.5, 2.0, 2.8, 3.4],
+    "unbanded": {"PRI": "FDA's register lists no sites under Puerto Rico separately from the US, so its manufacturing cannot be placed."}
+  },
   "profile_questions": {
     "regulator": "How is the regulator rated?",
     "research": "What is researched, and by whom?",
