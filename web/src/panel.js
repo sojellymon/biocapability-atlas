@@ -1,9 +1,6 @@
-const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (ch) => `&#${ch.charCodeAt(0)};`);
-// 2026-12-31 -> 31 Dec 2026; 2026-12 -> Dec 2026; anything else is left alone
-export const day = (s) => {
-  const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(s ?? '');
-  return m ? new Date(Date.UTC(m[1], m[2] - 1, m[3] ?? 1)).toLocaleDateString('en-GB', { day: m[3] ? 'numeric' : undefined, month: 'short', year: 'numeric', timeZone: 'UTC' }) : (s ?? '');
-};
+import { glance } from './profile.js';
+import { day, esc } from './text.js';
+
 const PHASES = { EARLY_PHASE1: 'Early phase 1', PHASE1: 'Phase 1', PHASE2: 'Phase 2', PHASE3: 'Phase 3', PHASE4: 'Phase 4', NA: 'No phase given' };
 
 const chip = (tax, tier, key, shared) => {
@@ -49,7 +46,7 @@ function bars(counts, label, total, order) {
   return list.map(([k, n]) => `<div class="bar"><span>${esc(label(k))}</span><b style="width:${(100 * n) / total}%"></b><span>${n.toLocaleString('en-GB')}</span></div>`).join('');
 }
 
-export function renderPanel(el, atlas, iso3, onClose) {
+export function renderPanel(el, atlas, iso3, onClose, onProfile) {
   const c = atlas.countries[iso3];
   const { taxonomy: tax, sources } = atlas;
   const link = (id) => `<a href="${esc(sources[id].url)}" target="_blank" rel="noopener">${esc(sources[id].name)}</a>`;
@@ -60,6 +57,7 @@ export function renderPanel(el, atlas, iso3, onClose) {
   const used = new Set([...c.regulatory.map((r) => r.source_id), ...Object.values(c.cells ?? {}).flatMap((x) => x.evidence.map((e) => e.source_id)), ...(t ? ['ctgov'] : []), ...(c.uhc ? ['who_uhc'] : []), ...(sources.fda_decrs?.data_as_of ? ['fda_decrs'] : [])]);
 
   el.innerHTML = `<header><h2>${esc(c.name)}</h2><button id="close">Close</button></header>
+    ${glance(atlas, c)}
     <h3>Regulator</h3>
     ${reg || '<p>On neither WHO list (WHO-Listed Authorities, or maturity levels 3 and 4).</p><p class="muted">WHO lists only the regulators it has assessed or designated. This is not a finding that the regulator is weak.</p>'}
     <p class="muted">This is an indicative picture built from public sources. It sharpens as sources are added and refreshed. Records are not individually checked by a person unless marked. Research activity counts open drug and biologic trials with a site here (in brackets); it shows neither manufacturing nor access to treatment.</p>
@@ -84,6 +82,7 @@ export function renderPanel(el, atlas, iso3, onClose) {
   el.hidden = false;
   el.scrollTop = 0;
   el.querySelector('#close').onclick = onClose;
+  el.querySelector('#full')?.addEventListener('click', onProfile);
   for (const b of el.querySelectorAll('button.chip')) {
     b.onclick = () => {
       const wasOpen = b.getAttribute('aria-expanded') === 'true';
@@ -107,4 +106,3 @@ export function renderPanel(el, atlas, iso3, onClose) {
     };
   }
 }
-export { esc };

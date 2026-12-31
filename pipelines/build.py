@@ -7,6 +7,7 @@ from collections import defaultdict
 from datetime import date
 from urllib.parse import urlencode
 
+import insight
 from common import REFRESHED, ROOT, now, rows, taxonomy
 from fda_labels import PHRASES, URL, search, spellings
 
@@ -238,6 +239,11 @@ def build(today: date) -> dict:
         c["coverage"] = coverage(c, tax["coverage_min_trials"])
         out[iso3] = c
 
+    avg = insight.average(out)
+    ema = (snapshots.get("ema") or {"countries": {}})["countries"]
+    for iso3, c in out.items():
+        c["profile"] = insight.profile(c, avg, tax, ema.get(iso3))
+
     as_of = {r["source_id"]: r["data_as_of"] for r in regulatory}
     as_of |= {s["source_id"]: s["data_as_of"] for s in snapshots.values() if s}
     for e in evidence:
@@ -247,6 +253,7 @@ def build(today: date) -> dict:
         "taxonomy": {k: v for k, v in tax.items() if k != "shelf_life_months"},
         "sources": {k: {"name": v["name"], "url": v["url"], "cadence": v["cadence"], "data_as_of": as_of.get(k, "")}
                     for k, v in sources.items() if v["status"] == "live"},
+        "average": avg,
         "countries": out,
     }
 

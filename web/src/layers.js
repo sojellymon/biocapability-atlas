@@ -1,4 +1,4 @@
-import { day } from './panel.js';
+import { day } from './text.js';
 
 // Each layer maps a country to a colour, a legend and a plain-words value.
 // The lightest means most. Every step has at least 3:1 contrast with NONE.

@@ -7,8 +7,10 @@ import './style.css';
 import { Map as GlobeMap, NavigationControl, setWorkerUrl } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { colour, GLOBE, HATCH, makeLayers } from './layers.js';
-import { day, esc, renderPanel } from './panel.js';
+import { renderPanel } from './panel.js';
+import { renderProfile } from './profile.js';
 import { makeSearch } from './search.js';
+import { day, esc } from './text.js';
 
 setWorkerUrl(workerUrl);
 const $ = (id) => document.getElementById(id);
@@ -78,14 +80,16 @@ function share() {
   const p = new URLSearchParams();
   if (selected) p.set('country', selected);
   if (layer !== layers[0]) p.set('layer', layer.id);
-  if (!$('table').hidden && map) p.set('view', 'table');
+  if (!$('profile').hidden) p.set('view', 'profile');
+  else if (!$('table').hidden && map) p.set('view', 'table');
   history.replaceState(null, '', `${location.pathname}${location.search}${p.size ? `#${p}` : ''}`);
 }
 
 function select(iso3) {
   selected = iso3;
   $('miss').textContent = '';
-  renderPanel($('panel'), atlas, iso3, close);
+  renderPanel($('panel'), atlas, iso3, close, () => showProfile(true));
+  if (!$('profile').hidden) showProfile(true);
   document.body.classList.add('open');
   map?.resize();
   $('panel').focus({ preventScroll: true });
@@ -107,6 +111,15 @@ function turnTo(iso3) {
       duration: matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 900,
     });
   }
+}
+
+// The full profile covers the globe or table and the panel; going back shows them as they were.
+function showProfile(on) {
+  if (on) renderProfile($('profile'), atlas, selected, () => showProfile(false));
+  $('profile').hidden = !on;
+  document.body.classList.toggle('reading', on);
+  if (on) { $('profile').scrollTop = 0; $('profile').focus({ preventScroll: true }); } else { map?.resize(); $('full')?.focus(); }
+  share();
 }
 
 function close() {
@@ -143,6 +156,7 @@ function draw() {
 }
 
 function showTable(on) {
+  if (!$('profile').hidden) showProfile(false);
   $('table').hidden = !on;
   $('map').hidden = $('legend').hidden = on;
   $('view').textContent = on ? 'Globe' : 'Table';
@@ -158,11 +172,13 @@ $('axis').onchange = (e) => choose(layer.theme, layer.item, e.target.value);
 $('search').onchange = (e) => { const typed = e.target.value.trim(), k = find(typed); if (k) select(k); else $('miss').textContent = typed ? `No country matches “${typed}”. Try the full name.` : ''; };
 $('view').onclick = () => showTable($('table').hidden);
 $('table').onclick = (e) => e.target.dataset.iso && select(e.target.dataset.iso);
-addEventListener('keydown', (e) => e.key === 'Escape' && selected && close());
+addEventListener('keydown', (e) => e.key === 'Escape' && selected && ($('profile').hidden ? close() : showProfile(false)));
 menus();
 draw();
 
 const start = (asked.get('country') ?? '').toUpperCase();
+
+const open = (iso3) => { const full = asked.get('view') === 'profile'; select(iso3); if (full) showProfile(true); };
 
 // Diagonal stripes, so "searched, nothing found" does not rest on colour alone.
 function stripes() {
@@ -196,7 +212,7 @@ try {
     draw(); // the layer may have changed while loading
     if (selected) turnTo(selected);
   });
-  if (atlas.countries[start]) select(start);
+  if (atlas.countries[start]) open(start);
   map.on('mousemove', 'land', (e) => {
     const p = e.features[0].properties, c = atlas.countries[p.iso3], tip = $('tip');
     map.getCanvas().style.cursor = c ? 'pointer' : '';
@@ -212,5 +228,5 @@ try {
   map = null;
   showTable(true);
   $('view').hidden = true;
-  if (atlas.countries[start]) select(start);
+  if (atlas.countries[start]) open(start);
 }
