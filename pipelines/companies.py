@@ -21,11 +21,14 @@ from who_pq import BASE
 LEGAL = (r"limited liability company|unlimited company|designated activity company|joint[- ]stock company|public limited company|"
          r"co\.?,? ?ltd|company|corporation|corp|limited|ltd|incorporated|inc|llc|l\.l\.c|lp|plc|gmbh|kgaa|kg|ag|se|dac|uc|ulc|"
          r"private|pvt|pte|pty|sdn\.? ?bhd|bhd|s\.? ?p\.? ?a|s\.? ?r\.? ?l|s\.? ?a\.? ?r\.? ?l|s\.? ?à\.? ?r\.? ?l|s\.? ?a\.? ?s|s\.? ?a\.? ?u|"
-         r"s\.? ?l\.? ?u|s\.? ?l|s\.? ?a|n\.? ?v|b\.? ?v|a/s|as|ab|oy|kft|d\.? ?o\.? ?o|hf|ehf|zrt|jsc|co|tbk|persero|m/s|uab|pt")
+         r"s\.? ?l\.? ?u|s\.? ?l|s\.? ?a|n\.? ?v|b\.? ?v|a/s|as|ab|oy|kft|d\.? ?o\.? ?o|hf|ehf|zrt|jsc|co|tbk|persero|m/s|uab|pt|l\.? ?p|s/a|a\.? ?s|fze|s\.? ?a\.? de c\.? ?v|aps|sas|srl|spa")
 TAIL = re.compile(rf"[\s,.&(]+(?:{LEGAL})[.)]*$", re.I)
+# What follows the legal form is a unit, plant, town or trading name: "Cipla Limited Goa", "Gland Pharma Limited-Dundigal".
+REST = re.compile(r"(?<=[\w)]{3})((?:\s+co)?[\s,.]+(?:limited|ltd|inc|incorporated|llc|gmbh(?:\s*&\s*co\.?,?\s*kg)?|corporation))\b(?!\s*[&(]).*$", re.I)
 HEAD = re.compile(r"^(?:m/s|pt|uab|jsc|as|nv|n\.v)\b\.?\s+|^joint[- ]stock company\s+", re.I)
 NOT_THE_MAKER = re.compile(r"\((?:diluent|suspended|intermediate)", re.I)  # WHO's own remarks beside a site
 EXAMPLES = 3
+LABEL = "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid="
 
 
 def fold(name: str) -> str:
@@ -38,10 +41,16 @@ def tidy(name: str) -> str:
     """The name without notes in brackets, a trailing address, or its legal form."""
     name = re.split(r"\s+\((?!p\)|pvt|pty|india|israel|china|australia|shenzhen|mumbai)|\s+t/a\s", " ".join(name.split()), flags=re.I)[0]
     name = re.split(r",\s+(?=[^,]*\d)", name)[0]
+    name = REST.sub(r"\1", name)
     short = HEAD.sub("", name).strip(" ,.")
     while (cut := TAIL.sub("", short).strip(" ,.&-")) != short and cut:
         short = cut
     return short
+
+
+def spoken(name: str) -> str:
+    """A name printed all in capitals, in ordinary letters. Short words may be initials, so they stay."""
+    return re.sub(r"[^\W\d_]{4,}", lambda m: m[0].capitalize(), re.sub(r"\b(AND|OF)\b", lambda m: m[0].lower(), name)) if name.isupper() else name
 
 
 class Names:
@@ -54,7 +63,7 @@ class Names:
         for start, company in self.starts:
             if any(key.startswith(start + " ") for key in keys):
                 return company or None
-        return tidy(name)
+        return spoken(tidy(name))
 
 
 def ema_records(snap: dict) -> Iterator[tuple]:
@@ -73,15 +82,24 @@ def who_records(snap: dict) -> Iterator[tuple]:
             yield iso3, name, p["items"][step], step, "proxy" if p["kind"] == "vaccine" else "official", snap["source_id"], (product.strip(" ,"), BASE + link)
 
 
+def us_records(snap: dict) -> Iterator[tuple]:
+    for iso3, firms in snap["countries"].items():
+        for name, makes in firms.items():
+            for cell, medicines in makes.items():
+                item, step = cell.split("/")
+                for medicine, label in medicines.items():
+                    yield iso3, name, item, step, "proxy", snap["source_id"], (medicine.capitalize(), LABEL + label)
+
+
 def by_country(records: Iterable[tuple], names: Names) -> dict[str, list[dict]]:
     """Companies per country, in alphabetical order, each with what records say it makes."""
     spelt: dict[str, Counter] = defaultdict(Counter)
     held: dict[tuple, dict[tuple, dict]] = defaultdict(lambda: defaultdict(dict))
     for iso3, name, item, step, cls, source, product in records:
-        company = names.company(name)
-        if not company:
+        company = names.company(name) or ""
+        if not re.search(r"[^\W\d_]{2}", company):
             continue
-        key = fold(company)
+        key = fold(company).replace("pharmaceuticals", "pharmaceutical").replace("solutions", "solution")
         spelt[key][company] += 1
         held[iso3, key][item, step, cls, source].setdefault(*product)
     # The commonest spelling; on a tie, the one with fewer capitals.

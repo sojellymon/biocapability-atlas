@@ -333,11 +333,26 @@ def files(atlas: dict) -> dict[str, dict]:
 
 
 def maker_records() -> Iterator[tuple]:
-    """Companies named as makers, from the sources that name them. Both are checked as live in build()."""
-    for name, records in (("ema_sites", companies.ema_records), ("who_makers", companies.who_records)):
+    """Companies named as makers, from the sources that name them. All are checked as live in build()."""
+    for name, records in (("ema_sites", companies.ema_records), ("who_makers", companies.who_records), ("us_labels", companies.us_records)):
         path = REFRESHED / f"{name}.json"
         if path.exists():
             yield from records(json.loads(path.read_text(encoding="utf-8")))
+
+
+# Snapshots the build reads by name. One per line, in alphabetical order, so that two new sources rarely touch the same line.
+SNAPSHOTS = (
+    "decrs",
+    "fda_approvals",
+    "fda_cgt",
+    "fda_vaccines",
+    "openalex",
+    "population",
+    "trends",
+    "trials",
+    "uhc",
+    "us_labels",
+)
 
 
 def build(today: date) -> dict:
@@ -351,7 +366,7 @@ def build(today: date) -> dict:
     interim = transitional(listed_interim, today)
 
     refreshed = {}
-    for key in ("trials", "trends", "population", "uhc", "decrs", "openalex", "fda_approvals", "fda_vaccines", "fda_cgt"):
+    for key in SNAPSHOTS:
         path = REFRESHED / f"{key}.json"
         refreshed[key] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
