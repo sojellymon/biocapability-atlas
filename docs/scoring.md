@@ -93,6 +93,21 @@ The average pools every country's trial listings, so a trial run in ten countrie
 
 Open trials are divided by the World Bank's latest mid-year population. The rate needs 20 trials, like any percentage. The pooled figure divides every country's listings by the combined population, so a trial in ten countries counts ten times. Small countries that join many multi-country trials will look high. Taiwan has no World Bank figure, so it has no rate.
 
+## Opening view
+
+A first visit shows four findings, one per theme. `insight.highlights` picks each by a fixed rule and prints the rule beside it, with its source and date.
+
+| Theme | Rule |
+|---|---|
+| Research trend | The largest rise and the largest fall in trial starts, among countries with at least 500 starts in the first three years (`highlight_starts`) |
+| Manufacturing | The modality with the most countries that have 10 open trials but no manufacturing evidence here |
+| Regulators | How many countries have a regulator on a WHO list |
+| This site | How many countries have data on all four themes |
+
+They describe change, gaps and coverage. None orders countries by capability.
+
+The manufacturing and treatment maps open on the entry where the most countries have records of their own, unless the reader has already chosen a modality or area.
+
 ## Methods page
 
 The site's methods page repeats these rules in plain words and takes its numbers from `taxonomy.json`. When a method change moves figures without new evidence, add a line at the top of `data/curated/changes.csv`; the page lists it under "What changed".

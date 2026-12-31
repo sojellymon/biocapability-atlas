@@ -14,6 +14,7 @@ import { renderPanel } from './panel.js';
 import { renderProfile } from './profile.js';
 import { makeSearch } from './search.js';
 import { day, esc } from './text.js';
+import { renderWelcome } from './welcome.js';
 
 setWorkerUrl(workerUrl);
 const $ = (id) => document.getElementById(id);
@@ -60,8 +61,9 @@ function menus() {
 function choose(theme, item, axis) {
   const mine = layers.filter((l) => l.theme === theme && l.ready);
   const same = mine.filter((l) => l.item === item);
-  const pool = same.length ? same : mine;
-  layer = pool.find((l) => l.axis === axis) ?? pool[0];
+  // A new theme opens on its fullest map, not on whichever comes first.
+  layer = same.find((l) => l.axis === axis) ?? same[0] ?? mine.reduce((a, b) => ((b.reach ?? 0) > (a.reach ?? 0) ? b : a));
+  welcome(false);
   menus();
   draw();
   share();
@@ -104,12 +106,14 @@ function address() {
 const NAMES = { table: 'Table', compare: 'Compare countries', modality: 'Modalities', methods: 'Methods and sources' };
 const view = () => page || ($('table').hidden ? '' : 'table');
 let shown = null; // the country and view last written to the address
+let depth = 0; // steps taken since arriving
 function write() {
   const now = `${selected ?? ''}|${view()}`;
-  const depth = history.state?.depth ?? 0;
+  const at = history.state?.depth ?? 0;
   // A new country or view is a step to go back from. Menus, filters and sorting only update the address.
-  if (shown !== null && now !== shown) history.pushState({ depth: depth + 1 }, '', address());
-  else history.replaceState({ depth }, '', address());
+  const step = shown !== null && now !== shown;
+  depth = step ? at + 1 : at;
+  history[step ? 'pushState' : 'replaceState']({ depth }, '', address());
   shown = now;
   const about = [view() === 'modality' ? atlas.taxonomy.modalities[modality].label : null, selected && ['', 'profile', 'table'].includes(view()) ? atlas.countries[selected].name : null, NAMES[view()]].filter(Boolean);
   document.title = [...about, 'BioCapability Atlas'].join(' · ');
@@ -147,6 +151,7 @@ function select(iso3) {
   if (!selected) from.panel = mark();
   selected = iso3;
   $('miss').textContent = '';
+  welcome(false);
   renderPanel($('panel'), atlas, iso3, close, () => showPage('profile'), () => showPage('compare'));
   if (page) showPage(page === 'compare' ? page : 'profile');
   document.body.classList.add('open');
@@ -175,6 +180,7 @@ function turnTo(iso3) {
 // Reading pages (a country's profile, or the methods) cover the globe or table; going back shows them as they were.
 function showPage(kind) {
   if (kind && !page) from.page = mark();
+  if (kind) welcome(false);
   const closing = page && !kind;
   page = kind;
   const back = leave;
@@ -274,7 +280,17 @@ function showTable(on) {
   share();
 }
 
+// Shown on arrival at the plain address, and again from the site's title. Any choice puts it away.
+function welcome(on) {
+  if (on === !$('welcome').hidden) return;
+  $('welcome').hidden = !on;
+  document.body.classList.toggle('hello', on);
+  if (on) renderWelcome($('welcome'), atlas, { onClose: () => { welcome(false); $('to-globe').focus(); }, onFind: () => $('search').focus() });
+  map?.resize();
+}
+
 function go(to) {
+  welcome(false);
   if (['compare', 'modality', 'methods'].includes(to)) return showPage(to);
   if (page) showPage('');
   if (map) showTable(to === 'table');
@@ -315,10 +331,12 @@ function restore(asked) {
   if (known && country !== selected) select(country);
   else if (!known && selected) close();
   if (next) showPage(next);
+  welcome(Boolean(map) && !location.hash);
 }
 settings(read());
 addEventListener('popstate', () => {
   const asked = read();
+  if (!history.state) history.replaceState({ depth: depth + 1 }, ''); // a link inside the site, not a step back
   settings(asked);
   shown = null; // this view is already a step, so it is not added again
   restore(asked);
