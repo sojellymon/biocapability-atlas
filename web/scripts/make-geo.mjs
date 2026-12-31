@@ -37,7 +37,7 @@ for (const f of fc.features) {
   f.geometry.coordinates = round(f.geometry.coordinates);
 }
 fs.writeFileSync('public/data/countries.geojson', JSON.stringify(fc));
-const rows = Object.values(iso.getAlpha3Codes()).map((a2) => iso.alpha2ToAlpha3(a2)).concat('XKX');
+const rows = Object.values(iso.getAlpha3Codes()).map((a2) => iso.alpha2ToAlpha3(a2)).filter((a3) => a3 !== 'XKK').concat('XKX');
 const seen = [...new Set(rows)].map((a) => [a, NAMES[a] ?? iso.getName(a, 'en')]).sort((x, y) => x[0].localeCompare(y[0]));
 fs.writeFileSync('../data/curated/countries.csv', 'iso3,name\n' + seen.map(([a, n]) => `${a},"${n}"`).join('\n') + '\n');
 console.log(fc.features.length, 'shapes;', seen.length, 'countries; unmatched:', fc.features.filter((f) => !f.properties.iso3).map((f) => f.properties.name).join(', '));
