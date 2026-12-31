@@ -68,3 +68,18 @@ So a tag that appears is usually right, but counts are too low, modality most of
 Conventions: stroke counts as cardiovascular, inflammatory bowel disease as immunology, and FDG scans are not counted as radiopharmaceuticals.
 
 "Not tracked" means no keyword rule exists for that item. "None listed" means no matching trial.
+
+## Country profile
+
+Every country gets the same six questions in the same order. `pipelines/insight.py` writes the answers from fixed rules, so two countries with the same data get the same words. Nothing in a profile feeds a tier. It gives no overall score and compares a country with an average, never with a rank.
+
+| Question | Enough data means |
+|---|---|
+| How is the regulator rated? | On a WHO list |
+| What is researched, and by whom? | 20 open drug and biologic trials for any percentage; a count alone below that |
+| What stands out? | 20 trials in all, then at least 10 trials in the area or modality and 1.5 times its average share |
+| What is made here? | One manufacturing record or US-registered site |
+| What can patients get? | One treatment record, or EU-wide approvals |
+| How sure are we? | Always answered |
+
+The average pools every country's trial listings, so a trial run in ten countries counts ten times. Large multi-country trials, mostly industry-led and in phase 3, therefore weigh more in it. A country with many local academic trials will look low on both. "Stands out" is about the mix of a country's trials, not their number. The minimum is `coverage_min_trials`; the other thresholds are in `profile_rules` in `taxonomy.json`.

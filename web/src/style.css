@@ -87,3 +87,14 @@ summary { cursor: pointer; padding: 6px 0; }
   #legend ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 10px; }
   .bar { grid-template-columns: 140px 1fr 48px; }
 }
+.glance { margin: 0 0 12px; }
+.glance dt { color: var(--muted); font-size: 13px; margin-top: 8px; }
+.glance dd { margin: 0; }
+#profile { position: absolute; inset: 0; overflow-y: auto; background: var(--bg); z-index: 4; padding: 22px 22px 60px; }
+#profile:focus { outline: none; }
+#profile > div { max-width: 720px; margin: 0 auto; }
+#profile h2 { font-size: 32px; font-weight: 600; margin: 16px 0 4px; }
+#profile h3 { font-size: 18px; font-weight: 600; margin: 32px 0 8px; }
+#profile p { margin: 10px 0; }
+#profile th.n { text-align: right; }
+.cite { display: block; color: var(--muted); font-size: 12px; }
