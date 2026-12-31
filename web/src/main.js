@@ -12,7 +12,7 @@ import { day, esc, renderPanel } from './panel.js';
 setWorkerUrl(workerUrl);
 const $ = (id) => document.getElementById(id);
 const load = async (f) => {
-  const r = await fetch(`${import.meta.env.BASE_URL}data/${f}`);
+  const r = await fetch(`${import.meta.env.BASE_URL}data/${f}?v=${__DATA_VERSION__[f]}`);
   if (!r.ok) throw new Error(`${f}: ${r.status}`);
   return r.json();
 };
