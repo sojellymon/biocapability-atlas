@@ -200,7 +200,9 @@ def validate(evidence: list[dict], searched: list[dict], regulatory: list[dict],
 
 def build(today: date) -> dict:
     tax = taxonomy()
-    countries = {r["iso3"]: r["name"] for r in rows("countries.csv")}
+    places = rows("countries.csv")
+    countries = {r["iso3"]: r["name"] for r in places}
+    region = {r["iso3"]: r["region"] for r in places}
     sources = by_source_id(rows("sources.csv"))
     evidence, searched, regulatory = rows("evidence.csv"), rows("searched.csv"), rows("regulatory.csv")
 
@@ -229,7 +231,7 @@ def build(today: date) -> dict:
 
     out = {}
     for iso3, name in countries.items():
-        c: dict = {"name": name, "regulatory": [
+        c: dict = {"name": name, "region": region[iso3], "regulatory": [
             {k: r[k] for k in ("status", "authority", "scope", "listed", "note", "source_id")}
             for r in regulatory if r["iso3"] == iso3]}
         for key, snap in refreshed.items():

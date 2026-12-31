@@ -407,6 +407,7 @@ class Build(unittest.TestCase):
         atlas = build.build(TODAY)
         self.assertIn("MHRA", [r["authority"] for r in atlas["countries"]["GBR"]["regulatory"]])
         self.assertNotIn("ihme_gbd", atlas["sources"])
+        self.assertTrue(all(c["region"] for c in atlas["countries"].values()))
         dates = [x["date"] for x in atlas["changes"]]
         self.assertEqual(dates, sorted(dates, reverse=True))
         self.assertTrue(all(x["change"] and None not in x for x in atlas["changes"]))

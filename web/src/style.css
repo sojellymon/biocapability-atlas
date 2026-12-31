@@ -67,7 +67,7 @@ summary { cursor: pointer; padding: 6px 0; }
 #table { position: absolute; inset: 0; overflow: auto; padding: 0 18px 30px; }
 #table thead th { position: sticky; top: 0; background: var(--bg); padding-top: 12px; }
 #table table { max-width: 900px; font-size: 14px; }
-#table button { background: none; border: 0; color: var(--accent); padding: 2px 0; text-align: left; }
+#rows button { background: none; border: 0; color: var(--accent); padding: 2px 0; text-align: left; }
 .maplibregl-ctrl-group { background: var(--raised) !important; }
 .maplibregl-ctrl-group button { padding: 0; border-radius: 0; }
 .maplibregl-ctrl-icon { filter: invert(1); }
@@ -111,3 +111,9 @@ summary { cursor: pointer; padding: 6px 0; }
 #both { margin-top: 10px; }
 button.link { padding: 0; border: 0; background: none; color: var(--accent); text-decoration: underline; text-align: left; }
 #page td.n, #page th.n { padding-right: 18px; }
+#filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding: 12px 0 0; }
+#filters select { max-width: calc(100% - 6px); }
+#filters input { width: auto; }
+#shown { color: var(--muted); font-size: 13px; }
+#rows thead button { color: inherit; font-size: inherit; font-weight: 500; }
+#rows thead i { font-style: normal; font-size: 10px; margin-left: 5px; }
