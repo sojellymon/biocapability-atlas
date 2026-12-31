@@ -70,6 +70,7 @@ function evidence(atlas) {
           id: `evidence/${dim}/${item}/${axis}`, theme, item: `${dim}/${item}`, itemLabel: items[item].label, axis, axisLabel,
           label: `${items[item].label}, ${axisLabel.toLowerCase().replace(/\b(ds|dp)\b/g, (x) => x.toUpperCase())}: evidence`,
           asOf: recordDates(countries, mine), ready: true,
+          reach: countries.filter((c) => mine.some((k) => c.cells?.[k]?.evidence.length && !c.cells[k].shared)).length, // countries with their own records
           bin: (c) => bins[tier(c)], order: (c) => ['NA', 'T0', 'T3', 'T2', 'T1'].indexOf(tier(c)),
           text: (c) => `${tiers[tier(c)].label}${axis === 'any' && best(c).length ? ` (${best(c).map((k) => axes[k.split('/')[2]]).join(', ')})` : ''}${c.cells?.[mine[0]]?.shared ? ', EU-wide approval' : ''}`,
           legend: Object.keys(bins).map((t) => [bins[t], tiers[t].label]),

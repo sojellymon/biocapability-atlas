@@ -271,6 +271,7 @@ def build(today: date) -> dict:
                     for k, v in sources.items() if v["status"] == "live"},
         "average": avg,
         "trend_years": years,
+        "highlights": insight.highlights(out, avg, tax, years),
         "countries": out,
     }
 

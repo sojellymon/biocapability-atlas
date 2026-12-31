@@ -202,6 +202,30 @@ class Trends(unittest.TestCase):
         self.assertEqual(insight.trend_line({}, avg, years, self.RULES), [])
 
 
+class Highlights(unittest.TestCase):
+    def test_each_finding_follows_its_rule(self):
+        tax = {"profile_rules": {"standout_trials": 10, "highlight_starts": 500}, "modalities": {"a": {"label": "Vaccine"}, "b": {"label": "Peptide"}}}
+        start = lambda first, last: {"started": [first, 0, 0, 0, 0, 0, 0, 0, 0, last]}  # noqa: E731
+        busy = {"modality/a": {"trials": 10}, "modality/b": {"trials": 9}}
+        made = {"modality/a/ds_clin": {"evidence": [{}]}}
+        countries = {
+            "UPP": {"name": "Up", "regulatory": [{}], "trends": start(500, 1500), "activity": busy, "coverage": [1, 2, 3, 4]},
+            "DWN": {"name": "Down", "regulatory": [], "trends": start(1000, 500), "activity": busy, "cells": made},
+            "SML": {"name": "Small", "regulatory": [], "trends": start(499, 4990)},  # moved most, but too few starts
+        }
+        trend, gap, listed, full = insight.highlights(countries, {"trend": 1.15}, tax, list(range(2016, 2026)))
+        self.assertEqual(trend["text"], "3.0 times as many trials started in Up from 2023 to 2025 as from 2016 to 2018. In Down, 50% fewer did.")
+        self.assertIn("among the 2 countries", trend["basis"])
+        self.assertTrue(gap["text"].startswith("1 of the 2 countries that test vaccine have no"))
+        self.assertTrue(listed["text"].startswith("1 of 3 "))
+        self.assertTrue(full["text"].startswith("1 of 3 "))
+
+    def test_no_trend_finding_without_both_directions(self):
+        tax = {"profile_rules": {"standout_trials": 10, "highlight_starts": 1}, "modalities": {"a": {"label": "Vaccine"}}}
+        found = insight.highlights({"UPP": {"name": "Up", "regulatory": [], "trends": {"started": [1] * 9 + [9]}}}, {"trend": 1}, tax, list(range(2016, 2026)))
+        self.assertEqual([h["theme"] for h in found], ["Regulators", "This site"])
+
+
 class Population(unittest.TestCase):
     def test_regions_are_dropped(self):
         rec = lambda iso3, n: {"countryiso3code": iso3, "value": n, "date": "2025"}  # noqa: E731
