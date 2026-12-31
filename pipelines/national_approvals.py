@@ -1,11 +1,13 @@
 """Medicines approved by national regulators, tallied by therapeutic area.
 
 One reader per country. Each returns the date of the data and its tally. Where the regulator gives an ATC code
-for each product, atc.py does the rest. Approved says nothing about available or deliverable, or about where a
+for each product, atc.py does the rest. Brazil gives its own drug classes instead; see anvisa_classes.py. Approved says nothing about available or deliverable, or about where a
 medicine is made.
 """
 from __future__ import annotations
 
+import csv
+import io
 import json
 import re
 import sys
@@ -13,8 +15,9 @@ from collections.abc import Callable
 from datetime import datetime, timezone
 from urllib.parse import urlencode
 
+import anvisa_classes
 import atc
-from common import REFRESHED, get_json, get_text, now, save_refreshed
+from common import REFRESHED, fetch, get_json, get_text, now, save_refreshed
 from insight import join
 
 FOLDER = "approvals"
@@ -73,8 +76,17 @@ def colombia() -> Tally:
             atc.tally((g.get("atc", ""), g.get("descripcionatc", "")) for g in groups for _ in range(int(g["products"]))))
 
 
+BRAZIL = "https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv"
+
+
+def brazil() -> Tally:
+    rows = csv.DictReader(io.StringIO(fetch(BRAZIL, "text/csv").decode("cp1252", "replace")), delimiter=";")
+    return now()[:10], anvisa_classes.tally(rows)  # the file is rewritten daily and carries no date
+
+
 # iso3: reader, source id, regulator, page a reader can open, language of the medicine names, what the area is read from
 COUNTRIES: dict[str, tuple[Callable[[], Tally], str, str, str, str, str]] = {
+    "BRA": (brazil, "anvisa_medicines", "Anvisa", "https://dados.gov.br/dados/conjuntos-dados/medicamentos-registrados-no-brasil", "Portuguese", "drug class"),
     "CAN": (canada, "health_canada_dpd", "Health Canada", "https://health-products.canada.ca/dpd-bdpp/", "", "ATC code"),
     "COL": (colombia, "invima_cum", "INVIMA", f"{COLOMBIA}d/i7cb-raxc", "Spanish", "ATC code"),
     "SGP": (singapore, "hsa_products", "Singapore's Health Sciences Authority", SINGAPORE_PAGE, "", "ATC code"),
@@ -100,7 +112,7 @@ def evidence(snaps: dict[str, dict]) -> list[dict]:
                 "iso3": iso3, "dimension": "treatment", "item": area, "axis": "approved", "evidence_class": "official",
                 "source_id": snap["source_id"], "record_url": snap["page"], "record_date": snap["data_as_of"], "reviewed_on": "",
                 "summary": f"{snap['regulator']} lists {n} approved medicine{'s' * (n != 1)} in this area{eg}. The area is read from the {snap['basis']} {snap['regulator']} gives. "
-                           "Each active ingredient or combination counts once. Approval does not show availability.",
+                           f"Each active ingredient or combination counts once{', and two salts of one count as two' if iso3 == 'BRA' else ''}. Approval does not show availability.",
             })
     return out
 

@@ -1,0 +1,90 @@
+{
+ "basis": "drug class",
+ "countries": {
+  "BRA": {
+   "area": {
+    "cardio": 142,
+    "gastro": 88,
+    "immuno": 37,
+    "infect": 366,
+    "maternal": 3,
+    "mental": 76,
+    "metabolic": 95,
+    "neuro": 59,
+    "ophth": 64,
+    "rare": 15,
+    "renal": 30,
+    "resp": 45
+   },
+   "examples": {
+    "cardio": [
+     "rivaroxabana",
+     "valsartana",
+     "carvedilol"
+    ],
+    "gastro": [
+     "omeprazol",
+     "pantoprazol sódico sesqui-hidratado",
+     "esomeprazol magnésico tri-hidratado"
+    ],
+    "immuno": [
+     "desloratadina",
+     "maleato de dexclorfeniramina",
+     "cloridrato de fexofenadina"
+    ],
+    "infect": [
+     "azitromicina di-hidratada",
+     "aciclovir",
+     "amoxicilina tri-hidratada"
+    ],
+    "maternal": [
+     "ocitocina",
+     "maleato de metilergometrina"
+    ],
+    "mental": [
+     "oxalato de escitalopram",
+     "hemifumarato de quetiapina",
+     "olanzapina"
+    ],
+    "metabolic": [
+     "rosuvastatina cálcica",
+     "atorvastatina cálcica",
+     "cloridrato de metformina"
+    ],
+    "neuro": [
+     "pregabalina",
+     "levetiracetam",
+     "lacosamida"
+    ],
+    "ophth": [
+     "cloreto de sódio",
+     "diclofenaco sódico",
+     "cloridrato de ciprofloxacino"
+    ],
+    "rare": [
+     "deferasirox",
+     "fator viii de coagulação",
+     "nitisinona"
+    ],
+    "renal": [
+     "bicarbonato de sódio",
+     "citrato de sódio di-hidratado",
+     "cloreto de cálcio di-hidratado"
+    ],
+    "resp": [
+     "montelucaste de sódio",
+     "acebrofilina",
+     "cloridrato de bromexina"
+    ]
+   },
+   "placed": 1005,
+   "total": 2358
+  }
+ },
+ "data_as_of": "2026-12-31",
+ "language": "Portuguese",
+ "page": "https://dados.gov.br/dados/conjuntos-dados/medicamentos-registrados-no-brasil",
+ "regulator": "Anvisa",
+ "retrieved_at": "2026-12-31T22:29:08Z",
+ "source_id": "anvisa_medicines"
+}

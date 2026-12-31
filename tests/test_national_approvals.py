@@ -3,6 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipelines"))
+import anvisa_classes  # noqa: E402
 import atc  # noqa: E402
 import national_approvals  # noqa: E402
 from common import taxonomy  # noqa: E402
@@ -50,6 +51,21 @@ class NationalApprovals(unittest.TestCase):
         for text, expected in {"DORZOLAMIDE HYDROCHLORIDE 22.26MG EQUIVALENT TO DORZOLAMIDE&&TIMOLOL MALEATE 6.8MG": "DORZOLAMIDE HYDROCHLORIDE and TIMOLOL MALEATE",
                                "Quetiapine fumarate eqv quetiapine": "Quetiapine fumarate", "ANTI-D (RH)": "ANTI-D", None: ""}.items():
             self.assertEqual(national_approvals.singapore_name(text), expected)
+
+    def test_brazil_counts_active_registrations_once_by_class(self):
+        def row(name, cls, state="Ativo", kind="Genérico"):
+            return {"SITUACAO_REGISTRO": state, "CATEGORIA_REGULATORIA": kind, "PRINCIPIO_ATIVO": name, "CLASSE_TERAPEUTICA": cls}
+        got = anvisa_classes.tally([row("X", "ANTIDIABETICOS"), row("x ", "HIPOGLICEMIANTE ORAL"), row("Y", "ANTIDIABETICOS", "Inativo"), row("Z", "ANTINEOPLASICO"),
+                                    row("H", "ANTIDIABETICOS", kind="DINAMIZADO"), row("", "ANTIDIABETICOS")])
+        self.assertEqual((got["total"], got["placed"], got["area"], got["examples"]), (2, 1, {"metabolic": 1}, {"metabolic": ["x"]}))
+
+    def test_brazil_classes_go_where_they_should(self):
+        for cls, expected in {"ANTI-HIPERTENSIVOS SIMPLES": {"cardio"}, "ANTIEPILÉPTICOS": {"neuro"}, "ANTIDEPRESSIVOS": {"mental"}, "VACINAS": {"infect"}, "ANTINEOPLASICO": set(),
+                              "ANTINFECCIOSOS TOPICOS PARA USO OFTALMICO": {"infect", "ophth"}, "ANALGESICOS NARCOTICOS": set(), "ANTINFLAMATORIOS ANTIREUMATICOS": set(),
+                              "PRODUTOS PARA HEMODIALISE": {"renal"}, "MEDICACAO PARA TRATAMENTO DA ACIDOSE METABOLICA": set(), "ANTIULCEROSOS": {"gastro"},
+                              "HORMONIOS SEXUAIS EXCLUSIVE OCITOCICOS": set(), "OCITOCICOS HORMONAIS": {"maternal"}, "RELAXANTES MUSCULARES": set(), "ANTIFIBRINOLITICOS": set(),
+                              "SUBSTITUTOS DO PLASMA E EXPANSORES PLASMATICOS": set(), "IMUNOESTIMULANTES, EXCLUSIVE VACINAS E IMUNOGLOBULINAS": set(), "ANTIBIOTICOS ANTINEOPLASICOS": set()}.items():
+            self.assertEqual(anvisa_classes.areas(cls), expected, cls)
 
 
 if __name__ == "__main__":
