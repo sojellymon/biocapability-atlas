@@ -19,6 +19,7 @@
 | ClinicalTrials.gov, ICTRP | Clinical research activity | Local manufacturing |
 | FACT, JACIE, health-service lists | Centres designated or accredited for cell therapy | Patient throughput |
 | EFPIA W.A.I.T. | Availability of new medicines in Europe | Anything outside Europe |
+| WHO regional office papers | Which countries make vaccines, as reported by WHO | Products, makers, scale or current output |
 | WHO service coverage index | General health-system context | Specialist or biotech capability |
 
 ## IHME Global Burden of Disease: blocked
