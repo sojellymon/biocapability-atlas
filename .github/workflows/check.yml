@@ -1,0 +1,70 @@
+name: Check pull request
+# Tests each pull request as it would look once merged into the newest main.
+# When main moves, every open pull request is checked again, because two changes
+# can each pass alone and still break the build together.
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: check-${{ github.event.pull_request.number }}
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      # GitHub's own merge copy is fixed when a run is created. Merging here means a re-run uses today's main.
+      - name: Merge the newest main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git merge --no-edit FETCH_HEAD || { echo "::error::This pull request conflicts with main."; exit 1; }
+      - uses: actions/setup-python@v7
+        with: { python-version: '3.13' }
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - run: python -m unittest discover -s tests
+      - run: python pipelines/build.py
+      - run: npm ci && npm run build
+        working-directory: web
+
+  # Runs no code from any pull request; it only asks GitHub to repeat their checks.
+  recheck:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+      pull-requests: read
+    concurrency:
+      group: recheck
+      cancel-in-progress: true
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: |
+          failed=0
+          shas=$(gh api "repos/$GH_REPO/pulls?state=open&base=main&per_page=100" --jq '.[].head.sha')
+          for sha in $shas; do
+            run=$(gh api "repos/$GH_REPO/actions/workflows/check.yml/runs?event=pull_request&head_sha=$sha&per_page=1" --jq '.workflow_runs[0].id // empty')
+            if [ -z "$run" ]; then
+              echo "::warning::No earlier check for $sha. It is checked at its next push."
+              continue
+            fi
+            # A run still going may have started from the older main, so let it finish first.
+            for _ in $(seq 40); do
+              [ "$(gh api "repos/$GH_REPO/actions/runs/$run" --jq .status)" = completed ] && break
+              sleep 15
+            done
+            gh api -X POST "repos/$GH_REPO/actions/runs/$run/rerun" || { echo "::warning::Could not repeat check $run."; failed=1; }
+          done
+          exit $failed
