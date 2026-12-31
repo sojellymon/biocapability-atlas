@@ -18,6 +18,7 @@ import download  # noqa: E402
 import ema  # noqa: E402
 import ema_sites  # noqa: E402
 import fda_approvals  # noqa: E402
+import fda_biologics  # noqa: E402
 import fda_labels  # noqa: E402
 import insight  # noqa: E402
 import openalex  # noqa: E402
@@ -424,11 +425,42 @@ class FdaApprovals(unittest.TestCase):
         snap = {"source_id": "openfda_approvals", "data_as_of": "2026-12-29", "countries": {"USA": {"area": {"immuno": 2}, "examples": {"immuno": [{"name": "A", "application": "NDA4"}]}}}}
         (row,) = build.fda_approval_evidence(snap)
         self.assertEqual((row["iso3"], row["item"], row["axis"], row["evidence_class"]), ("USA", "immuno", "approved", "official"))
-        self.assertIn("Vaccines are missing", row["summary"])
+        self.assertIn("Vaccines are on a separate FDA list", row["summary"])
         self.assertIn("NDA4", row["record_url"])
         cells = {k: v for k, v in build.build(TODAY)["countries"]["USA"]["cells"].items() if k.endswith("/approved")}
         self.assertEqual(len(cells), len(taxonomy()["areas"]))
         self.assertFalse(any(v.get("shared") for v in cells.values()))
+
+
+class FdaBiologics(unittest.TestCase):
+    PAGE = ('<html><p>Content current as of:</p><time datetime="2026-12-22T00:00:00Z">12/22/2026</time><table><tr><th>Product Name</th><th>Maker</th></tr>'
+            '<tr><td><a href="/x/kym">KYMRIAH&nbsp;(tisagenlecleucel)</a></td><td>N</td></tr><tr><td>HPC, Cord Blood - Bank</td><td>B</td></tr></table></html>')
+
+    def test_reads_the_list_and_its_own_date(self):
+        self.assertEqual(fda_biologics.listing(self.PAGE, "Product Name"), ("2026-12-22", [
+            {"name": "KYMRIAH (tisagenlecleucel)", "link": "/x/kym"}, {"name": "HPC, Cord Blood - Bank", "link": ""}]))
+        with self.assertRaises(SystemExit):
+            fda_biologics.listing(self.PAGE.replace("Product Name", "Something else"), "Product Name")
+
+    def test_names_and_uses(self):
+        self.assertEqual([fda_biologics.brand(n) for n in ("KYMRIAH (tisagenlecleucel)", "OTARMENI™ (x)", "Ducord, HPC Cord Blood", "HPC, Cord Blood - Bank")], ["KYMRIAH", "OTARMENI", "Ducord", ""])
+        self.assertEqual(fda_biologics.page_use("<p>Manufacturer: N</p><h2>Indication</h2><p>Treatment of leukemia.</p><h2>Product Information</h2><p>asthma</p>"), "Treatment of leukemia.")
+
+    def test_a_page_is_read_once(self):
+        kept = {"from": "page", "use": "Treatment of leukemia."}
+        with mock.patch.object(fda_biologics, "ask", return_value={"results": []}), mock.patch.object(fda_biologics, "get_text") as page:
+            self.assertEqual(fda_biologics.look_up({"name": "KYMRIAH (x)", "link": "/x"}, kept), kept)
+            page.assert_not_called()
+
+    def test_each_list_gives_its_own_records(self):
+        counts, _ = fda_biologics.therapies([{"name": "KYMRIAH (x)"}, {"name": "LAVIV (y)"}], {}, lambda p, kept: {"from": "page", "use": "leukemia" if "KYM" in p["name"] else "wrinkles"})
+        self.assertEqual((counts["total"], counts["placed"], counts["area"], counts["examples"]), (2, 1, {"haem_onc": 1}, {"haem_onc": ["KYMRIAH"]}))
+        dress = "herpes-simplex virus type 1 (HSV-1) vector-based gene therapy for dystrophic epidermolysis bullosa"
+        self.assertEqual(fda_biologics.therapies([{"name": "V"}], {}, lambda p, kept: {"from": "label", "use": dress})[0]["area"], {"rare": 1})
+        got = build.fda_biologic_evidence({"source_id": "fda_vaccines", "data_as_of": "2026-11-23", "countries": {"USA": {"total": 94}}},
+                                          {"source_id": "fda_cgt", "data_as_of": "2026-12-22", "countries": {"USA": counts}})
+        self.assertEqual([(r["item"], r["axis"], r["source_id"]) for r in got], [("infect", "approved", "fda_vaccines"), ("haem_onc", "approved", "fda_cgt")])
+        self.assertEqual(build.fda_biologic_evidence(None, None), [])
 
 
 class Snapshots(unittest.TestCase):
