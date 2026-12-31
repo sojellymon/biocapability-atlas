@@ -333,8 +333,8 @@ def files(atlas: dict) -> dict[str, dict]:
 
 
 def maker_records() -> Iterator[tuple]:
-    """Companies named as makers, from the source that names them. The source is checked as live in build()."""
-    for name, records in (("ema_sites", companies.ema_records),):
+    """Companies named as makers, from the sources that name them. Both are checked as live in build()."""
+    for name, records in (("ema_sites", companies.ema_records), ("who_makers", companies.who_records)):
         path = REFRESHED / f"{name}.json"
         if path.exists():
             yield from records(json.loads(path.read_text(encoding="utf-8")))

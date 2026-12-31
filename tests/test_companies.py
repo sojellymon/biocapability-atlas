@@ -7,6 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipelines"))
 import common  # noqa: E402
 import companies  # noqa: E402
 import ema_sites  # noqa: E402
+import who_makers  # noqa: E402
 
 LOOKUP = common.country_lookup()
 NAMES = companies.Names(common.rows("company_names.csv"))
@@ -50,9 +51,11 @@ class ByCountry(unittest.TestCase):
             self.assertEqual({iso3 for _, iso3 in m["makers"]}, set(m["countries"]), slug)
 
     def test_no_addresses_or_contacts(self):
-        snap = json.loads((common.REFRESHED / "ema_sites.json").read_text(encoding="utf-8"))
-        for maker in {name for m in snap["medicines"].values() for name, _ in m["makers"]}:
-            self.assertNotRegex(companies.tidy(maker), r"@|\d{4,}|\b(Street|Road|Avenue|Lane)\b", maker)
+        for name in ("ema_sites", "who_makers"):
+            snap = json.loads((common.REFRESHED / f"{name}.json").read_text(encoding="utf-8"))
+            printed = {x[-2] for p in (snap.get("medicines") or snap["products"]).values() for x in p.get("makers", p.get("sites", ()))}
+            for maker in printed:
+                self.assertNotRegex(companies.tidy(maker), r"@|\d{4,}|\b(Street|Road|Avenue|Lane)\b", maker)
 
 
 class EmaMakers(unittest.TestCase):
@@ -72,6 +75,27 @@ class EmaMakers(unittest.TestCase):
 
     def test_two_columns(self):
         self.assertEqual(self.makers("Novo Nordisk A/S Novo Nordisk A/S\nNovo Allé Hallas Allé\nDenmark Denmark"), [["Novo Nordisk A/S", "DNK"]])
+
+
+class WhoMakers(unittest.TestCase):
+    def page(self, title, *sites):
+        return f'<div class="x site-details-container"><div>{title}</div>' + "".join(
+            f'<div class="field field--name-field-sit-org-name f">{n}</div><div class="field field--name-field-country-tx f">{c}</div>' for n, c in sites)
+
+    def test_sites_by_step(self):
+        page = self.page("API Manufacturing Site(s)", ("A &amp; B", "India")) + self.page("FPP Manufacturing Site(s)", ("C", "Spain"), ("C", "Spain"))
+        self.assertEqual(who_makers.sites(page, LOOKUP), [["commercial_dp", "C", "ESP"], ["commercial_ds", "A & B", "IND"]])
+
+    def test_other_sites_are_ignored(self):
+        self.assertEqual(who_makers.sites(self.page("Contract Research Organisation(s)", ("C", "Spain")), LOOKUP), [])
+
+    def test_sites_who_marks_as_not_making_it_are_left_out(self):
+        snap = {"source_id": "who_pq", "products": {"/x": {"kind": "fpp", "product": "P Tablet", "items": {"commercial_dp": "sm_solid"}, "sites": [
+            ["commercial_dp", "A Ltd (Diluent/solvent manufacturer only)", "IND"], ["commercial_dp", "B Ltd (Suspended)", "IND"], ["commercial_dp", "C (India) Ltd", "IND"]]}}}
+        self.assertEqual([r[1] for r in companies.who_records(snap)], ["C (India) Ltd"])
+
+    def test_a_site_without_a_country_does_not_borrow_one(self):
+        self.assertEqual(who_makers.sites(self.page("FPP Manufacturing Site(s)", ("A", ""), ("C", "Spain")), LOOKUP), [["commercial_dp", "C", "ESP"]])
 
 
 if __name__ == "__main__":

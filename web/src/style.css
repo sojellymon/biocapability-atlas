@@ -193,3 +193,5 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
 #panel .band .quiet { color: var(--muted); }
 .makers th[scope=row] { text-align: left; vertical-align: top; }
 .makers td div + div { margin-top: 4px; }
+.makers td { overflow-wrap: anywhere; }
+.makers th[scope=row] { width: 34%; }
