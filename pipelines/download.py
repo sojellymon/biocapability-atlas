@@ -11,6 +11,7 @@ from pathlib import Path
 
 LICENCE = "CC BY-NC 4.0"
 LICENCE_URL = "https://creativecommons.org/licenses/by-nc/4.0/"
+ETALAB = "https://www.data.gouv.fr/pages/legal/licences/etalab-2-0"
 SITE = "https://sojellymon.github.io/biocapability-atlas/"
 
 # WHO's dataset terms (clause 5) bar passing the data on to others, and do not clearly cover its prequalification lists.
@@ -33,6 +34,11 @@ countries.csv  One row per country or territory: overview band, regulator, open 
 entries.csv    One row per country, topic and stage (or question) that has a record or a
                logged search, with its grade. Anything not listed is "Not assessed".
 evidence.csv   The records behind the grades, each with a link and a date.
+trade.csv      Pharma imports and exports, by product group. "All partners" rows give the total
+               for each year. Named partners are the ten largest in the latest year only.
+               Values are in thousands of US dollars, not adjusted for inflation. Empty
+               tonnes mean too little of the trade has a known weight. A country with no
+               rows has no data in the source, which is not a finding of no trade.
 sources.csv    Every source used here, its date, and our reading of its terms.
 Files are UTF-8, with commas between columns.
 
@@ -41,8 +47,13 @@ READ WITH CARE
 - Approved, available and deliverable are separate questions.
 - An article on two modalities is counted under both in research_articles.
 - US registration names no modality and is not approval by the FDA.
+- Trade shows goods crossing a border, not where they were made. Exports can include
+  goods made elsewhere and passed through. Tonnes are not doses. It feeds no grade or band.
 - shared_eu_eea = yes marks EU-wide approvals, which are the same for 30 countries.
 - Bands are broad groups. Countries inside a band are in no order.
+
+TRADE GROUPS (customs codes, and what they hold)
+{groups}
 
 LEFT OUT
 As we read them, WHO's terms do not let us pass on its datasets. Its service coverage index, its survey
@@ -50,9 +61,6 @@ of treatment availability and its prequalification counts are on the site but no
 In entries.csv, records_left_out counts the records behind a grade that are missing
 from evidence.csv for this reason. Get them from WHO:
 {held}
-
-Trade figures are not in this download yet. They come from CEPII's BACI, which publishes
-them openly: https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37
 
 LICENCE
 The atlas's own work (grades, bands, summaries, selection and arrangement) is under
@@ -66,12 +74,39 @@ each source's own terms, summarised in sources.csv. Our reading is not legal adv
   registry's own data is unchanged. Its processed date is in sources.csv.
 - US site counts come from the FDA's establishment registration file and are not under
   the non-commercial licence.
+- Trade figures come from BACI, CEPII's trade database (release of {released}), under the
+  Etalab Open Licence 2.0: {etalab}
+  Credit CEPII: {baci}
+  We added up its product codes into groups and kept the largest partners. These figures
+  are not under the non-commercial licence.
 - No source endorses this atlas.
 """
 
 
 def yes(x: object) -> str:
     return "yes" if x else ""
+
+
+def trade_rows(atlas: dict) -> list[list]:
+    """Totals for every year, and the named partners in the latest one. Countries are in name order, never by value."""
+    out = [["iso3", "country", "product_group", "direction", "year", "partner_iso3", "partner", "value_usd_thousands", "tonnes"]]
+    if not atlas.get("trade"):
+        return out
+    groups, other = atlas["taxonomy"]["trade_groups"], atlas["trade"]["other_places"]
+    latest = atlas["trade"]["years"][-1]
+
+    def row(where: list, year: str, iso3: str, partner: str, t: dict) -> list:
+        return [*where, year, iso3, partner, t["value"], "" if t["tonnes"] is None else t["tonnes"]]
+
+    for iso3, c in sorted(atlas["countries"].items(), key=lambda x: x[1]["name"]):
+        for group, ways in c.get("trade", {}).items():
+            for way, flow in ways.items():
+                where = [iso3, c["name"], groups[group]["label"], way]
+                out += [row(where, year, "", "All partners", t) for year, t in flow["years"].items()]
+                for p in flow.get("partners", []):
+                    known = atlas["countries"].get(p["iso3"])
+                    out.append(row(where, latest, p["iso3"] if known else "", known["name"] if known else other.get(p["iso3"], p["iso3"]), p))
+    return out
 
 
 def tables(atlas: dict, terms: dict[str, str]) -> dict[str, list[list]]:
@@ -84,7 +119,7 @@ def tables(atlas: dict, terms: dict[str, str]) -> dict[str, list[list]]:
                 "records_left_out", "shared_eu_eea", "searched_on"]]
     evidence = [["iso3", "country", "dimension", "topic", "stage_or_question", "kind_of_record", "summary", "source_id", "source",
                  "link", "record_date", "past_shelf_life", "checked_by_owner_on", "shared_eu_eea"]]
-    used = {"ctgov", "fda_decrs", "openalex"}
+    used = {"ctgov", "fda_decrs", "openalex"} | ({"baci"} if atlas.get("trade") else set())
     for iso3, c in sorted(atlas["countries"].items(), key=lambda x: x[1]["name"]):
         band = c["overview"]["band"]
         regulators = c["regulatory"]
@@ -108,13 +143,15 @@ def tables(atlas: dict, terms: dict[str, str]) -> dict[str, list[list]]:
                                  e["record_date"], yes(e["lapsed"]), e["reviewed_on"], yes(cell.get("shared"))])
     listed = [["source_id", "source", "link", "data_as_of", "terms_as_we_read_them"]]
     listed += [[k, sources[k]["name"], sources[k]["url"], sources[k]["data_as_of"], terms[k]] for k in sorted(used)]
-    return {"countries.csv": countries, "entries.csv": entries, "evidence.csv": evidence, "sources.csv": listed}
+    return {"countries.csv": countries, "entries.csv": entries, "evidence.csv": evidence, "trade.csv": trade_rows(atlas), "sources.csv": listed}
 
 
 def write(atlas: dict, terms: dict[str, str], path: Path) -> None:
     held = "\n".join(f"- {atlas['sources'][k]['name']}: {atlas['sources'][k]['url']}" for k in sorted(HELD_BACK) if k in atlas["sources"])
+    groups = "\n".join(f"- {g['label']} ({', '.join(g['codes'])}): {g['note']}" for g in atlas["taxonomy"]["trade_groups"].values())
     day = atlas["built_at"][:10]
-    text = README.format(built=day, day=day, held=held, licence=LICENCE, licence_url=LICENCE_URL, site=SITE)
+    text = README.format(built=day, day=day, groups=groups, held=held, licence=LICENCE, licence_url=LICENCE_URL, site=SITE,
+                         etalab=ETALAB, baci=atlas["sources"]["baci"]["url"], released=(atlas.get("trade") or {}).get("released", "unknown date"))
     path.parent.mkdir(parents=True, exist_ok=True)
     stamp = tuple(int(x) for x in day.split("-")) + (0, 0, 0)  # a fixed time, so the same data gives the same file
     with zipfile.ZipFile(path, "w") as z:
