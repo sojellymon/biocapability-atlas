@@ -13,7 +13,7 @@ The atlas names companies that official records list as makers in a country. Cou
 
 A record shows that a company is **named** as a maker for a product. It does not show that a plant is running now, how much it makes, or who owns the company. WHO's finished-product sites can include firms that only pack or test. Those we recognised are left out, as are sites WHO marks as suspended, intermediate only or diluent only.
 
-Names do not feed tiers or the Overview bands. The same records already do, so counting names would count them twice.
+Names do not feed tiers or the Overview bands. The same records already do, as one record per country, modality and stage, so counting names would count them twice.
 
 ## US labels
 
