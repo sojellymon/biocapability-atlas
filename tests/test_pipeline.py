@@ -4,6 +4,7 @@ import json
 import sys
 import tempfile
 import unittest
+import zipfile
 from datetime import date
 from pathlib import Path
 from unittest import mock
@@ -13,6 +14,7 @@ import build  # noqa: E402
 import common  # noqa: E402
 import ctgov  # noqa: E402
 import decrs  # noqa: E402
+import download  # noqa: E402
 import ema  # noqa: E402
 import ema_sites  # noqa: E402
 import fda_labels  # noqa: E402
@@ -682,6 +684,43 @@ class BatchFiles(unittest.TestCase):
         for bad in ("a,c\n3,4\n", "a,b\n3,4,5\n", "a,b\n3\n"):
             with self.subTest(bad), self.assertRaises(SystemExit):
                 self.read({"t/1.csv": bad})
+
+
+class Download(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.atlas = build.build(date(2026, 12, 31))
+        cls.terms = {r["source_id"]: r["terms_note"] for r in common.rows("sources.csv")}
+        cls.sheets = {k: [dict(zip(t[0], r, strict=True)) for r in t[1:]] for k, t in download.tables(cls.atlas, cls.terms).items()}
+
+    def test_held_back_sources_appear_nowhere(self):
+        for sheet in ("evidence.csv", "sources.csv"):
+            self.assertFalse({r["source_id"] for r in self.sheets[sheet]} & download.HELD_BACK)
+
+    def test_every_record_is_given_or_counted_as_left_out(self):
+        cells = [x for c in self.atlas["countries"].values() for x in c.get("cells", {}).values()]
+        self.assertEqual(len(self.sheets["entries.csv"]), len(cells))
+        left_out = sum(r["records_left_out"] for r in self.sheets["entries.csv"])
+        self.assertGreater(left_out, 0)
+        self.assertEqual(len(self.sheets["evidence.csv"]) + left_out, sum(len(x["evidence"]) for x in cells))
+
+    def test_every_record_has_its_source_listed(self):
+        self.assertLessEqual({r["source_id"] for r in self.sheets["evidence.csv"]}, {r["source_id"] for r in self.sheets["sources.csv"]})
+
+    def test_no_text_runs_as_a_formula(self):
+        for name, sheet in self.sheets.items():
+            for r in sheet:
+                for v in r.values():
+                    self.assertNotIn(str(v)[:1] or " ", "=+-@", f"{name}: {v}")
+
+    def test_the_file_opens_and_states_the_licence(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "x" / "a.zip"
+            download.write(self.atlas, self.terms, path)
+            with zipfile.ZipFile(path) as z:
+                self.assertIsNone(z.testzip())
+                self.assertEqual(len(z.namelist()), 5)
+                self.assertIn(download.LICENCE_URL, z.read("biocapability-atlas/README.txt").decode("utf-8-sig"))
 
 
 if __name__ == "__main__":

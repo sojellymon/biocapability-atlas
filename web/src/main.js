@@ -13,7 +13,7 @@ import { renderModality } from './modality.js';
 import { renderPanel } from './panel.js';
 import { asOf, renderProfile } from './profile.js';
 import { makeSearch, makeTopics } from './search.js';
-import { day, esc } from './text.js';
+import { day, DOWNLOAD, esc } from './text.js';
 import { renderWelcome } from './welcome.js';
 
 setWorkerUrl(workerUrl);
@@ -404,6 +404,7 @@ $('rows').onclick = (e) => {
   if (b?.dataset.sort) sortBy(b.dataset.sort);
 };
 for (const id of ['col', 'known', ...Object.keys(FILTERS)]) $(id).onchange = () => { fillTable(); share(); };
+$('download').href = DOWNLOAD;
 $('unfilter').onclick = () => { for (const id of Object.keys(FILTERS)) $(id).value = ''; fillTable(); share(); $('region').focus(); };
 addEventListener('keydown', (e) => e.key === 'Escape' && (page ? leave() : selected && close()));
 

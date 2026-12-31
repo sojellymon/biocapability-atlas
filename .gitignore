@@ -3,4 +3,5 @@ web/dist/
 web/public/data/atlas.json
 web/public/data/country/
 web/public/data/index/
+web/public/data/download/
 __pycache__/

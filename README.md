@@ -60,7 +60,7 @@ Valid items and axes are in `taxonomy.json`. The tier comes from the record's cl
 | `data/refreshed/` | Monthly snapshots written by the refresh job |
 | `pipelines/` | Source connectors and scoring |
 | `web/` | The site |
-| `web/public/data/` | Built, not committed: `atlas.json` (a summary of every country, loaded at the start), `country/XXX.json` (everything on one country, loaded when opened) and `index/` (shared look-ups, loaded on demand). New data set on a country in `build.py` goes to its own file; add it to `summary()` only if the globe, table or search needs it |
+| `web/public/data/` | Built, not committed: `atlas.json` (a summary of every country, loaded at the start), `country/XXX.json` (everything on one country, loaded when opened) and `index/` (shared look-ups, loaded on demand), and `download/` (the spreadsheets readers can take away, from `pipelines/download.py`). New data set on a country in `build.py` goes to its own file; add it to `summary()` only if the globe, table or search needs it |
 | `docs/` | Instructions, scoring, sources, roadmap |
 
-Boundaries come from Natural Earth. No licence is set yet, so others have no right to reuse the code until you add one. The data stays under each source's own terms.
+Boundaries come from Natural Earth. The atlas's own data (grades, bands, summaries and selection) is under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Facts and figures from the sources stay under each source's own terms. No licence is set for the code, so others have no right to reuse it until you add one.
