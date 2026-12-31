@@ -35,6 +35,7 @@
 | National approvals lists (Health Canada, Singapore's HSA) | Medicines approved in that country, by area read from the ATC code | Availability, supply or manufacturing; every use a medicine is approved for |
 | EFPIA W.A.I.T. | Availability of new medicines in Europe | Anything outside Europe |
 | WHO regional office papers | Which countries make vaccines, as reported by WHO | Products, makers, scale or current output |
+| Regulators' GMP lists (Panama health ministry) | That a maker in the country holds a valid certificate for that type of medicine | Scale or current output |
 | News reports (national newspapers listed in `sources.csv`) | That an approval, plant or product was reported | The regulator's own decision, or current output |
 | WHO country response reports | Services delivered with WHO or partner support, and medicines out of stock | Routine national provision |
 | Company filings with the US SEC | What a company says it makes, and in which country | A regulator's decision, or independent confirmation. Capacity is quoted as the company states it |
