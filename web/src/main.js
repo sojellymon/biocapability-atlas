@@ -9,6 +9,7 @@ import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { MOST, renderCompare } from './compare.js';
 import { colour, GLOBE, HATCH, makeLayers } from './layers.js';
 import { renderMethods } from './methods.js';
+import { renderModality } from './modality.js';
 import { renderPanel } from './panel.js';
 import { renderProfile } from './profile.js';
 import { makeSearch } from './search.js';
@@ -32,7 +33,8 @@ const asked = new URLSearchParams(hash.includes('=') ? hash : { country: hash })
 let layer = layers.find((l) => l.ready && l.id === asked.get('layer')) ?? layers[0];
 let map = null;
 let selected = null;
-let page = ''; // the reading page on show: profile, compare, methods or none
+let page = ''; // the reading page on show: profile, compare, modality, methods or none
+let modality = Object.keys(atlas.taxonomy.modalities)[0]; // the one on the modality page
 let others = []; // countries compared with the selected one
 let drawn = false; // the globe accepts changes only once it has loaded
 
@@ -85,6 +87,7 @@ function share() {
   if (selected) p.set('country', selected);
   if (layer !== layers[0]) p.set('layer', layer.id);
   if (page) p.set('view', page);
+  if (page === 'modality') p.set('modality', modality);
   if (page === 'compare' && others.length) p.set('with', others.join());
   else if (!$('table').hidden && map) p.set('view', 'table');
   history.replaceState(null, '', `${location.pathname}${location.search}${p.size ? `#${p}` : ''}`);
@@ -127,6 +130,13 @@ function showPage(kind) {
     others = others.filter((k) => k !== selected);
     renderCompare($('page'), atlas, [selected, ...others], { find, onBack: back, onChange: ([first, ...rest]) => { others = rest; if (first !== selected) select(first); else showPage('compare'); } });
   }
+  if (kind === 'modality') {
+    renderModality($('page'), atlas, modality, {
+      onBack: back,
+      onPick: (m) => { modality = m; showPage('modality'); $('pick').focus(); },
+      onCountry: (k) => { page = ''; $('page').hidden = true; select(k); },
+    });
+  }
   if (kind === 'methods') renderMethods($('page'), atlas, back);
   $('page').hidden = !kind;
   if (kind) { $('page').scrollTop = 0; $('page').focus({ preventScroll: true }); } else map?.resize();
@@ -157,8 +167,12 @@ function fillTable() {
   $('table').innerHTML = `<table><thead><tr><th scope="col">Country</th>${cols.map((l) => `<th scope="col">${esc(l.label)}<span>as of ${esc(l.asOf)}</span></th>`).join('')}<th scope="col">Manufacturing entries</th><th scope="col">Treatment entries, excluding EU-wide approvals</th></tr></thead><tbody>${list.map(([k, c]) => `<tr><td><button data-iso="${k}">${esc(c.name)}</button></td>${cols.map((l) => `<td>${l.text(c)}</td>`).join('')}<td class="n">${entries(c, 'modality')}</td><td class="n">${entries(c, 'treatment')}</td></tr>`).join('')}</tbody></table>`;
 }
 
+// The modality the current layer is about, if any.
+const topic = () => (layer.item?.startsWith('modality/') ? layer.item.split('/')[1] : null);
+
 function draw() {
-  $('legend').innerHTML = `<h2>${layer.label}</h2><ul>${layer.legend.map(([b, t]) => `<li><i class="${b === -2 ? 'hatch' : ''}" style="background-color:${colour(b)}"></i>${t}</li>`).join('')}</ul><p class="date">Data as of ${esc(layer.asOf)}.</p><p>${layer.note}</p>`;
+  $('legend').innerHTML = `<h2>${layer.label}</h2><ul>${layer.legend.map(([b, t]) => `<li><i class="${b === -2 ? 'hatch' : ''}" style="background-color:${colour(b)}"></i>${t}</li>`).join('')}</ul><p class="date">Data as of ${esc(layer.asOf)}.</p><p>${layer.note}</p>${topic() ? '<button id="both">Research next to manufacturing</button>' : ''}`;
+  $('both')?.addEventListener('click', () => { modality = topic(); showPage('modality'); });
   if (!$('table').hidden) fillTable();
   if (drawn) {
     map.setPaintProperty('land', 'fill-color', paint());
@@ -244,4 +258,5 @@ try {
   $('view').hidden = true;
   if (atlas.countries[start]) open(start);
 }
-if (wanted === 'methods') showPage('methods');
+if (atlas.taxonomy.modalities[asked.get('modality')]) modality = asked.get('modality');
+if (['methods', 'modality'].includes(wanted)) showPage(wanted);
