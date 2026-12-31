@@ -21,7 +21,7 @@
 | FACT, JACIE, health-service lists | Centres designated or accredited for cell therapy | Patient throughput |
 | EFPIA W.A.I.T. | Availability of new medicines in Europe | Anything outside Europe |
 | WHO regional office papers | Which countries make vaccines, as reported by WHO | Products, makers, scale or current output |
-| News reports (Gulf News) | That an approval, plant or product was reported | The regulator's own decision, or current output |
+| News reports (national newspapers listed in `sources.csv`) | That an approval, plant or product was reported | The regulator's own decision, or current output |
 | Peer-reviewed papers (MDPI and single journals listed in `sources.csv`) | What the authors report, at the paper's date | A regulator's decision; reviews may repeat older figures |
 | WHO service coverage index | General health-system context | Specialist or biotech capability |
 
