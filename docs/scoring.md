@@ -71,7 +71,7 @@ Conventions: stroke counts as cardiovascular, inflammatory bowel disease as immu
 
 ## Country profile
 
-Every country gets the same seven questions in the same order. The country panel shows one headline and one line for each; the sentences, counts and records are on the full profile page. `pipelines/insight.py` writes the answers from fixed rules, so two countries with the same data get the same words. Nothing in a profile feeds a tier. It gives no overall score and compares a country with an average, never with a rank.
+Every country gets the same seven questions in the same order. The country panel shows one headline and one line for each; the sentences, counts and records are on the full profile page. `pipelines/insight.py` writes the answers from fixed rules, so two countries with the same data get the same words. Nothing in a profile feeds a tier. It gives no overall score and compares a country with the typical one, never with a rank.
 
 | Question | Enough data means |
 |---|---|
@@ -83,15 +83,15 @@ Every country gets the same seven questions in the same order. The country panel
 | What can patients get? | One treatment record, or EU-wide approvals |
 | How sure are we? | Always answered |
 
-The average pools every country's trial listings, so a trial run in ten countries counts ten times. Large multi-country trials, mostly industry-led and in phase 3, therefore weigh more in it. A country with many local academic trials will look low on both. "Stands out" is about the mix of a country's trials, not their number. The minimum is `coverage_min_trials`; the other thresholds are in `profile_rules` in `taxonomy.json`.
+Rates (industry share, phases, trials per million, trend) are compared with the typical country: the median of the countries in the same region that have enough trials for that rate. Each country counts once, so China or the United States cannot set the mark. A region needs 5 such countries (`region_countries`); North America and South Asia have fewer, so they use the median worldwide. The comparison page always uses the worldwide median. Shares by area and modality are still set against every country's listings pooled, where a trial in ten countries counts ten times. "Stands out" is about the mix of a country's trials, not their number. The minimum is `coverage_min_trials`; the other thresholds are in `profile_rules` in `taxonomy.json`.
 
 ### Trends
 
-`pipelines/trends.py` counts drug and biologic trials by the year they started, for the last ten full years, whatever their status now except withdrawn. The profile compares the last three years with the first three, which needs 20 trials in the first three. The comparison figure pools every country's listings. Recent years can still rise through late registration, and a change in registration habits can look like a change in research.
+`pipelines/trends.py` counts drug and biologic trials by the year they started, for the last ten full years, whatever their status now except withdrawn. The profile compares the last three years with the first three, which needs 20 trials in the first three. Recent years can still rise through late registration, and a change in registration habits can look like a change in research.
 
 ### Per million people
 
-Open trials are divided by the World Bank's latest mid-year population. The rate needs 20 trials, like any percentage. The pooled figure divides every country's listings by the combined population, so a trial in ten countries counts ten times. Small countries that join many multi-country trials will look high. Taiwan has no World Bank figure, so it has no rate.
+Open trials are divided by the World Bank's latest mid-year population. The rate needs 20 trials, like any percentage. Small countries that join many multi-country trials will look high. Taiwan has no World Bank figure, so it has no rate.
 
 ## Opening view
 
@@ -107,6 +107,10 @@ A first visit shows four findings, one per theme. `insight.highlights` picks eac
 They describe change, gaps and coverage. None orders countries by capability.
 
 The manufacturing and treatment maps open on the entry where the most countries have records of their own, unless the reader has already chosen a modality or area.
+
+## Table
+
+The table has the country card's seven headings and shows each headline. The chosen map joins as a first column unless a heading already shows it. Sorting uses the number in the headline. "Research focus" has no number, so it sorts by name.
 
 ## Methods page
 

@@ -157,6 +157,17 @@ class Profile(unittest.TestCase):
         avg = insight.average({"A": country(90, 90, {"infect": 9}), "B": country(10, 0, {"infect": 1}), "C": {"name": "C"}})
         self.assertEqual((avg["industry"], avg["area"]["infect"]), (0.9, 0.1))
 
+    def test_typical_is_the_middle_country_of_a_big_enough_region(self):
+        rules = {"min_trials": 20, "region_countries": 3}
+        shares = {"A": 10, "B": 20, "C": 90}
+        all_ = {k: country(100, n, region="R") for k, n in shares.items()} | {"D": country(5000, 5000, region="S"), "E": country(19, 19, region="R")}
+        typ = insight.typical(all_, rules)
+        self.assertEqual(typ["R"]["industry"], {"value": 0.2, "countries": 3})  # E has too few trials to count
+        self.assertNotIn("S", typ)
+        self.assertEqual(insight.usual(typ, all_["A"], "industry"), (0.2, "in this region", 3))
+        self.assertEqual(insight.usual(typ, all_["D"], "industry")[1], "worldwide")
+        self.assertIn("Typical country in this region: 20%", insight.research(all_["A"], typ, rules)["note"])
+
     def test_standing_out_needs_trials_and_share(self):
         avg = {"area": {"infect": 0.1, "rare": 0.1}, "modality": {}}
         found = lambda n, area: [s["key"] for s in insight.standouts(country(n, 0, area)["trials"], avg, self.RULES)]  # noqa: E731
@@ -165,7 +176,7 @@ class Profile(unittest.TestCase):
         self.assertEqual(found(19, {"infect": 19}), [])  # too few trials in all
 
     def test_no_percentages_below_the_minimum(self):
-        answer = insight.research(country(19, 10), {"industry": 0.6, "phase": {}}, self.RULES)
+        answer = insight.research(country(19, 10), None, self.RULES)
         self.assertEqual(answer["status"], "thin")
         self.assertNotIn("%", " ".join(text for text, _ in answer["lines"]) + answer["headline"] + answer["note"])
 
@@ -193,13 +204,13 @@ class Trends(unittest.TestCase):
         self.assertEqual(trends.tally([study(["Egypt", "Egypt", "Atlantis"], "x")], common.country_lookup()), {"EGY": 1})
 
     def test_change_needs_enough_trials(self):
-        years, avg = list(range(2016, 2026)), {"trend": 1.15}
-        line = lambda s: insight.trend_line({"trends": {"started": s}}, avg, years, self.RULES)[0][0]  # noqa: E731
+        years, typ = list(range(2016, 2026)), {"": {"trend": {"value": 1.15, "countries": 9}}}
+        line = lambda s: insight.trend_line({"trends": {"started": s}}, typ, years, self.RULES)[0][0]  # noqa: E731
         self.assertIn("50% fewer started from 2023 to 2025 than from 2016 to 2018", line([10] * 7 + [5] * 3))
         self.assertIn("3.0 times as many started from 2023 to 2025 as", line([10] * 7 + [30] * 3))
         self.assertIn("About as many started", line([10] * 10))
         self.assertIn("A trend needs", line([1] * 10))
-        self.assertEqual(insight.trend_line({}, avg, years, self.RULES), [])
+        self.assertEqual(insight.trend_line({}, typ, years, self.RULES), [])
 
 
 class Highlights(unittest.TestCase):

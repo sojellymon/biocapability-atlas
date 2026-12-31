@@ -2,14 +2,14 @@
 
 Each answer has a status, one headline with a one-line note for the panel, and full lines with their sources:
 ok (enough data to describe), thin (some data, too little to describe) or none.
-Nothing here feeds a tier, and countries are compared with an average, never ranked.
+Nothing here feeds a tier, and a country is compared with the typical one in its region, never ranked.
 """
 from __future__ import annotations
 
 from collections import Counter
+from statistics import median
 
 TIER_ORDER = ("T1", "T2", "T3")
-WORLD = "average for all countries' trial listings"
 
 
 def average(countries: dict) -> dict:
@@ -41,6 +41,46 @@ def trend(started: list[int]) -> float | None:
     return sum(started[-3:]) / first if first else None
 
 
+def early(phase: dict) -> float:
+    return phase.get("PHASE1", 0) + phase.get("EARLY_PHASE1", 0)
+
+
+def rates(c: dict, rules: dict) -> dict:
+    """The rates a country has enough trials for."""
+    t, started, out = c.get("trials") or {"total": 0}, c.get("trends", {}).get("started") or [], {}
+    if t["total"] >= rules["min_trials"]:
+        out = {"industry": t["industry"] / t["total"], "early": early(t["phase"]) / t["total"], "phase3": t["phase"].get("PHASE3", 0) / t["total"]}
+        if rate := per_million(c):
+            out["per_million"] = rate
+    if sum(started[:3]) >= rules["min_trials"]:
+        out["trend"] = trend(started)
+    return out
+
+
+def typical(countries: dict, rules: dict) -> dict:
+    """The middle country's rates, in each region and worldwide. Every country counts once, however many trials it has."""
+    groups = {"": []}
+    for c in countries.values():
+        r = rates(c, rules)
+        for name in {"", c.get("region") or ""}:
+            groups.setdefault(name, []).append(r)
+    out = {}
+    for name, members in groups.items():
+        for metric in ("industry", "early", "phase3", "per_million", "trend"):
+            values = [r[metric] for r in members if metric in r]
+            if len(values) >= (1 if name == "" else rules["region_countries"]):
+                out.setdefault(name, {})[metric] = {"value": round(median(values), 4), "countries": len(values)}
+    return out
+
+
+def usual(typ: dict | None, c: dict, metric: str) -> tuple[float, str, int] | None:
+    """What to compare a country with: its region where enough countries have the rate, otherwise the world."""
+    for name, words in ((c.get("region"), "in this region"), ("", "worldwide")):
+        if name is not None and (found := (typ or {}).get(name, {}).get(metric)):
+            return found["value"], words, found["countries"]
+    return None
+
+
 def change(ratio: float) -> tuple[str, str]:
     """The comparison and the word that follows it: "17% fewer", "than"."""
     if ratio >= 2:
@@ -50,15 +90,17 @@ def change(ratio: float) -> tuple[str, str]:
     return f"{abs(ratio - 1):.0%} {'more' if ratio > 1 else 'fewer'}", "than"
 
 
-def trend_line(c: dict, avg: dict, years: list[int], rules: dict) -> list[tuple[str, list[str]]]:
+def trend_line(c: dict, typ: dict | None, years: list[int], rules: dict) -> list[tuple[str, list[str]]]:
     started = c.get("trends", {}).get("started")
     if not started or not years:
         return []
     if sum(started[:3]) < rules["min_trials"]:
         return [(f"{plural(sum(started), 'trial')} started here from {years[0]} to {years[-1]}. A trend needs at least {rules['min_trials']} in the first three years.", ["ctgov"])]
     amount, than = change(trend(started))
-    return [(f"{plural(started[-1], 'trial')} started here in {years[-1]}. {amount[0].upper() + amount[1:]} started from {years[-3]} to {years[-1]} {than} from {years[0]} to {years[2]}. "
-             f"Pooled over all countries, the same comparison gives {change(avg['trend'])[0]}.", ["ctgov"])]
+    text = f"{plural(started[-1], 'trial')} started here in {years[-1]}. {amount[0].upper() + amount[1:]} started from {years[-3]} to {years[-1]} {than} from {years[0]} to {years[2]}."
+    if ref := usual(typ, c, "trend"):
+        text += f" For the typical country {ref[1]} the same comparison gives {change(ref[0])[0]}."
+    return [(text, ["ctgov"])]
 
 
 def standouts(trials: dict, avg: dict, rules: dict) -> list[dict]:
@@ -96,7 +138,7 @@ def low(label: str) -> str:
 
 def regulator(c: dict) -> dict:
     if not c["regulatory"]:
-        return {"status": "none", "headline": "Not on a WHO list", "note": "Not a finding that it is weak.", "lines": [
+        return {"status": "none", "headline": "Not on a WHO list", "note": "That does not mean it is weak.", "lines": [
             ("On neither WHO list (WHO-Listed Authorities, or maturity levels 3 and 4). WHO lists only the regulators it has assessed or designated, so this is not a finding that the regulator is weak.", ["who_wla", "who_ml"])]}
     lines = []
     for r in c["regulatory"]:
@@ -109,7 +151,7 @@ def regulator(c: dict) -> dict:
             "note": f"{top['authority']}, for {scopes}.", "lines": lines}
 
 
-def research(c: dict, avg: dict, rules: dict) -> dict:
+def research(c: dict, typ: dict | None, rules: dict) -> dict:
     t, lines = c.get("trials") or {"total": 0}, []
     n = t["total"]
     if not n:
@@ -119,31 +161,34 @@ def research(c: dict, avg: dict, rules: dict) -> dict:
         status, headline, note = "thin", plural(n, "open trial"), "Too few for percentages."
         lines.append((f"{plural(n, 'open drug or biologic trial')} list{'s' * (n == 1)} a site here. Percentages need at least {rules['min_trials']}.", ["ctgov"]))
     else:
-        share, usual = t["industry"] / n, avg["industry"]
+        share = t["industry"] / n
+        against = lambda metric, show: f" (typical country {ref[1]}: {show(ref[0])})" if (ref := usual(typ, c, metric)) else ""  # noqa: E731
+        ref = usual(typ, c, "industry")
         leads = "Industry leads most of them" if share > 0.5 else "Universities, hospitals, public bodies and other non-industry sponsors lead most of them" if share < 0.5 else "Industry leads half of them"
-        status, headline, note = "ok", plural(n, "open trial"), f"{pct(share)} led by industry. Average {pct(usual)}."
+        status, headline, note = "ok", plural(n, "open trial"), f"{pct(share)} led by industry." + (f" Typical country {ref[1]}: {pct(ref[0])}." if ref else "")
         lines.append((f"{n:,} open drug and biologic trials list a site here, and {t['recruiting']:,} are recruiting.", ["ctgov"]))
         if rate := per_million(c):
-            lines.append((f"That is {rate:,.1f} open trials per million people. Pooled over all countries it is {avg['per_million']:,.1f}.", ["ctgov", "wb_population"]))
-        lines.append((f"{leads}: {pct(share)} are industry-led, against {pct(usual)} on {WORLD}.", ["ctgov"]))
-        early = lambda p: p.get("PHASE1", 0) + p.get("EARLY_PHASE1", 0)  # noqa: E731
-        lines.append((f"{pct(early(t['phase']) / n)} are in phase 1 or earlier (average {pct(early(avg['phase']))}) and "
-                      f"{pct(t['phase'].get('PHASE3', 0) / n)} are in phase 3 (average {pct(avg['phase'].get('PHASE3', 0))}).", ["ctgov"]))
+            lines.append((f"That is {rate:,.1f} open trials per million people{against('per_million', '{:,.1f}'.format)}.", ["ctgov", "wb_population"]))
+        lines.append((f"{leads}: {pct(share)} are industry-led{against('industry', pct)}.", ["ctgov"]))
+        lines.append((f"{pct(early(t['phase']) / n)} are in phase 1 or earlier{against('early', pct)} and "
+                      f"{pct(t['phase'].get('PHASE3', 0) / n)} are in phase 3{against('phase3', pct)}.", ["ctgov"]))
+        if ref:
+            lines.append((f"The typical country is the middle one of the {ref[2]} {ref[1]} with at least {rules['min_trials']} open trials.", ["ctgov"]))
     if c.get("openalex", {}).get("total"):
         lines.append((f"{plural(c['openalex']['total'], 'research article')} in any field over the last 24 months {'has' if c['openalex']['total'] == 1 else 'have'} an author here. This is research output, not clinical or manufacturing activity.", ["openalex"]))
     return {"status": status, "headline": headline, "note": note, "lines": lines}
 
 
-def direction(c: dict, avg: dict, rules: dict, years: list[int]) -> dict:
-    lines, started = trend_line(c, avg, years, rules), c.get("trends", {}).get("started") or []
+def direction(c: dict, typ: dict | None, rules: dict, years: list[int]) -> dict:
+    lines, started = trend_line(c, typ, years, rules), c.get("trends", {}).get("started") or []
     if not lines:
         return {"status": "none", "headline": "No trials to compare", "note": "None started in the years covered.", "lines": [
             ("No drug or biologic trial with a site here started in the years covered.", ["ctgov"])]}
     if sum(started[:3]) < rules["min_trials"]:
         return {"status": "thin", "headline": "Too few trials", "note": f"{plural(sum(started), 'trial')} started in ten years.", "lines": lines}
-    signed = lambda r: f"{r - 1:+.0%}".replace("-", "\u2212")  # noqa: E731
-    return {"status": "ok", "headline": f"{signed(trend(started))} trial starts", "lines": lines,
-            "note": f"{years[-3]} to {years[-1]} against {years[0]} to {years[2]}. Average {signed(avg['trend'])}."}
+    signed = lambda r: "no change" if abs(r - 1) < 0.005 else f"{r - 1:+.0%}".replace("-", "\u2212")  # noqa: E731
+    return {"status": "ok", "headline": f"{signed(trend(started))} {'in' if abs(trend(started) - 1) < 0.005 else ''} trial starts".replace("  ", " "), "lines": lines,
+            "note": f"{years[-3]} to {years[-1]} against {years[0]} to {years[2]}." + (f" Typical country {ref[1]}: {signed(ref[0])}." if (ref := usual(typ, c, "trend")) else "")}
 
 
 def focus(c: dict, avg: dict, tax: dict, rules: dict) -> dict:
@@ -153,12 +198,12 @@ def focus(c: dict, avg: dict, tax: dict, rules: dict) -> dict:
         return {"status": "thin" if t["total"] else "none", "headline": "Too few trials", "note": f"Needs at least {rules['min_trials']}.", "lines": [(text, ["ctgov"])]}
     found = standouts(t, avg, rules)
     if not found:
-        return {"status": "ok", "headline": "Broad mix", "note": "No area or modality is far above average.", "lines": [
+        return {"status": "ok", "headline": "Broad mix", "note": "No area or modality is far above its usual share.", "lines": [
             (f"No area or modality has {rules['standout_trials']} trials and {rules['standout_times']} times its average share.", ["ctgov"])]}
     name = lambda s: tax["areas" if s["group"] == "area" else "modalities"][s["key"]]["label"]  # noqa: E731
     lines = [(f"{name(s)}: {s['trials']:,} trials, {pct(s['share'])} of those here against an average of {pct(avg[s['group']][s['key']])}. That is {s['times']} times the average share.", ["ctgov"]) for s in found]
-    more = f" {len(found) - 1} more above average." if len(found) > 1 else ""
-    return {"status": "ok", "headline": name(found[0]), "note": f"{found[0]['times']} times the average share of trials.{more}", "lines": lines}
+    more = f" {len(found) - 1} more stand{'s' if len(found) == 2 else ''} out." if len(found) > 1 else ""
+    return {"status": "ok", "headline": name(found[0]), "note": f"{found[0]['times']} times its usual share of trials worldwide.{more}", "lines": lines}
 
 
 def by_tier(cells: dict, tax: dict, dimension: str) -> list[tuple[str, list[str]]]:
@@ -191,10 +236,10 @@ def manufacturing(c: dict, tax: dict) -> dict:
         lines.append((f"{plural(sites, 'site')} registered with FDA to supply the US with human or animal drugs. Registration is not approval and shows no modality.", ["fda_decrs"]))
     official = {k.split("/")[1] for k, x in cells.items() if k.startswith("modality/") and x["tier"] == "T1"}
     names = [low(m["label"]) for k, m in tax["modalities"].items() if k in official]
-    note = f"{plural(sites, 'US-registered site')}." if sites else ""
+    note = f"{plural(sites, 'site')} registered to supply the US." if sites else ""
     if items:
         headline = f"Evidence for {len(items)} of {len(tax['modalities'])} modalities"
-        note = f"{f'Official records for {len(names)}' if names else 'No official record'}. {note}".strip()
+        note = f"{f"{len(names)} {'has' if len(names) == 1 else 'have'} an official record" if names else 'None has an official record'}. {note}".strip()
     elif sites:
         headline = "Sites only, no modality"
     else:
@@ -224,13 +269,15 @@ def certainty(c: dict, tax: dict) -> dict:
     cells = {k: x for k, x in own(c).items() if x["evidence"]}
     size = len(tax["modalities"]) * len(tax["modality_axes"]) + len(tax["areas"]) * len(tax["treatment_axes"])
     if not cells:
-        return {"status": "none", "headline": f"0 of {size} entries", "note": "No manufacturing or treatment record of its own yet.", "lines": [
+        return {"status": "none", "headline": f"Records on 0 of {size} topics", "note": "Nothing on manufacturing or treatment of its own yet.", "lines": [
             (f"None of the {size} manufacturing and treatment entries has a record particular to this country yet.", [])]}
     tiers = Counter(x["tier"] for x in cells.values())
     records = [e for x in cells.values() for e in x["evidence"]]
     dates = sorted(e["record_date"] for e in records if e["record_date"])
     said = ", ".join([f"{tax['tiers'][t]['label'].lower()} {tiers[t]}" for t in TIER_ORDER if tiers[t]])
-    lines = [(f"{len(cells)} of {size} manufacturing and treatment entries have a record: {said}. The rest have not been assessed, or a search found nothing.", [])]
+    plain = {"T1": "with an official record", "T2": "likely", "T3": "with a weak signal only"}
+    short = ", ".join(f"{tiers[t]} {plain[t]}" for t in TIER_ORDER if tiers[t])
+    lines = [(f"A topic is one modality at one stage, or one disease area and one question about access. {len(cells)} of {size} have a record: {said}. The rest have not been assessed, or a search found nothing.", [])]
     sources = len({e["source_id"] for e in records})
     text = f"They rest on {plural(len(records), 'record')} from {plural(sources, 'source')}"
     if dates:
@@ -239,14 +286,14 @@ def certainty(c: dict, tax: dict) -> dict:
     lines.append((f"{text}. {f'{old} of them ' + ('is' if old == 1 else 'are') if old else 'None is'} past shelf life.", []))
     checked = sum(bool(e["reviewed_on"]) for e in records)
     lines.append((f"{checked or 'None'} of the records {'has' if checked < 2 else 'have'} been checked by a person.", []))
-    return {"status": "ok", "headline": f"{len(cells)} of {size} entries", "note": f"{said[0].upper()}{said[1:]}.", "lines": lines}
+    return {"status": "ok", "headline": f"Records on {len(cells)} of {size} topics", "note": f"{short}.", "lines": lines}
 
 
-def profile(c: dict, avg: dict, tax: dict, ema: dict | None = None, years: list[int] = ()) -> dict:
+def profile(c: dict, avg: dict, tax: dict, ema: dict | None = None, years: list[int] = (), typ: dict | None = None) -> dict:
     rules = tax["profile_rules"] | {"min_trials": tax["coverage_min_trials"]}
     answers = {
-        "regulator": regulator(c), "research": research(c, avg, rules), "focus": focus(c, avg, tax, rules),
-        "trend": direction(c, avg, rules, years),
+        "regulator": regulator(c), "research": research(c, typ, rules), "focus": focus(c, avg, tax, rules),
+        "trend": direction(c, typ, rules, years),
         "manufacturing": manufacturing(c, tax), "treatment": treatment(c, tax, ema), "certainty": certainty(c, tax),
     }
     answers["focus"]["standouts"] = [f"{s['group']}/{s['key']}" for s in standouts(c["trials"], avg, rules)] if c.get("trials") else []

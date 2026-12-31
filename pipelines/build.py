@@ -255,9 +255,10 @@ def build(today: date) -> dict:
 
     avg = insight.average(out)
     years = (refreshed["trends"] or {}).get("years", [])
+    typ = insight.typical(out, tax["profile_rules"] | {"min_trials": tax["coverage_min_trials"]})
     ema = (snapshots.get("ema") or {"countries": {}})["countries"]
     for iso3, c in out.items():
-        c["profile"] = insight.profile(c, avg, tax, ema.get(iso3), years)
+        c["profile"] = insight.profile(c, avg, tax, ema.get(iso3), years, typ)
 
     as_of = {r["source_id"]: r["data_as_of"] for r in regulatory}
     as_of |= {s["source_id"]: s["data_as_of"] for s in snapshots.values() if s}
@@ -270,6 +271,7 @@ def build(today: date) -> dict:
         "sources": {k: {"name": v["name"], "url": v["url"], "cadence": v["cadence"], "data_as_of": as_of.get(k, "")}
                     for k, v in sources.items() if v["status"] == "live"},
         "average": avg,
+        "typical": typ,
         "trend_years": years,
         "highlights": insight.highlights(out, avg, tax, years),
         "countries": out,
