@@ -10,7 +10,7 @@
 
 ## The download
 
-`pipelines/download.py` puts every live source's records in the download, except those in `HELD_BACK`. Before setting a source live, check that its terms allow passing the data on. If they do not, or are unclear, add it to `HELD_BACK`. WHO's datasets are held back because clause 5 of [WHO's dataset terms](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions) appears to bar transferring the data to a third party. Some regulator, news and research sites are held back because their terms are missing, unclear or bar republishing. `UNCLEAR` in that file lists them. Take one off when its terms are confirmed.
+`pipelines/download.py` puts every live source's records in the download, except those in `HELD_BACK`. Before setting a source live, check that its terms allow passing the data on. If they do not, or are unclear, add it to `HELD_BACK`. WHO's datasets are held back because clause 5 of [WHO's dataset terms](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions) appears to bar transferring the data to a third party. Its lists of regulators carry no licence, and its [website notice](https://www.who.int/about/policies/copyright-notice) says extracts "may be reviewed, reproduced or translated for research or private study", with written permission needed for substantial portions, so they are held back too. Some regulator, news and research sites are held back because their terms are missing, unclear or bar republishing. `UNCLEAR` in that file lists them. Take one off when its terms are confirmed.
 
 ## What each source can prove
 

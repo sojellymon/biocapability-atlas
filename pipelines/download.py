@@ -15,8 +15,9 @@ ETALAB = "https://www.data.gouv.fr/pages/legal/licences/etalab-2-0"
 SITE = "https://sojellymon.github.io/biocapability-atlas/"
 
 # WHO's dataset terms (clause 5) bar passing the data on to others, and do not clearly cover its prequalification lists.
+# Its lists of regulators state no licence. WHO's website notice covers extracts "for research or private study", not whole lists passed on.
 # The site cites these figures; the download leaves them out and says so.
-WHO_HELD = {"who_uhc", "who_ncd", "who_pq", "who_pir"}
+WHO_HELD = {"who_uhc", "who_ncd", "who_pq", "who_pir", "who_wla", "who_ml", "who_twla"}
 # Sources whose terms are missing, unconfirmed or unclear on passing records on, or which bar republishing. Read from `terms_note`.
 UNCLEAR = {
     # Regulators, ministries, health services and other official or research bodies
@@ -41,8 +42,8 @@ evidence here, not that a country lacks the capability. Most records have not be
 checked by a person.
 
 FILES
-countries.csv  One row per country or territory: overview band, regulator, open drug and
-               biologic trials, US-registered sites, research articles (last 24 months).
+countries.csv  One row per country or territory: overview band, open drug and biologic
+               trials, US-registered sites, research articles (last 24 months).
                An empty number means the source gives none.
 entries.csv    One row per country, topic and stage (or question) that has a record or a
                logged search, with its grade. Anything not listed is "Not assessed".
@@ -69,12 +70,14 @@ TRADE GROUPS (customs codes, and what they hold)
 {groups}
 
 LEFT OUT
-As we read them, WHO's terms do not let us pass on its datasets. Its service coverage index, its survey
-of treatment availability, its prequalification counts and its inspection reports are on
-the site but not here. Records from some other sources are left out because their terms
-do not clearly let us pass them on. In entries.csv, records_left_out counts
-the records behind a grade that are missing from evidence.csv for these reasons. Get
-them from the source:
+As we read them, WHO's terms do not let us pass on its datasets. Its service coverage
+index, its survey of treatment availability, its prequalification counts and its
+inspection reports are on the site but not here. Its lists of regulators are left out
+too, because its website notice does not clearly cover passing on whole lists. The bands
+take them into account. Records from some other sources are left out because their terms
+do not clearly let us pass them on. In entries.csv, records_left_out counts the records
+behind a grade that are missing from evidence.csv for these reasons. Get them from the
+source:
 {held}
 
 LICENCE
@@ -128,7 +131,7 @@ def tables(atlas: dict, terms: dict[str, str]) -> dict[str, list[list]]:
     """Every sheet, by file name, with its header first."""
     tax, sources = atlas["taxonomy"], atlas["sources"]
     named = {"modality": (tax["modalities"], tax["modality_axes"]), "treatment": (tax["areas"], tax["treatment_axes"])}
-    countries = [["iso3", "country", "region", "overview_band", "regulator_status", "regulator", "on_who_transitional_list",
+    countries = [["iso3", "country", "region", "overview_band",
                   "open_trials", "us_registered_sites", "research_articles"]]
     entries = [["iso3", "country", "dimension", "topic", "stage_or_question", "grade", "confidence", "records",
                 "records_left_out", "shared_eu_eea", "searched_on"]]
@@ -137,12 +140,9 @@ def tables(atlas: dict, terms: dict[str, str]) -> dict[str, list[list]]:
     used = {"ctgov", "fda_decrs", "openalex"} | ({"baci"} if atlas.get("trade") else set())
     for iso3, c in sorted(atlas["countries"].items(), key=lambda x: x[1]["name"]):
         band = c["overview"]["band"]
-        regulators = c["regulatory"]
-        used |= {r["source_id"] for r in regulators} | ({c["transitional"]["source_id"]} if "transitional" in c else set())
         countries.append([
             iso3, c["name"], c["region"], "Not enough evidence" if band is None else tax["overview"]["bands"][band],
-            "; ".join(dict.fromkeys(r["status"] for r in regulators)), "; ".join(dict.fromkeys(r["authority"] for r in regulators)),
-            yes("transitional" in c), c.get("trials", {}).get("total", ""), c.get("decrs", {}).get("sites", ""),
+            c.get("trials", {}).get("total", ""), c.get("decrs", {}).get("sites", ""),
             sum(c["openalex"]["modality"].values()) if "openalex" in c else "",
         ])
         for key, cell in c.get("cells", {}).items():
