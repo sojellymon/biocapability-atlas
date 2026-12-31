@@ -89,6 +89,11 @@ class WhoMakers(unittest.TestCase):
     def test_other_sites_are_ignored(self):
         self.assertEqual(who_makers.sites(self.page("Contract Research Organisation(s)", ("C", "Spain")), LOOKUP), [])
 
+    def test_sites_who_marks_as_not_making_it_are_left_out(self):
+        snap = {"source_id": "who_pq", "products": {"/x": {"kind": "fpp", "product": "P Tablet", "items": {"commercial_dp": "sm_solid"}, "sites": [
+            ["commercial_dp", "A Ltd (Diluent/solvent manufacturer only)", "IND"], ["commercial_dp", "B Ltd (Suspended)", "IND"], ["commercial_dp", "C (India) Ltd", "IND"]]}}}
+        self.assertEqual([r[1] for r in companies.who_records(snap)], ["C (India) Ltd"])
+
     def test_a_site_without_a_country_does_not_borrow_one(self):
         self.assertEqual(who_makers.sites(self.page("FPP Manufacturing Site(s)", ("A", ""), ("C", "Spain")), LOOKUP), [["commercial_dp", "C", "ESP"]])
 

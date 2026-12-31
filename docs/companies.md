@@ -10,7 +10,7 @@ The atlas names companies that official records list as makers in a country. Cou
 | WHO prequalification, medicine and API pages | Sites making the finished product and its active ingredient | Official: drug product and drug substance |
 | WHO prequalification, vaccine pages | The manufacturer. The country is its address or, failing that, its regulator's | Indirect: drug product |
 
-A record shows that a company is **named** as a maker for a product. It does not show that a plant is running now, how much it makes, or who owns the company. WHO's finished-product sites can include firms that only pack.
+A record shows that a company is **named** as a maker for a product. It does not show that a plant is running now, how much it makes, or who owns the company. WHO's finished-product sites can include firms that only pack or test. Those we recognised are left out, as are sites WHO marks as suspended, intermediate only or diluent only.
 
 Names do not feed tiers or the Overview bands. The same records already do, so counting names would count them twice.
 

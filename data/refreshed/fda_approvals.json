@@ -1,0 +1,227 @@
+{
+ "countries": {
+  "USA": {
+   "area": {
+    "cardio": 237,
+    "gastro": 99,
+    "haem_onc": 135,
+    "immuno": 149,
+    "infect": 277,
+    "maternal": 61,
+    "mental": 93,
+    "metabolic": 167,
+    "neuro": 178,
+    "ophth": 113,
+    "rare": 127,
+    "renal": 108,
+    "resp": 82,
+    "solid_onc": 247
+   },
+   "biologics_centre": 144,
+   "examples": {
+    "cardio": [
+     {
+      "application": "NDA221291",
+      "name": "Sunharbo"
+     },
+     {
+      "application": "NDA221094",
+      "name": "Qlonilik"
+     },
+     {
+      "application": "NDA220848",
+      "name": "Lipfendra"
+     }
+    ],
+    "gastro": [
+     {
+      "application": "NDA221276",
+      "name": "Hibsago"
+     },
+     {
+      "application": "BLA761468",
+      "name": "Hepcludex"
+     },
+     {
+      "application": "NDA220295",
+      "name": "Lynavoy"
+     }
+    ],
+    "haem_onc": [
+     {
+      "application": "NDA219758",
+      "name": "Velexbru"
+     },
+     {
+      "application": "NDA221093",
+      "name": "Oxderys"
+     },
+     {
+      "application": "BLA761481",
+      "name": "Degevma"
+     }
+    ],
+    "immuno": [
+     {
+      "application": "BLA761479",
+      "name": "Khondaya"
+     },
+     {
+      "application": "NDA221183",
+      "name": "Evoxac"
+     },
+     {
+      "application": "NDA220106",
+      "name": "Lisraya"
+     }
+    ],
+    "infect": [
+     {
+      "application": "NDA221276",
+      "name": "Hibsago"
+     },
+     {
+      "application": "NDA221154",
+      "name": "Hovilpri"
+     },
+     {
+      "application": "NDA215960",
+      "name": "Utebzi"
+     }
+    ],
+    "maternal": [
+     {
+      "application": "BLA761432",
+      "name": "Enflonsia"
+     },
+     {
+      "application": "NDA217369",
+      "name": "Zurzuvae"
+     },
+     {
+      "application": "BLA761328",
+      "name": "Beyfortus"
+     }
+    ],
+    "mental": [
+     {
+      "application": "NDA221259",
+      "name": "Arayhu"
+     },
+     {
+      "application": "NDA219007",
+      "name": "Weltruza"
+     },
+     {
+      "application": "NDA218145",
+      "name": "Simtriyo"
+     }
+    ],
+    "metabolic": [
+     {
+      "application": "NDA220573",
+      "name": "Glemway"
+     },
+     {
+      "application": "NDA220963",
+      "name": "Emcitate"
+     },
+     {
+      "application": "BLA761408",
+      "name": "Onswik"
+     }
+    ],
+    "neuro": [
+     {
+      "application": "NDA221251",
+      "name": "Livsayis"
+     },
+     {
+      "application": "BLA761488",
+      "name": "Klygefa"
+     },
+     {
+      "application": "NDA221109",
+      "name": "Lamlique"
+     }
+    ],
+    "ophth": [
+     {
+      "application": "BLA761187",
+      "name": "Lucamzi"
+     },
+     {
+      "application": "BLA761320",
+      "name": "Lytenava"
+     },
+     {
+      "application": "BLA761530",
+      "name": "Lumvoa"
+     }
+    ],
+    "rare": [
+     {
+      "application": "NDA220905",
+      "name": "Welgemda"
+     },
+     {
+      "application": "NDA221144",
+      "name": "Infilbray"
+     },
+     {
+      "application": "NDA220996",
+      "name": "Lembaz"
+     }
+    ],
+    "renal": [
+     {
+      "application": "NDA219456",
+      "name": "Calrezdy"
+     },
+     {
+      "application": "NDA219455",
+      "name": "Cienby"
+     },
+     {
+      "application": "BLA761486",
+      "name": "Trutakna"
+     }
+    ],
+    "resp": [
+     {
+      "application": "BLA761458",
+      "name": "Exdensur"
+     },
+     {
+      "application": "NDA218764",
+      "name": "Jascayd"
+     },
+     {
+      "application": "NDA217673",
+      "name": "Brinsupri"
+     }
+    ],
+    "solid_onc": [
+     {
+      "application": "NDA221283",
+      "name": "Ekitna"
+     },
+     {
+      "application": "NDA220936",
+      "name": "Nelkarmi"
+     },
+     {
+      "application": "NDA220791",
+      "name": "Wilserdly"
+     }
+    ]
+   },
+   "placed": 1475,
+   "total": 1979,
+   "with_indication": 1862
+  }
+ },
+ "data_as_of": "2026-12-29",
+ "retrieved_at": "2026-12-31T19:12:32Z",
+ "source_id": "openfda_approvals"
+}
