@@ -4,7 +4,7 @@ import { day } from './text.js';
 // The darkest means most. Every step has at least 3:1 contrast with NONE.
 const RAMP = ['#568f57', '#2c6a35', '#0a3a16'];
 const BANDS = ['#8fab52', '#64924b', '#3f7843', '#1f5a36', '#052b18']; // five overview bands; each has a label in the legend, sidebar and table
-export const OVERVIEW = ['ctgov', 'openalex', 'fda_decrs', 'who_wla', 'who_ml', 'who_uhc']; // plus the site's own records
+export const OVERVIEW = ['ctgov', 'openalex', 'fda_decrs', 'wb_population', 'who_wla', 'who_ml', 'who_uhc']; // plus the site's own records
 const NONE = '#f0e4d6';
 export const HATCH = '#8a7f74'; // stripes over NONE: searched, nothing found
 

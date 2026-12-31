@@ -152,6 +152,15 @@ def score(items: list[dict], searched: bool, today: date, shelf: dict[str, int])
     return {"tier": "T3", "confidence": "Low"}
 
 
+def evenly_gathered(c: dict, automated: set[str], today: date, shelf: dict[str, int]) -> dict:
+    """The country with only the records from automated sources, graded again. Used to see whether a band rests on searching by hand."""
+    cells = {}
+    for key, cell in c.get("cells", {}).items():
+        kept = [e for e in cell["evidence"] if e["source_id"] in automated]
+        cells[key] = cell | score(kept, False, today, shelf) | {"evidence": kept}
+    return c | {"cells": cells}
+
+
 def row_label(table: str, r: dict) -> str:
     """Give a curated row's file and line, or what an imported row says."""
     return getattr(r, "where", "") or " ".join([table, *(r[k] for k in ("iso3", "item", "axis", "record_url") if r.get(k))])
@@ -254,12 +263,14 @@ def build(today: date) -> dict:
         c["coverage"] = coverage(c, tax["coverage_min_trials"])
         out[iso3] = c
 
+    automated = {k for k, s in sources.items() if s["refresh_mode"] == "monthly automated"}
     avg = insight.average(out)
     years = (refreshed["trends"] or {}).get("years", [])
     typ = insight.typical(out, tax["profile_rules"] | {"min_trials": tax["coverage_min_trials"]})
     ema = (snapshots.get("ema") or {"countries": {}})["countries"]
     for iso3, c in out.items():
-        c["overview"] = overview.band(iso3, c, tax["overview"], tax["coverage_min_trials"])
+        banded = [overview.band(iso3, x, tax["overview"], tax["coverage_min_trials"]) for x in (c, evenly_gathered(c, automated, today, tax["shelf_life_months"]))]
+        c["overview"] = overview.rests_on_searching(*banded)
         c["profile"] = insight.profile(c, avg, tax, ema.get(iso3), years, typ)
 
     as_of = {r["source_id"]: r["data_as_of"] for r in regulatory}

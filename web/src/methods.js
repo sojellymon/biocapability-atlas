@@ -12,9 +12,11 @@ function tags(check) {
     <p>So the counts by area and modality are low, often because a trial names only a company code. Shares are safer to compare than counts.</p>`;
 }
 
-function bands(tax) {
+function bands({ taxonomy: tax, countries }) {
   const o = tax.overview;
   if (!o) return '';
+  const held = Object.values(countries).map((c) => c.overview).filter((x) => x && x.band !== null);
+  const banded = held.length, relies = held.filter((x) => x.without_searches !== undefined).length;
   const from = (list, unit = '') => list.map((x) => `${x.toLocaleString('en-GB')}${unit}`).join(', ');
   const s = o.steps;
   return `<h3>How the overview bands work</h3>
@@ -27,7 +29,8 @@ function bands(tax) {
     ])}
     <ul>
       <li>A country needs at least ${tax.coverage_min_trials} open trials and some manufacturing evidence. Without both it shows as “Not enough evidence”, never as weak.</li>
-      <li>The steps measure size, so large countries tend to sit higher. They are not adjusted for population.</li>
+      ${o.per_million ? `<li>Counts favour large countries, so trials, articles and US-registered sites are also marked per million people (trials from ${from(o.per_million.trials)}; articles from ${from(o.per_million.articles)}; sites from ${from(o.per_million.sites)}). Where that is higher, the step rises halfway towards it. It never lowers a step. Small countries that join many international trials gain most, and Taiwan gains nothing because the World Bank gives no population for it.</li>
+      <li>Some countries have been searched by hand more than others. The band is worked out again using only manufacturing records from sources that refresh automatically and cover every country by the same rule. ${relies} of the ${banded} banded countries would change band, and the sidebar says so on each. Their records are kept, because they are genuine. The automated sources have a slant of their own: they favour makers that supply the US or global health programmes.</li>` : '<li>The steps measure size, so large countries tend to sit higher.</li>'}
       <li>The weights and cut-offs are judgements. Countries near an edge could reasonably sit one band either side.</li>
       <li>Countries in one band are not placed in order. The article count can include an article under more than one modality.</li>
     </ul>`;
@@ -65,7 +68,7 @@ export function renderMethods(el, atlas, onBack) {
     <p>Fixed rules write every sentence, so two countries with the same data get the same words. Percentages need at least ${tax.coverage_min_trials} open trials. An area or modality stands out when it has at least ${rules.standout_trials} trials and ${rules.standout_times} times its usual share of trials, which pools every country’s listings.</p>
     <p>Rates are compared with the typical country in the region: the middle one when its countries are put in order, so a few very large countries do not set the mark. A region needs at least ${rules.region_countries ?? 5} countries with enough trials. Otherwise the comparison is worldwide.</p>` : ''}
 
-    ${bands(tax)}
+    ${bands(atlas)}
 
     <h3>Known bias</h3>
     <ul>
