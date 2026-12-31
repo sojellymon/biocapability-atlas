@@ -30,15 +30,15 @@ function numeric(atlas, id, label, get, unit, note, empty, asOf) {
   };
 }
 
-// One layer per modality and therapeutic area with matched trials.
+// Trials for one modality or therapeutic area.
 function research(atlas) {
   const { activity_bands: bands, modalities, areas } = atlas.taxonomy;
   const range = (i) => (bands[i + 1] ? `${bands[i].from} to ${bands[i + 1].from - 1}` : `${bands[i].from} or more`);
-  return [['modality', modalities, 'Research activity by modality'], ['treatment', areas, 'Research activity by therapeutic area']].flatMap(([dim, items, group]) =>
+  return [['modality', modalities, 'By modality'], ['treatment', areas, 'By therapeutic area']].flatMap(([dim, items, group]) =>
     Object.entries(items).map(([item, { label }]) => {
       const get = (c) => c.activity?.[`${dim}/${item}`];
       return {
-        id: `research/${dim}/${item}`, label: `${label}: research activity`, option: label, group,
+        id: `research/${dim}/${item}`, theme: 'trials', item: `${dim}/${item}`, itemLabel: label, group, label: `${label}: open trials`,
         asOf: day(atlas.sources.ctgov?.data_as_of), ready: Object.values(atlas.countries).some(get),
         bin: (c) => get(c)?.band ?? -1,
         text: (c) => (get(c) ? `${bands[get(c).band].label}: ${get(c).trials.toLocaleString('en-GB')} open trial${get(c).trials === 1 ? '' : 's'}` : 'None listed'),
@@ -48,50 +48,76 @@ function research(atlas) {
     })).filter((l) => l.ready);
 }
 
-// One layer per cell that has been looked at anywhere. Axes stay separate: approved says nothing about deliverable.
+// Evidence for one modality or area. Treatment axes stay separate: approved says nothing about deliverable.
+// A modality also gets "any stage", the highest tier across its four stages.
+const ORDER = ['T1', 'T2', 'T3', 'T0'];
 function evidence(atlas) {
   const { tiers, modalities, areas, modality_axes: ma, treatment_axes: ta } = atlas.taxonomy;
   const bins = { T1: 2, T2: 1, T3: 0, T0: -2, NA: -1 };
-  const keys = [...new Set(Object.values(atlas.countries).flatMap((c) => Object.keys(c.cells ?? {})))].sort();
-  return keys.map((key) => {
-    const [dim, item, axis] = key.split('/');
-    const name = `${(dim === 'modality' ? modalities : areas)[item].label}, ${(dim === 'modality' ? ma : ta)[axis]}`;
-    const shared = Object.values(atlas.countries).some((c) => c.cells?.[key]?.shared);
-    const tier = (c) => c.cells?.[key]?.tier ?? 'NA';
-    return {
-      id: `evidence/${key}`, label: `${name}: evidence`, option: name, group: dim === 'modality' ? 'Manufacturing evidence' : 'Treatment evidence', asOf: recordDates(atlas, key), ready: true,
-      bin: (c) => bins[tier(c)], text: (c) => `${tiers[tier(c)].label}${c.cells?.[key]?.shared ? ', EU-wide approval' : ''}`,
-      legend: Object.keys(bins).map((t) => [bins[t], tiers[t].label]),
-      note: `Tiers come from the type, age and number of records. Open a country to read them.${shared ? ' The 30 EU and EEA countries share one approval system, so they show the same result. Other regulators are mostly not covered yet.' : ''}`,
-    };
-  });
+  const countries = Object.values(atlas.countries);
+  const keys = [...new Set(countries.flatMap((c) => Object.keys(c.cells ?? {})))];
+  return [['modality', 'manufacturing', modalities, ma], ['treatment', 'treatment', areas, ta]].flatMap(([dim, theme, items, axes]) =>
+    Object.keys(items).flatMap((item) => {
+      const used = Object.keys(axes).filter((a) => keys.includes(`${dim}/${item}/${a}`));
+      if (!used.length) return [];
+      return [...(dim === 'modality' ? ['any'] : []), ...used].map((axis) => {
+        const mine = axis === 'any' ? used.map((a) => `${dim}/${item}/${a}`) : [`${dim}/${item}/${axis}`];
+        const best = (c) => ORDER.map((t) => mine.filter((k) => c.cells?.[k]?.tier === t)).find((k) => k.length) ?? [];
+        const tier = (c) => c.cells?.[best(c)[0]]?.tier ?? 'NA';
+        const shared = countries.some((c) => mine.some((k) => c.cells?.[k]?.shared));
+        const axisLabel = axis === 'any' ? 'Any stage' : axes[axis];
+        return {
+          id: `evidence/${dim}/${item}/${axis}`, theme, item: `${dim}/${item}`, itemLabel: items[item].label, axis, axisLabel,
+          label: `${items[item].label}, ${axisLabel.toLowerCase().replace(/\b(ds|dp)\b/g, (x) => x.toUpperCase())}: evidence`,
+          asOf: recordDates(countries, mine), ready: true,
+          bin: (c) => bins[tier(c)],
+          text: (c) => `${tiers[tier(c)].label}${axis === 'any' && best(c).length ? ` (${best(c).map((k) => axes[k.split('/')[2]]).join(', ')})` : ''}${c.cells?.[mine[0]]?.shared ? ', EU-wide approval' : ''}`,
+          legend: Object.keys(bins).map((t) => [bins[t], tiers[t].label]),
+          note: `${axis === 'any' ? 'Shows the highest tier across the clinical and commercial stages. ' : ''}Tiers come from the type, age and number of records. Open a country to read them.${shared ? ' The 30 EU and EEA countries share one approval system, so they show the same result. Other regulators are mostly not covered yet.' : ''}`,
+        };
+      });
+    }));
 }
 
 // Dates of the records behind one evidence layer.
-function recordDates(atlas, key) {
-  const d = Object.values(atlas.countries).flatMap((c) => c.cells?.[key]?.evidence ?? []).map((e) => e.record_date).filter(Boolean).sort();
+function recordDates(countries, keys) {
+  const d = countries.flatMap((c) => keys.flatMap((k) => c.cells?.[k]?.evidence ?? [])).map((e) => e.record_date).filter(Boolean).sort();
   return !d.length ? 'no dated records' : d[0] === d.at(-1) ? day(d[0]) : `${day(d[0])} to ${day(d.at(-1))}, by record`;
 }
 
+// The five things the globe can show. Everything else lives in the country panel.
+export const GLOBE = {
+  regulatory: 'Regulatory standing', trials: 'Drug and biologic trials', manufacturing: 'Manufacturing evidence',
+  treatment: 'Treatment evidence', coverage: 'Evidence coverage',
+};
+
+// `overview` layers are always in the table; the chosen one joins them.
 export function makeLayers(atlas) {
   const asOf = (id) => day(atlas.sources[id]?.data_as_of) || 'not loaded';
   const words = { 2: 'WHO-Listed Authority', 1: 'WHO maturity level 4', 0: 'WHO maturity level 3', '-1': 'On neither WHO list' };
+  const known = (c) => c.coverage ?? [];
   return [
     {
-      id: 'regulatory', label: 'Regulatory standing', ready: true,
+      id: 'regulatory', theme: 'regulatory', label: 'Regulatory standing', ready: true, overview: true,
       asOf: `${asOf('who_wla')} (WHO-Listed Authorities), ${asOf('who_ml')} (maturity levels)`,
       bin: regulatory, text: (c) => words[regulatory(c)],
       legend: [2, 1, 0, -1].map((b) => [b, words[b]]),
       note: 'Shows the first match, top to bottom. The two lists use separate frameworks, and absence from both is not a finding of weakness.',
     },
-    numeric(atlas, 'trials', 'Open drug and biologic trials', (c) => c.trials?.total || null, 'open trials',
-      'Trials testing a drug, biologic, gene therapy or combination product. Countries split into three equal groups. ClinicalTrials.gov only, which leans towards the US.', 'None listed', asOf('ctgov')),
-    numeric(atlas, 'uhc', 'Health service coverage', (c) => c.uhc?.value ?? null, 'out of 100',
-      'WHO index of essential services. Context, not biotech capability.', 'No figure', asOf('who_uhc')),
-    numeric(atlas, 'decrs', 'US-registered manufacturing sites', (c) => c.decrs?.sites ?? null, 'registered site(s)',
-      'Sites registered with FDA to supply the US. Shows no modality and is not FDA approval. Sites serving only other markets are not counted.', 'None listed', asOf('fda_decrs')),
-    ...evidence(atlas),
+    {
+      ...numeric(atlas, 'trials', 'Open drug and biologic trials', (c) => c.trials?.total || null, 'open trials',
+        'Trials testing a drug, biologic, gene therapy or combination product. Countries split into three equal groups. ClinicalTrials.gov only, which leans towards the US.', 'None listed', asOf('ctgov')),
+      theme: 'trials', item: 'all', itemLabel: 'All trials', group: 'All', overview: true,
+    },
     ...research(atlas),
+    ...evidence(atlas),
+    {
+      id: 'coverage', theme: 'coverage', label: 'Evidence coverage', ready: true, overview: true, asOf: day(atlas.built_at.slice(0, 10)),
+      bin: (c) => [-1, 0, 1, 1, 2][known(c).length],
+      text: (c) => (known(c).length ? `${known(c).length} of 4 themes: ${known(c).join(', ')}` : 'No theme has enough data'),
+      legend: [[2, 'All 4 themes have data'], [1, '2 or 3 themes'], [0, '1 theme'], [-1, 'No theme has enough data']],
+      note: 'Shows how much this site knows, not how capable a country is. The themes are regulator, research, manufacturing and treatment.',
+    },
   ];
 }
 

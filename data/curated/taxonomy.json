@@ -7,6 +7,7 @@
     "NA": {"label": "Not assessed", "meaning": "Nobody has looked yet"}
   },
   "activity_bands": [{"label": "Low", "from": 1}, {"label": "Medium", "from": 10}, {"label": "High", "from": 100}],
+  "coverage_min_trials": 20,
   "shelf_life_months": {"official": 36, "proxy": 24, "announcement": 12},
   "modality_axes": {"clinical_ds": "Clinical DS", "commercial_ds": "Commercial DS", "clinical_dp": "Clinical DP", "commercial_dp": "Commercial DP"},
   "treatment_axes": {"approved": "Approved", "available": "Available", "deliverable": "Deliverable"},
