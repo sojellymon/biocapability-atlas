@@ -17,6 +17,8 @@ import ema  # noqa: E402
 import fda_labels  # noqa: E402
 import insight  # noqa: E402
 import openalex  # noqa: E402
+import population  # noqa: E402
+import trends  # noqa: E402
 import who_ncd  # noqa: E402
 import who_pq  # noqa: E402
 import who_uhc  # noqa: E402
@@ -178,6 +180,38 @@ class Profile(unittest.TestCase):
         answer = insight.manufacturing(c, self.TAX)
         self.assertEqual(answer["status"], "none")
         self.assertIn("not proof of absence", answer["lines"][0][0])
+
+
+class Trends(unittest.TestCase):
+    RULES = Profile.RULES
+
+    def test_window_holds_ten_full_years(self):
+        self.assertEqual(trends.window("2026-12-29"), list(range(2016, 2026)))
+        self.assertEqual(trends.window("2027-01-03")[-1], 2026)
+
+    def test_a_trial_counts_once_per_country(self):
+        self.assertEqual(trends.tally([study(["Egypt", "Egypt", "Atlantis"], "x")], common.country_lookup()), {"EGY": 1})
+
+    def test_change_needs_enough_trials(self):
+        years, avg = list(range(2016, 2026)), {"trend": 1.15}
+        line = lambda s: insight.trend_line({"trends": {"started": s}}, avg, years, self.RULES)[0][0]  # noqa: E731
+        self.assertIn("50% fewer started from 2023 to 2025 than from 2016 to 2018", line([10] * 7 + [5] * 3))
+        self.assertIn("3.0 times as many started from 2023 to 2025 as", line([10] * 7 + [30] * 3))
+        self.assertIn("About as many started", line([10] * 10))
+        self.assertIn("A trend needs", line([1] * 10))
+        self.assertEqual(insight.trend_line({}, avg, years, self.RULES), [])
+
+
+class Population(unittest.TestCase):
+    def test_regions_are_dropped(self):
+        rec = lambda iso3, n: {"countryiso3code": iso3, "value": n, "date": "2025"}  # noqa: E731
+        self.assertEqual(population.latest([rec("AFE", 9), rec("GBR", 5), rec("FRA", None)], {"GBR", "FRA"}), {"GBR": {"value": 5, "year": 2025}})
+
+    def test_rate(self):
+        c = country(50, population={"value": 25_000_000, "year": 2025})
+        self.assertEqual(insight.per_million(c), 2)
+        self.assertIsNone(insight.per_million(country(50)))
+        self.assertEqual(insight.average({"A": c, "B": country(50)})["per_million"], 2)  # B has no population, so it is left out
 
 
 class Activity(unittest.TestCase):

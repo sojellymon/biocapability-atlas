@@ -14,6 +14,9 @@ WORLD = "average for all countries' trial listings"
 
 def average(countries: dict) -> dict:
     """Shares over every country's listings pooled, so a trial in ten countries counts ten times, as it does in theirs."""
+    started = [sum(year) for year in zip(*(c["trends"]["started"] for c in countries.values() if "trends" in c))]
+    people = sum(c["population"]["value"] for c in countries.values() if "population" in c)
+    listed = sum(c["trials"]["total"] for c in countries.values() if "population" in c and "trials" in c)
     total, industry, groups = 0, 0, {"phase": Counter(), "area": Counter(), "modality": Counter()}
     for c in countries.values():
         t = c.get("trials")
@@ -24,7 +27,38 @@ def average(countries: dict) -> dict:
         for g, counts in groups.items():
             counts.update(t[g])
     share = lambda n: round(n / total, 5) if total else 0  # noqa: E731
-    return {"industry": share(industry)} | {g: {k: share(n) for k, n in sorted(counts.items())} for g, counts in groups.items()}
+    return {"industry": share(industry), "trend": round(trend(started) or 0, 3), "per_million": round(listed / people * 1e6, 2) if people else 0} | {g: {k: share(n) for k, n in sorted(counts.items())} for g, counts in groups.items()}
+
+
+def per_million(c: dict) -> float | None:
+    people = c.get("population", {}).get("value")
+    return c["trials"]["total"] / people * 1e6 if people and c.get("trials") else None
+
+
+def trend(started: list[int]) -> float | None:
+    """The last three years against the first three, so one odd year does not make a trend."""
+    first = sum(started[:3])
+    return sum(started[-3:]) / first if first else None
+
+
+def change(ratio: float) -> tuple[str, str]:
+    """The comparison and the word that follows it: "17% fewer", "than"."""
+    if ratio >= 2:
+        return f"{ratio:.1f} times as many", "as"
+    if abs(ratio - 1) < 0.05:
+        return "about as many", "as"
+    return f"{abs(ratio - 1):.0%} {'more' if ratio > 1 else 'fewer'}", "than"
+
+
+def trend_line(c: dict, avg: dict, years: list[int], rules: dict) -> list[tuple[str, list[str]]]:
+    started = c.get("trends", {}).get("started")
+    if not started or not years:
+        return []
+    if sum(started[:3]) < rules["min_trials"]:
+        return [(f"{plural(sum(started), 'trial')} started here from {years[0]} to {years[-1]}. A trend needs at least {rules['min_trials']} in the first three years.", ["ctgov"])]
+    amount, than = change(trend(started))
+    return [(f"{plural(started[-1], 'trial')} started here in {years[-1]}. {amount[0].upper() + amount[1:]} started from {years[-3]} to {years[-1]} {than} from {years[0]} to {years[2]}. "
+             f"Pooled over all countries, the same comparison gives {change(avg['trend'])[0]}.", ["ctgov"])]
 
 
 def standouts(trials: dict, avg: dict, rules: dict) -> list[dict]:
@@ -72,7 +106,7 @@ def regulator(c: dict) -> dict:
     return {"status": "ok", "short": " ".join(text for text, _ in lines), "lines": lines}
 
 
-def research(c: dict, avg: dict, rules: dict) -> dict:
+def research(c: dict, avg: dict, rules: dict, years: list[int] = ()) -> dict:
     t, lines = c.get("trials") or {"total": 0}, []
     n = t["total"]
     if not n:
@@ -86,10 +120,13 @@ def research(c: dict, avg: dict, rules: dict) -> dict:
         leads = "Industry leads most of them" if share > 0.5 else "Universities, hospitals, public bodies and other non-industry sponsors lead most of them" if share < 0.5 else "Industry leads half of them"
         status, short = "ok", f"{n:,} open drug and biologic trials, {pct(share)} led by industry (average {pct(usual)})."
         lines.append((f"{n:,} open drug and biologic trials list a site here, and {t['recruiting']:,} are recruiting.", ["ctgov"]))
+        if rate := per_million(c):
+            lines.append((f"That is {rate:,.1f} open trials per million people. Pooled over all countries it is {avg['per_million']:,.1f}.", ["ctgov", "wb_population"]))
         lines.append((f"{leads}: {pct(share)} are industry-led, against {pct(usual)} on {WORLD}.", ["ctgov"]))
         early = lambda p: p.get("PHASE1", 0) + p.get("EARLY_PHASE1", 0)  # noqa: E731
         lines.append((f"{pct(early(t['phase']) / n)} are in phase 1 or earlier (average {pct(early(avg['phase']))}) and "
                       f"{pct(t['phase'].get('PHASE3', 0) / n)} are in phase 3 (average {pct(avg['phase'].get('PHASE3', 0))}).", ["ctgov"]))
+    lines += trend_line(c, avg, years, rules)
     if c.get("openalex", {}).get("total"):
         lines.append((f"{plural(c['openalex']['total'], 'research article')} in any field over the last 24 months {'has' if c['openalex']['total'] == 1 else 'have'} an author here. This is research output, not clinical or manufacturing activity.", ["openalex"]))
     return {"status": status, "short": short, "lines": lines}
@@ -192,10 +229,10 @@ def certainty(c: dict, tax: dict) -> dict:
     return {"status": "ok", "short": f"{len(cells)} of {size} entries have a record: {said}.", "lines": lines}
 
 
-def profile(c: dict, avg: dict, tax: dict, ema: dict | None = None) -> dict:
+def profile(c: dict, avg: dict, tax: dict, ema: dict | None = None, years: list[int] = ()) -> dict:
     rules = tax["profile_rules"] | {"min_trials": tax["coverage_min_trials"]}
     answers = {
-        "regulator": regulator(c), "research": research(c, avg, rules), "focus": focus(c, avg, tax, rules),
+        "regulator": regulator(c), "research": research(c, avg, rules, years), "focus": focus(c, avg, tax, rules),
         "manufacturing": manufacturing(c, tax), "treatment": treatment(c, tax, ema), "certainty": certainty(c, tax),
     }
     answers["focus"]["standouts"] = [f"{s['group']}/{s['key']}" for s in standouts(c["trials"], avg, rules)] if c.get("trials") else []

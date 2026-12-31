@@ -7,3 +7,8 @@ LBY,modality,sm_dp,commercial_dp,2026-12-31,Three tablet studies that list brand
 LBY,modality,vaccine,commercial_ds,2026-12-31,"WHO regional vaccine production paper (Oct 2022), which names four producing countries; news and web searches in English and Arabic; WHO prequalification lists"
 LBY,modality,vaccine,commercial_dp,2026-12-31,"WHO regional vaccine production paper (Oct 2022), which names four producing countries; news and web searches in English and Arabic; WHO prequalification lists"
 LBY,modality,fillfinish,commercial_dp,2026-12-31,News and web searches in English and Arabic; WHO prequalification lists
+CHL,modality,plasma,commercial_ds,2026-12-31,"Rev Peru Med Exp Salud Publica 2026;43(3):390, which reports plasma sent to Argentina for processing"
+PRY,modality,plasma,commercial_ds,2026-12-31,"Rev Peru Med Exp Salud Publica 2026;43(3):390, which reports plasma sent to Argentina for processing"
+URY,modality,plasma,commercial_ds,2026-12-31,"Rev Peru Med Exp Salud Publica 2026;43(3):390, which reports plasma sent to Argentina for processing"
+CHL,modality,vaccine,commercial_dp,2026-12-31,CHAI and RVMC vaccine manufacturing report (May 2026); WHO prequalified vaccines list
+PER,modality,vaccine,commercial_dp,2026-12-31,CHAI and RVMC vaccine manufacturing report (May 2026); WHO prequalified vaccines list

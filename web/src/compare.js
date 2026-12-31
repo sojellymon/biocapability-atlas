@@ -19,11 +19,22 @@ export function renderCompare(el, atlas, picked, { find, onChange, onBack }) {
   // Shares need enough trials; the average has a value on every such row.
   const share = (label, get, usual) => [label, ...all.map((c) => (enough(c) ? pc(get(c.trials)) : muted('Too few trials'))), usual == null ? '' : pc(usual)];
   const early = (p) => (p.PHASE1 ?? 0) + (p.EARLY_PHASE1 ?? 0);
+  const years = atlas.trend_years;
+  const sum3 = (c, from) => c.trends.started.slice(from, from + 3 || undefined).reduce((a, b) => a + b, 0);
+  const yearly = (c, from) => Math.round(sum3(c, from) / 3);
+  const signed = (r) => `${r >= 1 ? '+' : '−'}${Math.abs(Math.round(100 * (r - 1)))}%`;
+  const million = (x) => x.toLocaleString('en-GB', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   const trials = !average ? '' : table('Trials', [
     ['Open drug and biologic trials', ...all.map((c) => n(c.trials?.total ?? 0)), ''],
+    ...(average.per_million ? [['Open trials per million people', ...all.map((c) => (!enough(c) ? muted('Too few trials') : c.population ? million(c.trials.total / c.population.value * 1e6) : muted('No population figure'))), million(average.per_million)]] : []),
     share('Led by industry', (t) => t.industry / t.total, average.industry),
     share('Phase 1 or earlier', (t) => early(t.phase) / t.total, early(average.phase)),
     share('Phase 3', (t) => (t.phase.PHASE3 ?? 0) / t.total, average.phase.PHASE3),
+    ...(years?.length ? [
+      [`Started a year, ${years[0]} to ${years[2]}`, ...all.map((c) => (c.trends ? n(yearly(c, 0)) : '0')), ''],
+      [`Started a year, ${years.at(-3)} to ${years.at(-1)}`, ...all.map((c) => (c.trends ? n(yearly(c, -3)) : '0')), ''],
+      ['Change between the two', ...all.map((c) => (c.trends && sum3(c, 0) >= tax.coverage_min_trials ? signed(sum3(c, -3) / sum3(c, 0)) : muted('Too few trials'))), signed(average.trend)],
+    ] : []),
   ], 'Average');
 
   // Rows where at least one country has enough trials in the area or modality to mean something.
@@ -56,7 +67,7 @@ export function renderCompare(el, atlas, picked, { find, onChange, onBack }) {
     <h3>The six questions</h3>${questions || '<p>Profiles arrive with the next data build.</p>'}
     <h3>Clinical research</h3>${trials}
     ${mix ? `<h3>What each country’s trials are about</h3><p class="muted">Share of the country’s own trials, with the number in brackets. A trial can fall in several rows or none, and keyword tags miss some.</p>${mix}` : ''}
-    <p class="cite">ClinicalTrials.gov, data as of ${date('ctgov')}. Percentages need at least ${tax.coverage_min_trials} trials. The average pools every country’s trial listings.</p>
+    <p class="cite">ClinicalTrials.gov, data as of ${date('ctgov')}. Percentages need at least ${tax.coverage_min_trials} trials. The average pools every country’s trial listings.${average?.per_million ? ` Population: World Bank, data as of ${date('wb_population')}.` : ''}</p>
     <h3>Manufacturing evidence</h3>${tiers('modality', tax.modalities, tax.modality_axes, 'Modality')}
     ${table('Sites', [['Registered with FDA to supply the US', ...all.map((c) => (c.decrs ? n(c.decrs.sites) : 'None listed'))]])}
     <p class="cite">Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}. FDA registration, data as of ${date('fda_decrs')}; it names no modality and is not approval.</p>

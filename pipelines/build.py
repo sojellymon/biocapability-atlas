@@ -193,7 +193,7 @@ def build(today: date) -> dict:
     evidence, searched, regulatory = rows("evidence.csv"), rows("searched.csv"), rows("regulatory.csv")
 
     refreshed = {}
-    for key in ("trials", "uhc", "decrs", "openalex"):
+    for key in ("trials", "trends", "population", "uhc", "decrs", "openalex"):
         path = REFRESHED / f"{key}.json"
         refreshed[key] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
@@ -240,9 +240,10 @@ def build(today: date) -> dict:
         out[iso3] = c
 
     avg = insight.average(out)
+    years = (refreshed["trends"] or {}).get("years", [])
     ema = (snapshots.get("ema") or {"countries": {}})["countries"]
     for iso3, c in out.items():
-        c["profile"] = insight.profile(c, avg, tax, ema.get(iso3))
+        c["profile"] = insight.profile(c, avg, tax, ema.get(iso3), years)
 
     as_of = {r["source_id"]: r["data_as_of"] for r in regulatory}
     as_of |= {s["source_id"]: s["data_as_of"] for s in snapshots.values() if s}
@@ -255,6 +256,7 @@ def build(today: date) -> dict:
         "sources": {k: {"name": v["name"], "url": v["url"], "cadence": v["cadence"], "data_as_of": as_of.get(k, "")}
                     for k, v in sources.items() if v["status"] == "live"},
         "average": avg,
+        "trend_years": years,
         "countries": out,
     }
 

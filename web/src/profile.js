@@ -34,6 +34,15 @@ function shares(atlas, c) {
     <p class="muted">A trial can count under several areas and modalities, or none. Tags are keyword matches and miss some trials.</p></details>`;
 }
 
+// Trials started in each of the last ten full years.
+function byYear(atlas, c) {
+  const years = atlas.trend_years, started = c.trends?.started;
+  if (!years?.length || !started) return '';
+  const top = Math.max(...started);
+  return `<details open><summary>Drug and biologic trials started each year</summary>${years.map((y, i) => `<div class="bar"><span>${y}</span><b style="width:${(100 * started[i]) / top}%"></b><span>${started[i].toLocaleString('en-GB')}</span></div>`).join('')}
+    <p class="muted">All trials with a site here except withdrawn ones, whether or not still open. Late registration can still raise the latest years, and changes in registration habits can look like changes in research.</p></details>`;
+}
+
 export function renderProfile(el, atlas, iso3, onBack) {
   const c = atlas.countries[iso3];
   const { sources, taxonomy: tax } = atlas;
@@ -42,7 +51,7 @@ export function renderProfile(el, atlas, iso3, onBack) {
     const s = c.profile[q];
     const cites = s.lines.map((l) => (l.sources.length ? cite(l.sources) : `Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}`));
     // Neighbouring lines with the same source share one citation, under the last of them.
-    return `<section><h3>${esc(label)}</h3>${s.lines.map((l, i) => `<p>${esc(l.text)}${cites[i] === cites[i + 1] ? '' : `<span class="cite">${cites[i]}</span>`}</p>`).join('')}${q === 'focus' ? shares(atlas, c) : ''}</section>`;
+    return `<section><h3>${esc(label)}</h3>${s.lines.map((l, i) => `<p>${esc(l.text)}${cites[i] === cites[i + 1] ? '' : `<span class="cite">${cites[i]}</span>`}</p>`).join('')}${q === 'research' ? byYear(atlas, c) : ''}${q === 'focus' ? shares(atlas, c) : ''}</section>`;
   }).join('') : '<p>The profile arrives with the next data build.</p>';
   el.innerHTML = `<div><button id="back">Back</button><h2>${esc(c.name)}</h2>
     <p class="muted">Every country gets the same six questions, answered by fixed rules from public sources. This is an indicative picture, not a score or a ranking. It sharpens as sources are added.</p>${sections}</div>`;
