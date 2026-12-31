@@ -106,6 +106,21 @@ class WhoMakers(unittest.TestCase):
         self.assertEqual(who_makers.sites(self.page("FPP Manufacturing Site(s)", ("A", ""), ("C", "Spain")), LOOKUP), [["commercial_dp", "C", "ESP"]])
 
 
+class StatedCapacity(unittest.TestCase):
+    ROW = {"iso3": "IRL", "company": "A", "item": "mab_mamm", "axis": "commercial_ds", "quote": "about 5 liters", "source_id": "s", "record_url": "https://x", "record_date": "2025-12-31"}
+
+    def read(self, **change):
+        return companies.stated_capacity([self.ROW | change], common.taxonomy(), {"IRL"}, {"s": {"status": "live"}})
+
+    def test_the_quote_is_kept_word_for_word(self):
+        self.assertEqual(self.read()["IRL"][0]["quote"], "about 5 liters")
+
+    def test_bad_rows_stop_the_build(self):
+        for change in ({"iso3": "XXX"}, {"item": "x"}, {"axis": "x"}, {"quote": "large"}, {"source_id": "x"}, {"record_url": "http://x"}, {"record_date": "2025"}, {"company": ""}):
+            with self.assertRaises(SystemExit, msg=change):
+                self.read(**change)
+
+
 NDC = 'codeSystem="2.16.840.1.113883.6.69"'
 
 

@@ -195,3 +195,5 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
 .makers td div + div { margin-top: 4px; }
 .makers td { overflow-wrap: anywhere; }
 .makers th[scope=row] { width: 34%; }
+.capacity { padding-left: 18px; }
+.capacity li { margin-bottom: 8px; }

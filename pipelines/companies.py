@@ -82,6 +82,20 @@ def who_records(snap: dict) -> Iterator[tuple]:
             yield iso3, name, p["items"][step], step, "proxy" if p["kind"] == "vaccine" else "official", snap["source_id"], (product.strip(" ,"), BASE + link)
 
 
+def stated_capacity(table: Iterable[dict[str, str]], tax: dict, known: set[str], sources: dict[str, dict]) -> dict[str, list[dict]]:
+    """Capacity by country, only as the company put it. Nothing here reads, adds up or compares the numbers."""
+    out: dict[str, list[dict]] = defaultdict(list)
+    for r in table:
+        problem = ("unknown country" if r["iso3"] not in known else "unknown modality or stage" if r["item"] not in tax["modalities"] or r["axis"] not in tax["modality_axes"]
+                   else "source not live" if sources.get(r["source_id"], {}).get("status") != "live" else "quote needs a number" if not re.search(r"\d", r["quote"])
+                   else "record_url must be an https link" if not r["record_url"].startswith("https://") else "record_date must be YYYY-MM-DD" if not re.fullmatch(r"\d{4}-\d\d-\d\d", r["record_date"])
+                   else "company is missing" if not r["company"].strip() else "")
+        if problem:
+            raise SystemExit(f"capacity.csv, {r['company'] or 'unnamed'}, {r['iso3']}: {problem}")
+        out[r["iso3"]].append({k: r[k] for k in ("company", "item", "axis", "quote", "source_id", "record_url", "record_date")})
+    return {iso3: sorted(found, key=lambda r: (fold(r["company"]), r["item"], r["axis"])) for iso3, found in out.items()}
+
+
 def us_records(snap: dict) -> Iterator[tuple]:
     for iso3, firms in snap["countries"].items():
         for name, makes in firms.items():
