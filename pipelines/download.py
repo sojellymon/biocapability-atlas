@@ -65,7 +65,8 @@ READ WITH CARE
   goods made elsewhere and passed through. Tonnes are not doses. It feeds no grade or band.
 - shared_eu_eea = yes marks EU-wide approvals, which are the same for 30 countries.
 - US approvals count active ingredients and EU ones count products, so do not compare
-  the totals. The US source has no vaccines.
+  the totals. US vaccines, and cell and gene therapies, are records of their own, and
+  some therapies are counted in both.
 - Bands are broad groups. Countries inside a band are in no order.
 
 TRADE GROUPS (customs codes, and what they hold)

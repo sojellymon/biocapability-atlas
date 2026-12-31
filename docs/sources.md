@@ -27,6 +27,7 @@
 | EMA product information, Annex II | Countries where the active substances of EU-authorised biologics are made, and the companies named as makers | Drug product, scale, current output, or anything about small molecules, oligonucleotides and radiopharmaceuticals |
 | FDA drug labels (openFDA) | That a current US prescription label names a country as where a medicine is made or originates | Which manufacturing step, scale, or anything about medicines not sold in the US. Many labels name no country, so absence means nothing |
 | FDA approvals (openFDA: Drugs@FDA joined to labels) | Prescription medicines approved in the US, by area named on the label | Availability or manufacturing. No vaccines, only some cell, gene and plasma products, and no medicines sold only as generics |
+| FDA lists of licensed vaccines, and of approved cell and gene therapies | That the product is licensed in the US; for therapies, the area named in its label or on its FDA page | Availability, manufacturing, or that it is still sold: older vaccines stay on the list |
 | EMA centrally authorised medicines | Medicines approved across the EU and EEA, by area | National authorisations, availability, delivery or manufacturing |
 | FACT, JACIE, health-service lists | Centres designated or accredited for cell therapy | Patient throughput |
 | EFPIA W.A.I.T. | Availability of new medicines in Europe | Anything outside Europe |

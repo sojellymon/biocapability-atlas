@@ -1,0 +1,10 @@
+{
+ "countries": {
+  "USA": {
+   "total": 94
+  }
+ },
+ "data_as_of": "2026-11-23",
+ "retrieved_at": "2026-12-31T19:28:00Z",
+ "source_id": "fda_vaccines"
+}

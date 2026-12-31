@@ -17,6 +17,7 @@ from urllib.parse import urlencode
 import companies
 import download
 import ema_sites
+import fda_biologics
 import fda_labels
 import insight
 import overview
@@ -109,9 +110,27 @@ def fda_approval_evidence(snap: dict) -> list[dict]:
                 "iso3": iso3, "dimension": "treatment", "item": area, "axis": "approved", "evidence_class": "official",
                 "source_id": snap["source_id"], "record_url": f"{URL}?{query}", "record_date": snap["data_as_of"], "reviewed_on": "",
                 "summary": f"{n} prescription medicine{'s' * (n != 1)} approved by FDA {'have' if n != 1 else 'has'} a label that mentions a disease in this area{eg}. "
-                           "Each active ingredient or combination counts once. Vaccines are missing from the source, and medicines sold only as generics are left out. "
+                           "Each active ingredient or combination counts once. Vaccines are on a separate FDA list, and medicines sold only as generics are left out. "
                            "Approval does not show availability.",
             })
+    return out
+
+
+def fda_biologic_evidence(vaccines: dict | None, therapies: dict | None) -> list[dict]:
+    """Official records for the approved axis in the US from the biologics centre's two lists."""
+    out = []
+
+    def add(snap: dict, iso3: str, area: str, url: str, summary: str) -> None:
+        out.append({"iso3": iso3, "dimension": "treatment", "item": area, "axis": "approved", "evidence_class": "official", "source_id": snap["source_id"],
+                    "record_url": url, "record_date": snap["data_as_of"], "reviewed_on": "", "summary": f"{summary} It does not show availability."})
+
+    for iso3, c in (vaccines or {"countries": {}})["countries"].items():
+        add(vaccines, iso3, "infect", fda_biologics.VACCINES, f"FDA lists {c['total']} vaccines licensed in the US. The list keeps some that are no longer sold.")
+    for iso3, c in (therapies or {"countries": {}})["countries"].items():
+        for area, n in c["area"].items():
+            add(therapies, iso3, area, fda_biologics.THERAPIES,
+                f"{n} of the {c['total']} cell and gene therapies on FDA's approved list {'have' if n != 1 else 'has'} a use that mentions a disease in this area{', such as' if n > len(c['examples'][area]) else ':'} {insight.join(c['examples'][area])}. "
+                "Some also count in the FDA total taken from labels.")
     return out
 
 
@@ -332,7 +351,7 @@ def build(today: date) -> dict:
     interim = transitional(listed_interim, today)
 
     refreshed = {}
-    for key in ("trials", "trends", "population", "uhc", "decrs", "openalex", "fda_approvals"):
+    for key in ("trials", "trends", "population", "uhc", "decrs", "openalex", "fda_approvals", "fda_vaccines", "fda_cgt"):
         path = REFRESHED / f"{key}.json"
         refreshed[key] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
@@ -344,6 +363,7 @@ def build(today: date) -> dict:
             evidence = evidence + to_evidence(snapshots[name])
     if refreshed["fda_approvals"]:
         evidence = evidence + fda_approval_evidence(refreshed["fda_approvals"])
+    evidence = evidence + fda_biologic_evidence(refreshed["fda_vaccines"], refreshed["fda_cgt"])
     validate(evidence, searched, regulatory, tax, set(countries), sources)
     for r in listed_interim:
         if r["iso3"] not in countries or sources.get(r["source_id"], {}).get("status") != "live":

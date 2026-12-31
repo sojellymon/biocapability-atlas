@@ -1,0 +1,282 @@
+{
+ "countries": {
+  "USA": {
+   "area": {
+    "haem_onc": 10,
+    "immuno": 2,
+    "infect": 1,
+    "metabolic": 1,
+    "neuro": 2,
+    "ophth": 2,
+    "rare": 19,
+    "solid_onc": 6
+   },
+   "examples": {
+    "haem_onc": [
+     "ABECMA",
+     "TREGZI",
+     "AUCATZYL"
+    ],
+    "immuno": [
+     "TREGZI",
+     "RYONCIL"
+    ],
+    "infect": [
+     "OMISIRGE"
+    ],
+    "metabolic": [
+     "LANTIDRA"
+    ],
+    "neuro": [
+     "ITVISMA",
+     "ZOLGENSMA"
+    ],
+    "ophth": [
+     "ENCELTO",
+     "LUXTURNA"
+    ],
+    "rare": [
+     "BEQVEZ",
+     "CASGEVY",
+     "ELEVIDYS"
+    ],
+    "solid_onc": [
+     "ADSTILADRIN",
+     "AMTAGVI",
+     "IMLYGIC"
+    ]
+   },
+   "placed": 39,
+   "total": 56
+  }
+ },
+ "data_as_of": "2026-12-22",
+ "products": {
+  "ABECMA (idecabtagene vicleucel)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is indicated for the treatment of adult patients with relapsed or refractory multiple myeloma after two or more prior lines of therapy including an immunomodulatory agent, a proteasome inhibitor, and an anti-CD38 monoclonal antibody.   is a B-cell maturation antigen (BCMA)-directed genetically modified autologous T cell immunotherapy indicated for the treatment of adult patients with relapsed or refractory multiple myeloma after two or more prior lines of therapy including an immunomodulatory agent, a proteasome inhibitor, and an anti-CD38 monoclonal antibody. ( 1 )"
+  },
+  "ADSTILADRIN (nadofaragene firadenovec-vncg)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   ® is indicated for the treatment of adult patients with high-risk Bacillus Calmette-Guérin (BCG)-unresponsive non-Muscle Invasive Bladder Cancer (NMIBC) with carcinoma in situ (CIS) with or without papillary tumors.   is a non-replicating adenoviral vector-based gene therapy indicated for the treatment of adult patients with high-risk Bacillus Calmette-Guérin (BCG)-unresponsive non-muscle invasive bladder cancer (NMIBC) with carcinoma in situ (CIS) with or without papillary tumors. ( 1 )"
+  },
+  "ALLOCORD (HPC, Cord Blood)": {
+   "from": "page",
+   "use": "For use in unrelated donor hematopoietic progenitor cell transplantation procedures in conjunction with an appropriate preparative regimen for hematopoietic and immunologic reconstitution in patients with disorders affecting the hematopoietic system that are inherited, acquired, or result from myeloablative treatment."
+  },
+  "AMTAGVI (lifileucel)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is a tumor-derived autologous T cell immunotherapy indicated for the treatment of adult patients with unresectable or metastatic melanoma previously treated with a PD-1 blocking antibody, and if BRAF V600 mutation positive, a BRAF inhibitor with or without a MEK inhibitor. This indication is approved under accelerated approval based on objective response rate (ORR) [see Clinical Studies (14) ] . Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial(s).   is a tumor-derived autologous T cell immunotherapy indicated for the treatment of adult patients with unresectable or metastatic melanoma previously treated with a PD-1 blocking antibody, and if BRAF V600 mutation positive, a BRAF inhibitor with or without a MEK inhibitor. This indication is approved under accelerated approval based on objective response rate (ORR). Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial(s) ( 1 )"
+  },
+  "AUCATZYL (obecabtagene autoleucel)": {
+   "from": "label",
+   "use": "1 INDICATION AND USAGE   is indicated for the treatment of adults with relapsed or refractory B-cell precursor acute lymphoblastic leukemia (ALL).   is a CD19-directed genetically modified autologous T cell immunotherapy indicated for the treatment of adults with relapsed or refractory B-cell precursor acute lymphoblastic leukemia (ALL) ( 1 )."
+  },
+  "BEQVEZ (fidanacogene elaparvovec-dzkt)": {
+   "from": "page",
+   "use": "For the treatment of adults with moderate to severe hemophilia B (congenital factor IX deficiency) who: Currently use factor IX prophylaxis therapy, or Have current or historical life-threatening hemorrhage, or Have repeated, serious spontaneous bleeding episodes, and, Do not have neutralizing antibodies to adeno-associated virus serotype Rh74var (AAVRh74var) capsid as detected by an FDA-approved test."
+  },
+  "BREYANZI (lisocabtagene maraleucel)": {
+   "from": "page",
+   "use": "is a CD19-directed genetically modified autologous T cell immunotherapy indicated for the treatment of: Adult patients with large B-cell lymphoma (LBCL), including diffuse large B-cell lymphoma (DLBCL) not otherwise specified (including DLBCL arising from indolent lymphoma), high-grade B-cell lymphoma, primary mediastinal large B-cell lymphoma, and follicular lymphoma grade 3B, who have: Refractory disease to first-line chemoimmunotherapy or relapse within 12 months of first-line chemoimmunotherapy; or Refractory disease to first-line chemoimmunotherapy or relapse after first-line chemoimmunotherapy and are not eligible for hematopoietic stem cell transplantation (HSCT) due to comorbidities or age; or Relapsed or refractory disease after 2 or more lines of systemic therapy."
+  },
+  "CARVYKTI (ciltacabtagene autoleucel)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is indicated for the treatment of adult patients with relapsed or refractory multiple myeloma, who have received at least 1 prior line of therapy, including a proteasome inhibitor and an immunomodulatory agent, and are refractory to lenalidomide.   is a B-cell maturation antigen (BCMA)-directed genetically modified autologous T cell immunotherapy indicated for the treatment of adult patients with relapsed or refractory multiple myeloma who have received at least 1 prior line of therapy, including a proteasome inhibitor and an immunomodulatory agent, and are refractory to lenalidomide. ( 1 )"
+  },
+  "CASGEVY (exagamglogene autotemcel [exa-cel])": {
+   "from": "page",
+   "use": "STN 125787 - For the treatment of patients aged 2 years and older with: Sickle cell disease (SCD) with recurrent vaso-occlusive crises (VOCs). Transfusion-dependent β-thalassemia (TDT). STN 125785 - Indicated for the treatment of patients aged 12 years and older with sickle cell disease (SCD) with recurrent vaso occlusive crises (VOCs) and transfusion-dependent ß-thalassemia (TDT)."
+  },
+  "CLEVECORD (HPC Cord Blood)": {
+   "from": "page",
+   "use": "For use in unrelated donor hematopoietic progenitor cell transplantation procedures in conjunction with an appropriate preparative regimen for hematopoietic and immunologic reconstitution in patients with disorders affecting the hematopoietic system that are inherited, acquired, or result from myeloablative treatment."
+  },
+  "Ducord, HPC Cord Blood": {
+   "from": "page",
+   "use": "\" open=\"no\"  , HPC (Hematopoietic Progenitor Cell), Cord Blood, is an allogeneic cord blood hematopoietic progenitor cell therapy indicated for use in unrelated donor hematopoietic progenitor cell transplantation procedures in conjunction with an appropriate preparative regimen for hematopoietic and immunologic reconstitution in patients with disorders affecting the hematopoietic system that are inherited, acquired, or result from myeloablative treatment. The risk benefit assessment for an individual patient depends on the patient characteristics, including disease, stage, risk factors, and specific manifestations of the disease, on characteristics of the graft, and on other available treatments or types of hematopoietic progenitor cells."
+  },
+  "ELEVIDYS (delandistrogene moxeparvovec-rokl)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is indicated for the treatment of patients 4 years of age and older with Duchenne muscular dystrophy (DMD), who are ambulatory and have a confirmed mutation in the DMD gene [see Clinical Pharmacology ( 12.2 ), Clinical Studies ( 14 )] .   is an adeno-associated virus vector-based gene therapy indicated for the treatment of patients 4 years of age and older with Duchenne muscular dystrophy (DMD) who are ambulatory and have a confirmed mutation in the DMD gene. ( 1 , 12.2 , 14 )"
+  },
+  "ENCELTO (revakinagene taroretcel-lwey)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is indicated for the treatment of adults with idiopathic macular telangiectasia type 2 (MacTel).   is an allogeneic encapsulated cell-based gene therapy indicated for the treatment of adults with idiopathic macular telangiectasia type 2 (MacTel)."
+  },
+  "FAYUVI (rebisufligene etisparvovec-hopf)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is indicated for the treatment of neurologic manifestations of mucopolysaccharidosis type IIIA (MPS IIIA, Sanfilippo syndrome type A) in pediatric patients with preserved neurodevelopmental function.   is an adeno-associated virus (AAV) vector-based gene therapy indicated for the treatment of neurologic manifestations of mucopolysaccharidosis type IIIA (MPS IIIA, Sanfilippo syndrome type A) in pediatric patients with preserved neurodevelopmental function."
+  },
+  "GENGLYCOS (pariglasgene brecaparvovec-opnr)": {
+   "from": "label",
+   "use": "1. INDICATIONS AND USAGE   is indicated to reduce daily cornstarch intake as an adjunct to nutritional management in adult and pediatric patients 8 years of age and older with glycogen storage disease type Ia (GSDIa). This indication is approved under accelerated approval based on reduction in daily cornstarch intake [see Clinical Studies (14) ]. Continued approval for this indication may be contingent upon verification of clinical benefit in a confirmatory trial(s).   is an adeno-associated virus (AAV) vector-based gene therapy indicated to reduce daily cornstarch intake as an adjunct to nutritional management in adult and pediatric patients 8 years of age and older with glycogen storage disease type Ia (GSDIa). This indication is approved under accelerated approval based on reduction in daily cornstarch intake. Continued approval for this indication may be contingent upon verification of clinical benefit in confirmatory trial(s). ( 1 )"
+  },
+  "GINTUIT (Allogeneic Cultured Keratinocytes and Fibroblasts in Bovine Collagen)": {
+   "from": "page",
+   "use": "Is an allogeneic cellularized scaffold product indicated for topical (non-submerged) application to a surgically created vascular wound bed in the treatment of mucogingival conditions in adults."
+  },
+  "HEMACORD (HPC, cord blood)": {
+   "from": "page",
+   "use": "For use in unrelated donor hematopoietic progenitor cell transplantation procedures in conjunction with an appropriate preparative regimen for hematopoietic and immunologic reconstitution in patients with disorders affecting the hematopoietic system that are inherited, acquired, or result from myeloablative treatment."
+  },
+  "HEMGENIX (etranacogene dezaparvovec-drlb)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is indicated for treatment of adults with Hemophilia B (congenital Factor IX deficiency) who: Currently use Factor IX prophylaxis therapy, or Have current or historical life-threatening hemorrhage, or Have repeated, serious spontaneous bleeding episodes.   is an adeno-associated virus vector-based gene therapy indicated for the treatment of adults with Hemophilia B (congenital Factor IX deficiency) who: Currently use Factor IX prophylaxis therapy, or Have current or historical life-threatening hemorrhage, or Have repeated, serious spontaneous bleeding episodes."
+  },
+  "HPC, Cord Blood": {
+   "from": "page",
+   "use": "For use in unrelated donor hematopoietic progenitor cell transplantation procedures in conjunction with an appropriate preparative regimen for hematopoietic and immunologic reconstitution in patients with disorders affecting the hematopoietic system that are inherited, acquired, or result from myeloablative treatment."
+  },
+  "HPC, Cord Blood - Bloodworks": {
+   "from": "page",
+   "use": "For use in unrelated donor hematopoietic progenitor cell transplantation procedures in conjunction with an appropriate preparative regimen for hematopoietic and immunologic reconstitution in patients with disorders affecting the hematopoietic system that are inherited, acquired, or result from myeloablative treatment."
+  },
+  "HPC, Cord Blood - LifeSouth": {
+   "from": "page",
+   "use": "For use in unrelated donor hematopoietic progenitor cell transplantation procedures in conjunction with an appropriate preparative regimen for hematopoietic and immunologic reconstitution in patients with disorders affecting the hematopoietic system that are inherited, acquired, or result from myeloablative treatment."
+  },
+  "HPC, Cord Blood - MD Anderson Cord Blood Bank": {
+   "from": "page",
+   "use": "For use in unrelated donor hematopoietic progenitor cell transplantation procedures in conjunction with an appropriate preparative regimen for hematopoietic and immunologic reconstitution in patients with disorders affecting the hematopoietic system that are inherited, acquired, or result from myeloablative treatment."
+  },
+  "IMLYGIC (talimogene laherparepvec)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is a genetically modified oncolytic viral therapy indicated for the local treatment of unresectable cutaneous, subcutaneous, and nodal lesions in patients with melanoma recurrent after initial surgery."
+  },
+  "ITVISMA (onasemnogene abeparvovec-brve)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is indicated for the treatment of spinal muscular atrophy (SMA) in adult and pediatric patients 2 years of age and older with confirmed mutation in survival motor neuron 1 (SMN1) gene.   is an adeno-associated virus (AAV) vector-based gene therapy indicated for the treatment of spinal muscular atrophy (SMA) in adult and pediatric patients 2 years of age and older with confirmed mutation in SMN1 gene. ( 1 )"
+  },
+  "KEBILIDI (eladocagene exuparvovec-tneq)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   (eladocagene exuparvovec-tneq) is an adeno-associated virus (AAV) vector-based gene therapy indicated for the treatment of adult and pediatric patients with aromatic L-amino acid decarboxylase (AADC) deficiency. This indication is approved under accelerated approval based on the change from baseline in gross motor milestone achievement at 48 weeks post treatment [see Clinical Studies ( 14 )] . Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory clinical trial.   is an adeno-associated virus (AAV) vector-based gene therapy indicated for the treatment of adult and pediatric patients with aromatic L amino acid decarboxylase (AADC) deficiency. This indication is approved under accelerated approval based on change from baseline in gross motor milestone achievement at 48 weeks post-treatment. Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory clinical trial. ( 1 , 14 )"
+  },
+  "KRESLADI (marnetegragene autotemcel)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is indicated for the treatment of pediatric patients with severe leukocyte adhesion deficiency-I (LAD-I) due to biallelic variants in ITGB2 without an available human leukocyte antigen (HLA)-matched sibling donor for allogeneic hematopoietic stem cell transplant. This indication is approved under accelerated approval based on increase in neutrophil CD18 and CD11a surface expression [see Clinical Studies (14) ]. Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial(s).   is an autologous hematopoietic stem cell-based gene therapy indicated for the treatment of pediatric patients with severe leukocyte adhesion deficiency-I (LAD-I) due to biallelic variants in ITGB2 without an available human leukocyte antigen (HLA)-matched sibling donor for allogeneic hematopoietic stem cell transplant. ( 1 ) This indication is approved under accelerated approval based on increase in neutrophil CD18 and CD11a surface expression [see Clinical Studies (14) ] . Continued approval may be contingent upon verification and description of clinical benefit in a confirmatory trial(s)."
+  },
+  "KYMRIAH (tisagenlecleucel)": {
+   "from": "page",
+   "use": "is a CD19-directed genetically modified autologous T-cell immunotherapy indicated for the treatment of: Patients up to 25 years of age with B-cell precursor acute lymphoblastic leukemia (ALL) that is refractory or in second or later relapse. Adult patients with relapsed or refractory (r/r) large B-cell lymphoma after two or more lines of systemic therapy, including diffuse large B-cell lymphoma (DLBCL) not otherwise specified, high grade B-cell lymphoma and DLBCL arising from follicular lymphoma."
+  },
+  "LANTIDRA (donislecel)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is an allogeneic pancreatic islet cellular therapy indicated for the treatment of adults with Type 1 diabetes who are unable to approach target HbA1c because of current repeated episodes of severe hypoglycemia despite intensive diabetes management and education. Use   in conjunction with concomitant immunosuppression.   is an allogeneic pancreatic islet cellular therapy indicated for the treatment of adults with Type 1 diabetes who are unable to approach target HbA1c because of current repeated episodes of severe hypoglycemia despite intensive diabetes management and education. Use in conjunction with concomitant immunosuppression. ( 1 )"
+  },
+  "LAVIV (Azficel-T)": {
+   "from": "page",
+   "use": "Indicated for improvement of the appearance of moderate to severe nasolabial fold wrinkles in adults."
+  },
+  "LENMELDY (atidarsagene autotemcel)": {
+   "from": "page",
+   "use": "Indicated for the treatment of children with pre-symptomatic late infantile (PSLI), pre-symptomatic early juvenile (PSEJ) or early symptomatic early juvenile (ESEJ) metachromatic leukodystrophy (MLD)"
+  },
+  "LUXTURNA (voretigene neparvovec-rzyl)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   (voretigene neparvovec-rzyl) is an adeno-associated virus vector-based gene therapy indicated for the treatment of patients with confirmed biallelic RPE65 mutation-associated retinal dystrophy. Patients must have viable retinal cells as determined by the treating physician(s).   is an adeno-associated virus vector-based gene therapy indicated for the treatment of patients with confirmed biallelic RPE65 mutation-associated retinal dystrophy. Patients must have viable retinal cells as determined by the treating physician(s). ( 1 )"
+  },
+  "LYFGENIA (lovotibeglogene autotemcel [lovo-cel])": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is indicated for the treatment of patients 12 years of age or older with sickle cell disease and a history of vaso-occlusive events.   is an autologous hematopoietic stem cell-based gene therapy indicated for the treatment of patients 12 years of age or older with sickle cell disease and a history of vaso-occlusive events. ( 1 )"
+  },
+  "MACI (Autologous Cultured Chondrocytes on a Porcine Collagen Membrane)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   ® (autologous cultured chondrocytes on porcine collagen membrane) is an autologous cellularized scaffold product indicated for the repair of single or multiple symptomatic, full-thickness cartilage defects of the knee with or without bone involvement in adults."
+  },
+  "OMISIRGE (omidubicel-onlv)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is a nicotinamide modified allogeneic hematopoietic progenitor cell therapy derived from cord blood indicated for the treatment of: adults and pediatric patients 12 years and older with hematologic malignancies who are planned for umbilical cord blood transplantation following myeloablative conditioning to reduce the time to neutrophil recovery and the incidence of infections. ( 1.1 ) adults and pediatric patients 6 years and older with severe aplastic anemia (SAA) following reduced intensity conditioning. ( 1.2 ) 1.1 Hematologic Malignancies   is indicated for the treatment of adults and pediatric patients 12 years and older with hematologic malignancies who are planned for umbilical cord blood transplantation following myeloablative conditioning to reduce the time to neutrophil recovery and the incidence of infections. 1.2 Severe Aplastic Anemia   is indicated for the treatment of adults and pediatric patients 6 years of age and older with severe aplastic anemia (SAA) following reduced intensity conditioning."
+  },
+  "OTARMENI™ (lunsotogene parvec cwha)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is indicated for the treatment of pediatric and adult patients with severe-to-profound and profound sensorineural hearing loss (any frequency >90 dB HL) associated with molecularly confirmed biallelic variants in the OTOF gene, preserved outer hair cell function, and no prior cochlear implant in the same ear. This indication is approved under accelerated approval based on the improvement of hearing sensitivity assessed by average pure tone audiometry (PTA) at Week 24 [see Clinical Studies (14) ] . Continued approval for this indication may be contingent upon verification and description of clinical benefit in the confirmatory clinical trial."
+  },
+  "PAPZIMEOS (zopapogene imadenovec-drba)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is indicated for the treatment of adults with recurrent respiratory papillomatosis.  ™ is a non-replicating adenoviral vector-based immunotherapy indicated for the treatment of adults with recurrent respiratory papillomatosis. ( 1 )"
+  },
+  "PROVENGE (sipuleucel-T)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   ® (sipuleucel-T) is an autologous cellular immunotherapy indicated for the treatment of asymptomatic or minimally symptomatic metastatic castrate-resistant (hormone-refractory) prostate cancer.   is an autologous cellular immunotherapy indicated for the treatment of asymptomatic or minimally symptomatic metastatic castrate-resistant (hormone-refractory) prostate cancer. ( 1 )"
+  },
+  "REGENECYTE (HPC, Cord Blood)": {
+   "from": "page",
+   "use": "For use in unrelated donor hematopoietic progenitor cell transplantation procedures in conjunction with an appropriate preparative regimen for hematopoietic and immunologic reconstitution in patients with disorders affecting the hematopoietic system that are inherited, acquired, or result from myeloablative treatment."
+  },
+  "RETHYMIC (allogeneic processed thymus tissue – agdc)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   ® is indicated for immune reconstitution in pediatric patients with congenital athymia.   is indicated for immune reconstitution in pediatric patients with congenital athymia. ( 1 )"
+  },
+  "ROCTAVIAN (valoctocogene roxaparvovec-rvox)": {
+   "from": "page",
+   "use": "Indicated for the treatment of adults with severe hemophilia A (congenital factor VIII deficiency with factor VIII activity <1 IU/dL) without pre-existing antibodies to adeno-associated virus serotype 5 detected by an FDA-approved test."
+  },
+  "RYONCIL (remestemcel-L-rknd)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is indicated for the treatment of steroid refractory acute graft versus host disease (SR-aGvHD) in pediatric patients 2 months of age and older.   is an allogeneic bone marrow-derived mesenchymal stromal cell (MSC) therapy indicated for the treatment of steroid-refractory acute graft versus host disease (SR-aGvHD) in pediatric patients 2 months of age and older."
+  },
+  "SKYSONA (elivaldogene autotemcel)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is indicated to slow the progression of neurologic dysfunction in boys 4-17 years of age with early, active cerebral adrenoleukodystrophy (CALD) without an available human leukocyte antigen (HLA)-matched donor for allogeneic hematopoietic stem cell transplant. Early, active cerebral adrenoleukodystrophy refers to asymptomatic or mildly symptomatic (neurologic function score, NFS ≤ 1) boys who have gadolinium enhancement on brain magnetic resonance imaging (MRI) and Loes scores of 0.5-9. This indication is approved under accelerated approval based on 24-month Major Functional Disability (MFD)-free survival [see Clinical Studies (14) ] . Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial(s).   is an autologous hematopoietic stem cell-based gene therapy indicated to slow the progression of neurologic dysfunction in boys 4-17 years of age with early, active cerebral adrenoleukodystrophy (CALD) without an available human leukocyte antigen (HLA)-matched donor for allogeneic hematopoietic stem cell transplant. Early, active CALD refers to asymptomatic or mildly symptomatic (neurologic function score, NFS ≤ 1) boys who have gadolinium enhancement on brain magnetic resonance imaging (MRI) and Loes scores of 0.5-9. This indication is approved under accelerated approval based on 24-month Major Functional Disability (MFD)-free survival. [see Clinical Studies (14) ] . Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial(s). ( 1 )"
+  },
+  "STRATAGRAFT (allogeneic cultured keratinocytes and dermal fibroblasts in murine collagen-dsat)": {
+   "from": "page",
+   "use": "To promote durable wound closure & regenerative healing in the treatment of adult patients with debrided thermal burns that contain intact dermal elements, and for which surgical intervention is clinically indicated."
+  },
+  "SYMVESS (acellular tissue engineered vessel-tyod)": {
+   "from": "label",
+   "use": "( 1 )"
+  },
+  "TECARTUS (brexucabtagene autoleucel)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is a CD19-directed genetically modified autologous T cell immunotherapy indicated for the treatment of: Adult patients with relapsed or refractory mantle cell lymphoma (MCL). Adult patients with relapsed or refractory B-cell precursor acute lymphoblastic leukemia (ALL). 1.1 Mantle Cell Lymphoma   is indicated for the treatment of adult patients with relapsed or refractory mantle cell lymphoma (MCL). 1.2 Acute Lymphoblastic Leukemia   is indicated for the treatment of adult patients with relapsed or refractory B-cell precursor acute lymphoblastic leukemia (ALL)."
+  },
+  "TECELRA (afamitresgene autoleucel)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is indicated for the treatment of adults and pediatric patients 12 years of age and older with unresectable or metastatic synovial sarcoma who have received prior chemotherapy, are HLA-A*02:01P, -A*02:02P, -A*02:03P, or -A*02:06P positive and whose tumor expresses the MAGE-A4 antigen as determined by FDA-approved or cleared companion diagnostic devices.   is a melanoma-associated antigen A4 (MAGE-A4)-directed genetically modified autologous T cell immunotherapy indicated for the treatment of adults and pediatric patients 12 years of age and older with unresectable or metastatic synovial sarcoma who have received prior chemotherapy, are HLA-A*02:01P, -A*02:02P, -A*02:03P, or -A*02:06P positive and whose tumor expresses the MAGE-A4 antigen as determined by FDA-approved or cleared companion diagnostic devices."
+  },
+  "TREGZI (Allogeneic regulatory T cell immunotherapy with HSPC and T cells-vldq)": {
+   "from": "page",
+   "use": "For use in matched donor hematopoietic stem cell transplantation with myeloablative preparative regimen, for hematopoietic and immunologic reconstitution and to improve chronic graft-versus-host disease (cGVHD)-free survival, in the treatment of adults with hematological malignancies"
+  },
+  "TUDRIQEV (vusolimogene oderparepvec-wtpg": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE  ™ is indicated in combination with nivolumab for the treatment of adult patients with unresectable advanced cutaneous melanoma who experienced disease progression with a programmed death receptor-1 (PD-1)-blocking antibody-based regimen. This indication is approved under accelerated approval based on objective response rate (ORR) and duration of response [ see Clinical Studies (14) ]. Continued approval for this indication may be contingent upon verification of clinical benefit in a confirmatory trial(s).   is a genetically modified oncolytic viral therapy indicated in combination with nivolumab for the treatment of adult patients with unresectable advanced cutaneous melanoma who experienced disease progression with a programmed death receptor-1 (PD-1)-blocking antibody-based regimen. This indication is approved under accelerated approval based on objective response rate (ORR) and duration of response. Continued approval for this indication may be contingent upon verification of clinical benefit in a confirmatory trial(s). ( 1 )"
+  },
+  "VOCERYQ (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd)": {
+   "from": "page",
+   "use": "To reduce the frequency of surgical papilloma excisions in adults with Recurrent Respiratory Papillomatosis (RRP)."
+  },
+  "VYJUVEK (beremagene geperpavec-svdt)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is indicated for the treatment of wounds in adult and pediatric patients with dystrophic epidermolysis bullosa (DEB) with mutation(s) in the collagen type VII alpha 1 chain (COL7A1) gene.   is a herpes-simplex virus type 1 (HSV-1) vector-based gene therapy indicated for the treatment of wounds in adult and pediatric patients with dystrophic epidermolysis bullosa (DEB) with mutation(s) in the collagen type VII alpha 1 chain (COL7A1) gene. (1)"
+  },
+  "WASKYRA (etuvetidigene autotemcel)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   ® is indicated for the treatment of pediatric patients aged 6 months and older and adults with Wiskott-Aldrich Syndrome (WAS) who have a mutation in the WAS gene and for whom hematopoietic stem cell transplantation (HSCT) is appropriate and no suitable human leukocyte antigen (HLA)-matched related stem cell donor is available.   ® is an autologous hematopoietic stem cell-based gene therapy indicated for the treatment of pediatric patients aged 6 months and older and adults with Wiskott-Aldrich Syndrome (WAS) who have a mutation in the WAS gene for whom hematopoietic stem cell transplantation (HSCT) is appropriate and no suitable human leukocyte antigen (HLA)-matched related hematopoietic stem cell donor is available. ( 1 )"
+  },
+  "YESCARTA (axicabtagene ciloleucel)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is a CD19-directed genetically modified autologous T cell immunotherapy indicated for the treatment of: Adult patients with large B-cell lymphoma that is refractory to first-line chemoimmunotherapy or that relapses within 12 months of first-line chemoimmunotherapy. ( 1.1 ) Adult patients with relapsed or refractory large B-cell lymphoma after two or more lines of systemic therapy, including diffuse large B-cell lymphoma (DLBCL) not otherwise specified, primary mediastinal large B-cell lymphoma, high grade B-cell lymphoma, and DLBCL arising from follicular lymphoma. ( 1.1 ) Adult patients with relapsed or refractory follicular lymphoma (FL) after two or more lines of systemic therapy. This indication is approved under accelerated approval based on response rate. Continued approval for this indication may be contingent upon verification and description of clinical benefit in confirmatory trial(s). ( 1.2 ) 1.1 Large B-cell Lymphoma   is indicated for the treatment of: Adult patients with large B-cell lymphoma that is refractory to first-line chemoimmunotherapy or that relapses within 12 months of first-line chemoimmunotherapy. Adult patients with relapsed or refractory large B-cell lymphoma after two or more lines of systemic therapy, including diffuse large B-cell lymphoma (DLBCL) not otherwise specified, primary mediastinal large B-cell lymphoma, high grade B-cell lymphoma, and DLBCL arising from follicular lymphoma. 1.2 Follicular Lymphoma   is indicated for the treatment of adult patients with relapsed or refractory follicular lymphoma (FL) after two or more lines of systemic therapy. This indication is approved under accelerated approval based on response rate [see Clinical Studies (14.2) ] . Continued approval for this indication may be contingent upon verification and description of clinical benefit in confirmatory trial(s)."
+  },
+  "ZENDDMYA (anitocabtagene autoleucel)": {
+   "from": "page",
+   "use": "Treatment of adult patients with relapsed or refractory multiple myeloma (RRMM) after three or more prior lines of therapyies including a proteasome inhibitor (PI), an immunomodulatory agent (IMiD), and an anti-CD38 monoclonal antibody."
+  },
+  "ZEVASKYN (prademagene zamikeracel)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is indicated for the treatment of wounds in adult and pediatric patients with recessive dystrophic epidermolysis bullosa (RDEB).   is an autologous cell sheet-based gene therapy indicated for the treatment of wounds in adult and pediatric patients with recessive dystrophic epidermolysis bullosa (RDEB). ( 1 )"
+  },
+  "ZOLGENSMA (onasemnogene abeparvovec-xioi)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is an adeno-associated virus (AAV) vector-based gene therapy indicated for the treatment of pediatric patients less than 2 years of age with spinal muscular atrophy (SMA) with bi-allelic mutations in the survival motor neuron 1 (SMN1) gene."
+  },
+  "ZYNTEGLO (betibeglogene autotemcel)": {
+   "from": "label",
+   "use": "1 INDICATIONS AND USAGE   is indicated for the treatment of adult and pediatric patients with β-thalassemia who require regular red blood cell (RBC) transfusions.   is an autologous hematopoietic stem cell-based gene therapy indicated for the treatment of adult and pediatric patients with β-thalassemia who require regular red blood cell (RBC) transfusions. ( 1 )"
+  }
+ },
+ "retrieved_at": "2026-12-31T19:29:06Z",
+ "source_id": "fda_cgt"
+}
