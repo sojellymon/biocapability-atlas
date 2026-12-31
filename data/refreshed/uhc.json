@@ -1,0 +1,787 @@
+{
+ "countries": {
+  "AFG": {
+   "value": 42,
+   "year": 2023
+  },
+  "AGO": {
+   "value": 44,
+   "year": 2023
+  },
+  "ALB": {
+   "value": 71,
+   "year": 2023
+  },
+  "AND": {
+   "value": 75,
+   "year": 2023
+  },
+  "ARE": {
+   "value": 84,
+   "year": 2023
+  },
+  "ARG": {
+   "value": 80,
+   "year": 2023
+  },
+  "ARM": {
+   "value": 69,
+   "year": 2023
+  },
+  "ATG": {
+   "value": 81,
+   "year": 2023
+  },
+  "AUS": {
+   "value": 89,
+   "year": 2023
+  },
+  "AUT": {
+   "value": 84,
+   "year": 2023
+  },
+  "AZE": {
+   "value": 67,
+   "year": 2023
+  },
+  "BDI": {
+   "value": 48,
+   "year": 2023
+  },
+  "BEL": {
+   "value": 86,
+   "year": 2023
+  },
+  "BEN": {
+   "value": 38,
+   "year": 2023
+  },
+  "BFA": {
+   "value": 47,
+   "year": 2023
+  },
+  "BGD": {
+   "value": 54,
+   "year": 2023
+  },
+  "BGR": {
+   "value": 73,
+   "year": 2023
+  },
+  "BHR": {
+   "value": 78,
+   "year": 2023
+  },
+  "BHS": {
+   "value": 80,
+   "year": 2023
+  },
+  "BIH": {
+   "value": 64,
+   "year": 2023
+  },
+  "BLR": {
+   "value": 80,
+   "year": 2023
+  },
+  "BLZ": {
+   "value": 70,
+   "year": 2023
+  },
+  "BOL": {
+   "value": 67,
+   "year": 2023
+  },
+  "BRA": {
+   "value": 84,
+   "year": 2023
+  },
+  "BRB": {
+   "value": 82,
+   "year": 2023
+  },
+  "BRN": {
+   "value": 84,
+   "year": 2023
+  },
+  "BTN": {
+   "value": 69,
+   "year": 2023
+  },
+  "BWA": {
+   "value": 60,
+   "year": 2023
+  },
+  "CAF": {
+   "value": 39,
+   "year": 2023
+  },
+  "CAN": {
+   "value": 92,
+   "year": 2023
+  },
+  "CHE": {
+   "value": 87,
+   "year": 2023
+  },
+  "CHL": {
+   "value": 84,
+   "year": 2023
+  },
+  "CHN": {
+   "value": 85,
+   "year": 2023
+  },
+  "CIV": {
+   "value": 46,
+   "year": 2023
+  },
+  "CMR": {
+   "value": 48,
+   "year": 2023
+  },
+  "COD": {
+   "value": 41,
+   "year": 2023
+  },
+  "COG": {
+   "value": 45,
+   "year": 2023
+  },
+  "COK": {
+   "value": 75,
+   "year": 2023
+  },
+  "COL": {
+   "value": 82,
+   "year": 2023
+  },
+  "COM": {
+   "value": 52,
+   "year": 2023
+  },
+  "CPV": {
+   "value": 71,
+   "year": 2023
+  },
+  "CRI": {
+   "value": 84,
+   "year": 2023
+  },
+  "CUB": {
+   "value": 86,
+   "year": 2023
+  },
+  "CYP": {
+   "value": 76,
+   "year": 2023
+  },
+  "CZE": {
+   "value": 83,
+   "year": 2023
+  },
+  "DEU": {
+   "value": 87,
+   "year": 2023
+  },
+  "DJI": {
+   "value": 47,
+   "year": 2023
+  },
+  "DMA": {
+   "value": 75,
+   "year": 2023
+  },
+  "DNK": {
+   "value": 85,
+   "year": 2023
+  },
+  "DOM": {
+   "value": 73,
+   "year": 2023
+  },
+  "DZA": {
+   "value": 70,
+   "year": 2023
+  },
+  "ECU": {
+   "value": 78,
+   "year": 2023
+  },
+  "EGY": {
+   "value": 71,
+   "year": 2023
+  },
+  "ERI": {
+   "value": 40,
+   "year": 2023
+  },
+  "ESP": {
+   "value": 84,
+   "year": 2023
+  },
+  "EST": {
+   "value": 79,
+   "year": 2023
+  },
+  "ETH": {
+   "value": 33,
+   "year": 2023
+  },
+  "FIN": {
+   "value": 86,
+   "year": 2023
+  },
+  "FJI": {
+   "value": 69,
+   "year": 2023
+  },
+  "FRA": {
+   "value": 82,
+   "year": 2023
+  },
+  "FSM": {
+   "value": 65,
+   "year": 2023
+  },
+  "GAB": {
+   "value": 48,
+   "year": 2023
+  },
+  "GBR": {
+   "value": 88,
+   "year": 2023
+  },
+  "GEO": {
+   "value": 71,
+   "year": 2023
+  },
+  "GHA": {
+   "value": 56,
+   "year": 2023
+  },
+  "GIN": {
+   "value": 43,
+   "year": 2023
+  },
+  "GMB": {
+   "value": 53,
+   "year": 2023
+  },
+  "GNB": {
+   "value": 43,
+   "year": 2023
+  },
+  "GNQ": {
+   "value": 49,
+   "year": 2023
+  },
+  "GRC": {
+   "value": 77,
+   "year": 2023
+  },
+  "GRD": {
+   "value": 78,
+   "year": 2023
+  },
+  "GTM": {
+   "value": 58,
+   "year": 2023
+  },
+  "GUY": {
+   "value": 73,
+   "year": 2023
+  },
+  "HND": {
+   "value": 64,
+   "year": 2023
+  },
+  "HRV": {
+   "value": 76,
+   "year": 2023
+  },
+  "HTI": {
+   "value": 44,
+   "year": 2023
+  },
+  "HUN": {
+   "value": 80,
+   "year": 2023
+  },
+  "IDN": {
+   "value": 67,
+   "year": 2023
+  },
+  "IND": {
+   "value": 69,
+   "year": 2023
+  },
+  "IRL": {
+   "value": 82,
+   "year": 2023
+  },
+  "IRN": {
+   "value": 81,
+   "year": 2023
+  },
+  "IRQ": {
+   "value": 64,
+   "year": 2023
+  },
+  "ISL": {
+   "value": 90,
+   "year": 2023
+  },
+  "ISR": {
+   "value": 85,
+   "year": 2023
+  },
+  "ITA": {
+   "value": 82,
+   "year": 2023
+  },
+  "JAM": {
+   "value": 74,
+   "year": 2023
+  },
+  "JOR": {
+   "value": 74,
+   "year": 2023
+  },
+  "JPN": {
+   "value": 86,
+   "year": 2023
+  },
+  "KAZ": {
+   "value": 83,
+   "year": 2023
+  },
+  "KEN": {
+   "value": 57,
+   "year": 2023
+  },
+  "KGZ": {
+   "value": 74,
+   "year": 2023
+  },
+  "KHM": {
+   "value": 62,
+   "year": 2023
+  },
+  "KIR": {
+   "value": 51,
+   "year": 2023
+  },
+  "KNA": {
+   "value": 80,
+   "year": 2023
+  },
+  "KOR": {
+   "value": 88,
+   "year": 2023
+  },
+  "KWT": {
+   "value": 84,
+   "year": 2023
+  },
+  "LAO": {
+   "value": 64,
+   "year": 2023
+  },
+  "LBN": {
+   "value": 67,
+   "year": 2023
+  },
+  "LBR": {
+   "value": 49,
+   "year": 2023
+  },
+  "LBY": {
+   "value": 71,
+   "year": 2023
+  },
+  "LCA": {
+   "value": 75,
+   "year": 2023
+  },
+  "LKA": {
+   "value": 72,
+   "year": 2023
+  },
+  "LSO": {
+   "value": 55,
+   "year": 2023
+  },
+  "LTU": {
+   "value": 78,
+   "year": 2023
+  },
+  "LUX": {
+   "value": 83,
+   "year": 2023
+  },
+  "LVA": {
+   "value": 77,
+   "year": 2023
+  },
+  "MAR": {
+   "value": 65,
+   "year": 2023
+  },
+  "MCO": {
+   "value": 85,
+   "year": 2023
+  },
+  "MDA": {
+   "value": 71,
+   "year": 2023
+  },
+  "MDG": {
+   "value": 33,
+   "year": 2023
+  },
+  "MDV": {
+   "value": 71,
+   "year": 2023
+  },
+  "MEX": {
+   "value": 79,
+   "year": 2023
+  },
+  "MHL": {
+   "value": 66,
+   "year": 2023
+  },
+  "MKD": {
+   "value": 69,
+   "year": 2023
+  },
+  "MLI": {
+   "value": 41,
+   "year": 2023
+  },
+  "MLT": {
+   "value": 82,
+   "year": 2023
+  },
+  "MMR": {
+   "value": 52,
+   "year": 2023
+  },
+  "MNE": {
+   "value": 70,
+   "year": 2023
+  },
+  "MNG": {
+   "value": 70,
+   "year": 2023
+  },
+  "MOZ": {
+   "value": 50,
+   "year": 2023
+  },
+  "MRT": {
+   "value": 40,
+   "year": 2023
+  },
+  "MUS": {
+   "value": 75,
+   "year": 2023
+  },
+  "MWI": {
+   "value": 52,
+   "year": 2023
+  },
+  "MYS": {
+   "value": 80,
+   "year": 2023
+  },
+  "NAM": {
+   "value": 66,
+   "year": 2023
+  },
+  "NER": {
+   "value": 39,
+   "year": 2023
+  },
+  "NGA": {
+   "value": 47,
+   "year": 2023
+  },
+  "NIC": {
+   "value": 70,
+   "year": 2023
+  },
+  "NIU": {
+   "value": 67,
+   "year": 2023
+  },
+  "NLD": {
+   "value": 85,
+   "year": 2023
+  },
+  "NOR": {
+   "value": 89,
+   "year": 2023
+  },
+  "NPL": {
+   "value": 58,
+   "year": 2023
+  },
+  "NRU": {
+   "value": 62,
+   "year": 2023
+  },
+  "NZL": {
+   "value": 89,
+   "year": 2023
+  },
+  "OMN": {
+   "value": 73,
+   "year": 2023
+  },
+  "PAK": {
+   "value": 56,
+   "year": 2023
+  },
+  "PAN": {
+   "value": 82,
+   "year": 2023
+  },
+  "PER": {
+   "value": 68,
+   "year": 2023
+  },
+  "PHL": {
+   "value": 69,
+   "year": 2023
+  },
+  "PLW": {
+   "value": 75,
+   "year": 2023
+  },
+  "PNG": {
+   "value": 32,
+   "year": 2023
+  },
+  "POL": {
+   "value": 82,
+   "year": 2023
+  },
+  "PRK": {
+   "value": 77,
+   "year": 2023
+  },
+  "PRT": {
+   "value": 83,
+   "year": 2023
+  },
+  "PRY": {
+   "value": 79,
+   "year": 2023
+  },
+  "PSE": {
+   "value": 65,
+   "year": 2023
+  },
+  "QAT": {
+   "value": 84,
+   "year": 2023
+  },
+  "ROU": {
+   "value": 77,
+   "year": 2023
+  },
+  "RUS": {
+   "value": 81,
+   "year": 2023
+  },
+  "RWA": {
+   "value": 59,
+   "year": 2023
+  },
+  "SAU": {
+   "value": 83,
+   "year": 2023
+  },
+  "SDN": {
+   "value": 48,
+   "year": 2023
+  },
+  "SEN": {
+   "value": 48,
+   "year": 2023
+  },
+  "SGP": {
+   "value": 88,
+   "year": 2023
+  },
+  "SLB": {
+   "value": 47,
+   "year": 2023
+  },
+  "SLE": {
+   "value": 48,
+   "year": 2023
+  },
+  "SLV": {
+   "value": 79,
+   "year": 2023
+  },
+  "SMR": {
+   "value": 74,
+   "year": 2023
+  },
+  "SOM": {
+   "value": 30,
+   "year": 2023
+  },
+  "SRB": {
+   "value": 73,
+   "year": 2023
+  },
+  "SSD": {
+   "value": 41,
+   "year": 2023
+  },
+  "STP": {
+   "value": 60,
+   "year": 2023
+  },
+  "SUR": {
+   "value": 74,
+   "year": 2023
+  },
+  "SVK": {
+   "value": 78,
+   "year": 2023
+  },
+  "SVN": {
+   "value": 84,
+   "year": 2023
+  },
+  "SWE": {
+   "value": 85,
+   "year": 2023
+  },
+  "SWZ": {
+   "value": 72,
+   "year": 2023
+  },
+  "SYC": {
+   "value": 80,
+   "year": 2023
+  },
+  "SYR": {
+   "value": 70,
+   "year": 2023
+  },
+  "TCD": {
+   "value": 26,
+   "year": 2023
+  },
+  "TGO": {
+   "value": 42,
+   "year": 2023
+  },
+  "THA": {
+   "value": 82,
+   "year": 2023
+  },
+  "TJK": {
+   "value": 72,
+   "year": 2023
+  },
+  "TKM": {
+   "value": 81,
+   "year": 2023
+  },
+  "TLS": {
+   "value": 48,
+   "year": 2023
+  },
+  "TON": {
+   "value": 71,
+   "year": 2023
+  },
+  "TTO": {
+   "value": 75,
+   "year": 2023
+  },
+  "TUN": {
+   "value": 76,
+   "year": 2023
+  },
+  "TUR": {
+   "value": 77,
+   "year": 2023
+  },
+  "TUV": {
+   "value": 65,
+   "year": 2023
+  },
+  "TZA": {
+   "value": 49,
+   "year": 2023
+  },
+  "UGA": {
+   "value": 54,
+   "year": 2023
+  },
+  "UKR": {
+   "value": 80,
+   "year": 2023
+  },
+  "URY": {
+   "value": 85,
+   "year": 2023
+  },
+  "USA": {
+   "value": 88,
+   "year": 2023
+  },
+  "UZB": {
+   "value": 79,
+   "year": 2023
+  },
+  "VCT": {
+   "value": 80,
+   "year": 2023
+  },
+  "VEN": {
+   "value": 75,
+   "year": 2023
+  },
+  "VNM": {
+   "value": 71,
+   "year": 2023
+  },
+  "VUT": {
+   "value": 52,
+   "year": 2023
+  },
+  "WSM": {
+   "value": 62,
+   "year": 2023
+  },
+  "YEM": {
+   "value": 43,
+   "year": 2023
+  },
+  "ZAF": {
+   "value": 74,
+   "year": 2023
+  },
+  "ZMB": {
+   "value": 62,
+   "year": 2023
+  },
+  "ZWE": {
+   "value": 59,
+   "year": 2023
+  }
+ },
+ "data_as_of": "2023",
+ "retrieved_at": "2026-12-31T16:00:34Z",
+ "source_id": "who_uhc"
+}

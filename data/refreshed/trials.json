@@ -1,0 +1,4503 @@
+{
+ "countries": {
+  "AFG": {
+   "area": {
+    "mental": 1,
+    "metabolic": 2
+   },
+   "modality": {},
+   "phase": {
+    "NA": 2,
+    "PHASE4": 1
+   },
+   "recruiting": 2,
+   "total": 3
+  },
+  "AGO": {
+   "area": {
+    "infect": 1,
+    "maternal": 1,
+    "rare": 4
+   },
+   "modality": {},
+   "phase": {
+    "NA": 1,
+    "PHASE2": 3,
+    "PHASE3": 1,
+    "PHASE4": 1
+   },
+   "recruiting": 1,
+   "total": 6
+  },
+  "ALB": {
+   "area": {
+    "neuro": 1,
+    "ophth": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 4,
+    "PHASE2": 1,
+    "PHASE3": 3
+   },
+   "recruiting": 4,
+   "total": 8
+  },
+  "AND": {
+   "area": {
+    "metabolic": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 2
+   },
+   "recruiting": 1,
+   "total": 2
+  },
+  "ARE": {
+   "area": {
+    "cardio": 9,
+    "haem_onc": 3,
+    "immuno": 7,
+    "infect": 2,
+    "maternal": 3,
+    "mental": 1,
+    "metabolic": 10,
+    "neuro": 10,
+    "ophth": 1,
+    "rare": 2,
+    "renal": 4,
+    "resp": 1,
+    "solid_onc": 8
+   },
+   "modality": {
+    "cell_allo": 1,
+    "mab_mamm": 11,
+    "oligo": 1,
+    "vaccine": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 64,
+    "PHASE1": 1,
+    "PHASE2": 11,
+    "PHASE3": 31,
+    "PHASE4": 3
+   },
+   "recruiting": 55,
+   "total": 111
+  },
+  "ARG": {
+   "area": {
+    "cardio": 93,
+    "gastro": 8,
+    "haem_onc": 59,
+    "immuno": 102,
+    "infect": 47,
+    "maternal": 1,
+    "mental": 15,
+    "metabolic": 80,
+    "neuro": 66,
+    "ophth": 27,
+    "rare": 10,
+    "renal": 48,
+    "resp": 68,
+    "solid_onc": 279
+   },
+   "modality": {
+    "adc": 36,
+    "cell_auto": 2,
+    "mab_mamm": 361,
+    "mrna": 1,
+    "oligo": 13,
+    "peptide": 28,
+    "plasma": 2,
+    "radio": 1,
+    "vaccine": 8
+   },
+   "phase": {
+    "NA": 64,
+    "PHASE1": 10,
+    "PHASE2": 204,
+    "PHASE3": 804,
+    "PHASE4": 22
+   },
+   "recruiting": 507,
+   "total": 1104
+  },
+  "ARM": {
+   "area": {
+    "cardio": 5,
+    "haem_onc": 4,
+    "infect": 2,
+    "metabolic": 1,
+    "neuro": 1,
+    "renal": 1,
+    "solid_onc": 4
+   },
+   "modality": {
+    "mab_mamm": 4
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 5,
+    "PHASE1": 7,
+    "PHASE2": 10,
+    "PHASE3": 8
+   },
+   "recruiting": 19,
+   "total": 31
+  },
+  "ASM": {
+   "area": {
+    "metabolic": 1,
+    "solid_onc": 2
+   },
+   "modality": {},
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 1,
+    "PHASE1": 1
+   },
+   "recruiting": 2,
+   "total": 3
+  },
+  "ATA": {
+   "area": {},
+   "modality": {},
+   "phase": {
+    "NA": 1
+   },
+   "recruiting": 0,
+   "total": 1
+  },
+  "ATG": {
+   "area": {},
+   "modality": {
+    "cell_allo": 1
+   },
+   "phase": {
+    "PHASE1": 1
+   },
+   "recruiting": 0,
+   "total": 1
+  },
+  "AUS": {
+   "area": {
+    "cardio": 202,
+    "gastro": 12,
+    "haem_onc": 351,
+    "immuno": 154,
+    "infect": 95,
+    "maternal": 16,
+    "mental": 34,
+    "metabolic": 147,
+    "neuro": 133,
+    "ophth": 58,
+    "rare": 50,
+    "renal": 78,
+    "resp": 60,
+    "solid_onc": 1016
+   },
+   "modality": {
+    "adc": 93,
+    "cell_auto": 26,
+    "gene": 6,
+    "mab_mamm": 799,
+    "mrna": 10,
+    "oligo": 24,
+    "peptide": 32,
+    "plasma": 8,
+    "radio": 32,
+    "vaccine": 27,
+    "vector": 9
+   },
+   "phase": {
+    "EARLY_PHASE1": 19,
+    "NA": 378,
+    "PHASE1": 542,
+    "PHASE2": 892,
+    "PHASE3": 1195,
+    "PHASE4": 61
+   },
+   "recruiting": 1649,
+   "total": 3087
+  },
+  "AUT": {
+   "area": {
+    "cardio": 143,
+    "gastro": 11,
+    "haem_onc": 113,
+    "immuno": 58,
+    "infect": 16,
+    "maternal": 9,
+    "mental": 14,
+    "metabolic": 41,
+    "neuro": 40,
+    "ophth": 41,
+    "rare": 13,
+    "renal": 22,
+    "resp": 27,
+    "solid_onc": 294
+   },
+   "modality": {
+    "adc": 38,
+    "cell_auto": 11,
+    "gene": 1,
+    "mab_mamm": 297,
+    "mrna": 1,
+    "oligo": 16,
+    "peptide": 14,
+    "plasma": 4,
+    "radio": 10,
+    "vaccine": 1,
+    "vector": 2
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 345,
+    "PHASE1": 24,
+    "PHASE2": 151,
+    "PHASE3": 575,
+    "PHASE4": 25
+   },
+   "recruiting": 555,
+   "total": 1121
+  },
+  "AZE": {
+   "area": {
+    "cardio": 1,
+    "solid_onc": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 5,
+    "PHASE2": 1,
+    "PHASE3": 1
+   },
+   "recruiting": 4,
+   "total": 7
+  },
+  "BEL": {
+   "area": {
+    "cardio": 259,
+    "gastro": 30,
+    "haem_onc": 189,
+    "immuno": 131,
+    "infect": 50,
+    "maternal": 19,
+    "mental": 23,
+    "metabolic": 75,
+    "neuro": 113,
+    "ophth": 28,
+    "rare": 52,
+    "renal": 51,
+    "resp": 53,
+    "solid_onc": 681
+   },
+   "modality": {
+    "adc": 79,
+    "cell_allo": 1,
+    "cell_auto": 11,
+    "gene": 6,
+    "mab_mamm": 581,
+    "mrna": 3,
+    "oligo": 20,
+    "peptide": 24,
+    "plasma": 5,
+    "radio": 11,
+    "vaccine": 16,
+    "vector": 9
+   },
+   "phase": {
+    "EARLY_PHASE1": 3,
+    "NA": 844,
+    "PHASE1": 135,
+    "PHASE2": 426,
+    "PHASE3": 975,
+    "PHASE4": 66
+   },
+   "recruiting": 1311,
+   "total": 2449
+  },
+  "BEN": {
+   "area": {
+    "cardio": 1,
+    "infect": 5,
+    "metabolic": 1,
+    "resp": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 5,
+    "PHASE2": 2,
+    "PHASE3": 3,
+    "PHASE4": 1
+   },
+   "recruiting": 7,
+   "total": 11
+  },
+  "BFA": {
+   "area": {
+    "cardio": 3,
+    "infect": 11,
+    "maternal": 2,
+    "mental": 1
+   },
+   "modality": {
+    "vaccine": 4
+   },
+   "phase": {
+    "NA": 8,
+    "PHASE1": 2,
+    "PHASE2": 7,
+    "PHASE3": 2,
+    "PHASE4": 4
+   },
+   "recruiting": 11,
+   "total": 23
+  },
+  "BGD": {
+   "area": {
+    "cardio": 17,
+    "gastro": 4,
+    "immuno": 2,
+    "infect": 12,
+    "maternal": 6,
+    "mental": 7,
+    "metabolic": 11,
+    "neuro": 9,
+    "ophth": 2,
+    "rare": 1,
+    "renal": 5,
+    "resp": 1,
+    "solid_onc": 1
+   },
+   "modality": {
+    "mab_mamm": 1,
+    "peptide": 1,
+    "vaccine": 8
+   },
+   "phase": {
+    "EARLY_PHASE1": 2,
+    "NA": 102,
+    "PHASE1": 2,
+    "PHASE2": 12,
+    "PHASE3": 22,
+    "PHASE4": 19
+   },
+   "recruiting": 76,
+   "total": 159
+  },
+  "BGR": {
+   "area": {
+    "cardio": 68,
+    "gastro": 6,
+    "haem_onc": 37,
+    "immuno": 95,
+    "infect": 19,
+    "maternal": 1,
+    "mental": 31,
+    "metabolic": 39,
+    "neuro": 45,
+    "ophth": 3,
+    "rare": 13,
+    "renal": 16,
+    "resp": 31,
+    "solid_onc": 91
+   },
+   "modality": {
+    "adc": 11,
+    "cell_allo": 1,
+    "gene": 1,
+    "mab_mamm": 162,
+    "oligo": 8,
+    "peptide": 19,
+    "vaccine": 2,
+    "vector": 2
+   },
+   "phase": {
+    "NA": 26,
+    "PHASE1": 22,
+    "PHASE2": 118,
+    "PHASE3": 420,
+    "PHASE4": 7
+   },
+   "recruiting": 271,
+   "total": 593
+  },
+  "BHR": {
+   "area": {
+    "cardio": 1,
+    "mental": 1,
+    "metabolic": 1,
+    "solid_onc": 1
+   },
+   "modality": {},
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 5
+   },
+   "recruiting": 0,
+   "total": 6
+  },
+  "BIH": {
+   "area": {
+    "cardio": 7,
+    "gastro": 1,
+    "haem_onc": 2,
+    "immuno": 13,
+    "infect": 3,
+    "mental": 1,
+    "metabolic": 1,
+    "neuro": 6,
+    "rare": 2,
+    "resp": 1,
+    "solid_onc": 10
+   },
+   "modality": {
+    "mab_mamm": 16
+   },
+   "phase": {
+    "NA": 9,
+    "PHASE1": 4,
+    "PHASE2": 10,
+    "PHASE3": 27,
+    "PHASE4": 1
+   },
+   "recruiting": 21,
+   "total": 51
+  },
+  "BLR": {
+   "area": {
+    "cardio": 7,
+    "haem_onc": 6,
+    "immuno": 6,
+    "infect": 2,
+    "metabolic": 1,
+    "neuro": 2,
+    "rare": 3,
+    "solid_onc": 13
+   },
+   "modality": {
+    "cell_auto": 2,
+    "mab_mamm": 15
+   },
+   "phase": {
+    "NA": 8,
+    "PHASE1": 1,
+    "PHASE2": 10,
+    "PHASE3": 30
+   },
+   "recruiting": 17,
+   "total": 49
+  },
+  "BMU": {
+   "area": {},
+   "modality": {},
+   "phase": {
+    "NA": 1
+   },
+   "recruiting": 0,
+   "total": 1
+  },
+  "BOL": {
+   "area": {},
+   "modality": {},
+   "phase": {
+    "PHASE2": 1,
+    "PHASE3": 1
+   },
+   "recruiting": 1,
+   "total": 2
+  },
+  "BRA": {
+   "area": {
+    "cardio": 189,
+    "gastro": 11,
+    "haem_onc": 141,
+    "immuno": 122,
+    "infect": 75,
+    "maternal": 11,
+    "mental": 48,
+    "metabolic": 116,
+    "neuro": 91,
+    "ophth": 31,
+    "rare": 33,
+    "renal": 79,
+    "resp": 46,
+    "solid_onc": 486
+   },
+   "modality": {
+    "adc": 68,
+    "cell_allo": 3,
+    "cell_auto": 10,
+    "gene": 3,
+    "mab_mamm": 530,
+    "oligo": 24,
+    "peptide": 24,
+    "plasma": 4,
+    "radio": 3,
+    "vaccine": 20,
+    "vector": 5
+   },
+   "phase": {
+    "EARLY_PHASE1": 8,
+    "NA": 561,
+    "PHASE1": 48,
+    "PHASE2": 337,
+    "PHASE3": 976,
+    "PHASE4": 75
+   },
+   "recruiting": 1004,
+   "total": 2005
+  },
+  "BRB": {
+   "area": {
+    "maternal": 1,
+    "solid_onc": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 1,
+    "PHASE2": 1
+   },
+   "recruiting": 0,
+   "total": 2
+  },
+  "BRN": {
+   "area": {
+    "cardio": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 1
+   },
+   "recruiting": 0,
+   "total": 1
+  },
+  "BTN": {
+   "area": {},
+   "modality": {},
+   "phase": {
+    "NA": 1
+   },
+   "recruiting": 0,
+   "total": 1
+  },
+  "BWA": {
+   "area": {
+    "cardio": 2,
+    "infect": 19,
+    "maternal": 3,
+    "solid_onc": 4
+   },
+   "modality": {},
+   "phase": {
+    "NA": 8,
+    "PHASE2": 6,
+    "PHASE3": 6,
+    "PHASE4": 4
+   },
+   "recruiting": 8,
+   "total": 24
+  },
+  "CAF": {
+   "area": {
+    "maternal": 1
+   },
+   "modality": {},
+   "phase": {
+    "PHASE4": 1
+   },
+   "recruiting": 1,
+   "total": 1
+  },
+  "CAN": {
+   "area": {
+    "cardio": 514,
+    "gastro": 33,
+    "haem_onc": 320,
+    "immuno": 238,
+    "infect": 147,
+    "maternal": 52,
+    "mental": 236,
+    "metabolic": 306,
+    "neuro": 240,
+    "ophth": 79,
+    "rare": 92,
+    "renal": 124,
+    "resp": 110,
+    "solid_onc": 1333
+   },
+   "modality": {
+    "adc": 107,
+    "cell_allo": 3,
+    "cell_auto": 22,
+    "gene": 8,
+    "mab_mamm": 897,
+    "mrna": 11,
+    "oligo": 33,
+    "peptide": 61,
+    "plasma": 7,
+    "radio": 28,
+    "vaccine": 24,
+    "vector": 14
+   },
+   "phase": {
+    "EARLY_PHASE1": 37,
+    "NA": 2147,
+    "PHASE1": 331,
+    "PHASE2": 1178,
+    "PHASE3": 1590,
+    "PHASE4": 222
+   },
+   "recruiting": 2856,
+   "total": 5505
+  },
+  "CHE": {
+   "area": {
+    "cardio": 175,
+    "gastro": 15,
+    "haem_onc": 83,
+    "immuno": 47,
+    "infect": 43,
+    "maternal": 12,
+    "mental": 51,
+    "metabolic": 55,
+    "neuro": 80,
+    "ophth": 22,
+    "rare": 12,
+    "renal": 22,
+    "resp": 20,
+    "solid_onc": 361
+   },
+   "modality": {
+    "adc": 31,
+    "cell_auto": 12,
+    "mab_mamm": 258,
+    "oligo": 9,
+    "peptide": 10,
+    "plasma": 4,
+    "radio": 14,
+    "vaccine": 7,
+    "vector": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 3,
+    "NA": 741,
+    "PHASE1": 60,
+    "PHASE2": 215,
+    "PHASE3": 446,
+    "PHASE4": 53
+   },
+   "recruiting": 865,
+   "total": 1518
+  },
+  "CHL": {
+   "area": {
+    "cardio": 37,
+    "gastro": 5,
+    "haem_onc": 38,
+    "immuno": 61,
+    "infect": 13,
+    "maternal": 2,
+    "mental": 13,
+    "metabolic": 30,
+    "neuro": 29,
+    "ophth": 2,
+    "rare": 2,
+    "renal": 10,
+    "resp": 31,
+    "solid_onc": 196
+   },
+   "modality": {
+    "adc": 38,
+    "mab_mamm": 232,
+    "oligo": 5,
+    "peptide": 2,
+    "vaccine": 2
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 146,
+    "PHASE1": 7,
+    "PHASE2": 113,
+    "PHASE3": 345,
+    "PHASE4": 5
+   },
+   "recruiting": 274,
+   "total": 617
+  },
+  "CHN": {
+   "area": {
+    "cardio": 1264,
+    "gastro": 119,
+    "haem_onc": 1171,
+    "immuno": 528,
+    "infect": 353,
+    "maternal": 59,
+    "mental": 291,
+    "metabolic": 632,
+    "neuro": 358,
+    "ophth": 237,
+    "rare": 109,
+    "renal": 270,
+    "resp": 176,
+    "solid_onc": 5732
+   },
+   "modality": {
+    "adc": 256,
+    "cell_allo": 99,
+    "cell_auto": 414,
+    "gene": 11,
+    "mab_mamm": 2931,
+    "mrna": 25,
+    "oligo": 29,
+    "peptide": 92,
+    "plasma": 17,
+    "radio": 162,
+    "vaccine": 151,
+    "vector": 16
+   },
+   "phase": {
+    "EARLY_PHASE1": 548,
+    "NA": 4753,
+    "PHASE1": 1755,
+    "PHASE2": 4969,
+    "PHASE3": 2544,
+    "PHASE4": 682
+   },
+   "recruiting": 9267,
+   "total": 15251
+  },
+  "CMR": {
+   "area": {
+    "cardio": 1,
+    "infect": 5,
+    "metabolic": 1,
+    "solid_onc": 7
+   },
+   "modality": {
+    "peptide": 1
+   },
+   "phase": {
+    "NA": 11,
+    "PHASE2": 1,
+    "PHASE3": 2,
+    "PHASE4": 1
+   },
+   "recruiting": 8,
+   "total": 15
+  },
+  "COD": {
+   "area": {
+    "infect": 2,
+    "maternal": 3,
+    "rare": 2
+   },
+   "modality": {
+    "vaccine": 4
+   },
+   "phase": {
+    "NA": 5,
+    "PHASE2": 4,
+    "PHASE3": 10,
+    "PHASE4": 4
+   },
+   "recruiting": 8,
+   "total": 23
+  },
+  "COG": {
+   "area": {},
+   "modality": {},
+   "phase": {
+    "PHASE2": 1
+   },
+   "recruiting": 0,
+   "total": 1
+  },
+  "COL": {
+   "area": {
+    "cardio": 38,
+    "haem_onc": 20,
+    "immuno": 49,
+    "infect": 22,
+    "maternal": 2,
+    "mental": 10,
+    "metabolic": 18,
+    "neuro": 21,
+    "ophth": 6,
+    "rare": 3,
+    "renal": 16,
+    "resp": 13,
+    "solid_onc": 89
+   },
+   "modality": {
+    "adc": 12,
+    "mab_mamm": 123,
+    "oligo": 6,
+    "peptide": 6,
+    "plasma": 2,
+    "radio": 1,
+    "vaccine": 4
+   },
+   "phase": {
+    "NA": 74,
+    "PHASE1": 8,
+    "PHASE2": 44,
+    "PHASE3": 251,
+    "PHASE4": 13
+   },
+   "recruiting": 188,
+   "total": 390
+  },
+  "COM": {
+   "area": {},
+   "modality": {},
+   "phase": {
+    "PHASE3": 1
+   },
+   "recruiting": 1,
+   "total": 1
+  },
+  "CRI": {
+   "area": {
+    "haem_onc": 1,
+    "infect": 2,
+    "ophth": 2,
+    "resp": 1,
+    "solid_onc": 17
+   },
+   "modality": {
+    "adc": 1,
+    "mab_mamm": 12,
+    "vaccine": 3
+   },
+   "phase": {
+    "NA": 6,
+    "PHASE3": 16,
+    "PHASE4": 4
+   },
+   "recruiting": 12,
+   "total": 26
+  },
+  "CUB": {
+   "area": {},
+   "modality": {},
+   "phase": {
+    "NA": 1
+   },
+   "recruiting": 0,
+   "total": 1
+  },
+  "CYP": {
+   "area": {
+    "cardio": 4,
+    "gastro": 1,
+    "immuno": 1,
+    "infect": 1,
+    "maternal": 1,
+    "mental": 6,
+    "metabolic": 5,
+    "neuro": 3,
+    "ophth": 2,
+    "rare": 1,
+    "renal": 1,
+    "solid_onc": 6
+   },
+   "modality": {
+    "oligo": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 41,
+    "PHASE2": 3,
+    "PHASE3": 7,
+    "PHASE4": 3
+   },
+   "recruiting": 26,
+   "total": 55
+  },
+  "CZE": {
+   "area": {
+    "cardio": 169,
+    "gastro": 8,
+    "haem_onc": 151,
+    "immuno": 127,
+    "infect": 18,
+    "maternal": 10,
+    "mental": 24,
+    "metabolic": 76,
+    "neuro": 83,
+    "ophth": 30,
+    "rare": 13,
+    "renal": 39,
+    "resp": 27,
+    "solid_onc": 266
+   },
+   "modality": {
+    "adc": 33,
+    "cell_auto": 4,
+    "gene": 2,
+    "mab_mamm": 357,
+    "oligo": 16,
+    "peptide": 19,
+    "plasma": 6,
+    "radio": 4,
+    "vaccine": 7,
+    "vector": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 2,
+    "NA": 266,
+    "PHASE1": 19,
+    "PHASE2": 226,
+    "PHASE3": 758,
+    "PHASE4": 28
+   },
+   "recruiting": 634,
+   "total": 1299
+  },
+  "DEU": {
+   "area": {
+    "cardio": 380,
+    "gastro": 21,
+    "haem_onc": 321,
+    "immuno": 225,
+    "infect": 81,
+    "maternal": 11,
+    "mental": 85,
+    "metabolic": 178,
+    "neuro": 159,
+    "ophth": 69,
+    "rare": 71,
+    "renal": 91,
+    "resp": 73,
+    "solid_onc": 943
+   },
+   "modality": {
+    "adc": 102,
+    "cell_allo": 1,
+    "cell_auto": 24,
+    "gene": 9,
+    "mab_mamm": 880,
+    "mrna": 3,
+    "oligo": 31,
+    "peptide": 40,
+    "plasma": 7,
+    "radio": 16,
+    "vaccine": 23,
+    "vector": 9
+   },
+   "phase": {
+    "EARLY_PHASE1": 5,
+    "NA": 986,
+    "PHASE1": 224,
+    "PHASE2": 858,
+    "PHASE3": 1480,
+    "PHASE4": 82
+   },
+   "recruiting": 1888,
+   "total": 3635
+  },
+  "DJI": {
+   "area": {},
+   "modality": {},
+   "phase": {
+    "PHASE4": 1
+   },
+   "recruiting": 0,
+   "total": 1
+  },
+  "DNK": {
+   "area": {
+    "cardio": 241,
+    "gastro": 14,
+    "haem_onc": 135,
+    "immuno": 66,
+    "infect": 57,
+    "maternal": 23,
+    "mental": 43,
+    "metabolic": 162,
+    "neuro": 94,
+    "ophth": 22,
+    "rare": 22,
+    "renal": 60,
+    "resp": 58,
+    "solid_onc": 389
+   },
+   "modality": {
+    "adc": 35,
+    "cell_allo": 2,
+    "cell_auto": 5,
+    "gene": 1,
+    "mab_mamm": 302,
+    "mrna": 1,
+    "oligo": 14,
+    "peptide": 43,
+    "plasma": 3,
+    "radio": 7,
+    "vaccine": 13,
+    "vector": 3
+   },
+   "phase": {
+    "EARLY_PHASE1": 4,
+    "NA": 855,
+    "PHASE1": 62,
+    "PHASE2": 299,
+    "PHASE3": 549,
+    "PHASE4": 122
+   },
+   "recruiting": 1056,
+   "total": 1891
+  },
+  "DOM": {
+   "area": {
+    "cardio": 1,
+    "immuno": 4,
+    "infect": 10,
+    "maternal": 1,
+    "neuro": 1,
+    "ophth": 2,
+    "rare": 1,
+    "renal": 1,
+    "solid_onc": 1
+   },
+   "modality": {
+    "mrna": 2,
+    "vaccine": 2
+   },
+   "phase": {
+    "NA": 10,
+    "PHASE1": 1,
+    "PHASE2": 5,
+    "PHASE3": 12,
+    "PHASE4": 1
+   },
+   "recruiting": 10,
+   "total": 29
+  },
+  "DZA": {
+   "area": {
+    "cardio": 1,
+    "metabolic": 1,
+    "neuro": 2,
+    "rare": 3,
+    "resp": 1,
+    "solid_onc": 1
+   },
+   "modality": {
+    "mab_mamm": 3,
+    "peptide": 1
+   },
+   "phase": {
+    "NA": 5,
+    "PHASE2": 2,
+    "PHASE3": 4
+   },
+   "recruiting": 3,
+   "total": 11
+  },
+  "ECU": {
+   "area": {
+    "cardio": 3,
+    "infect": 1,
+    "maternal": 1,
+    "mental": 1,
+    "solid_onc": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 14,
+    "PHASE2": 1,
+    "PHASE3": 1
+   },
+   "recruiting": 9,
+   "total": 16
+  },
+  "EGY": {
+   "area": {
+    "cardio": 112,
+    "gastro": 30,
+    "haem_onc": 12,
+    "immuno": 55,
+    "infect": 63,
+    "maternal": 30,
+    "mental": 40,
+    "metabolic": 99,
+    "neuro": 45,
+    "ophth": 30,
+    "rare": 14,
+    "renal": 63,
+    "resp": 21,
+    "solid_onc": 86
+   },
+   "modality": {
+    "cell_allo": 2,
+    "mab_mamm": 10,
+    "mrna": 1,
+    "peptide": 8,
+    "plasma": 3,
+    "vaccine": 3
+   },
+   "phase": {
+    "EARLY_PHASE1": 34,
+    "NA": 2142,
+    "PHASE1": 37,
+    "PHASE2": 154,
+    "PHASE3": 210,
+    "PHASE4": 138
+   },
+   "recruiting": 1339,
+   "total": 2715
+  },
+  "ESP": {
+   "area": {
+    "cardio": 429,
+    "gastro": 29,
+    "haem_onc": 407,
+    "immuno": 214,
+    "infect": 126,
+    "maternal": 31,
+    "mental": 98,
+    "metabolic": 232,
+    "neuro": 225,
+    "ophth": 70,
+    "rare": 87,
+    "renal": 110,
+    "resp": 89,
+    "solid_onc": 1339
+   },
+   "modality": {
+    "adc": 143,
+    "cell_allo": 6,
+    "cell_auto": 29,
+    "gene": 7,
+    "mab_mamm": 1155,
+    "mrna": 7,
+    "oligo": 39,
+    "peptide": 40,
+    "plasma": 7,
+    "radio": 23,
+    "vaccine": 17,
+    "vector": 12
+   },
+   "phase": {
+    "EARLY_PHASE1": 8,
+    "NA": 1499,
+    "PHASE1": 377,
+    "PHASE2": 1164,
+    "PHASE3": 1634,
+    "PHASE4": 126
+   },
+   "recruiting": 2468,
+   "total": 4808
+  },
+  "EST": {
+   "area": {
+    "cardio": 15,
+    "haem_onc": 12,
+    "immuno": 20,
+    "infect": 5,
+    "mental": 5,
+    "metabolic": 3,
+    "neuro": 14,
+    "ophth": 1,
+    "rare": 2,
+    "renal": 4,
+    "resp": 4,
+    "solid_onc": 25
+   },
+   "modality": {
+    "adc": 3,
+    "mab_mamm": 46,
+    "oligo": 3,
+    "plasma": 3,
+    "vaccine": 7
+   },
+   "phase": {
+    "NA": 29,
+    "PHASE2": 15,
+    "PHASE3": 94,
+    "PHASE4": 2
+   },
+   "recruiting": 66,
+   "total": 140
+  },
+  "ETH": {
+   "area": {
+    "cardio": 3,
+    "infect": 14,
+    "maternal": 4,
+    "mental": 4,
+    "metabolic": 2,
+    "solid_onc": 5
+   },
+   "modality": {},
+   "phase": {
+    "NA": 41,
+    "PHASE3": 9,
+    "PHASE4": 3
+   },
+   "recruiting": 28,
+   "total": 53
+  },
+  "FIN": {
+   "area": {
+    "cardio": 71,
+    "gastro": 6,
+    "haem_onc": 62,
+    "immuno": 18,
+    "infect": 16,
+    "maternal": 4,
+    "mental": 22,
+    "metabolic": 36,
+    "neuro": 20,
+    "ophth": 4,
+    "rare": 3,
+    "renal": 15,
+    "resp": 16,
+    "solid_onc": 158
+   },
+   "modality": {
+    "adc": 8,
+    "cell_auto": 3,
+    "mab_mamm": 124,
+    "mrna": 1,
+    "oligo": 3,
+    "peptide": 4,
+    "plasma": 1,
+    "radio": 2,
+    "vaccine": 16
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 313,
+    "PHASE1": 16,
+    "PHASE2": 70,
+    "PHASE3": 264,
+    "PHASE4": 24
+   },
+   "recruiting": 366,
+   "total": 688
+  },
+  "FJI": {
+   "area": {
+    "cardio": 2,
+    "mental": 2
+   },
+   "modality": {},
+   "phase": {
+    "NA": 2,
+    "PHASE3": 1
+   },
+   "recruiting": 2,
+   "total": 3
+  },
+  "FRA": {
+   "area": {
+    "cardio": 553,
+    "gastro": 42,
+    "haem_onc": 463,
+    "immuno": 249,
+    "infect": 201,
+    "maternal": 67,
+    "mental": 198,
+    "metabolic": 194,
+    "neuro": 331,
+    "ophth": 94,
+    "rare": 109,
+    "renal": 157,
+    "resp": 114,
+    "solid_onc": 1609
+   },
+   "modality": {
+    "adc": 111,
+    "cell_allo": 4,
+    "cell_auto": 26,
+    "gene": 9,
+    "mab_mamm": 1081,
+    "mrna": 4,
+    "oligo": 30,
+    "peptide": 26,
+    "plasma": 9,
+    "radio": 47,
+    "vaccine": 14,
+    "vector": 15
+   },
+   "phase": {
+    "EARLY_PHASE1": 4,
+    "NA": 3382,
+    "PHASE1": 290,
+    "PHASE2": 1262,
+    "PHASE3": 1738,
+    "PHASE4": 131
+   },
+   "recruiting": 4044,
+   "total": 6807
+  },
+  "FRO": {
+   "area": {},
+   "modality": {},
+   "phase": {
+    "NA": 2
+   },
+   "recruiting": 2,
+   "total": 2
+  },
+  "GAB": {
+   "area": {
+    "infect": 5
+   },
+   "modality": {},
+   "phase": {
+    "NA": 1,
+    "PHASE1": 1,
+    "PHASE2": 4
+   },
+   "recruiting": 5,
+   "total": 6
+  },
+  "GBR": {
+   "area": {
+    "cardio": 398,
+    "gastro": 27,
+    "haem_onc": 291,
+    "immuno": 173,
+    "infect": 85,
+    "maternal": 26,
+    "mental": 79,
+    "metabolic": 217,
+    "neuro": 191,
+    "ophth": 87,
+    "rare": 116,
+    "renal": 97,
+    "resp": 110,
+    "solid_onc": 931
+   },
+   "modality": {
+    "adc": 95,
+    "cell_auto": 29,
+    "gene": 11,
+    "mab_mamm": 813,
+    "mrna": 11,
+    "oligo": 34,
+    "peptide": 41,
+    "plasma": 9,
+    "radio": 16,
+    "vaccine": 13,
+    "vector": 21
+   },
+   "phase": {
+    "EARLY_PHASE1": 17,
+    "NA": 1132,
+    "PHASE1": 284,
+    "PHASE2": 918,
+    "PHASE3": 1416,
+    "PHASE4": 85
+   },
+   "recruiting": 1959,
+   "total": 3852
+  },
+  "GEO": {
+   "area": {
+    "cardio": 38,
+    "gastro": 4,
+    "haem_onc": 9,
+    "immuno": 41,
+    "infect": 14,
+    "metabolic": 10,
+    "neuro": 22,
+    "ophth": 1,
+    "rare": 1,
+    "renal": 3,
+    "resp": 8,
+    "solid_onc": 79
+   },
+   "modality": {
+    "adc": 3,
+    "mab_mamm": 65,
+    "oligo": 4,
+    "peptide": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 35,
+    "PHASE1": 30,
+    "PHASE2": 76,
+    "PHASE3": 142,
+    "PHASE4": 1
+   },
+   "recruiting": 152,
+   "total": 285
+  },
+  "GHA": {
+   "area": {
+    "cardio": 7,
+    "infect": 12,
+    "maternal": 9,
+    "mental": 5,
+    "metabolic": 1,
+    "rare": 4,
+    "renal": 1,
+    "solid_onc": 5
+   },
+   "modality": {
+    "mab_mamm": 3,
+    "plasma": 1,
+    "vaccine": 2
+   },
+   "phase": {
+    "NA": 29,
+    "PHASE2": 6,
+    "PHASE3": 14,
+    "PHASE4": 1
+   },
+   "recruiting": 32,
+   "total": 50
+  },
+  "GIN": {
+   "area": {
+    "infect": 1
+   },
+   "modality": {},
+   "phase": {
+    "PHASE3": 1,
+    "PHASE4": 1
+   },
+   "recruiting": 1,
+   "total": 2
+  },
+  "GLP": {
+   "area": {
+    "cardio": 2,
+    "infect": 1,
+    "mental": 1,
+    "metabolic": 4,
+    "rare": 2,
+    "solid_onc": 3
+   },
+   "modality": {
+    "mab_mamm": 1
+   },
+   "phase": {
+    "NA": 15,
+    "PHASE3": 2,
+    "PHASE4": 2
+   },
+   "recruiting": 13,
+   "total": 19
+  },
+  "GMB": {
+   "area": {
+    "infect": 4,
+    "maternal": 2
+   },
+   "modality": {
+    "vaccine": 2
+   },
+   "phase": {
+    "NA": 1,
+    "PHASE2": 1,
+    "PHASE3": 4
+   },
+   "recruiting": 5,
+   "total": 6
+  },
+  "GNB": {
+   "area": {
+    "infect": 2,
+    "maternal": 1,
+    "metabolic": 1
+   },
+   "modality": {
+    "vaccine": 5
+   },
+   "phase": {
+    "NA": 3,
+    "PHASE4": 5
+   },
+   "recruiting": 2,
+   "total": 8
+  },
+  "GRC": {
+   "area": {
+    "cardio": 110,
+    "gastro": 9,
+    "haem_onc": 121,
+    "immuno": 67,
+    "infect": 36,
+    "maternal": 3,
+    "mental": 17,
+    "metabolic": 56,
+    "neuro": 46,
+    "ophth": 14,
+    "rare": 22,
+    "renal": 32,
+    "resp": 34,
+    "solid_onc": 269
+   },
+   "modality": {
+    "adc": 34,
+    "cell_allo": 16,
+    "cell_auto": 3,
+    "gene": 3,
+    "mab_mamm": 345,
+    "oligo": 11,
+    "peptide": 15,
+    "plasma": 4,
+    "radio": 1,
+    "vaccine": 7,
+    "vector": 4
+   },
+   "phase": {
+    "EARLY_PHASE1": 9,
+    "NA": 238,
+    "PHASE1": 32,
+    "PHASE2": 167,
+    "PHASE3": 599,
+    "PHASE4": 25
+   },
+   "recruiting": 559,
+   "total": 1070
+  },
+  "GRL": {
+   "area": {
+    "metabolic": 1,
+    "neuro": 1,
+    "ophth": 1,
+    "solid_onc": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 5
+   },
+   "recruiting": 3,
+   "total": 5
+  },
+  "GTM": {
+   "area": {
+    "cardio": 2,
+    "haem_onc": 4,
+    "immuno": 6,
+    "infect": 4,
+    "maternal": 2,
+    "metabolic": 2,
+    "neuro": 3,
+    "renal": 2,
+    "resp": 3,
+    "solid_onc": 17
+   },
+   "modality": {
+    "adc": 4,
+    "mab_mamm": 27
+   },
+   "phase": {
+    "NA": 5,
+    "PHASE2": 7,
+    "PHASE3": 37,
+    "PHASE4": 1
+   },
+   "recruiting": 22,
+   "total": 50
+  },
+  "GUF": {
+   "area": {
+    "infect": 2,
+    "maternal": 1,
+    "mental": 1,
+    "neuro": 1,
+    "rare": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 3,
+    "PHASE2": 1,
+    "PHASE3": 1,
+    "PHASE4": 2
+   },
+   "recruiting": 5,
+   "total": 7
+  },
+  "GUM": {
+   "area": {
+    "haem_onc": 1,
+    "metabolic": 2,
+    "solid_onc": 17
+   },
+   "modality": {
+    "adc": 1,
+    "mab_mamm": 9
+   },
+   "phase": {
+    "NA": 6,
+    "PHASE2": 6,
+    "PHASE3": 7
+   },
+   "recruiting": 5,
+   "total": 19
+  },
+  "HKG": {
+   "area": {
+    "cardio": 105,
+    "gastro": 11,
+    "haem_onc": 37,
+    "immuno": 23,
+    "infect": 38,
+    "maternal": 7,
+    "mental": 72,
+    "metabolic": 60,
+    "neuro": 34,
+    "ophth": 27,
+    "rare": 4,
+    "renal": 27,
+    "resp": 11,
+    "solid_onc": 256
+   },
+   "modality": {
+    "adc": 28,
+    "cell_auto": 2,
+    "gene": 2,
+    "mab_mamm": 147,
+    "oligo": 5,
+    "peptide": 7,
+    "plasma": 1,
+    "vaccine": 5,
+    "vector": 3
+   },
+   "phase": {
+    "EARLY_PHASE1": 4,
+    "NA": 674,
+    "PHASE1": 28,
+    "PHASE2": 122,
+    "PHASE3": 260,
+    "PHASE4": 32
+   },
+   "recruiting": 627,
+   "total": 1120
+  },
+  "HND": {
+   "area": {
+    "gastro": 1,
+    "infect": 1,
+    "maternal": 5,
+    "ophth": 2,
+    "solid_onc": 1
+   },
+   "modality": {
+    "gene": 2,
+    "vaccine": 6,
+    "vector": 1
+   },
+   "phase": {
+    "NA": 11,
+    "PHASE1": 2,
+    "PHASE2": 5,
+    "PHASE3": 7,
+    "PHASE4": 2
+   },
+   "recruiting": 17,
+   "total": 27
+  },
+  "HRV": {
+   "area": {
+    "cardio": 44,
+    "gastro": 2,
+    "haem_onc": 16,
+    "immuno": 42,
+    "infect": 6,
+    "maternal": 2,
+    "mental": 9,
+    "metabolic": 16,
+    "neuro": 31,
+    "ophth": 7,
+    "rare": 5,
+    "renal": 9,
+    "resp": 5,
+    "solid_onc": 31
+   },
+   "modality": {
+    "adc": 1,
+    "gene": 1,
+    "mab_mamm": 68,
+    "oligo": 5,
+    "peptide": 6,
+    "plasma": 1,
+    "vaccine": 1,
+    "vector": 1
+   },
+   "phase": {
+    "NA": 84,
+    "PHASE1": 5,
+    "PHASE2": 32,
+    "PHASE3": 153,
+    "PHASE4": 17
+   },
+   "recruiting": 136,
+   "total": 291
+  },
+  "HTI": {
+   "area": {
+    "infect": 6
+   },
+   "modality": {},
+   "phase": {
+    "NA": 1,
+    "PHASE2": 4,
+    "PHASE3": 2
+   },
+   "recruiting": 4,
+   "total": 7
+  },
+  "HUN": {
+   "area": {
+    "cardio": 113,
+    "gastro": 9,
+    "haem_onc": 91,
+    "immuno": 124,
+    "infect": 16,
+    "maternal": 6,
+    "mental": 16,
+    "metabolic": 50,
+    "neuro": 42,
+    "ophth": 22,
+    "rare": 13,
+    "renal": 23,
+    "resp": 36,
+    "solid_onc": 246
+   },
+   "modality": {
+    "adc": 34,
+    "cell_auto": 3,
+    "gene": 1,
+    "mab_mamm": 325,
+    "oligo": 18,
+    "peptide": 23,
+    "plasma": 4,
+    "radio": 2,
+    "vaccine": 3,
+    "vector": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 2,
+    "NA": 95,
+    "PHASE1": 17,
+    "PHASE2": 176,
+    "PHASE3": 672,
+    "PHASE4": 25
+   },
+   "recruiting": 441,
+   "total": 987
+  },
+  "IDN": {
+   "area": {
+    "cardio": 16,
+    "haem_onc": 1,
+    "immuno": 2,
+    "infect": 33,
+    "maternal": 10,
+    "mental": 10,
+    "metabolic": 23,
+    "neuro": 6,
+    "ophth": 4,
+    "renal": 10,
+    "resp": 5,
+    "solid_onc": 14
+   },
+   "modality": {
+    "cell_allo": 12,
+    "mab_mamm": 2,
+    "peptide": 1,
+    "plasma": 1,
+    "vaccine": 4
+   },
+   "phase": {
+    "EARLY_PHASE1": 4,
+    "NA": 146,
+    "PHASE1": 9,
+    "PHASE2": 28,
+    "PHASE3": 25,
+    "PHASE4": 11
+   },
+   "recruiting": 84,
+   "total": 223
+  },
+  "IND": {
+   "area": {
+    "cardio": 86,
+    "gastro": 31,
+    "haem_onc": 41,
+    "immuno": 52,
+    "infect": 40,
+    "maternal": 14,
+    "mental": 33,
+    "metabolic": 75,
+    "neuro": 31,
+    "ophth": 11,
+    "rare": 21,
+    "renal": 41,
+    "resp": 26,
+    "solid_onc": 216
+   },
+   "modality": {
+    "adc": 23,
+    "cell_allo": 1,
+    "cell_auto": 1,
+    "mab_mamm": 180,
+    "oligo": 11,
+    "peptide": 18,
+    "plasma": 4,
+    "radio": 3,
+    "vaccine": 2
+   },
+   "phase": {
+    "EARLY_PHASE1": 2,
+    "NA": 292,
+    "PHASE1": 22,
+    "PHASE2": 99,
+    "PHASE3": 480,
+    "PHASE4": 53
+   },
+   "recruiting": 496,
+   "total": 948
+  },
+  "IRL": {
+   "area": {
+    "cardio": 50,
+    "gastro": 1,
+    "haem_onc": 48,
+    "immuno": 22,
+    "infect": 9,
+    "maternal": 6,
+    "mental": 5,
+    "metabolic": 14,
+    "neuro": 19,
+    "ophth": 13,
+    "rare": 12,
+    "renal": 7,
+    "resp": 13,
+    "solid_onc": 191
+   },
+   "modality": {
+    "adc": 20,
+    "mab_mamm": 134,
+    "oligo": 6,
+    "peptide": 3,
+    "plasma": 1
+   },
+   "phase": {
+    "NA": 142,
+    "PHASE1": 10,
+    "PHASE2": 88,
+    "PHASE3": 263,
+    "PHASE4": 11
+   },
+   "recruiting": 238,
+   "total": 514
+  },
+  "IRN": {
+   "area": {
+    "cardio": 6,
+    "gastro": 1,
+    "haem_onc": 2,
+    "immuno": 2,
+    "infect": 1,
+    "maternal": 2,
+    "mental": 1,
+    "metabolic": 10,
+    "neuro": 6,
+    "ophth": 1,
+    "rare": 1,
+    "renal": 5,
+    "solid_onc": 8
+   },
+   "modality": {
+    "cell_allo": 4,
+    "cell_auto": 1,
+    "mab_mamm": 2,
+    "peptide": 2
+   },
+   "phase": {
+    "EARLY_PHASE1": 2,
+    "NA": 47,
+    "PHASE1": 3,
+    "PHASE2": 9,
+    "PHASE3": 9,
+    "PHASE4": 3
+   },
+   "recruiting": 31,
+   "total": 73
+  },
+  "IRQ": {
+   "area": {
+    "cardio": 4,
+    "gastro": 1,
+    "infect": 3,
+    "maternal": 3,
+    "mental": 5,
+    "metabolic": 4,
+    "ophth": 3,
+    "rare": 2,
+    "renal": 3,
+    "resp": 1,
+    "solid_onc": 2
+   },
+   "modality": {
+    "mab_mamm": 1,
+    "plasma": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 95,
+    "PHASE1": 2,
+    "PHASE2": 7,
+    "PHASE3": 3,
+    "PHASE4": 7
+   },
+   "recruiting": 43,
+   "total": 115
+  },
+  "ISL": {
+   "area": {
+    "cardio": 7,
+    "haem_onc": 2,
+    "infect": 1,
+    "maternal": 1,
+    "mental": 2,
+    "neuro": 1,
+    "renal": 2,
+    "solid_onc": 6
+   },
+   "modality": {
+    "adc": 1,
+    "mab_mamm": 1,
+    "oligo": 2
+   },
+   "phase": {
+    "NA": 17,
+    "PHASE2": 4,
+    "PHASE3": 7,
+    "PHASE4": 6
+   },
+   "recruiting": 17,
+   "total": 34
+  },
+  "ISR": {
+   "area": {
+    "cardio": 95,
+    "gastro": 12,
+    "haem_onc": 187,
+    "immuno": 89,
+    "infect": 32,
+    "maternal": 31,
+    "mental": 45,
+    "metabolic": 60,
+    "neuro": 49,
+    "ophth": 25,
+    "rare": 21,
+    "renal": 36,
+    "resp": 38,
+    "solid_onc": 390
+   },
+   "modality": {
+    "adc": 59,
+    "cell_auto": 18,
+    "gene": 3,
+    "mab_mamm": 433,
+    "oligo": 11,
+    "peptide": 19,
+    "plasma": 5,
+    "radio": 6,
+    "vaccine": 5,
+    "vector": 6
+   },
+   "phase": {
+    "EARLY_PHASE1": 7,
+    "NA": 331,
+    "PHASE1": 92,
+    "PHASE2": 309,
+    "PHASE3": 686,
+    "PHASE4": 39
+   },
+   "recruiting": 753,
+   "total": 1464
+  },
+  "ITA": {
+   "area": {
+    "cardio": 390,
+    "gastro": 29,
+    "haem_onc": 360,
+    "immuno": 192,
+    "infect": 86,
+    "maternal": 29,
+    "mental": 71,
+    "metabolic": 157,
+    "neuro": 240,
+    "ophth": 56,
+    "rare": 94,
+    "renal": 95,
+    "resp": 69,
+    "solid_onc": 1175
+   },
+   "modality": {
+    "adc": 116,
+    "cell_allo": 2,
+    "cell_auto": 18,
+    "gene": 8,
+    "mab_mamm": 958,
+    "mrna": 1,
+    "oligo": 34,
+    "peptide": 32,
+    "plasma": 8,
+    "radio": 23,
+    "vaccine": 9,
+    "vector": 11
+   },
+   "phase": {
+    "EARLY_PHASE1": 3,
+    "NA": 1559,
+    "PHASE1": 159,
+    "PHASE2": 904,
+    "PHASE3": 1455,
+    "PHASE4": 98
+   },
+   "recruiting": 2242,
+   "total": 4178
+  },
+  "JAM": {
+   "area": {
+    "infect": 1,
+    "solid_onc": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 7,
+    "PHASE1": 1,
+    "PHASE2": 1
+   },
+   "recruiting": 3,
+   "total": 9
+  },
+  "JEY": {
+   "area": {
+    "cardio": 3,
+    "metabolic": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 2,
+    "PHASE2": 1
+   },
+   "recruiting": 1,
+   "total": 3
+  },
+  "JOR": {
+   "area": {
+    "cardio": 4,
+    "gastro": 1,
+    "haem_onc": 6,
+    "immuno": 11,
+    "infect": 1,
+    "mental": 3,
+    "metabolic": 9,
+    "neuro": 4,
+    "ophth": 1,
+    "rare": 2,
+    "solid_onc": 10
+   },
+   "modality": {
+    "cell_auto": 1,
+    "mab_mamm": 12,
+    "oligo": 3
+   },
+   "phase": {
+    "EARLY_PHASE1": 2,
+    "NA": 76,
+    "PHASE1": 6,
+    "PHASE2": 15,
+    "PHASE3": 28,
+    "PHASE4": 1
+   },
+   "recruiting": 56,
+   "total": 128
+  },
+  "JPN": {
+   "area": {
+    "cardio": 151,
+    "gastro": 9,
+    "haem_onc": 204,
+    "immuno": 138,
+    "infect": 41,
+    "maternal": 2,
+    "mental": 19,
+    "metabolic": 100,
+    "neuro": 81,
+    "ophth": 29,
+    "rare": 45,
+    "renal": 50,
+    "resp": 49,
+    "solid_onc": 746
+   },
+   "modality": {
+    "adc": 92,
+    "cell_allo": 1,
+    "cell_auto": 14,
+    "gene": 7,
+    "mab_mamm": 725,
+    "mrna": 4,
+    "oligo": 26,
+    "peptide": 24,
+    "plasma": 4,
+    "radio": 9,
+    "vaccine": 9,
+    "vector": 9
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 109,
+    "PHASE1": 222,
+    "PHASE2": 520,
+    "PHASE3": 1147,
+    "PHASE4": 47
+   },
+   "recruiting": 1014,
+   "total": 2046
+  },
+  "KAZ": {
+   "area": {
+    "cardio": 7,
+    "gastro": 2,
+    "haem_onc": 2,
+    "immuno": 2,
+    "infect": 2,
+    "maternal": 1,
+    "mental": 2,
+    "metabolic": 10,
+    "ophth": 3,
+    "renal": 1,
+    "resp": 2,
+    "solid_onc": 3
+   },
+   "modality": {
+    "cell_allo": 1,
+    "mab_mamm": 2,
+    "peptide": 2
+   },
+   "phase": {
+    "NA": 28,
+    "PHASE1": 3,
+    "PHASE2": 4,
+    "PHASE3": 11,
+    "PHASE4": 3
+   },
+   "recruiting": 21,
+   "total": 49
+  },
+  "KEN": {
+   "area": {
+    "cardio": 7,
+    "infect": 52,
+    "maternal": 10,
+    "mental": 6,
+    "metabolic": 1,
+    "neuro": 3,
+    "rare": 10,
+    "resp": 1,
+    "solid_onc": 17
+   },
+   "modality": {
+    "adc": 1,
+    "mab_mamm": 6,
+    "oligo": 1,
+    "vaccine": 6
+   },
+   "phase": {
+    "NA": 69,
+    "PHASE1": 3,
+    "PHASE2": 15,
+    "PHASE3": 33,
+    "PHASE4": 8
+   },
+   "recruiting": 65,
+   "total": 128
+  },
+  "KGZ": {
+   "area": {
+    "infect": 3,
+    "neuro": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 7,
+    "PHASE4": 1
+   },
+   "recruiting": 7,
+   "total": 8
+  },
+  "KHM": {
+   "area": {
+    "infect": 3,
+    "metabolic": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 6,
+    "PHASE4": 1
+   },
+   "recruiting": 6,
+   "total": 7
+  },
+  "KOR": {
+   "area": {
+    "cardio": 333,
+    "gastro": 17,
+    "haem_onc": 241,
+    "immuno": 119,
+    "infect": 65,
+    "maternal": 5,
+    "mental": 29,
+    "metabolic": 151,
+    "neuro": 77,
+    "ophth": 37,
+    "rare": 25,
+    "renal": 68,
+    "resp": 60,
+    "solid_onc": 1078
+   },
+   "modality": {
+    "adc": 118,
+    "cell_allo": 6,
+    "cell_auto": 15,
+    "gene": 3,
+    "mab_mamm": 829,
+    "oligo": 21,
+    "peptide": 23,
+    "plasma": 1,
+    "radio": 8,
+    "vaccine": 11,
+    "vector": 5
+   },
+   "phase": {
+    "NA": 590,
+    "PHASE1": 293,
+    "PHASE2": 719,
+    "PHASE3": 1085,
+    "PHASE4": 153
+   },
+   "recruiting": 1488,
+   "total": 2840
+  },
+  "KWT": {
+   "area": {
+    "gastro": 1,
+    "infect": 1,
+    "metabolic": 10,
+    "neuro": 2,
+    "renal": 1,
+    "solid_onc": 1
+   },
+   "modality": {
+    "peptide": 2
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 10,
+    "PHASE2": 3,
+    "PHASE3": 1,
+    "PHASE4": 5
+   },
+   "recruiting": 9,
+   "total": 20
+  },
+  "LAO": {
+   "area": {
+    "infect": 5,
+    "maternal": 1
+   },
+   "modality": {
+    "mab_mamm": 1,
+    "vaccine": 1
+   },
+   "phase": {
+    "NA": 2,
+    "PHASE2": 6,
+    "PHASE3": 2,
+    "PHASE4": 1
+   },
+   "recruiting": 8,
+   "total": 11
+  },
+  "LBN": {
+   "area": {
+    "cardio": 5,
+    "haem_onc": 6,
+    "immuno": 3,
+    "infect": 2,
+    "mental": 2,
+    "metabolic": 5,
+    "neuro": 4,
+    "ophth": 2,
+    "rare": 12,
+    "renal": 5,
+    "solid_onc": 9
+   },
+   "modality": {
+    "mab_mamm": 7,
+    "oligo": 2
+   },
+   "phase": {
+    "EARLY_PHASE1": 2,
+    "NA": 48,
+    "PHASE1": 5,
+    "PHASE2": 7,
+    "PHASE3": 24,
+    "PHASE4": 10
+   },
+   "recruiting": 35,
+   "total": 96
+  },
+  "LBR": {
+   "area": {
+    "infect": 1
+   },
+   "modality": {},
+   "phase": {
+    "PHASE2": 2,
+    "PHASE3": 3
+   },
+   "recruiting": 2,
+   "total": 5
+  },
+  "LBY": {
+   "area": {
+    "metabolic": 1
+   },
+   "modality": {},
+   "phase": {
+    "PHASE1": 1
+   },
+   "recruiting": 0,
+   "total": 1
+  },
+  "LIE": {
+   "area": {
+    "ophth": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 6
+   },
+   "recruiting": 1,
+   "total": 6
+  },
+  "LKA": {
+   "area": {
+    "cardio": 5,
+    "infect": 1,
+    "metabolic": 3,
+    "renal": 4
+   },
+   "modality": {
+    "mab_mamm": 2,
+    "peptide": 1
+   },
+   "phase": {
+    "NA": 4,
+    "PHASE2": 1,
+    "PHASE3": 8,
+    "PHASE4": 2
+   },
+   "recruiting": 9,
+   "total": 15
+  },
+  "LSO": {
+   "area": {
+    "cardio": 1,
+    "infect": 1,
+    "metabolic": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 2,
+    "PHASE3": 1
+   },
+   "recruiting": 0,
+   "total": 3
+  },
+  "LTU": {
+   "area": {
+    "cardio": 34,
+    "haem_onc": 22,
+    "immuno": 35,
+    "infect": 2,
+    "maternal": 1,
+    "mental": 5,
+    "metabolic": 3,
+    "neuro": 12,
+    "ophth": 3,
+    "rare": 4,
+    "renal": 10,
+    "resp": 4,
+    "solid_onc": 39
+   },
+   "modality": {
+    "adc": 2,
+    "mab_mamm": 54,
+    "oligo": 5,
+    "plasma": 2,
+    "radio": 2,
+    "vaccine": 2
+   },
+   "phase": {
+    "NA": 68,
+    "PHASE1": 5,
+    "PHASE2": 16,
+    "PHASE3": 139,
+    "PHASE4": 2
+   },
+   "recruiting": 116,
+   "total": 230
+  },
+  "LUX": {
+   "area": {
+    "cardio": 5,
+    "haem_onc": 1,
+    "immuno": 2,
+    "infect": 2,
+    "metabolic": 2,
+    "neuro": 3,
+    "renal": 1,
+    "resp": 1,
+    "solid_onc": 4
+   },
+   "modality": {
+    "mab_mamm": 2
+   },
+   "phase": {
+    "NA": 16,
+    "PHASE2": 6,
+    "PHASE3": 1
+   },
+   "recruiting": 11,
+   "total": 23
+  },
+  "LVA": {
+   "area": {
+    "cardio": 29,
+    "gastro": 1,
+    "immuno": 27,
+    "infect": 4,
+    "mental": 3,
+    "metabolic": 6,
+    "neuro": 13,
+    "ophth": 6,
+    "rare": 1,
+    "renal": 3,
+    "resp": 10,
+    "solid_onc": 20
+   },
+   "modality": {
+    "adc": 1,
+    "mab_mamm": 31,
+    "oligo": 5,
+    "peptide": 1,
+    "plasma": 1,
+    "vaccine": 1
+   },
+   "phase": {
+    "NA": 34,
+    "PHASE1": 1,
+    "PHASE2": 20,
+    "PHASE3": 86,
+    "PHASE4": 2
+   },
+   "recruiting": 56,
+   "total": 143
+  },
+  "MAC": {
+   "area": {
+    "cardio": 3,
+    "maternal": 1,
+    "mental": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 10
+   },
+   "recruiting": 8,
+   "total": 10
+  },
+  "MAR": {
+   "area": {
+    "cardio": 2,
+    "metabolic": 1,
+    "neuro": 2,
+    "rare": 1
+   },
+   "modality": {
+    "mab_mamm": 4
+   },
+   "phase": {
+    "NA": 8,
+    "PHASE3": 3,
+    "PHASE4": 3
+   },
+   "recruiting": 8,
+   "total": 14
+  },
+  "MCO": {
+   "area": {
+    "cardio": 2,
+    "haem_onc": 1,
+    "immuno": 2,
+    "mental": 1,
+    "metabolic": 1,
+    "neuro": 1,
+    "renal": 1,
+    "solid_onc": 4
+   },
+   "modality": {
+    "mab_mamm": 1
+   },
+   "phase": {
+    "NA": 6,
+    "PHASE1": 1,
+    "PHASE2": 1,
+    "PHASE3": 4
+   },
+   "recruiting": 5,
+   "total": 12
+  },
+  "MDA": {
+   "area": {
+    "cardio": 4,
+    "gastro": 1,
+    "haem_onc": 4,
+    "immuno": 27,
+    "infect": 14,
+    "mental": 1,
+    "metabolic": 2,
+    "neuro": 4,
+    "ophth": 1,
+    "resp": 1,
+    "solid_onc": 23
+   },
+   "modality": {
+    "mab_mamm": 9,
+    "oligo": 3
+   },
+   "phase": {
+    "NA": 4,
+    "PHASE1": 28,
+    "PHASE2": 39,
+    "PHASE3": 25
+   },
+   "recruiting": 53,
+   "total": 96
+  },
+  "MDG": {
+   "area": {
+    "infect": 3
+   },
+   "modality": {
+    "vaccine": 1
+   },
+   "phase": {
+    "NA": 2,
+    "PHASE2": 1,
+    "PHASE3": 1,
+    "PHASE4": 1
+   },
+   "recruiting": 3,
+   "total": 5
+  },
+  "MEX": {
+   "area": {
+    "cardio": 76,
+    "gastro": 15,
+    "haem_onc": 48,
+    "immuno": 92,
+    "infect": 42,
+    "maternal": 5,
+    "mental": 18,
+    "metabolic": 94,
+    "neuro": 58,
+    "ophth": 15,
+    "rare": 9,
+    "renal": 46,
+    "resp": 37,
+    "solid_onc": 245
+   },
+   "modality": {
+    "adc": 28,
+    "cell_auto": 2,
+    "mab_mamm": 294,
+    "mrna": 1,
+    "oligo": 10,
+    "peptide": 27,
+    "plasma": 1,
+    "radio": 1,
+    "vaccine": 12,
+    "vector": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 174,
+    "PHASE1": 13,
+    "PHASE2": 135,
+    "PHASE3": 604,
+    "PHASE4": 31
+   },
+   "recruiting": 414,
+   "total": 958
+  },
+  "MKD": {
+   "area": {
+    "cardio": 1,
+    "immuno": 1,
+    "infect": 2,
+    "metabolic": 1,
+    "neuro": 8,
+    "rare": 2,
+    "resp": 1,
+    "solid_onc": 4
+   },
+   "modality": {
+    "adc": 1,
+    "mab_mamm": 6
+   },
+   "phase": {
+    "NA": 7,
+    "PHASE2": 6,
+    "PHASE3": 14,
+    "PHASE4": 2
+   },
+   "recruiting": 12,
+   "total": 29
+  },
+  "MLI": {
+   "area": {
+    "infect": 6,
+    "maternal": 1
+   },
+   "modality": {
+    "vaccine": 4
+   },
+   "phase": {
+    "NA": 1,
+    "PHASE1": 1,
+    "PHASE2": 5,
+    "PHASE3": 1,
+    "PHASE4": 2
+   },
+   "recruiting": 4,
+   "total": 10
+  },
+  "MLT": {
+   "area": {
+    "cardio": 1,
+    "immuno": 1,
+    "metabolic": 1,
+    "solid_onc": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 2,
+    "PHASE3": 1
+   },
+   "recruiting": 0,
+   "total": 3
+  },
+  "MMR": {
+   "area": {},
+   "modality": {},
+   "phase": {
+    "NA": 2,
+    "PHASE4": 1
+   },
+   "recruiting": 1,
+   "total": 3
+  },
+  "MNE": {
+   "area": {
+    "infect": 1,
+    "neuro": 1
+   },
+   "modality": {},
+   "phase": {
+    "PHASE2": 1,
+    "PHASE3": 2
+   },
+   "recruiting": 2,
+   "total": 3
+  },
+  "MNG": {
+   "area": {
+    "infect": 2
+   },
+   "modality": {},
+   "phase": {
+    "PHASE3": 2
+   },
+   "recruiting": 2,
+   "total": 2
+  },
+  "MNP": {
+   "area": {
+    "solid_onc": 1
+   },
+   "modality": {
+    "mab_mamm": 1
+   },
+   "phase": {
+    "PHASE2": 1
+   },
+   "recruiting": 0,
+   "total": 1
+  },
+  "MOZ": {
+   "area": {
+    "cardio": 3,
+    "infect": 16,
+    "mental": 1,
+    "metabolic": 1,
+    "rare": 1,
+    "solid_onc": 2
+   },
+   "modality": {
+    "mab_mamm": 1
+   },
+   "phase": {
+    "NA": 16,
+    "PHASE2": 3,
+    "PHASE3": 6,
+    "PHASE4": 1
+   },
+   "recruiting": 15,
+   "total": 26
+  },
+  "MTQ": {
+   "area": {
+    "cardio": 3,
+    "infect": 1,
+    "mental": 1,
+    "metabolic": 1,
+    "neuro": 1,
+    "ophth": 1,
+    "solid_onc": 3
+   },
+   "modality": {},
+   "phase": {
+    "NA": 8,
+    "PHASE3": 5,
+    "PHASE4": 1
+   },
+   "recruiting": 9,
+   "total": 14
+  },
+  "MUS": {
+   "area": {
+    "cardio": 1,
+    "immuno": 3
+   },
+   "modality": {
+    "oligo": 1
+   },
+   "phase": {
+    "NA": 5,
+    "PHASE2": 2,
+    "PHASE3": 1
+   },
+   "recruiting": 4,
+   "total": 8
+  },
+  "MWI": {
+   "area": {
+    "haem_onc": 1,
+    "infect": 22,
+    "maternal": 8,
+    "mental": 4,
+    "solid_onc": 2
+   },
+   "modality": {
+    "vaccine": 2
+   },
+   "phase": {
+    "NA": 20,
+    "PHASE1": 1,
+    "PHASE2": 7,
+    "PHASE3": 10,
+    "PHASE4": 2
+   },
+   "recruiting": 23,
+   "total": 40
+  },
+  "MYS": {
+   "area": {
+    "cardio": 66,
+    "gastro": 3,
+    "haem_onc": 26,
+    "immuno": 35,
+    "infect": 24,
+    "maternal": 1,
+    "mental": 9,
+    "metabolic": 37,
+    "neuro": 9,
+    "ophth": 13,
+    "rare": 10,
+    "renal": 36,
+    "resp": 14,
+    "solid_onc": 145
+   },
+   "modality": {
+    "adc": 17,
+    "cell_allo": 2,
+    "cell_auto": 2,
+    "gene": 1,
+    "mab_mamm": 157,
+    "oligo": 8,
+    "peptide": 6,
+    "radio": 1,
+    "vaccine": 1,
+    "vector": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 3,
+    "NA": 154,
+    "PHASE1": 11,
+    "PHASE2": 73,
+    "PHASE3": 286,
+    "PHASE4": 23
+   },
+   "recruiting": 243,
+   "total": 550
+  },
+  "MYT": {
+   "area": {
+    "infect": 1,
+    "maternal": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 1,
+    "PHASE4": 1
+   },
+   "recruiting": 1,
+   "total": 2
+  },
+  "NAM": {
+   "area": {
+    "cardio": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 1
+   },
+   "recruiting": 0,
+   "total": 1
+  },
+  "NCL": {
+   "area": {
+    "solid_onc": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 5
+   },
+   "recruiting": 2,
+   "total": 5
+  },
+  "NER": {
+   "area": {
+    "infect": 2
+   },
+   "modality": {},
+   "phase": {
+    "NA": 2,
+    "PHASE3": 1,
+    "PHASE4": 1
+   },
+   "recruiting": 3,
+   "total": 4
+  },
+  "NGA": {
+   "area": {
+    "cardio": 14,
+    "haem_onc": 1,
+    "infect": 22,
+    "maternal": 4,
+    "mental": 3,
+    "metabolic": 5,
+    "ophth": 1,
+    "rare": 10,
+    "renal": 1,
+    "solid_onc": 14
+   },
+   "modality": {
+    "adc": 1,
+    "mab_mamm": 3
+   },
+   "phase": {
+    "NA": 48,
+    "PHASE1": 2,
+    "PHASE2": 15,
+    "PHASE3": 16,
+    "PHASE4": 6
+   },
+   "recruiting": 45,
+   "total": 87
+  },
+  "NIC": {
+   "area": {},
+   "modality": {},
+   "phase": {
+    "NA": 1
+   },
+   "recruiting": 0,
+   "total": 1
+  },
+  "NIU": {
+   "area": {
+    "cardio": 2,
+    "mental": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 2
+   },
+   "recruiting": 1,
+   "total": 2
+  },
+  "NLD": {
+   "area": {
+    "cardio": 269,
+    "gastro": 11,
+    "haem_onc": 165,
+    "immuno": 103,
+    "infect": 49,
+    "maternal": 21,
+    "mental": 39,
+    "metabolic": 93,
+    "neuro": 105,
+    "ophth": 24,
+    "rare": 48,
+    "renal": 57,
+    "resp": 53,
+    "solid_onc": 704
+   },
+   "modality": {
+    "adc": 56,
+    "cell_allo": 1,
+    "cell_auto": 15,
+    "gene": 1,
+    "mab_mamm": 518,
+    "mrna": 4,
+    "oligo": 17,
+    "peptide": 18,
+    "plasma": 5,
+    "radio": 19,
+    "vaccine": 7,
+    "vector": 3
+   },
+   "phase": {
+    "EARLY_PHASE1": 5,
+    "NA": 777,
+    "PHASE1": 159,
+    "PHASE2": 501,
+    "PHASE3": 888,
+    "PHASE4": 88
+   },
+   "recruiting": 1306,
+   "total": 2418
+  },
+  "NOR": {
+   "area": {
+    "cardio": 102,
+    "gastro": 5,
+    "haem_onc": 91,
+    "immuno": 36,
+    "infect": 8,
+    "maternal": 6,
+    "mental": 51,
+    "metabolic": 42,
+    "neuro": 36,
+    "ophth": 10,
+    "rare": 13,
+    "renal": 18,
+    "resp": 11,
+    "solid_onc": 206
+   },
+   "modality": {
+    "adc": 17,
+    "cell_allo": 1,
+    "cell_auto": 3,
+    "mab_mamm": 172,
+    "oligo": 8,
+    "peptide": 4,
+    "plasma": 3,
+    "radio": 4,
+    "vaccine": 2
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 470,
+    "PHASE1": 17,
+    "PHASE2": 149,
+    "PHASE3": 281,
+    "PHASE4": 30
+   },
+   "recruiting": 491,
+   "total": 948
+  },
+  "NPL": {
+   "area": {
+    "cardio": 16,
+    "infect": 8,
+    "maternal": 7,
+    "mental": 1,
+    "metabolic": 9,
+    "ophth": 2,
+    "renal": 1,
+    "resp": 1,
+    "solid_onc": 3
+   },
+   "modality": {
+    "mab_mamm": 3,
+    "peptide": 1,
+    "plasma": 2
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 43,
+    "PHASE1": 1,
+    "PHASE2": 2,
+    "PHASE3": 10,
+    "PHASE4": 6
+   },
+   "recruiting": 29,
+   "total": 63
+  },
+  "NZL": {
+   "area": {
+    "cardio": 61,
+    "gastro": 4,
+    "haem_onc": 65,
+    "immuno": 36,
+    "infect": 26,
+    "maternal": 4,
+    "mental": 2,
+    "metabolic": 35,
+    "neuro": 16,
+    "ophth": 12,
+    "rare": 15,
+    "renal": 19,
+    "resp": 25,
+    "solid_onc": 134
+   },
+   "modality": {
+    "adc": 13,
+    "cell_auto": 3,
+    "mab_mamm": 140,
+    "oligo": 7,
+    "peptide": 5,
+    "plasma": 1,
+    "radio": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 4,
+    "NA": 110,
+    "PHASE1": 67,
+    "PHASE2": 140,
+    "PHASE3": 281,
+    "PHASE4": 11
+   },
+   "recruiting": 299,
+   "total": 613
+  },
+  "OMN": {
+   "area": {
+    "cardio": 2,
+    "haem_onc": 2,
+    "infect": 1,
+    "mental": 2,
+    "metabolic": 7,
+    "neuro": 2,
+    "rare": 8,
+    "renal": 1,
+    "resp": 3,
+    "solid_onc": 3
+   },
+   "modality": {
+    "mab_mamm": 2,
+    "oligo": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 19,
+    "PHASE2": 3,
+    "PHASE3": 14,
+    "PHASE4": 7
+   },
+   "recruiting": 17,
+   "total": 44
+  },
+  "PAK": {
+   "area": {
+    "cardio": 168,
+    "gastro": 5,
+    "haem_onc": 7,
+    "immuno": 15,
+    "infect": 40,
+    "maternal": 36,
+    "mental": 53,
+    "metabolic": 84,
+    "neuro": 40,
+    "ophth": 14,
+    "rare": 12,
+    "renal": 8,
+    "resp": 36,
+    "solid_onc": 20
+   },
+   "modality": {
+    "cell_allo": 2,
+    "cell_auto": 2,
+    "mab_mamm": 5,
+    "oligo": 2,
+    "peptide": 1,
+    "plasma": 1,
+    "vaccine": 3,
+    "vector": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 19,
+    "NA": 1369,
+    "PHASE1": 15,
+    "PHASE2": 57,
+    "PHASE3": 55,
+    "PHASE4": 91
+   },
+   "recruiting": 783,
+   "total": 1606
+  },
+  "PAN": {
+   "area": {
+    "cardio": 4,
+    "immuno": 3,
+    "infect": 4,
+    "maternal": 2,
+    "metabolic": 1,
+    "ophth": 5,
+    "resp": 1,
+    "solid_onc": 7
+   },
+   "modality": {
+    "adc": 1,
+    "mab_mamm": 11,
+    "mrna": 4,
+    "vaccine": 4
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 16,
+    "PHASE1": 6,
+    "PHASE2": 14,
+    "PHASE3": 14,
+    "PHASE4": 2
+   },
+   "recruiting": 26,
+   "total": 53
+  },
+  "PER": {
+   "area": {
+    "cardio": 15,
+    "haem_onc": 7,
+    "immuno": 18,
+    "infect": 29,
+    "mental": 4,
+    "metabolic": 3,
+    "neuro": 10,
+    "ophth": 1,
+    "renal": 7,
+    "resp": 16,
+    "solid_onc": 77
+   },
+   "modality": {
+    "adc": 14,
+    "mab_mamm": 81,
+    "oligo": 2,
+    "vaccine": 2
+   },
+   "phase": {
+    "NA": 16,
+    "PHASE1": 8,
+    "PHASE2": 30,
+    "PHASE3": 148,
+    "PHASE4": 2
+   },
+   "recruiting": 88,
+   "total": 204
+  },
+  "PHL": {
+   "area": {
+    "cardio": 15,
+    "haem_onc": 3,
+    "immuno": 21,
+    "infect": 16,
+    "metabolic": 3,
+    "neuro": 2,
+    "ophth": 4,
+    "renal": 9,
+    "resp": 12,
+    "solid_onc": 52
+   },
+   "modality": {
+    "adc": 8,
+    "mab_mamm": 66,
+    "oligo": 3,
+    "vaccine": 7
+   },
+   "phase": {
+    "NA": 23,
+    "PHASE1": 2,
+    "PHASE2": 20,
+    "PHASE3": 118,
+    "PHASE4": 4
+   },
+   "recruiting": 65,
+   "total": 167
+  },
+  "PNG": {
+   "area": {
+    "infect": 6,
+    "maternal": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 1,
+    "PHASE2": 1,
+    "PHASE3": 4,
+    "PHASE4": 3
+   },
+   "recruiting": 3,
+   "total": 9
+  },
+  "POL": {
+   "area": {
+    "cardio": 248,
+    "gastro": 17,
+    "haem_onc": 213,
+    "immuno": 227,
+    "infect": 39,
+    "maternal": 10,
+    "mental": 48,
+    "metabolic": 128,
+    "neuro": 129,
+    "ophth": 29,
+    "rare": 29,
+    "renal": 47,
+    "resp": 55,
+    "solid_onc": 561
+   },
+   "modality": {
+    "adc": 71,
+    "cell_allo": 1,
+    "cell_auto": 4,
+    "gene": 1,
+    "mab_mamm": 679,
+    "mrna": 2,
+    "oligo": 27,
+    "peptide": 37,
+    "plasma": 3,
+    "radio": 10,
+    "vaccine": 13,
+    "vector": 3
+   },
+   "phase": {
+    "EARLY_PHASE1": 2,
+    "NA": 462,
+    "PHASE1": 85,
+    "PHASE2": 516,
+    "PHASE3": 1262,
+    "PHASE4": 63
+   },
+   "recruiting": 1178,
+   "total": 2390
+  },
+  "PRI": {
+   "area": {
+    "cardio": 31,
+    "gastro": 16,
+    "haem_onc": 77,
+    "immuno": 55,
+    "infect": 33,
+    "mental": 15,
+    "metabolic": 81,
+    "neuro": 38,
+    "ophth": 20,
+    "renal": 10,
+    "resp": 11,
+    "solid_onc": 250
+   },
+   "modality": {
+    "adc": 27,
+    "gene": 2,
+    "mab_mamm": 203,
+    "mrna": 4,
+    "oligo": 3,
+    "peptide": 26,
+    "radio": 1,
+    "vaccine": 17,
+    "vector": 4
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 48,
+    "PHASE1": 27,
+    "PHASE2": 162,
+    "PHASE3": 420,
+    "PHASE4": 12
+   },
+   "recruiting": 301,
+   "total": 670
+  },
+  "PRK": {
+   "area": {
+    "solid_onc": 1
+   },
+   "modality": {},
+   "phase": {
+    "PHASE1": 1
+   },
+   "recruiting": 0,
+   "total": 1
+  },
+  "PRT": {
+   "area": {
+    "cardio": 94,
+    "gastro": 5,
+    "haem_onc": 69,
+    "immuno": 63,
+    "infect": 13,
+    "maternal": 4,
+    "mental": 20,
+    "metabolic": 50,
+    "neuro": 61,
+    "ophth": 24,
+    "rare": 8,
+    "renal": 20,
+    "resp": 26,
+    "solid_onc": 223
+   },
+   "modality": {
+    "adc": 30,
+    "cell_allo": 1,
+    "cell_auto": 1,
+    "gene": 1,
+    "mab_mamm": 256,
+    "oligo": 11,
+    "peptide": 17,
+    "plasma": 6,
+    "radio": 4,
+    "vaccine": 1,
+    "vector": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 2,
+    "NA": 263,
+    "PHASE1": 17,
+    "PHASE2": 111,
+    "PHASE3": 486,
+    "PHASE4": 21
+   },
+   "recruiting": 414,
+   "total": 900
+  },
+  "PRY": {
+   "area": {
+    "cardio": 5,
+    "infect": 2,
+    "metabolic": 2,
+    "renal": 4,
+    "solid_onc": 1
+   },
+   "modality": {
+    "mab_mamm": 1,
+    "peptide": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 2,
+    "NA": 15,
+    "PHASE1": 1,
+    "PHASE3": 1,
+    "PHASE4": 1
+   },
+   "recruiting": 9,
+   "total": 20
+  },
+  "PSE": {
+   "area": {
+    "mental": 2,
+    "renal": 1,
+    "solid_onc": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 16
+   },
+   "recruiting": 9,
+   "total": 16
+  },
+  "PYF": {
+   "area": {
+    "solid_onc": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 1
+   },
+   "recruiting": 1,
+   "total": 1
+  },
+  "QAT": {
+   "area": {
+    "cardio": 6,
+    "infect": 2,
+    "maternal": 1,
+    "mental": 1,
+    "metabolic": 5,
+    "neuro": 1,
+    "renal": 2,
+    "resp": 1,
+    "solid_onc": 2
+   },
+   "modality": {
+    "mab_mamm": 2,
+    "peptide": 1
+   },
+   "phase": {
+    "NA": 23,
+    "PHASE2": 2,
+    "PHASE3": 7,
+    "PHASE4": 4
+   },
+   "recruiting": 23,
+   "total": 36
+  },
+  "REU": {
+   "area": {
+    "cardio": 2,
+    "haem_onc": 1,
+    "immuno": 1,
+    "infect": 2,
+    "metabolic": 3,
+    "neuro": 1,
+    "rare": 1,
+    "resp": 1,
+    "solid_onc": 4
+   },
+   "modality": {
+    "mab_mamm": 2
+   },
+   "phase": {
+    "NA": 19,
+    "PHASE2": 1,
+    "PHASE3": 6,
+    "PHASE4": 2
+   },
+   "recruiting": 21,
+   "total": 28
+  },
+  "ROU": {
+   "area": {
+    "cardio": 69,
+    "gastro": 6,
+    "haem_onc": 52,
+    "immuno": 83,
+    "infect": 25,
+    "maternal": 2,
+    "mental": 28,
+    "metabolic": 32,
+    "neuro": 37,
+    "ophth": 3,
+    "rare": 5,
+    "renal": 15,
+    "resp": 28,
+    "solid_onc": 199
+   },
+   "modality": {
+    "adc": 19,
+    "cell_allo": 1,
+    "cell_auto": 2,
+    "mab_mamm": 216,
+    "oligo": 12,
+    "peptide": 16,
+    "plasma": 5,
+    "vaccine": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 68,
+    "PHASE1": 23,
+    "PHASE2": 121,
+    "PHASE3": 471,
+    "PHASE4": 12
+   },
+   "recruiting": 360,
+   "total": 696
+  },
+  "RUS": {
+   "area": {
+    "cardio": 80,
+    "gastro": 8,
+    "haem_onc": 77,
+    "immuno": 31,
+    "infect": 24,
+    "maternal": 1,
+    "mental": 3,
+    "metabolic": 20,
+    "neuro": 25,
+    "ophth": 1,
+    "rare": 9,
+    "renal": 13,
+    "resp": 1,
+    "solid_onc": 205
+   },
+   "modality": {
+    "adc": 16,
+    "cell_allo": 1,
+    "cell_auto": 2,
+    "mab_mamm": 184,
+    "oligo": 3,
+    "peptide": 4,
+    "plasma": 1,
+    "radio": 1,
+    "vaccine": 2,
+    "vector": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 173,
+    "PHASE1": 25,
+    "PHASE2": 121,
+    "PHASE3": 295,
+    "PHASE4": 29
+   },
+   "recruiting": 269,
+   "total": 644
+  },
+  "RWA": {
+   "area": {
+    "cardio": 1,
+    "infect": 11,
+    "maternal": 1,
+    "solid_onc": 3
+   },
+   "modality": {
+    "vaccine": 1
+   },
+   "phase": {
+    "NA": 17,
+    "PHASE1": 1,
+    "PHASE2": 3,
+    "PHASE3": 2,
+    "PHASE4": 1
+   },
+   "recruiting": 11,
+   "total": 24
+  },
+  "SAU": {
+   "area": {
+    "cardio": 40,
+    "gastro": 4,
+    "haem_onc": 19,
+    "immuno": 10,
+    "infect": 7,
+    "maternal": 3,
+    "mental": 9,
+    "metabolic": 25,
+    "neuro": 6,
+    "ophth": 1,
+    "rare": 19,
+    "renal": 13,
+    "resp": 7,
+    "solid_onc": 30
+   },
+   "modality": {
+    "adc": 5,
+    "cell_auto": 5,
+    "gene": 3,
+    "mab_mamm": 42,
+    "mrna": 2,
+    "oligo": 6,
+    "peptide": 4,
+    "plasma": 1,
+    "vaccine": 2,
+    "vector": 5
+   },
+   "phase": {
+    "EARLY_PHASE1": 2,
+    "NA": 130,
+    "PHASE1": 2,
+    "PHASE2": 22,
+    "PHASE3": 142,
+    "PHASE4": 16
+   },
+   "recruiting": 143,
+   "total": 314
+  },
+  "SDN": {
+   "area": {
+    "cardio": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 1
+   },
+   "recruiting": 1,
+   "total": 1
+  },
+  "SEN": {
+   "area": {
+    "cardio": 1,
+    "infect": 2,
+    "maternal": 1,
+    "mental": 1,
+    "ophth": 1,
+    "solid_onc": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 7,
+    "PHASE1": 1,
+    "PHASE3": 1
+   },
+   "recruiting": 4,
+   "total": 9
+  },
+  "SGP": {
+   "area": {
+    "cardio": 89,
+    "gastro": 9,
+    "haem_onc": 50,
+    "immuno": 30,
+    "infect": 19,
+    "maternal": 7,
+    "mental": 31,
+    "metabolic": 56,
+    "neuro": 25,
+    "ophth": 27,
+    "rare": 3,
+    "renal": 23,
+    "resp": 9,
+    "solid_onc": 263
+   },
+   "modality": {
+    "adc": 21,
+    "cell_allo": 1,
+    "cell_auto": 11,
+    "gene": 1,
+    "mab_mamm": 182,
+    "mrna": 1,
+    "oligo": 8,
+    "peptide": 3,
+    "plasma": 1,
+    "radio": 6,
+    "vaccine": 3,
+    "vector": 2
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 296,
+    "PHASE1": 58,
+    "PHASE2": 159,
+    "PHASE3": 250,
+    "PHASE4": 18
+   },
+   "recruiting": 387,
+   "total": 782
+  },
+  "SLE": {
+   "area": {
+    "cardio": 1,
+    "infect": 4,
+    "maternal": 2,
+    "mental": 1
+   },
+   "modality": {
+    "vaccine": 1
+   },
+   "phase": {
+    "NA": 5,
+    "PHASE2": 1,
+    "PHASE3": 2,
+    "PHASE4": 1
+   },
+   "recruiting": 3,
+   "total": 9
+  },
+  "SLV": {
+   "area": {
+    "infect": 1,
+    "ophth": 2,
+    "solid_onc": 2
+   },
+   "modality": {},
+   "phase": {
+    "NA": 7,
+    "PHASE1": 1,
+    "PHASE2": 3
+   },
+   "recruiting": 9,
+   "total": 11
+  },
+  "SOM": {
+   "area": {
+    "infect": 1
+   },
+   "modality": {
+    "vaccine": 1
+   },
+   "phase": {
+    "NA": 2,
+    "PHASE4": 1
+   },
+   "recruiting": 1,
+   "total": 3
+  },
+  "SRB": {
+   "area": {
+    "cardio": 57,
+    "gastro": 2,
+    "haem_onc": 18,
+    "immuno": 60,
+    "infect": 8,
+    "mental": 22,
+    "metabolic": 8,
+    "neuro": 43,
+    "rare": 10,
+    "renal": 6,
+    "resp": 10,
+    "solid_onc": 48
+   },
+   "modality": {
+    "adc": 3,
+    "cell_allo": 1,
+    "mab_mamm": 92,
+    "oligo": 4,
+    "peptide": 7,
+    "plasma": 5
+   },
+   "phase": {
+    "NA": 56,
+    "PHASE1": 11,
+    "PHASE2": 77,
+    "PHASE3": 210,
+    "PHASE4": 6
+   },
+   "recruiting": 184,
+   "total": 360
+  },
+  "SSD": {
+   "area": {
+    "infect": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 2,
+    "PHASE3": 1,
+    "PHASE4": 1
+   },
+   "recruiting": 2,
+   "total": 4
+  },
+  "SVK": {
+   "area": {
+    "cardio": 38,
+    "gastro": 1,
+    "haem_onc": 29,
+    "immuno": 66,
+    "infect": 6,
+    "maternal": 2,
+    "mental": 12,
+    "metabolic": 35,
+    "neuro": 37,
+    "ophth": 7,
+    "rare": 5,
+    "renal": 13,
+    "resp": 14,
+    "solid_onc": 66
+   },
+   "modality": {
+    "adc": 11,
+    "cell_auto": 1,
+    "mab_mamm": 111,
+    "oligo": 8,
+    "peptide": 13,
+    "plasma": 4,
+    "radio": 1,
+    "vaccine": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 40,
+    "PHASE1": 7,
+    "PHASE2": 57,
+    "PHASE3": 275,
+    "PHASE4": 5
+   },
+   "recruiting": 174,
+   "total": 385
+  },
+  "SVN": {
+   "area": {
+    "cardio": 30,
+    "gastro": 1,
+    "haem_onc": 6,
+    "immuno": 11,
+    "infect": 5,
+    "maternal": 5,
+    "mental": 1,
+    "metabolic": 16,
+    "neuro": 12,
+    "ophth": 1,
+    "rare": 1,
+    "renal": 5,
+    "resp": 1,
+    "solid_onc": 50
+   },
+   "modality": {
+    "adc": 2,
+    "mab_mamm": 23,
+    "mrna": 1,
+    "oligo": 4,
+    "peptide": 3,
+    "plasma": 5,
+    "vaccine": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 115,
+    "PHASE1": 2,
+    "PHASE2": 23,
+    "PHASE3": 58,
+    "PHASE4": 11
+   },
+   "recruiting": 111,
+   "total": 210
+  },
+  "SWE": {
+   "area": {
+    "cardio": 191,
+    "gastro": 11,
+    "haem_onc": 120,
+    "immuno": 53,
+    "infect": 38,
+    "maternal": 17,
+    "mental": 76,
+    "metabolic": 96,
+    "neuro": 63,
+    "ophth": 22,
+    "rare": 18,
+    "renal": 43,
+    "resp": 29,
+    "solid_onc": 331
+   },
+   "modality": {
+    "adc": 26,
+    "cell_auto": 4,
+    "gene": 3,
+    "mab_mamm": 245,
+    "oligo": 14,
+    "peptide": 15,
+    "plasma": 3,
+    "radio": 9,
+    "vaccine": 6,
+    "vector": 5
+   },
+   "phase": {
+    "EARLY_PHASE1": 3,
+    "NA": 837,
+    "PHASE1": 28,
+    "PHASE2": 199,
+    "PHASE3": 504,
+    "PHASE4": 59
+   },
+   "recruiting": 889,
+   "total": 1630
+  },
+  "SWZ": {
+   "area": {
+    "infect": 4,
+    "maternal": 1,
+    "neuro": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 1,
+    "PHASE2": 1,
+    "PHASE3": 4
+   },
+   "recruiting": 1,
+   "total": 6
+  },
+  "SYR": {
+   "area": {
+    "cardio": 2,
+    "gastro": 1,
+    "infect": 2,
+    "maternal": 1,
+    "neuro": 1,
+    "solid_onc": 1
+   },
+   "modality": {
+    "plasma": 1
+   },
+   "phase": {
+    "NA": 30,
+    "PHASE2": 2,
+    "PHASE4": 2
+   },
+   "recruiting": 21,
+   "total": 34
+  },
+  "TCD": {
+   "area": {
+    "infect": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 1,
+    "PHASE4": 1
+   },
+   "recruiting": 2,
+   "total": 2
+  },
+  "TGO": {
+   "area": {},
+   "modality": {},
+   "phase": {
+    "NA": 1
+   },
+   "recruiting": 0,
+   "total": 1
+  },
+  "THA": {
+   "area": {
+    "cardio": 51,
+    "gastro": 6,
+    "haem_onc": 27,
+    "immuno": 35,
+    "infect": 77,
+    "maternal": 4,
+    "mental": 3,
+    "metabolic": 36,
+    "neuro": 13,
+    "ophth": 7,
+    "rare": 12,
+    "renal": 31,
+    "resp": 15,
+    "solid_onc": 190
+   },
+   "modality": {
+    "adc": 30,
+    "cell_allo": 1,
+    "cell_auto": 4,
+    "gene": 1,
+    "mab_mamm": 172,
+    "oligo": 4,
+    "peptide": 8,
+    "radio": 1,
+    "vaccine": 14,
+    "vector": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 4,
+    "NA": 172,
+    "PHASE1": 19,
+    "PHASE2": 83,
+    "PHASE3": 334,
+    "PHASE4": 35
+   },
+   "recruiting": 303,
+   "total": 647
+  },
+  "TJK": {
+   "area": {
+    "infect": 2
+   },
+   "modality": {},
+   "phase": {
+    "NA": 4
+   },
+   "recruiting": 2,
+   "total": 4
+  },
+  "TLS": {
+   "area": {
+    "infect": 1
+   },
+   "modality": {
+    "vaccine": 1
+   },
+   "phase": {
+    "PHASE4": 1
+   },
+   "recruiting": 1,
+   "total": 1
+  },
+  "TTO": {
+   "area": {
+    "cardio": 1
+   },
+   "modality": {},
+   "phase": {
+    "PHASE4": 1
+   },
+   "recruiting": 0,
+   "total": 1
+  },
+  "TUN": {
+   "area": {
+    "cardio": 8,
+    "haem_onc": 1,
+    "immuno": 3,
+    "infect": 1,
+    "maternal": 3,
+    "mental": 6,
+    "metabolic": 11,
+    "neuro": 5,
+    "ophth": 1,
+    "rare": 2,
+    "renal": 4,
+    "resp": 1,
+    "solid_onc": 3
+   },
+   "modality": {
+    "mab_mamm": 9
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 37,
+    "PHASE2": 5,
+    "PHASE3": 19,
+    "PHASE4": 8
+   },
+   "recruiting": 32,
+   "total": 70
+  },
+  "TUR": {
+   "area": {
+    "cardio": 250,
+    "gastro": 11,
+    "haem_onc": 120,
+    "immuno": 84,
+    "infect": 38,
+    "maternal": 133,
+    "mental": 219,
+    "metabolic": 159,
+    "neuro": 136,
+    "ophth": 16,
+    "rare": 57,
+    "renal": 64,
+    "resp": 69,
+    "solid_onc": 430
+   },
+   "modality": {
+    "adc": 54,
+    "cell_allo": 2,
+    "cell_auto": 1,
+    "gene": 2,
+    "mab_mamm": 422,
+    "oligo": 14,
+    "peptide": 13,
+    "plasma": 4,
+    "radio": 4,
+    "vaccine": 2,
+    "vector": 4
+   },
+   "phase": {
+    "EARLY_PHASE1": 3,
+    "NA": 2953,
+    "PHASE1": 26,
+    "PHASE2": 193,
+    "PHASE3": 697,
+    "PHASE4": 60
+   },
+   "recruiting": 1715,
+   "total": 3932
+  },
+  "TWN": {
+   "area": {
+    "cardio": 214,
+    "gastro": 14,
+    "haem_onc": 142,
+    "immuno": 119,
+    "infect": 85,
+    "maternal": 9,
+    "mental": 89,
+    "metabolic": 120,
+    "neuro": 95,
+    "ophth": 33,
+    "rare": 25,
+    "renal": 69,
+    "resp": 53,
+    "solid_onc": 719
+   },
+   "modality": {
+    "adc": 90,
+    "cell_allo": 6,
+    "cell_auto": 6,
+    "gene": 7,
+    "mab_mamm": 582,
+    "oligo": 18,
+    "peptide": 21,
+    "plasma": 2,
+    "radio": 4,
+    "vaccine": 10,
+    "vector": 9
+   },
+   "phase": {
+    "EARLY_PHASE1": 3,
+    "NA": 931,
+    "PHASE1": 128,
+    "PHASE2": 447,
+    "PHASE3": 842,
+    "PHASE4": 78
+   },
+   "recruiting": 1282,
+   "total": 2429
+  },
+  "TZA": {
+   "area": {
+    "cardio": 3,
+    "infect": 25,
+    "maternal": 6,
+    "mental": 1,
+    "rare": 1,
+    "solid_onc": 2
+   },
+   "modality": {
+    "vaccine": 5
+   },
+   "phase": {
+    "NA": 27,
+    "PHASE1": 2,
+    "PHASE2": 11,
+    "PHASE3": 14,
+    "PHASE4": 3
+   },
+   "recruiting": 23,
+   "total": 57
+  },
+  "UGA": {
+   "area": {
+    "cardio": 10,
+    "haem_onc": 1,
+    "infect": 84,
+    "maternal": 4,
+    "mental": 3,
+    "metabolic": 1,
+    "neuro": 2,
+    "rare": 8,
+    "resp": 2,
+    "solid_onc": 9
+   },
+   "modality": {
+    "adc": 1,
+    "mab_mamm": 4,
+    "mrna": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 2,
+    "NA": 77,
+    "PHASE1": 2,
+    "PHASE2": 20,
+    "PHASE3": 35,
+    "PHASE4": 5
+   },
+   "recruiting": 68,
+   "total": 141
+  },
+  "UKR": {
+   "area": {
+    "cardio": 24,
+    "gastro": 1,
+    "haem_onc": 27,
+    "immuno": 49,
+    "infect": 12,
+    "maternal": 2,
+    "mental": 15,
+    "metabolic": 10,
+    "neuro": 32,
+    "ophth": 1,
+    "rare": 4,
+    "renal": 11,
+    "resp": 10,
+    "solid_onc": 91
+   },
+   "modality": {
+    "adc": 7,
+    "cell_allo": 1,
+    "mab_mamm": 107,
+    "oligo": 2,
+    "peptide": 1
+   },
+   "phase": {
+    "NA": 40,
+    "PHASE1": 19,
+    "PHASE2": 61,
+    "PHASE3": 201,
+    "PHASE4": 3
+   },
+   "recruiting": 131,
+   "total": 324
+  },
+  "URY": {
+   "area": {
+    "cardio": 2,
+    "infect": 1,
+    "mental": 1,
+    "rare": 1,
+    "renal": 1,
+    "solid_onc": 5
+   },
+   "modality": {},
+   "phase": {
+    "NA": 6,
+    "PHASE2": 1,
+    "PHASE3": 3,
+    "PHASE4": 3
+   },
+   "recruiting": 12,
+   "total": 13
+  },
+  "USA": {
+   "area": {
+    "cardio": 2125,
+    "gastro": 211,
+    "haem_onc": 2075,
+    "immuno": 613,
+    "infect": 1061,
+    "maternal": 414,
+    "mental": 1693,
+    "metabolic": 1964,
+    "neuro": 1400,
+    "ophth": 435,
+    "rare": 345,
+    "renal": 495,
+    "resp": 356,
+    "solid_onc": 7301
+   },
+   "modality": {
+    "adc": 373,
+    "cell_allo": 65,
+    "cell_auto": 243,
+    "gene": 26,
+    "mab_mamm": 3681,
+    "mrna": 49,
+    "oligo": 69,
+    "peptide": 268,
+    "plasma": 17,
+    "radio": 135,
+    "vaccine": 262,
+    "vector": 71
+   },
+   "phase": {
+    "EARLY_PHASE1": 796,
+    "NA": 14375,
+    "PHASE1": 3488,
+    "PHASE2": 7763,
+    "PHASE3": 3245,
+    "PHASE4": 1398
+   },
+   "recruiting": 17851,
+   "total": 31065
+  },
+  "UZB": {
+   "area": {
+    "cardio": 5,
+    "gastro": 1,
+    "haem_onc": 2,
+    "infect": 4,
+    "solid_onc": 3
+   },
+   "modality": {},
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 21,
+    "PHASE1": 3,
+    "PHASE3": 4
+   },
+   "recruiting": 15,
+   "total": 29
+  },
+  "VEN": {
+   "area": {
+    "cardio": 2,
+    "infect": 1,
+    "solid_onc": 2
+   },
+   "modality": {},
+   "phase": {
+    "NA": 3,
+    "PHASE2": 1,
+    "PHASE3": 1
+   },
+   "recruiting": 1,
+   "total": 5
+  },
+  "VNM": {
+   "area": {
+    "cardio": 33,
+    "gastro": 8,
+    "haem_onc": 6,
+    "immuno": 14,
+    "infect": 42,
+    "maternal": 4,
+    "mental": 8,
+    "metabolic": 10,
+    "neuro": 3,
+    "ophth": 6,
+    "rare": 1,
+    "renal": 17,
+    "resp": 7,
+    "solid_onc": 72
+   },
+   "modality": {
+    "adc": 11,
+    "cell_allo": 2,
+    "cell_auto": 2,
+    "gene": 1,
+    "mab_mamm": 60,
+    "oligo": 1,
+    "plasma": 1,
+    "vaccine": 4,
+    "vector": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 1,
+    "NA": 179,
+    "PHASE1": 6,
+    "PHASE2": 26,
+    "PHASE3": 120,
+    "PHASE4": 10
+   },
+   "recruiting": 191,
+   "total": 342
+  },
+  "XKX": {
+   "area": {
+    "ophth": 4
+   },
+   "modality": {},
+   "phase": {
+    "NA": 17
+   },
+   "recruiting": 2,
+   "total": 17
+  },
+  "YEM": {
+   "area": {
+    "infect": 1,
+    "maternal": 1,
+    "renal": 1
+   },
+   "modality": {},
+   "phase": {
+    "NA": 24,
+    "PHASE2": 1,
+    "PHASE3": 3,
+    "PHASE4": 1
+   },
+   "recruiting": 11,
+   "total": 29
+  },
+  "ZAF": {
+   "area": {
+    "cardio": 30,
+    "gastro": 4,
+    "haem_onc": 24,
+    "immuno": 52,
+    "infect": 144,
+    "maternal": 6,
+    "mental": 7,
+    "metabolic": 23,
+    "neuro": 7,
+    "ophth": 2,
+    "rare": 13,
+    "renal": 11,
+    "resp": 30,
+    "solid_onc": 89
+   },
+   "modality": {
+    "adc": 9,
+    "mab_mamm": 111,
+    "mrna": 1,
+    "oligo": 10,
+    "peptide": 4,
+    "plasma": 1,
+    "radio": 1,
+    "vaccine": 12,
+    "vector": 1
+   },
+   "phase": {
+    "EARLY_PHASE1": 2,
+    "NA": 77,
+    "PHASE1": 20,
+    "PHASE2": 86,
+    "PHASE3": 292,
+    "PHASE4": 16
+   },
+   "recruiting": 222,
+   "total": 493
+  },
+  "ZMB": {
+   "area": {
+    "cardio": 2,
+    "haem_onc": 1,
+    "infect": 26,
+    "maternal": 3,
+    "mental": 3,
+    "rare": 1,
+    "solid_onc": 2
+   },
+   "modality": {
+    "mab_mamm": 2,
+    "vaccine": 2
+   },
+   "phase": {
+    "NA": 29,
+    "PHASE1": 1,
+    "PHASE2": 3,
+    "PHASE3": 8,
+    "PHASE4": 2
+   },
+   "recruiting": 24,
+   "total": 43
+  },
+  "ZWE": {
+   "area": {
+    "infect": 25,
+    "maternal": 2,
+    "mental": 5,
+    "solid_onc": 2
+   },
+   "modality": {
+    "vaccine": 1
+   },
+   "phase": {
+    "NA": 14,
+    "PHASE1": 4,
+    "PHASE2": 6,
+    "PHASE3": 6,
+    "PHASE4": 1
+   },
+   "recruiting": 19,
+   "total": 31
+  }
+ },
+ "data_as_of": "2026-12-29",
+ "retrieved_at": "2026-12-31T16:00:22Z",
+ "source_id": "ctgov"
+}
