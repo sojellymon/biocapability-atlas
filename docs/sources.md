@@ -1,6 +1,6 @@
 # Sources
 
-`data/curated/sources.csv` is the register. Status is one of:
+`data/curated/sources.csv`, with any batch files in `data/curated/sources/`, is the register. A source id may appear only once. Status is one of:
 
 - `live`: in use.
 - `next`: useful, but its terms or format still need checking.
