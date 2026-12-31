@@ -1,0 +1,4395 @@
+{
+ "countries": {
+  "AFG": {
+   "HIV_0000000009": {
+    "value": 1743.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 229991.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 67.5,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 422.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 61.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 56.0,
+    "year": 2025
+   }
+  },
+  "AGO": {
+   "HIV_0000000009": {
+    "value": 203389.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 10713494.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 1669.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 52.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 71.0,
+    "year": 2025
+   }
+  },
+  "AIA": {
+   "MDG_0000000025": {
+    "value": 100.0,
+    "year": 2024
+   }
+  },
+  "ALB": {
+   "HIV_0000000009": {
+    "value": 1049.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 100.0,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 3.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 96.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 81.0,
+    "year": 2025
+   }
+  },
+  "AND": {
+   "WHS4_100": {
+    "value": 98.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 99.0,
+    "year": 2025
+   }
+  },
+  "ARE": {
+   "HIV_0000000009": {
+    "value": 1154.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 100.0,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 1.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 98.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 98.0,
+    "year": 2025
+   }
+  },
+  "ARG": {
+   "HIV_0000000009": {
+    "value": 112502.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.3,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 258.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 75.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 82.0,
+    "year": 2025
+   }
+  },
+  "ARM": {
+   "HIV_0000000009": {
+    "value": 4257.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 45.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 97.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 96.0,
+    "year": 2025
+   }
+  },
+  "ATG": {
+   "HIV_0000000009": {
+    "value": 663.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 99.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 97.0,
+    "year": 2025
+   }
+  },
+  "AUS": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 53765.0,
+    "year": 2023
+   },
+   "HIV_0000000009": {
+    "value": 27488.0,
+    "year": 2024
+   },
+   "MDG_0000000025": {
+    "value": 98.5,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 27.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 92.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 91.0,
+    "year": 2025
+   }
+  },
+  "AUT": {
+   "MDG_0000000025": {
+    "value": 98.7,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 88.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 95.0,
+    "year": 2025
+   }
+  },
+  "AZE": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 526.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 407.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 9749.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.8,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 673.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 51.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 71.0,
+    "year": 2025
+   }
+  },
+  "BDI": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 357.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 67.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 73392.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 5190354.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 75.2,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 44.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 89.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 86.0,
+    "year": 2025
+   }
+  },
+  "BEL": {
+   "HIV_0000000009": {
+    "value": 17075.0,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 21.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 98.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 96.0,
+    "year": 2025
+   }
+  },
+  "BEN": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 1422.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 73.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 59363.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 1789931.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 80.8,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 25.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 69.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 49.0,
+    "year": 2025
+   }
+  },
+  "BFA": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 8030.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 692.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 79025.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 7138124.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 95.8,
+    "year": 2021
+   },
+   "TB_c_mdr_tx": {
+    "value": 101.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 91.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 88.0,
+    "year": 2025
+   }
+  },
+  "BGD": {
+   "HIV_0000000009": {
+    "value": 8352.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 10162.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 69.7,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 1386.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 92.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 90.0,
+    "year": 2025
+   }
+  },
+  "BGR": {
+   "HIV_0000000009": {
+    "value": 2770.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 94.2,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 5.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 92.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 88.0,
+    "year": 2025
+   }
+  },
+  "BHR": {
+   "MDG_0000000025": {
+    "value": 100.0,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 2.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 98.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 99.0,
+    "year": 2025
+   }
+  },
+  "BHS": {
+   "HIV_0000000009": {
+    "value": 3018.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.7,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 1.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 85.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 91.0,
+    "year": 2025
+   }
+  },
+  "BIH": {
+   "MDG_0000000025": {
+    "value": 99.9,
+    "year": 2023
+   },
+   "WHS4_100": {
+    "value": 70.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 46.0,
+    "year": 2025
+   }
+  },
+  "BLR": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 1828.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 2775.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.9,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 440.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 98.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 98.0,
+    "year": 2025
+   }
+  },
+  "BLZ": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 4.0,
+    "year": 2024
+   },
+   "HIV_0000000009": {
+    "value": 1630.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 94.9,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 2.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 83.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 88.0,
+    "year": 2025
+   }
+  },
+  "BMU": {
+   "MDG_0000000025": {
+    "value": 99.3,
+    "year": 2023
+   }
+  },
+  "BOL": {
+   "HIV_0000000009": {
+    "value": 20366.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 10256.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 97.5,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 110.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 59.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 67.0,
+    "year": 2025
+   }
+  },
+  "BRA": {
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 4883.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 853234.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 140121.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 98.4,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 1090.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 86.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 90.0,
+    "year": 2025
+   }
+  },
+  "BRB": {
+   "HIV_0000000009": {
+    "value": 1531.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.3,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 85.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 89.0,
+    "year": 2025
+   }
+  },
+  "BRN": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 136.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 11.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.6,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 1.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 99.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 99.0,
+    "year": 2025
+   }
+  },
+  "BTN": {
+   "HIV_0000000009": {
+    "value": 801.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 10.0,
+    "year": 2023
+   },
+   "MDG_0000000025": {
+    "value": 98.5,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 46.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 99.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 98.0,
+    "year": 2025
+   }
+  },
+  "BWA": {
+   "HIV_0000000009": {
+    "value": 344898.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 2451.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.8,
+    "year": 2021
+   },
+   "TB_c_mdr_tx": {
+    "value": 40.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 95.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 83.0,
+    "year": 2025
+   }
+  },
+  "CAF": {
+   "HIV_0000000009": {
+    "value": 73017.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 2207656.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 177.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 46.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 44.0,
+    "year": 2025
+   }
+  },
+  "CAN": {
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 9631.0,
+    "year": 2023
+   },
+   "HIV_0000000009": {
+    "value": 49808.0,
+    "year": 2022
+   },
+   "MDG_0000000025": {
+    "value": 97.8,
+    "year": 2023
+   },
+   "WHS4_100": {
+    "value": 92.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 92.0,
+    "year": 2025
+   }
+  },
+  "CHE": {
+   "HIV_0000000009": {
+    "value": 16146.0,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 12.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 95.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 95.0,
+    "year": 2025
+   }
+  },
+  "CHL": {
+   "HIV_0000000009": {
+    "value": 67455.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.4,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 53.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 95.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 95.0,
+    "year": 2025
+   }
+  },
+  "CHN": {
+   "TB_c_mdr_tx": {
+    "value": 14260.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 97.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 95.0,
+    "year": 2025
+   }
+  },
+  "CIV": {
+   "MALARIA_1STLINE_TREATED": {
+    "value": 8962368.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 84.1,
+    "year": 2021
+   },
+   "TB_c_mdr_tx": {
+    "value": 432.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 70.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 58.0,
+    "year": 2025
+   }
+  },
+  "CMR": {
+   "HIV_0000000009": {
+    "value": 394880.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 2377810.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 144.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 83.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 75.0,
+    "year": 2025
+   }
+  },
+  "COD": {
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 2.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 407600.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 24454208.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 85.0,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 1404.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 65.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 55.0,
+    "year": 2025
+   }
+  },
+  "COG": {
+   "HIV_0000000009": {
+    "value": 46819.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 833235.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 196.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 85.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 85.0,
+    "year": 2025
+   }
+  },
+  "COK": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 261.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 95.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 96.0,
+    "year": 2025
+   }
+  },
+  "COL": {
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 1216.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 160592.0,
+    "year": 2024
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 79232.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 97.8,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 277.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 92.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 91.0,
+    "year": 2025
+   }
+  },
+  "COM": {
+   "HIV_0000000009": {
+    "value": 200.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 49978.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 97.2,
+    "year": 2022
+   },
+   "WHS4_100": {
+    "value": 75.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 70.0,
+    "year": 2025
+   }
+  },
+  "CPV": {
+   "HIV_0000000009": {
+    "value": 3237.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 36.0,
+    "year": 2023
+   },
+   "MDG_0000000025": {
+    "value": 98.4,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 5.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 93.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 95.0,
+    "year": 2025
+   }
+  },
+  "CRI": {
+   "HIV_0000000009": {
+    "value": 13720.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 93.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 98.9,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 1.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 96.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 98.0,
+    "year": 2025
+   }
+  },
+  "CUB": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 52.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 623.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 29839.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.8,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 10.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 99.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 99.0,
+    "year": 2025
+   }
+  },
+  "CYM": {
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 1.0,
+    "year": 2025
+   }
+  },
+  "CYP": {
+   "MDG_0000000025": {
+    "value": 99.9,
+    "year": 2021
+   },
+   "TB_c_mdr_tx": {
+    "value": 1.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 98.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 91.0,
+    "year": 2025
+   }
+  },
+  "CZE": {
+   "WHS4_100": {
+    "value": 97.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 84.0,
+    "year": 2025
+   }
+  },
+  "DEU": {
+   "HIV_0000000009": {
+    "value": 88259.0,
+    "year": 2024
+   },
+   "MDG_0000000025": {
+    "value": 96.4,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 26.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 89.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 96.0,
+    "year": 2025
+   }
+  },
+  "DJI": {
+   "HIV_0000000009": {
+    "value": 2420.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 15594.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 6.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 83.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 75.0,
+    "year": 2025
+   }
+  },
+  "DMA": {
+   "MDG_0000000025": {
+    "value": 100.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 90.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 80.0,
+    "year": 2025
+   }
+  },
+  "DNK": {
+   "HIV_0000000009": {
+    "value": 5813.0,
+    "year": 2024
+   },
+   "MDG_0000000025": {
+    "value": 96.9,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 3.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 96.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 94.0,
+    "year": 2025
+   }
+  },
+  "DOM": {
+   "HIV_0000000009": {
+    "value": 57665.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 925.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.9,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 168.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 87.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 95.0,
+    "year": 2025
+   }
+  },
+  "DZA": {
+   "HIV_0000000009": {
+    "value": 23333.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 9.0,
+    "year": 2023
+   },
+   "WHS4_100": {
+    "value": 94.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 96.0,
+    "year": 2025
+   }
+  },
+  "ECU": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 312.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 148.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 47080.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 658.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 97.2,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 438.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 77.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 78.0,
+    "year": 2025
+   }
+  },
+  "EGY": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 16706.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 8815.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 29336.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 97.1,
+    "year": 2021
+   },
+   "TB_c_mdr_tx": {
+    "value": 86.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 98.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 97.0,
+    "year": 2025
+   }
+  },
+  "ERI": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 375.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 27.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 8964.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 92980.0,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 17.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 96.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 93.0,
+    "year": 2025
+   }
+  },
+  "ESP": {
+   "HIV_0000000009": {
+    "value": 144922.0,
+    "year": 2023
+   },
+   "MDG_0000000025": {
+    "value": 99.9,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 50.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 93.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 96.0,
+    "year": 2025
+   }
+  },
+  "EST": {
+   "HIV_0000000009": {
+    "value": 4611.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.9,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 8.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 85.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 83.0,
+    "year": 2025
+   }
+  },
+  "ETH": {
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 801.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 545037.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 10964454.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 671.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 81.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 77.0,
+    "year": 2025
+   }
+  },
+  "FIN": {
+   "MDG_0000000025": {
+    "value": 99.5,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 2.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 92.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 95.0,
+    "year": 2025
+   }
+  },
+  "FJI": {
+   "HIV_0000000009": {
+    "value": 2003.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.8,
+    "year": 2021
+   },
+   "TB_c_mdr_tx": {
+    "value": 6.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 94.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 91.0,
+    "year": 2025
+   }
+  },
+  "FRA": {
+   "HIV_0000000009": {
+    "value": 165092.0,
+    "year": 2023
+   },
+   "MDG_0000000025": {
+    "value": 97.6,
+    "year": 2023
+   },
+   "WHS4_100": {
+    "value": 96.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 96.0,
+    "year": 2025
+   }
+  },
+  "FSM": {
+   "TB_c_mdr_tx": {
+    "value": 2.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 73.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 81.0,
+    "year": 2025
+   }
+  },
+  "GAB": {
+   "HIV_0000000009": {
+    "value": 35334.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 145535.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 95.2,
+    "year": 2021
+   },
+   "TB_c_mdr_tx": {
+    "value": 92.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 62.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 56.0,
+    "year": 2025
+   }
+  },
+  "GBR": {
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 9484.0,
+    "year": 2024
+   },
+   "HIV_0000000009": {
+    "value": 111103.0,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 104.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 92.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 89.0,
+    "year": 2025
+   }
+  },
+  "GEO": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 2666.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 2217.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 7195.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.8,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 122.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 85.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 86.0,
+    "year": 2025
+   }
+  },
+  "GHA": {
+   "HIV_0000000009": {
+    "value": 190413.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 5085796.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 87.6,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 209.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 99.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 93.0,
+    "year": 2025
+   }
+  },
+  "GIN": {
+   "HIV_0000000009": {
+    "value": 105498.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 2375682.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 272.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 65.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 62.0,
+    "year": 2025
+   }
+  },
+  "GMB": {
+   "HIV_0000000009": {
+    "value": 12311.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 59373.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 18.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 82.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 78.0,
+    "year": 2025
+   }
+  },
+  "GNB": {
+   "HIV_0000000009": {
+    "value": 28856.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 112120.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 40.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 84.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 69.0,
+    "year": 2025
+   }
+  },
+  "GNQ": {
+   "MALARIA_1STLINE_TREATED": {
+    "value": 17061.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 35.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 78.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 62.0,
+    "year": 2025
+   }
+  },
+  "GRC": {
+   "HIV_0000000009": {
+    "value": 11628.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.7,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 9.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 94.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 94.0,
+    "year": 2025
+   }
+  },
+  "GRD": {
+   "MDG_0000000025": {
+    "value": 100.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 93.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 83.0,
+    "year": 2025
+   }
+  },
+  "GTM": {
+   "MALARIA_1STLINE_TREATED": {
+    "value": 3275.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 96.0,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 72.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 77.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 90.0,
+    "year": 2025
+   }
+  },
+  "GUY": {
+   "HIV_0000000009": {
+    "value": 7303.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 9488.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 98.0,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 9.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 99.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 99.0,
+    "year": 2025
+   }
+  },
+  "HKG": {
+   "TB_c_mdr_tx": {
+    "value": 66.0,
+    "year": 2025
+   }
+  },
+  "HND": {
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 27.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 14462.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 1232.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 11.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 86.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 87.0,
+    "year": 2025
+   }
+  },
+  "HRV": {
+   "MDG_0000000025": {
+    "value": 99.9,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 4.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 91.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 87.0,
+    "year": 2025
+   }
+  },
+  "HTI": {
+   "HIV_0000000009": {
+    "value": 124482.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 36158.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 75.6,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 80.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 58.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 62.0,
+    "year": 2025
+   }
+  },
+  "HUN": {
+   "MDG_0000000025": {
+    "value": 98.7,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 20.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 99.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 99.0,
+    "year": 2025
+   }
+  },
+  "IDN": {
+   "HIV_0000000009": {
+    "value": 266681.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 687250.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 96.8,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 8869.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 82.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 85.0,
+    "year": 2025
+   }
+  },
+  "IND": {
+   "HIV_0000000009": {
+    "value": 1975200.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 233917.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 89.4,
+    "year": 2021
+   },
+   "TB_c_mdr_tx": {
+    "value": 49883.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 95.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 98.0,
+    "year": 2025
+   }
+  },
+  "IRL": {
+   "HIV_0000000009": {
+    "value": 7672.0,
+    "year": 2023
+   },
+   "MDG_0000000025": {
+    "value": 99.5,
+    "year": 2021
+   },
+   "TB_c_mdr_tx": {
+    "value": 7.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 90.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 87.0,
+    "year": 2025
+   }
+  },
+  "IRN": {
+   "MALARIA_1STLINE_TREATED": {
+    "value": 234.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.0,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 28.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 98.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 99.0,
+    "year": 2025
+   }
+  },
+  "IRQ": {
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 1598.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 96.0,
+    "year": 2021
+   },
+   "TB_c_mdr_tx": {
+    "value": 138.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 84.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 95.0,
+    "year": 2025
+   }
+  },
+  "ISL": {
+   "HIV_0000000009": {
+    "value": 383.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 97.6,
+    "year": 2023
+   },
+   "WHS4_100": {
+    "value": 90.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 94.0,
+    "year": 2025
+   }
+  },
+  "ISR": {
+   "MDG_0000000025": {
+    "value": 99.5,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 11.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 98.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 98.0,
+    "year": 2025
+   }
+  },
+  "ITA": {
+   "HIV_0000000009": {
+    "value": 133558.0,
+    "year": 2024
+   },
+   "MDG_0000000025": {
+    "value": 99.9,
+    "year": 2023
+   },
+   "WHS4_100": {
+    "value": 95.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 95.0,
+    "year": 2025
+   }
+  },
+  "JAM": {
+   "HIV_0000000009": {
+    "value": 14716.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 98.8,
+    "year": 2023
+   },
+   "WHS4_100": {
+    "value": 95.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 93.0,
+    "year": 2025
+   }
+  },
+  "JOR": {
+   "MDG_0000000025": {
+    "value": 99.9,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 2.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 95.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 94.0,
+    "year": 2025
+   }
+  },
+  "JPN": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 165009.0,
+    "year": 2021
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 15832.0,
+    "year": 2021
+   },
+   "MDG_0000000025": {
+    "value": 99.8,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 56.0,
+    "year": 2023
+   },
+   "WHS4_100": {
+    "value": 91.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 92.0,
+    "year": 2025
+   }
+  },
+  "KAZ": {
+   "HIV_0000000009": {
+    "value": 34191.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 3714.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 54.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 65.0,
+    "year": 2025
+   }
+  },
+  "KEN": {
+   "HIV_0000000009": {
+    "value": 1350783.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 3873955.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 89.3,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 465.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 88.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 80.0,
+    "year": 2025
+   }
+  },
+  "KGZ": {
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 1027.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 7596.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.8,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 677.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 82.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 92.0,
+    "year": 2025
+   }
+  },
+  "KHM": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 3872.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 684.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 72097.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 107.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 98.7,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 127.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 81.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 87.0,
+    "year": 2025
+   }
+  },
+  "KIR": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 1098.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 2.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 87.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 84.0,
+    "year": 2025
+   }
+  },
+  "KNA": {
+   "HIV_0000000009": {
+    "value": 160.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.4,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 95.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 93.0,
+    "year": 2025
+   }
+  },
+  "KOR": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 302712.0,
+    "year": 2023
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 601.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.8,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 431.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 97.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 97.0,
+    "year": 2025
+   }
+  },
+  "KWT": {
+   "HIV_0000000009": {
+    "value": 1331.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 100.0,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 1.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 95.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 99.0,
+    "year": 2025
+   }
+  },
+  "LAO": {
+   "HIV_0000000009": {
+    "value": 14563.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 268.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 79.8,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 38.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 67.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 58.0,
+    "year": 2025
+   }
+  },
+  "LBN": {
+   "HIV_0000000009": {
+    "value": 2581.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 7.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 52.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 67.0,
+    "year": 2025
+   }
+  },
+  "LBR": {
+   "HIV_0000000009": {
+    "value": 33301.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 979608.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 159.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 83.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 82.0,
+    "year": 2025
+   }
+  },
+  "LBY": {
+   "HIV_0000000009": {
+    "value": 3928.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 5.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 90.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 93.0,
+    "year": 2025
+   }
+  },
+  "LCA": {
+   "HIV_0000000009": {
+    "value": 294.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 100.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 84.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 86.0,
+    "year": 2025
+   }
+  },
+  "LKA": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 229.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 23.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 4535.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 19.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 96.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 97.0,
+    "year": 2025
+   }
+  },
+  "LSO": {
+   "HIV_0000000009": {
+    "value": 246460.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 88.8,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 87.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 88.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 80.0,
+    "year": 2025
+   }
+  },
+  "LTU": {
+   "HIV_0000000009": {
+    "value": 2027.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 100.0,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 102.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 89.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 86.0,
+    "year": 2025
+   }
+  },
+  "LUX": {
+   "HIV_0000000009": {
+    "value": 1423.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 99.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 99.0,
+    "year": 2025
+   }
+  },
+  "LVA": {
+   "HIV_0000000009": {
+    "value": 3198.0,
+    "year": 2024
+   },
+   "MDG_0000000025": {
+    "value": 98.5,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 18.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 99.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 99.0,
+    "year": 2025
+   }
+  },
+  "MAC": {
+   "TB_c_mdr_tx": {
+    "value": 2.0,
+    "year": 2025
+   }
+  },
+  "MAR": {
+   "HIV_0000000009": {
+    "value": 19880.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 261.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 96.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 98.0,
+    "year": 2025
+   }
+  },
+  "MCO": {
+   "WHS4_100": {
+    "value": 99.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 88.0,
+    "year": 2025
+   }
+  },
+  "MDA": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 5397.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 710.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 9376.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.6,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 416.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 82.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 79.0,
+    "year": 2025
+   }
+  },
+  "MDG": {
+   "HIV_0000000009": {
+    "value": 36152.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 1670652.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 45.8,
+    "year": 2021
+   },
+   "TB_c_mdr_tx": {
+    "value": 107.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 64.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 49.0,
+    "year": 2025
+   }
+  },
+  "MDV": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 260.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 28.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 39.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.9,
+    "year": 2021
+   },
+   "WHS4_100": {
+    "value": 99.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 99.0,
+    "year": 2025
+   }
+  },
+  "MEX": {
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 2569.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 287747.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 174.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 87.5,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 332.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 89.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 88.0,
+    "year": 2025
+   }
+  },
+  "MHL": {
+   "TB_c_mdr_tx": {
+    "value": 4.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 85.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 88.0,
+    "year": 2025
+   }
+  },
+  "MKD": {
+   "MDG_0000000025": {
+    "value": 100.0,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 4.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 79.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 63.0,
+    "year": 2025
+   }
+  },
+  "MLI": {
+   "HIV_0000000009": {
+    "value": 80317.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 3826073.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 65.5,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 43.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 84.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 68.0,
+    "year": 2025
+   }
+  },
+  "MLT": {
+   "HIV_0000000009": {
+    "value": 705.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.8,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 3.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 99.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 92.0,
+    "year": 2025
+   }
+  },
+  "MMR": {
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 8931.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 222258.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 185064.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 2473.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 71.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 71.0,
+    "year": 2025
+   }
+  },
+  "MNE": {
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 29.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 331.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 75.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 13.0,
+    "year": 2025
+   }
+  },
+  "MNG": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 24852.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 1363.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 292.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 100.0,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 92.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 96.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 97.0,
+    "year": 2025
+   }
+  },
+  "MOZ": {
+   "HIV_0000000009": {
+    "value": 2068325.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 12751845.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 67.5,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 1576.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 70.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 65.0,
+    "year": 2025
+   }
+  },
+  "MRT": {
+   "HIV_0000000009": {
+    "value": 4681.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 28716.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 70.4,
+    "year": 2021
+   },
+   "TB_c_mdr_tx": {
+    "value": 34.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 86.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 93.0,
+    "year": 2025
+   }
+  },
+  "MSR": {
+   "MDG_0000000025": {
+    "value": 100.0,
+    "year": 2023
+   }
+  },
+  "MUS": {
+   "HIV_0000000009": {
+    "value": 3671.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.8,
+    "year": 2023
+   },
+   "WHS4_100": {
+    "value": 96.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 97.0,
+    "year": 2025
+   }
+  },
+  "MWI": {
+   "HIV_0000000009": {
+    "value": 896938.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 5222073.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 96.3,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 107.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 90.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 88.0,
+    "year": 2025
+   }
+  },
+  "MYS": {
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 2522.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 53372.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.8,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 153.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 95.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 95.0,
+    "year": 2025
+   }
+  },
+  "NAM": {
+   "HIV_0000000009": {
+    "value": 207634.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 96702.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 96.3,
+    "year": 2021
+   },
+   "TB_c_mdr_tx": {
+    "value": 177.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 82.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 84.0,
+    "year": 2025
+   }
+  },
+  "NER": {
+   "HIV_0000000009": {
+    "value": 21057.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 6744118.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 43.7,
+    "year": 2021
+   },
+   "TB_c_mdr_tx": {
+    "value": 83.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 87.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 82.0,
+    "year": 2025
+   }
+  },
+  "NGA": {
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 1.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 1550000.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 24762477.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 45.7,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 2812.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 62.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 56.0,
+    "year": 2025
+   }
+  },
+  "NIC": {
+   "MALARIA_1STLINE_TREATED": {
+    "value": 5224.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 96.6,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 27.0,
+    "year": 2023
+   },
+   "WHS4_100": {
+    "value": 96.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 94.0,
+    "year": 2025
+   }
+  },
+  "NIU": {
+   "WHS4_100": {
+    "value": 95.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 99.0,
+    "year": 2025
+   }
+  },
+  "NLD": {
+   "HIV_0000000009": {
+    "value": 23104.0,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 13.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 90.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 88.0,
+    "year": 2025
+   }
+  },
+  "NOR": {
+   "HIV_0000000009": {
+    "value": 4714.0,
+    "year": 2023
+   },
+   "MDG_0000000025": {
+    "value": 99.1,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 6.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 96.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 96.0,
+    "year": 2025
+   }
+  },
+  "NPL": {
+   "HIV_0000000009": {
+    "value": 27367.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 1102.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 80.1,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 400.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 96.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 96.0,
+    "year": 2025
+   }
+  },
+  "NRU": {
+   "MDG_0000000025": {
+    "value": 98.0,
+    "year": 2023
+   },
+   "WHS4_100": {
+    "value": 66.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 71.0,
+    "year": 2025
+   }
+  },
+  "NZL": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 9000.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 460.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 3526.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 96.3,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 4.0,
+    "year": 2021
+   },
+   "WHS4_100": {
+    "value": 88.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 89.0,
+    "year": 2025
+   }
+  },
+  "OMN": {
+   "HIV_0000000009": {
+    "value": 2421.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.9,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 5.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 99.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 99.0,
+    "year": 2025
+   }
+  },
+  "PAK": {
+   "HIV_0000000009": {
+    "value": 60753.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 1679592.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 4238.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 86.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 84.0,
+    "year": 2025
+   }
+  },
+  "PAN": {
+   "HIV_0000000009": {
+    "value": 22518.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 8699.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 95.7,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 46.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 80.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 87.0,
+    "year": 2025
+   }
+  },
+  "PER": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 571.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 52.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 108611.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 28285.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 94.3,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 2339.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 84.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 84.0,
+    "year": 2025
+   }
+  },
+  "PHL": {
+   "HIV_0000000009": {
+    "value": 100671.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 1792.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 89.6,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 7772.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 71.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 72.0,
+    "year": 2025
+   }
+  },
+  "PLW": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 3.0,
+    "year": 2024
+   },
+   "MDG_0000000025": {
+    "value": 99.5,
+    "year": 2023
+   },
+   "WHS4_100": {
+    "value": 96.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 94.0,
+    "year": 2025
+   }
+  },
+  "PNG": {
+   "HIV_0000000009": {
+    "value": 62607.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 905847.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 719.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 43.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 45.0,
+    "year": 2025
+   }
+  },
+  "POL": {
+   "MDG_0000000025": {
+    "value": 99.6,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 100.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 94.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 91.0,
+    "year": 2025
+   }
+  },
+  "PRI": {
+   "MDG_0000000025": {
+    "value": 99.8,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 2.0,
+    "year": 2023
+   }
+  },
+  "PRK": {
+   "MALARIA_1STLINE_TREATED": {
+    "value": 4932.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 99.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 99.0,
+    "year": 2025
+   }
+  },
+  "PRT": {
+   "HIV_0000000009": {
+    "value": 45714.0,
+    "year": 2023
+   },
+   "MDG_0000000025": {
+    "value": 98.6,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 30.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 99.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 98.0,
+    "year": 2025
+   }
+  },
+  "PRY": {
+   "HIV_0000000009": {
+    "value": 14588.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 98.2,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 34.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 80.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 90.0,
+    "year": 2025
+   }
+  },
+  "PSE": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 1689.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 99.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 98.0,
+    "year": 2025
+   }
+  },
+  "QAT": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 3359.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 65.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 577.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 100.0,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 9.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 96.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 99.0,
+    "year": 2025
+   }
+  },
+  "ROU": {
+   "HIV_0000000009": {
+    "value": 15895.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 98.4,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 178.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 66.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 66.0,
+    "year": 2025
+   }
+  },
+  "RUS": {
+   "MDG_0000000025": {
+    "value": 99.7,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 21487.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 97.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 97.0,
+    "year": 2025
+   }
+  },
+  "RWA": {
+   "HIV_0000000009": {
+    "value": 220725.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 1331527.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 42.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 95.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 93.0,
+    "year": 2025
+   }
+  },
+  "SAU": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 13294.0,
+    "year": 2024
+   },
+   "HIV_0000000009": {
+    "value": 13389.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 6460.0,
+    "year": 2023
+   },
+   "MDG_0000000025": {
+    "value": 99.6,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 28.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 98.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 99.0,
+    "year": 2025
+   }
+  },
+  "SDN": {
+   "HIV_0000000009": {
+    "value": 11899.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 3819140.0,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 147.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 71.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 68.0,
+    "year": 2025
+   }
+  },
+  "SEN": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 2000.0,
+    "year": 2024
+   },
+   "HIV_0000000009": {
+    "value": 39990.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 350504.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 93.5,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 80.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 91.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 92.0,
+    "year": 2025
+   }
+  },
+  "SGP": {
+   "HIV_0000000009": {
+    "value": 6905.0,
+    "year": 2024
+   },
+   "MDG_0000000025": {
+    "value": 99.5,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 14.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 97.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 97.0,
+    "year": 2025
+   }
+  },
+  "SLB": {
+   "MALARIA_1STLINE_TREATED": {
+    "value": 156745.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 5.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 87.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 78.0,
+    "year": 2025
+   }
+  },
+  "SLE": {
+   "HIV_0000000009": {
+    "value": 77513.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 2050066.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 404.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 91.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 90.0,
+    "year": 2025
+   }
+  },
+  "SLV": {
+   "HIV_0000000009": {
+    "value": 16542.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 98.1,
+    "year": 2021
+   },
+   "TB_c_mdr_tx": {
+    "value": 45.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 99.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 98.0,
+    "year": 2025
+   }
+  },
+  "SMR": {
+   "WHS4_100": {
+    "value": 88.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 85.0,
+    "year": 2025
+   }
+  },
+  "SOM": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 200.0,
+    "year": 2024
+   },
+   "HIV_0000000009": {
+    "value": 5156.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 22984.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 236.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 72.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 61.0,
+    "year": 2025
+   }
+  },
+  "SRB": {
+   "HIV_0000000009": {
+    "value": 2812.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.8,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 3.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 92.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 73.0,
+    "year": 2025
+   }
+  },
+  "SSD": {
+   "HIV_0000000009": {
+    "value": 88128.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 3219798.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 388.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 73.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 72.0,
+    "year": 2025
+   }
+  },
+  "STP": {
+   "HIV_0000000009": {
+    "value": 1007.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 4669.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 2.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 87.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 87.0,
+    "year": 2025
+   }
+  },
+  "SUR": {
+   "HIV_0000000009": {
+    "value": 4070.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 101.0,
+    "year": 2023
+   },
+   "MDG_0000000025": {
+    "value": 100.0,
+    "year": 2021
+   },
+   "TB_c_mdr_tx": {
+    "value": 9.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 80.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 67.0,
+    "year": 2025
+   }
+  },
+  "SVK": {
+   "MDG_0000000025": {
+    "value": 97.2,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 5.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 96.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 94.0,
+    "year": 2025
+   }
+  },
+  "SVN": {
+   "HIV_0000000009": {
+    "value": 862.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 90.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 94.0,
+    "year": 2025
+   }
+  },
+  "SWE": {
+   "HIV_0000000009": {
+    "value": 8385.0,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 9.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 95.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 93.0,
+    "year": 2025
+   }
+  },
+  "SWZ": {
+   "HIV_0000000009": {
+    "value": 203615.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 327.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 93.4,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 97.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 84.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 88.0,
+    "year": 2025
+   }
+  },
+  "SYC": {
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 22.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.8,
+    "year": 2022
+   },
+   "WHS4_100": {
+    "value": 98.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 98.0,
+    "year": 2025
+   }
+  },
+  "SYR": {
+   "HIV_0000000009": {
+    "value": 660.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 31.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 60.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 69.0,
+    "year": 2025
+   }
+  },
+  "TCD": {
+   "HIV_0000000009": {
+    "value": 85682.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 2342521.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 177.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 71.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 68.0,
+    "year": 2025
+   }
+  },
+  "TGO": {
+   "HIV_0000000009": {
+    "value": 94627.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 2132164.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 19.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 90.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 81.0,
+    "year": 2025
+   }
+  },
+  "THA": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 43070.0,
+    "year": 2025
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 16694.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 508619.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 10662.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.6,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 1138.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 92.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 93.0,
+    "year": 2025
+   }
+  },
+  "TJK": {
+   "HIV_0000000009": {
+    "value": 12085.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 97.6,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 348.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 86.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 80.0,
+    "year": 2025
+   }
+  },
+  "TKM": {
+   "MDG_0000000025": {
+    "value": 99.7,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 627.0,
+    "year": 2024
+   },
+   "WHS4_100": {
+    "value": 98.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 98.0,
+    "year": 2025
+   }
+  },
+  "TLS": {
+   "HIV_0000000009": {
+    "value": 1421.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 9.0,
+    "year": 2023
+   },
+   "MDG_0000000025": {
+    "value": 68.5,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 23.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 83.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 61.0,
+    "year": 2025
+   }
+  },
+  "TON": {
+   "WHS4_100": {
+    "value": 94.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 95.0,
+    "year": 2025
+   }
+  },
+  "TTO": {
+   "HIV_0000000009": {
+    "value": 7442.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 100.0,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 1.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 97.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 93.0,
+    "year": 2025
+   }
+  },
+  "TUN": {
+   "HIV_0000000009": {
+    "value": 2578.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 98.0,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 12.0,
+    "year": 2023
+   },
+   "WHS4_100": {
+    "value": 97.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 96.0,
+    "year": 2025
+   }
+  },
+  "TUR": {
+   "TB_c_mdr_tx": {
+    "value": 113.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 94.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 92.0,
+    "year": 2025
+   }
+  },
+  "TUV": {
+   "TB_c_mdr_tx": {
+    "value": 1.0,
+    "year": 2023
+   },
+   "WHS4_100": {
+    "value": 99.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 97.0,
+    "year": 2025
+   }
+  },
+  "TZA": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 581.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 39.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 1561945.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 2729129.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 85.0,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 259.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 83.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 84.0,
+    "year": 2025
+   }
+  },
+  "UGA": {
+   "HEPATITIS_HBV_TREATMENT_NUM": {
+    "value": 6451.0,
+    "year": 2024
+   },
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 282.0,
+    "year": 2025
+   },
+   "HIV_0000000009": {
+    "value": 1319057.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 10943115.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 88.4,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 732.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 97.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 92.0,
+    "year": 2025
+   }
+  },
+  "UKR": {
+   "HEPATITIS_HCV_TREATMENT_INITIATED_NUM": {
+    "value": 12555.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 3504.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 94.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 96.0,
+    "year": 2025
+   }
+  },
+  "URY": {
+   "HIV_0000000009": {
+    "value": 13704.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 100.0,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 13.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 96.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 98.0,
+    "year": 2025
+   }
+  },
+  "USA": {
+   "MDG_0000000025": {
+    "value": 98.8,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 175.0,
+    "year": 2023
+   },
+   "WHS4_100": {
+    "value": 94.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 92.0,
+    "year": 2025
+   }
+  },
+  "UZB": {
+   "HIV_0000000009": {
+    "value": 47277.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 99.0,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 1809.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 98.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 99.0,
+    "year": 2025
+   }
+  },
+  "VCT": {
+   "MDG_0000000025": {
+    "value": 99.0,
+    "year": 2021
+   },
+   "WHS4_100": {
+    "value": 99.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 99.0,
+    "year": 2025
+   }
+  },
+  "VEN": {
+   "HIV_0000000009": {
+    "value": 67778.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 120655.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 84.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 50.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 53.0,
+    "year": 2025
+   }
+  },
+  "VNM": {
+   "HIV_0000000009": {
+    "value": 204469.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 246.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 98.0,
+    "year": 2022
+   },
+   "TB_c_mdr_tx": {
+    "value": 2950.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 97.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 98.0,
+    "year": 2025
+   }
+  },
+  "VUT": {
+   "MALARIA_1STLINE_TREATED": {
+    "value": 2534.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 90.9,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 1.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 77.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 74.0,
+    "year": 2025
+   }
+  },
+  "WSM": {
+   "WHS4_100": {
+    "value": 84.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 76.0,
+    "year": 2025
+   }
+  },
+  "YEM": {
+   "HIV_0000000009": {
+    "value": 5078.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 169373.0,
+    "year": 2022
+   },
+   "MDG_0000000025": {
+    "value": 60.9,
+    "year": 2023
+   },
+   "TB_c_mdr_tx": {
+    "value": 29.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 39.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 41.0,
+    "year": 2025
+   }
+  },
+  "ZAF": {
+   "HIV_0000000009": {
+    "value": 6126381.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 3693.0,
+    "year": 2025
+   },
+   "TB_c_mdr_tx": {
+    "value": 5970.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 65.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 66.0,
+    "year": 2025
+   }
+  },
+  "ZMB": {
+   "HIV_0000000009": {
+    "value": 1244385.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 11241475.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 93.9,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 453.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 91.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 92.0,
+    "year": 2025
+   }
+  },
+  "ZWE": {
+   "HIV_0000000009": {
+    "value": 1235493.0,
+    "year": 2025
+   },
+   "MALARIA_1STLINE_TREATED": {
+    "value": 184054.0,
+    "year": 2025
+   },
+   "MDG_0000000025": {
+    "value": 84.6,
+    "year": 2024
+   },
+   "TB_c_mdr_tx": {
+    "value": 215.0,
+    "year": 2025
+   },
+   "WHS4_100": {
+    "value": 91.0,
+    "year": 2025
+   },
+   "WHS8_110": {
+    "value": 90.0,
+    "year": 2025
+   }
+  }
+ },
+ "data_as_of": "2025",
+ "retrieved_at": "2026-12-31T22:03:31Z",
+ "source_id": "who_stats"
+}

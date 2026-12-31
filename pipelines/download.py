@@ -17,7 +17,7 @@ SITE = "https://sojellymon.github.io/biocapability-atlas/"
 # WHO's dataset terms (clause 5) bar passing the data on to others, and do not clearly cover its prequalification lists.
 # Its lists of regulators state no licence. WHO's website notice covers extracts "for research or private study", not whole lists passed on.
 # The site cites these figures; the download leaves them out and says so.
-WHO_HELD = {"who_uhc", "who_ncd", "who_pq", "who_pir", "who_wla", "who_ml", "who_twla"}
+WHO_HELD = {"who_uhc", "who_ncd", "who_stats", "who_pq", "who_pir", "who_wla", "who_ml", "who_twla"}
 # Sources whose terms are missing, unconfirmed or unclear on passing records on, or which bar republishing. Read from `terms_note`.
 UNCLEAR = {
     # Regulators, ministries, health services and other official or research bodies
@@ -74,8 +74,8 @@ TRADE GROUPS (customs codes, and what they hold)
 
 LEFT OUT
 As we read them, WHO's terms do not let us pass on its datasets. Its service coverage
-index, its survey of treatment availability, its prequalification counts and its
-inspection reports are on the site but not here. Its lists of regulators are left out
+index, its survey of treatment availability, its routine treatment statistics, its
+prequalification counts and its inspection reports are on the site but not here. Its lists of regulators are left out
 too, because its website notice does not clearly cover passing on whole lists. The bands
 take them into account. Records from some other sources are left out because their terms
 do not clearly let us pass them on. In entries.csv, records_left_out counts the records
