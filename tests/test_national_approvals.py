@@ -33,12 +33,23 @@ class NationalApprovals(unittest.TestCase):
         self.assertEqual(national_approvals.canada_products(products, classes), ("2026-03-01", [("A10BA01", "X"), ("A10BA03", "X")]))
 
     def test_records_are_official_approved_only_and_say_the_area_is_read_from_the_code(self):
-        snap = {"source_id": "s", "regulator": "Agency", "page": "https://example.org", "data_as_of": "2026-12-30",
+        snap = {"source_id": "s", "regulator": "Agency", "page": "https://example.org", "basis": "ATC code", "data_as_of": "2026-12-30",
                 "countries": {"CAN": {"area": {"renal": 1}, "examples": {"renal": ["sevelamer"]}}}}
         (row,) = national_approvals.evidence({"CAN": snap})
         self.assertEqual((row["iso3"], row["item"], row["axis"], row["evidence_class"]), ("CAN", "renal", "approved", "official"))
         self.assertIn("1 approved medicine in this area: sevelamer. The area is read from the ATC code", row["summary"])
         self.assertIn("does not show availability", row["summary"])
+
+    def test_names_in_another_language_say_so(self):
+        snap = {"source_id": "s", "regulator": "Agency", "page": "https://example.org", "basis": "drug class", "language": "Spanish", "data_as_of": "2026-12-30",
+                "countries": {"COL": {"area": {"renal": 9}, "examples": {"renal": ["a", "b"]}}}}
+        (row,) = national_approvals.evidence({"COL": snap})
+        self.assertIn("9 approved medicines in this area, such as a and b (Spanish names). The area is read from the drug class Agency gives.", row["summary"])
+
+    def test_singapore_names_lose_strengths_and_equivalents(self):
+        for text, expected in {"DORZOLAMIDE HYDROCHLORIDE 22.26MG EQUIVALENT TO DORZOLAMIDE&&TIMOLOL MALEATE 6.8MG": "DORZOLAMIDE HYDROCHLORIDE and TIMOLOL MALEATE",
+                               "Quetiapine fumarate eqv quetiapine": "Quetiapine fumarate", "ANTI-D (RH)": "ANTI-D", None: ""}.items():
+            self.assertEqual(national_approvals.singapore_name(text), expected)
 
 
 if __name__ == "__main__":

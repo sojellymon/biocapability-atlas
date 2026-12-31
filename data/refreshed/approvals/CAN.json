@@ -1,4 +1,5 @@
 {
+ "basis": "ATC code",
  "countries": {
   "CAN": {
    "area": {
@@ -94,8 +95,9 @@
   }
  },
  "data_as_of": "2026-12-30",
+ "language": "",
  "page": "https://health-products.canada.ca/dpd-bdpp/",
  "regulator": "Health Canada",
- "retrieved_at": "2026-12-31T22:21:33Z",
+ "retrieved_at": "2026-12-31T22:29:09Z",
  "source_id": "health_canada_dpd"
 }

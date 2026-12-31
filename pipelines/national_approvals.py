@@ -1,21 +1,24 @@
-"""Medicines approved by national regulators that publish ATC codes, tallied by therapeutic area.
+"""Medicines approved by national regulators, tallied by therapeutic area.
 
-One reader per country. Each returns the date of the data and a pair of ATC code and medicine name for every
-approved product; atc.py does the rest. Approved says nothing about available or deliverable, or about where a
+One reader per country. Each returns the date of the data and its tally. Where the regulator gives an ATC code
+for each product, atc.py does the rest. Approved says nothing about available or deliverable, or about where a
 medicine is made.
 """
 from __future__ import annotations
 
 import json
+import re
 import sys
 from collections.abc import Callable
+from urllib.parse import urlencode
 
 import atc
-from common import REFRESHED, get_json, now, save_refreshed
+from common import REFRESHED, get_json, get_text, now, save_refreshed
 from insight import join
 
 FOLDER = "approvals"
 Products = tuple[str, list[tuple[str, str]]]
+Tally = tuple[str, dict]
 
 CANADA = "https://health-products.canada.ca/api/drug/"
 
@@ -26,14 +29,41 @@ def canada_products(products: list[dict], classes: list[dict]) -> Products:
             [(c["tc_atc_number"] or "", c["tc_atc"] or "") for c in classes if c["drug_code"] in held])
 
 
-def canada() -> Products:
+def canada() -> Tally:
     products = [p for status in (1, 2) for p in get_json(f"{CANADA}drugproduct/?status={status}&lang=en&type=json")]  # approved, marketed
-    return canada_products(products, get_json(f"{CANADA}therapeuticclass/?lang=en&type=json"))
+    as_of, coded = canada_products(products, get_json(f"{CANADA}therapeuticclass/?lang=en&type=json"))
+    return as_of, atc.tally(coded)
 
 
-# iso3: reader, source id, regulator, page a reader can search
-COUNTRIES: dict[str, tuple[Callable[[], Products], str, str, str]] = {
-    "CAN": (canada, "health_canada_dpd", "Health Canada", "https://health-products.canada.ca/dpd-bdpp/"),
+SINGAPORE = "d_767279312753558cbf19d48344577084"
+SINGAPORE_PAGE = f"https://data.gov.sg/datasets/{SINGAPORE}/view"
+
+
+def singapore_name(ingredients: str | None) -> str:
+    """Active ingredients without strengths or 'equivalent to' notes."""
+    return " and ".join(re.split(r"\s*\d|\s+(?:eqv|eq|equivalent)\b|\s*[(\[]", part.strip(), flags=re.I)[0] for part in (ingredients or "").split("&&"))
+
+
+def singapore() -> Tally:
+    records: dict[int, dict] = {}
+    total = 1
+    while len(records) < total:
+        query = urlencode({"resource_id": SINGAPORE, "limit": 5000, "offset": len(records), "sort": "_id"})
+        got = get_json(f"https://data.gov.sg/api/action/datastore_search?{query}")["result"]
+        total = got["total"]
+        if not got["records"]:
+            raise ValueError(f"only {len(records)} of {total} records returned")
+        records |= {r["_id"]: r for r in got["records"]}
+    changed = re.search(r'dateModified\W+(\d{4}-\d\d-\d\d)', get_text(SINGAPORE_PAGE))  # the records carry no date of their own
+    if not changed:
+        raise ValueError("no date on the dataset page")
+    return changed[1], atc.tally(((r["ATCCode"] or "").replace(" ", ""), singapore_name(r["Activeingredients"])) for r in records.values())
+
+
+# iso3: reader, source id, regulator, page a reader can open, language of the medicine names, what the area is read from
+COUNTRIES: dict[str, tuple[Callable[[], Tally], str, str, str, str, str]] = {
+    "CAN": (canada, "health_canada_dpd", "Health Canada", "https://health-products.canada.ca/dpd-bdpp/", "", "ATC code"),
+    "SGP": (singapore, "hsa_products", "Singapore's Health Sciences Authority", SINGAPORE_PAGE, "", "ATC code"),
 }
 
 
@@ -50,11 +80,12 @@ def evidence(snaps: dict[str, dict]) -> list[dict]:
         c = snap["countries"][iso3]
         for area, n in c["area"].items():
             named = c["examples"][area]
-            eg = f"{', such as' if n > len(named) else ':'} {join(named)}" if named else ""
+            tongue = f" ({snap['language']} names)" if snap.get("language") and named else ""
+            eg = f"{', such as' if n > len(named) else ':'} {join(named)}{tongue}" if named else ""
             out.append({
                 "iso3": iso3, "dimension": "treatment", "item": area, "axis": "approved", "evidence_class": "official",
                 "source_id": snap["source_id"], "record_url": snap["page"], "record_date": snap["data_as_of"], "reviewed_on": "",
-                "summary": f"{snap['regulator']} lists {n} approved medicine{'s' * (n != 1)} in this area{eg}. The area is read from the ATC code {snap['regulator']} gives. "
+                "summary": f"{snap['regulator']} lists {n} approved medicine{'s' * (n != 1)} in this area{eg}. The area is read from the {snap['basis']} {snap['regulator']} gives. "
                            "Each active ingredient or combination counts once. Approval does not show availability.",
             })
     return out
@@ -62,12 +93,12 @@ def evidence(snaps: dict[str, dict]) -> list[dict]:
 
 def main() -> None:
     failed = []
-    for iso3, (read, source_id, regulator, page) in COUNTRIES.items():
+    for iso3, (read, source_id, regulator, page, language, basis) in COUNTRIES.items():
         try:
-            as_of, products = read()
+            as_of, counted = read()
             save_refreshed(f"{FOLDER}/{iso3}.json", {
-                "source_id": source_id, "regulator": regulator, "page": page, "data_as_of": as_of, "retrieved_at": now(),
-                "countries": {iso3: atc.tally(products)} if products else {},
+                "source_id": source_id, "regulator": regulator, "page": page, "language": language, "basis": basis, "data_as_of": as_of, "retrieved_at": now(),
+                "countries": {iso3: counted} if counted["placed"] else {},
             }, size=lambda cs: sum(c["placed"] for c in cs.values()))
         except (Exception, SystemExit) as e:  # one regulator's failure must not stop the others
             print(f"{iso3}: {type(e).__name__}: {e}", file=sys.stderr)
