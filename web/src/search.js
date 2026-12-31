@@ -20,3 +20,31 @@ export function makeSearch(countries) {
     return starts.size === 1 ? [...starts][0] : null;
   };
 }
+
+// Modalities and disease areas by the names people type. Anything else goes through the pipeline's own tag rules (index/topics.json).
+const TOPICS = {
+  'modality/sm_api': 'api|apis|active ingredient|active pharmaceutical ingredient|small molecule|small molecules', 'modality/sm_dp': 'tablets|tablet|capsules|generics|oral solids',
+  'modality/peptide': 'glp 1', 'modality/oligo': 'oligos|oligo|aso|rnai',
+  'modality/mab_mamm': 'mabs|mab|antibodies|antibody|biologics|biosimilars|biosimilar|recombinant proteins|cho', 'modality/protein_micro': 'insulin|microbial|e coli|growth hormone',
+  'modality/adc': 'adc|adcs', 'modality/vaccine': 'vaccines|vaccine', 'modality/mrna': 'mrna|lnp', 'modality/vector': 'viral vectors|vectors|aav|lentivirus',
+  'modality/cell_auto': 'car t|cell therapy|cell therapies', 'modality/cell_allo': 'allogeneic', 'modality/gene': 'gene therapy|crispr|gene editing',
+  'modality/radio': 'radiopharma|radioligands|pet tracers', 'modality/plasma': 'plasma|blood products|albumin', 'modality/fillfinish': 'fill finish|sterile|aseptic|injectables',
+  'treatment/haem_onc': 'blood cancer|leukaemia|lymphoma', 'treatment/solid_onc': 'cancer|oncology|tumours|tumors', 'treatment/infect': 'infection|infections|infectious diseases',
+  'treatment/cardio': 'heart disease', 'treatment/metabolic': 'diabetes|obesity|endocrine', 'treatment/neuro': 'neuroscience|cns', 'treatment/mental': 'psychiatry',
+  'treatment/immuno': 'immunology|inflammation|autoimmune', 'treatment/rare': 'rare disease|rare diseases', 'treatment/ophth': 'eye disease', 'treatment/renal': 'kidney disease',
+  'treatment/maternal': 'pregnancy', 'treatment/gastro': 'liver disease',
+};
+
+export function makeTopics(tax, loadRules) {
+  const exact = new Map();
+  for (const [dim, items] of [['modality', tax.modalities], ['treatment', tax.areas]]) {
+    for (const [k, v] of Object.entries(items)) for (const n of [v.label, ...(TOPICS[`${dim}/${k}`]?.split('|') ?? [])]) exact.set(plain(n), `${dim}/${k}`);
+  }
+  return async (typed) => {
+    const q = plain(typed);
+    if (!q) return null;
+    if (exact.has(q)) return exact.get(q);
+    const rules = await loadRules();
+    return Object.keys(rules).find((k) => new RegExp(rules[k], 'i').test(typed)) ?? null;
+  };
+}

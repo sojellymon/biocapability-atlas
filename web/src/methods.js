@@ -1,5 +1,5 @@
 // How the atlas works, in plain words. Numbers come from the data file, so this page cannot drift from the rules.
-import { day, esc } from './text.js';
+import { day, esc, reportLink } from './text.js';
 
 const table = (heads, rows) => `<div class="scroll"><table><thead><tr>${heads.map((h) => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(([first, ...rest]) => `<tr><th scope="row">${first}</th>${rest.map((x) => `<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 
@@ -74,6 +74,9 @@ export function renderMethods(el, atlas, onBack) {
     <p>Rates are compared with the typical country in the region: the middle one when its countries are put in order, so a few very large countries do not set the mark. A region needs at least ${rules.region_countries ?? 5} countries with enough trials. Otherwise the comparison is worldwide.</p>` : ''}
 
     ${bands(atlas)}
+
+    <h3>Report a mistake or suggest a source</h3>
+    <p>${reportLink('the atlas', [], 'Open an issue on GitHub')}. It is public and needs a free account. A link to a public record helps most.</p>
 
     <h3>Known bias</h3>
     <ul>

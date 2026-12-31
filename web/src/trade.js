@@ -99,10 +99,11 @@ export function lines(atlas, c, iso3, layer, centre) {
   const [, group, way] = layer.id.split('/'), f = flow(atlas, c, group, way), here = centre(iso3);
   const drawnTo = !f || !here ? [] : f.partners.map((p) => [p, centre(p.iso3)]).filter(([, at]) => at);
   return { type: 'FeatureCollection', features: drawnTo.flatMap(([p, at]) => {
-    const path = way === 'imports' ? arc(at, here) : arc(here, at), half = Math.ceil(path.length / 2);
+    const path = way === 'imports' ? arc(at, here) : arc(here, at), last = path.length - 1;
     const width = WIDTHS.find(([least]) => share(f, p) >= least)[1];
-    // Arrowheads sit on the partner's half, where lines are furthest apart.
-    return [['line', path], ['head', way === 'imports' ? path.slice(0, half) : path.slice(-half)]]
+    // Arrowheads sit towards the partner, where lines are furthest apart, but near enough to stay in sight on a long line.
+    const away = Math.min(Math.round(last * 0.7), 15), at0 = way === 'imports' ? last - away : away, reach = Math.min(at0, last - at0);
+    return [['line', path], ['head', path.slice(at0 - reach, at0 + reach + 1)]]
       .map(([kind, coordinates]) => ({ type: 'Feature', properties: { kind, width }, geometry: { type: 'LineString', coordinates } }));
   }) };
 }
