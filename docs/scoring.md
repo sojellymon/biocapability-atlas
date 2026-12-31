@@ -88,6 +88,10 @@ The average pools every country's trial listings, so a trial run in ten countrie
 
 `pipelines/trends.py` counts drug and biologic trials by the year they started, for the last ten full years, whatever their status now except withdrawn. The profile compares the last three years with the first three, which needs 20 trials in the first three. The comparison figure pools every country's listings. Recent years can still rise through late registration, and a change in registration habits can look like a change in research.
 
+### Per million people
+
+Open trials are divided by the World Bank's latest mid-year population. The rate needs 20 trials, like any percentage. The pooled figure divides every country's listings by the combined population, so a trial in ten countries counts ten times. Small countries that join many multi-country trials will look high. Taiwan has no World Bank figure, so it has no rate.
+
 ## Methods page
 
 The site's methods page repeats these rules in plain words and takes its numbers from `taxonomy.json`. When a method change moves figures without new evidence, add a line at the top of `data/curated/changes.csv`; the page lists it under "What changed".
