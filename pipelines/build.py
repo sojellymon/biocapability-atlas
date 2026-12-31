@@ -10,9 +10,11 @@ from __future__ import annotations
 import json
 import re
 from collections import defaultdict
+from collections.abc import Iterator
 from datetime import date
 from urllib.parse import urlencode
 
+import companies
 import download
 import ema_sites
 import fda_labels
@@ -311,6 +313,14 @@ def files(atlas: dict) -> dict[str, dict]:
     return {"atlas.json": shared} | {f"country/{k}.json": c for k, c in atlas["countries"].items()} | {f"index/{k}.json": x for k, x in atlas["indexes"].items()}
 
 
+def maker_records() -> Iterator[tuple]:
+    """Companies named as makers, from the source that names them. The source is checked as live in build()."""
+    for name, records in (("ema_sites", companies.ema_records),):
+        path = REFRESHED / f"{name}.json"
+        if path.exists():
+            yield from records(json.loads(path.read_text(encoding="utf-8")))
+
+
 def build(today: date) -> dict:
     tax = taxonomy()
     places = rows("countries.csv")
@@ -397,6 +407,13 @@ def build(today: date) -> dict:
         as_of[trade["source_id"]] = trade["data_as_of"]
     for e in evidence:
         as_of[e["source_id"]] = max(as_of.get(e["source_id"], ""), e["record_date"]) or "undated"
+    makers = companies.by_country(maker_records(), companies.Names(rows("company_names.csv")))
+    named: dict[str, list[str]] = defaultdict(list)
+    for iso3, found in makers.items():
+        out[iso3]["companies"] = found
+        for x in found:
+            named[x["name"]].append(iso3)
+
     return {
         "built_at": now(),
         "taxonomy": tax,
@@ -412,7 +429,8 @@ def build(today: date) -> dict:
         "countries": out,
         # Shared look-ups by name, each published as index/NAME.json. The trial tag rules also let the search box place a product or disease.
         "indexes": {"topics": {f"{dimension}/{k}": v["match"] for dimension, group in (("modality", "modalities"), ("treatment", "areas"))
-                               for k, v in tax[group].items() if v.get("match")}},
+                               for k, v in tax[group].items() if v.get("match")},
+                    "companies": dict(sorted(named.items()))},
     }
 
 

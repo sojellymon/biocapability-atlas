@@ -1,2 +1,2 @@
 source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
-ema_sites,EMA product information: makers of biological active substances,https://www.ema.europa.eu/en/medicines/download-medicine-data,continuous,quarterly manual,live,"Same legal notice as the medicines list: reuse allowed if EMA is acknowledged. Country counts only; never publish names or addresses. EMA limits fast downloads",
+ema_sites,EMA product information: makers of biological active substances,https://www.ema.europa.eu/en/medicines/download-medicine-data,continuous,quarterly manual,live,"Same legal notice as the medicines list: reuse allowed if EMA is acknowledged. Company names and countries only, never addresses (owner agreed to names 2026-12-31). EMA limits fast downloads",

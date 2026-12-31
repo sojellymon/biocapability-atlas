@@ -10,7 +10,7 @@
 
 ## The download
 
-`pipelines/download.py` puts every live source's records in the download, except those in `HELD_BACK`. Before setting a source live, check that its terms allow passing the data on. If they do not, or are unclear, add it to `HELD_BACK`. WHO's datasets are held back because clause 5 of [WHO's dataset terms](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions) appears to bar transferring the data to a third party.
+`pipelines/download.py` puts every live source's records in the download, except those in `HELD_BACK`. Before setting a source live, check that its terms allow passing the data on. If they do not, or are unclear, add it to `HELD_BACK`. WHO's datasets are held back because clause 5 of [WHO's dataset terms](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions) appears to bar transferring the data to a third party. Its lists of regulators carry no licence, and its [website notice](https://www.who.int/about/policies/copyright-notice) says extracts "may be reviewed, reproduced or translated for research or private study", with written permission needed for substantial portions, so they are held back too. Some regulator, news and research sites are held back because their terms are missing, unclear or bar republishing. `UNCLEAR` in that file lists them. Take one off when its terms are confirmed.
 
 ## What each source can prove
 
@@ -24,7 +24,7 @@
 | ClinicalTrials.gov, ICTRP | Clinical research activity | Local manufacturing |
 | OpenAlex | Research articles by modality and author country, last 24 months | Manufacturing, treatment or clinical activity; phrase matches, not checked for accuracy |
 | WHO prequalification lists | Manufacturing of prequalified medicines and APIs, by country; vaccine makers' home country or regulator | Capacity; products outside WHO's priority list; every site of a maker, because one product page is read per maker |
-| EMA product information, Annex II | Countries where the active substances of EU-authorised biologics are made | Drug product, scale, current output, or anything about small molecules, oligonucleotides and radiopharmaceuticals |
+| EMA product information, Annex II | Countries where the active substances of EU-authorised biologics are made, and the companies named as makers | Drug product, scale, current output, or anything about small molecules, oligonucleotides and radiopharmaceuticals |
 | FDA drug labels (openFDA) | That a current US prescription label names a country as where a medicine is made or originates | Which manufacturing step, scale, or anything about medicines not sold in the US. Many labels name no country, so absence means nothing |
 | FDA approvals (openFDA: Drugs@FDA joined to labels) | Prescription medicines approved in the US, by area named on the label | Availability or manufacturing. No vaccines, only some cell, gene and plasma products, and no medicines sold only as generics |
 | EMA centrally authorised medicines | Medicines approved across the EU and EEA, by area | National authorisations, availability, delivery or manufacturing |

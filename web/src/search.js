@@ -35,6 +35,17 @@ const TOPICS = {
   'treatment/maternal': 'pregnancy', 'treatment/gastro': 'liver disease',
 };
 
+// Companies named as makers, by the start of a word in the name. Gives [name, countries] pairs.
+export function makeCompanies(loadNames) {
+  return async (typed) => {
+    const q = plain(typed);
+    if (q.length < 3) return [];
+    const all = Object.entries(await loadNames()).map(([name, places]) => ({ name, places, key: plain(name) }));
+    const exact = all.filter((x) => x.key === q);
+    return (exact.length ? exact : all.filter((x) => ` ${x.key}`.includes(` ${q}`))).map((x) => [x.name, x.places]);
+  };
+}
+
 export function makeTopics(tax, loadRules) {
   const exact = new Map();
   for (const [dim, items] of [['modality', tax.modalities], ['treatment', tax.areas]]) {

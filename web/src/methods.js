@@ -59,7 +59,7 @@ export function renderMethods(el, atlas, onBack) {
       <li>US-registered sites are counted, but registration names no modality and is not approval.</li>
       <li>EU-wide approvals are shared by 30 countries, so they are labelled and left out of a country’s own evidence.</li>
       <li>US approvals come from FDA’s own lists and count each active ingredient or combination once. EMA’s list counts each product, so the two totals cannot be compared. Vaccines are missing from the FDA source, cell, gene and plasma products are only partly covered, and medicines sold only as generics are left out.</li>
-      <li>Everything is at country level. No cities, site names or site capacity are shown.</li>
+      <li>Everything is at country level. No cities or site names are shown. Companies are named under a country only where a source names them as makers, and the names never change a grade or band.</li>
     </ul>
 
     <h3>How trials are counted</h3>
@@ -81,7 +81,7 @@ export function renderMethods(el, atlas, onBack) {
     <ul>
       <li>The atlas’s own work, meaning its grades, bands, summaries and selection, is under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>. Reuse it with credit, but not commercially.</li>
       <li>Facts and figures from the sources stay under each source’s own terms, which the download lists. Trade figures are from CEPII’s BACI, under the <a href="https://www.data.gouv.fr/pages/legal/licences/etalab-2-0" target="_blank" rel="noopener">Etalab Open Licence 2.0</a>.</li>
-      <li>As we read them, WHO’s terms do not let us pass on its datasets. Its service coverage index, treatment survey and prequalification counts are shown here but left out of the download.</li>
+      <li>As we read them, WHO’s terms do not clearly let us pass on its data. Its service coverage index, treatment survey, prequalification counts, inspection reports and lists of regulators are shown here but left out of the download. So are records from sources whose terms do not clearly let us pass them on.</li>
     </ul>
 
     <h3>Report a mistake or suggest a source</h3>

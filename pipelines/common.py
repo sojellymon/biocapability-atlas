@@ -106,7 +106,7 @@ def fetch(url: str, accept: str, tries: int = 4) -> bytes:
         except urllib.error.HTTPError as e:
             if e.code not in (429, 500, 502, 503, 504) or attempt == tries - 1:
                 raise
-        except (urllib.error.URLError, TimeoutError):
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
             if attempt == tries - 1:
                 raise
         time.sleep(5 * 2**attempt)
