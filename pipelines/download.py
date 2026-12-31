@@ -23,10 +23,12 @@ UNCLEAR = {
     # Regulators, ministries, health services and other official or research bodies
     "cchen", "cgtc_gmp", "chai_rvmc", "cofepris", "eda_licensing", "equinet", "fda_ghana", "hse_nccp", "moph_lbn", "nhse_cart",
     "nmrc_hematology", "ohri", "who_emro", "who_opt",
+    "akppm", "almbih", "amdm", "gov_uz", "tkm_gov", "ugd_eprints",
     # News sites and companies
     "ada_derana", "beninwebtv", "business_in_cameroon", "el_peruano", "financial_afrik", "gulf_news", "gulf_times", "jw_therapeutics",
     "kuwait_times", "lusaka_times", "manila_bulletin", "marcopolis", "morocco_world_news", "myanmar_itv", "namibian", "news_of_bahrain",
     "pharmvestnik", "phnom_penh_post", "times_of_oman", "vientiane_times",
+    "alkaloid", "bm_ge", "ca_light", "caliber_az", "cyprus_mail", "eciks", "icosagen", "kg24", "moldpres", "uzdaily",
     # Journals with no open licence found, or a conflicting one
     "ajtmh", "gabi", "health_physics", "intqhc", "jopp", "mjpms",
 }
