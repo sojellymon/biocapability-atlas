@@ -8,23 +8,32 @@ const PHASES = { EARLY_PHASE1: 'Early phase 1', PHASE1: 'Phase 1', PHASE2: 'Phas
 
 const chip = (tax, tier, key) => {
   const inner = `<i></i>${esc(tier === 'NA' ? 'Not assessed' : tax.tiers[tier].label)}`;
-  return key ? `<button class="chip ${tier}" data-key="${esc(key)}">${inner}</button>` : `<span class="chip ${tier}">${inner}</span>`;
+  return key ? `<button class="chip ${tier}" data-key="${esc(key)}" aria-expanded="false">${inner}</button>` : `<span class="chip ${tier}">${inner}</span>`;
 };
 
+// Rows with evidence make the table; trial-only rows and untouched axes fold away but stay named.
 function matrix(atlas, c, dimension, items, axes) {
   const tax = atlas.taxonomy;
   const cell = (item, axis) => c.cells?.[`${dimension}/${item}/${axis}`];
   const all = Object.keys(items);
   const trials = (i) => c.activity?.[`${dimension}/${i}`];
-  const seen = all.filter((i) => trials(i) || Object.keys(axes).some((a) => cell(i, a)));
-  const rest = all.filter((i) => !seen.includes(i));
-  const head = `<thead><tr><th></th><th scope="col">Research activity</th>${Object.values(axes).map((a) => `<th scope="col">${esc(a)}</th>`).join('')}</tr></thead>`;
-  const body = seen.map((i) => `<tr><th scope="row">${esc(items[i].label)}</th><td>${trials(i) ? `${esc(tax.activity_bands[trials(i).band].label)} <span class="muted">(${trials(i).trials.toLocaleString('en-GB')})</span>` : `<span class="muted">${dimension === 'modality' && !items[i].tracked ? 'Not tracked' : 'None listed'}</span>`}</td>${Object.keys(axes).map((a) => {
+  const band = (i) => (trials(i) ? `${esc(tax.activity_bands[trials(i).band].label)} <span class="muted">(${trials(i).trials.toLocaleString('en-GB')})</span>`
+    : `<span class="muted">${dimension === 'modality' && !items[i].tracked ? 'Not tracked' : 'None listed'}</span>`);
+  const assessed = all.filter((i) => Object.keys(axes).some((a) => cell(i, a)));
+  const researched = all.filter((i) => !assessed.includes(i) && trials(i));
+  const rest = all.filter((i) => !assessed.includes(i) && !trials(i));
+  const shown = Object.keys(axes).filter((a) => assessed.some((i) => cell(i, a)));
+  const hidden = Object.keys(axes).filter((a) => !shown.includes(a));
+  const what = dimension === 'modality' ? 'Modality' : 'Area';
+  const body = assessed.map((i) => `<tr><th scope="row">${esc(items[i].label)}</th>${shown.map((a) => {
     const x = cell(i, a);
     return `<td>${x ? chip(tax, x.tier, `${dimension}/${i}/${a}`) : '<span class="muted">Not assessed</span>'}</td>`;
-  }).join('')}</tr>`).join('');
-  return `${seen.length ? `<div class="scroll"><table>${head}<tbody>${body}</tbody></table></div>` : ''}
-    ${rest.length ? `<details><summary class="muted">${seen.length ? `${rest.length} more` : `All ${rest.length}`} with nothing recorded yet</summary><p class="muted">${rest.map((i) => esc(items[i].label)).join(', ')}</p></details>` : ''}`;
+  }).join('')}<td>${band(i)}</td></tr>`).join('');
+  return `${assessed.length ? `<div class="scroll"><table class="cells"><thead><tr><th scope="col">${what}</th>${shown.map((a) => `<th scope="col">${esc(axes[a])}</th>`).join('')}<th scope="col">Research activity</th></tr></thead><tbody>${body}</tbody></table></div>
+      ${hidden.length ? `<p class="muted">Not assessed for any ${what.toLowerCase()}: ${hidden.map((a) => esc(axes[a])).join(', ')}.</p>` : ''}`
+    : `<p>Not assessed for any ${what.toLowerCase()} yet.</p>`}
+    ${researched.length ? `<details><summary>${researched.length} ${assessed.length ? 'more ' : ''}with trials only, not assessed</summary><table><thead><tr><th scope="col">${what}</th><th scope="col">Research activity</th></tr></thead><tbody>${researched.map((i) => `<tr><th scope="row">${esc(items[i].label)}</th><td>${band(i)}</td></tr>`).join('')}</tbody></table></details>` : ''}
+    ${rest.length ? `<details><summary class="muted">${rest.length === all.length ? `All ${rest.length}` : `${rest.length} more`} with nothing recorded yet</summary><p class="muted">${rest.map((i) => esc(items[i].label)).join(', ')}</p></details>` : ''}`;
 }
 
 function bars(counts, label, total, order) {
@@ -53,8 +62,7 @@ export function renderPanel(el, atlas, iso3, onClose) {
       <p class="muted">Sites registered with FDA to supply the US, human or animal drugs. Registration is not FDA approval and shows no modality. Sites serving only other markets are not in this list.</p>` : ''}
     <h3>Treatment</h3>
     ${matrix(atlas, c, 'treatment', tax.areas, tax.treatment_axes)}
-    <div id="evidence" hidden></div>
-    <div class="key">${['T1', 'T2', 'T3', 'T0'].map((k) => chip(tax, k)).join('')}</div>
+    <div class="key">${['T1', 'T2', 'T3', 'T0', 'NA'].map((k) => chip(tax, k)).join('')}</div>
     <h3>Clinical trials</h3>
     ${t?.total ? `<p>${t.total.toLocaleString('en-GB')} open drug and biologic trials list a site here. ${t.recruiting.toLocaleString('en-GB')} are recruiting and ${t.industry.toLocaleString('en-GB')} (${Math.round((100 * t.industry) / t.total)}%) are led by industry.</p>
       <details open><summary>By phase</summary>${bars(t.phase, (k) => PHASES[k] ?? k, t.total, Object.keys(PHASES))}</details>
@@ -69,19 +77,26 @@ export function renderPanel(el, atlas, iso3, onClose) {
   el.hidden = false;
   el.scrollTop = 0;
   el.querySelector('#close').onclick = onClose;
-  const box = el.querySelector('#evidence');
   for (const b of el.querySelectorAll('button.chip')) {
     b.onclick = () => {
+      const wasOpen = b.getAttribute('aria-expanded') === 'true';
+      el.querySelector('tr.evidence')?.remove();
+      el.querySelectorAll('button.chip').forEach((o) => o.setAttribute('aria-expanded', 'false'));
+      if (wasOpen) return;
+      const row = b.closest('tr');
       const x = c.cells[b.dataset.key];
       const [dim, item, axis] = b.dataset.key.split('/');
       const items = dim === 'modality' ? tax.modalities : tax.areas;
       const axes = dim === 'modality' ? tax.modality_axes : tax.treatment_axes;
-      box.innerHTML = `<strong>${esc(items[item].label)}, ${esc(axes[axis])}: ${esc(tax.tiers[x.tier].label)}</strong>
+      const detail = document.createElement('tr');
+      detail.className = 'evidence';
+      detail.innerHTML = `<td colspan="${row.cells.length}"><strong>${esc(items[item].label)}, ${esc(axes[axis])}: ${esc(tax.tiers[x.tier].label)}</strong>
         <div class="muted">${esc(tax.tiers[x.tier].meaning)}.${x.confidence ? ` Confidence: ${x.confidence.toLowerCase()}.` : ''}</div>
         ${x.evidence.length ? `<ul>${x.evidence.map((e) => `<li>${esc(e.summary)} <a href="${esc(e.record_url)}" target="_blank" rel="noopener">Record</a>
-          <div class="muted">${e.record_date ? `Dated ${esc(day(e.record_date))}${e.lapsed ? ', past its shelf life' : ''}` : 'Undated'}. ${{ official: 'Official record', proxy: 'Indirect evidence', announcement: 'Announcement' }[e.evidence_class]}.${e.reviewed_on ? ` Checked by a person ${esc(day(e.reviewed_on))}.` : ''}</div></li>`).join('')}</ul>` : `<p>Searched ${esc(day(x.searched_on))}; nothing found.</p>`}`;
-      box.hidden = false;
-      box.scrollIntoView({ block: 'nearest' });
+          <div class="muted">${e.record_date ? `Dated ${esc(day(e.record_date))}${e.lapsed ? ', past its shelf life' : ''}` : 'Undated'}. ${{ official: 'Official record', proxy: 'Indirect evidence', announcement: 'Announcement' }[e.evidence_class]}.${e.reviewed_on ? ` Checked by a person ${esc(day(e.reviewed_on))}.` : ''}</div></li>`).join('')}</ul>` : `<p>Searched ${esc(day(x.searched_on))}; nothing found.</p>`}</td>`;
+      row.after(detail);
+      b.setAttribute('aria-expanded', 'true');
+      detail.scrollIntoView({ block: 'nearest' });
     };
   }
 }
