@@ -224,7 +224,8 @@ def build(today: date) -> dict:
         as_of[e["source_id"]] = max(as_of.get(e["source_id"], ""), e["record_date"]) or "undated"
     return {
         "built_at": now(),
-        "taxonomy": {k: v for k, v in tax.items() if k != "shelf_life_months"},
+        "taxonomy": tax,
+        "changes": rows("changes.csv"),
         "sources": {k: {"name": v["name"], "url": v["url"], "cadence": v["cadence"], "data_as_of": as_of.get(k, "")}
                     for k, v in sources.items() if v["status"] == "live"},
         "average": avg,
