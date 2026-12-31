@@ -30,7 +30,7 @@
   },
   "areas": {
     "haem_onc": {"label": "Haematological cancers", "icd11": "2", "match": "leuk(a)?emia|lymphoma|myeloma|myelodysplas|myelofibrosis"},
-    "solid_onc": {"label": "Solid tumours", "icd11": "2", "match": "carcinoma|sarcoma|melanoma|glioma|glioblastoma|neuroblastoma|mesothelioma|solid tumou?r|metasta|(breast|lung|prostate|colorectal|colon|rectal|gastric|pancreatic|ovarian|cervical|liver|bladder|kidney|thyroid|brain|esophageal|endometrial|head and neck) (cancer|neoplasm|tumou?r)"},
+    "solid_onc": {"label": "Solid tumours", "icd11": "2", "match": "carcinoma|sarcoma|melanoma|glioma|glioblastoma|neuroblastoma|mesothelioma|solid tumou?r|metasta|(breast|lung|prostate|prostatic|colorectal|colon|rectal|gastric|pancreatic|ovarian|cervical|liver|bladder|kidney|thyroid|brain|esophageal|endometrial|head and neck) (cancer|neoplasm|tumou?r)"},
     "infect": {"label": "Infectious disease", "icd11": "1", "match": "infection|\\bhiv\\b|tubercul|malaria|hepatitis [bcd]|covid|influenza|sepsis|dengue|pneumonia|\\brsv\\b"},
     "cardio": {"label": "Cardiovascular", "icd11": "11", "match": "heart|cardi|coronary|hypertension|atrial|stroke|thrombo|atheroscl"},
     "metabolic": {"label": "Metabolic and endocrine", "icd11": "5", "match": "diabet|obes|dyslipid|cholesterol|thyroid(itis)?\\b(?! cancer)|metabolic"},
@@ -40,7 +40,7 @@
     "immuno": {"label": "Immunology and inflammation", "icd11": "4", "match": "rheumatoid|psoria|lupus|crohn|ulcerative colitis|dermatitis|spondyl|inflammatory bowel"},
     "rare": {"label": "Rare and genetic", "icd11": "cross-cutting", "match": "h(a)?emophilia|sickle cell|thalass|cystic fibrosis|muscular dystrophy|spinal muscular|lysosomal|fabry|gaucher|pompe"},
     "ophth": {"label": "Ophthalmology", "icd11": "9", "match": "macular|retin|glaucoma|cataract|myopia|uveitis|dry eye"},
-    "renal": {"label": "Renal", "icd11": "16", "match": "kidney (disease|failure|injury|transplant)|nephro|nephritis|dialysis|renal (disease|failure|insufficiency)"},
+    "renal": {"label": "Renal", "icd11": "16", "match": "kidney (disease|failure|injury|transplant)|nephro|nephritis|dialysis|\\brenal (disease|failure|insufficiency)"},
     "maternal": {"label": "Maternal and neonatal", "icd11": "18-19", "match": "pregnan|preeclampsia|preterm|neonat|postpartum|labou?r pain"},
     "gastro": {"label": "Gastrointestinal and hepatic", "icd11": "13", "match": "cirrhosis|\\bnash\\b|\\bmash\\b|fatty liver|irritable bowel|gastr(itis|oparesis)|reflux"}
   }

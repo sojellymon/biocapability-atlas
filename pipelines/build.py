@@ -30,6 +30,19 @@ def activity(trials: dict, bands: list[dict]) -> dict[str, dict]:
     return out
 
 
+EMA_PAGE = "https://www.ema.europa.eu/en/medicines/download-medicine-data"
+
+
+def ema_evidence(snap: dict) -> list[dict]:
+    """One official record per EEA country and area for the approved axis, from the EMA snapshot."""
+    return [{
+        "iso3": iso3, "dimension": "treatment", "item": area, "axis": "approved", "evidence_class": "official",
+        "source_id": snap["source_id"], "record_url": EMA_PAGE, "record_date": snap["data_as_of"], "reviewed_on": "",
+        "summary": f"{n} medicine{'s' * (n != 1)} authorised centrally by the European Commission, listed by EMA, match this area by keyword. "
+                   "The authorisation applies across the EU and EEA. It does not show local availability.",
+    } for iso3, c in snap["countries"].items() for area, n in c["area"].items()]
+
+
 def score(items: list[dict], searched: bool, today: date, shelf: dict[str, int]) -> dict:
     """Tier for one cell. The rules are written out in docs/scoring.md; keep the two in step."""
     if not items:
@@ -86,12 +99,21 @@ def build(today: date) -> dict:
     countries = {r["iso3"]: r["name"] for r in rows("countries.csv")}
     sources = {r["source_id"]: r for r in rows("sources.csv")}
     evidence, searched, regulatory = rows("evidence.csv"), rows("searched.csv"), rows("regulatory.csv")
-    validate(evidence, searched, regulatory, tax, set(countries), sources)
 
     refreshed = {}
     for key in ("trials", "uhc"):
         path = REFRESHED / f"{key}.json"
         refreshed[key] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+
+    ema = REFRESHED / "ema.json"
+    snapshots = dict(refreshed)
+    if ema.exists():
+        snapshots["ema"] = json.loads(ema.read_text(encoding="utf-8"))
+        evidence = evidence + ema_evidence(snapshots["ema"])
+    validate(evidence, searched, regulatory, tax, set(countries), sources)
+    for name, snap in snapshots.items():
+        if snap and sources.get(snap["source_id"], {}).get("status") != "live":
+            raise SystemExit(f"{name}.json: source {snap['source_id']!r} is not live")
 
     cells: dict[str, dict[str, list]] = defaultdict(lambda: defaultdict(list))
     for e in evidence:
@@ -122,7 +144,7 @@ def build(today: date) -> dict:
         out[iso3] = c
 
     as_of = {r["source_id"]: r["data_as_of"] for r in regulatory}
-    as_of |= {s["source_id"]: s["data_as_of"] for s in refreshed.values() if s}
+    as_of |= {s["source_id"]: s["data_as_of"] for s in snapshots.values() if s}
     for e in evidence:
         as_of[e["source_id"]] = max(as_of.get(e["source_id"], ""), e["record_date"]) or "undated"
     return {

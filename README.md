@@ -35,6 +35,7 @@ Needs Python 3.11 or later and Node 22 or later.
 ```
 python pipelines/ctgov.py       # optional: live trial counts
 python pipelines/who_uhc.py     # optional: WHO coverage index
+python pipelines/ema.py         # optional: EMA approvals
 python pipelines/build.py
 cd web && npm install && npm run dev
 ```

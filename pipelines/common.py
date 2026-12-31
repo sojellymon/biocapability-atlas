@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 import time
 import urllib.error
 import urllib.request
@@ -27,6 +28,10 @@ def rows(name: str) -> list[dict[str, str]]:
 
 def taxonomy() -> dict:
     return json.loads((CURATED / "taxonomy.json").read_text(encoding="utf-8"))
+
+
+def matcher(group: dict) -> dict[str, re.Pattern[str]]:
+    return {k: re.compile(v["match"], re.I) for k, v in group.items() if v.get("match")}
 
 
 def get_json(url: str, tries: int = 4) -> dict:

@@ -31,6 +31,8 @@ Confidence is high for a T1 record up to 12 months old, medium for an older T1 a
 
 Tiers are recalculated at each build, so evidence ages without anyone editing it. The panel marks records past their shelf life.
 
+Some official records are written by a connector, not by hand. EMA's list of centrally authorised medicines fills the approved axis for the 30 EU and EEA countries, with areas matched by keyword.
+
 ## Research activity
 
 Each modality and therapeutic area also has a band for open trials with a site in the country: Low (1 to 9), Medium (10 to 99) or High (100 or more). The bands are fixed so that a country's band does not move because another country changed. They are set in `activity_bands` in `taxonomy.json`.

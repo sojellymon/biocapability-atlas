@@ -6,13 +6,12 @@ indicative and say nothing about where a product is made.
 """
 from __future__ import annotations
 
-import re
 import time
 import urllib.parse
 from collections import Counter
 from collections.abc import Iterable, Iterator
 
-from common import get_json, now, rows, save_refreshed, taxonomy
+from common import get_json, matcher, now, rows, save_refreshed, taxonomy
 
 BASE = "https://clinicaltrials.gov/api/v2"
 STATUSES = "RECRUITING|NOT_YET_RECRUITING|ENROLLING_BY_INVITATION|ACTIVE_NOT_RECRUITING"
@@ -38,10 +37,6 @@ ALIASES = {
 
 def country_lookup() -> dict[str, str]:
     return {r["name"].lower(): r["iso3"] for r in rows("countries.csv")} | ALIASES
-
-
-def matcher(group: dict) -> dict[str, re.Pattern[str]]:
-    return {k: re.compile(v["match"], re.I) for k, v in group.items() if v.get("match")}
 
 
 def fetch() -> Iterator[dict]:

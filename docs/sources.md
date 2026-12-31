@@ -16,6 +16,7 @@
 | MHRA-GMDP, EudraGMDP | Licensed manufacturing activity | Capacity, utilisation, often the exact modality |
 | FDA DECRS | A site is registered to supply the US | Modality or scale |
 | ClinicalTrials.gov, ICTRP | Clinical research activity | Local manufacturing |
+| EMA centrally authorised medicines | Medicines approved across the EU and EEA, by area | National authorisations, availability, delivery or manufacturing |
 | FACT, JACIE, health-service lists | Centres designated or accredited for cell therapy | Patient throughput |
 | EFPIA W.A.I.T. | Availability of new medicines in Europe | Anything outside Europe |
 | WHO service coverage index | General health-system context | Specialist or biotech capability |

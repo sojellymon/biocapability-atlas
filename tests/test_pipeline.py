@@ -11,6 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipelines"))
 import build  # noqa: E402
 import common  # noqa: E402
 import ctgov  # noqa: E402
+import ema  # noqa: E402
 import who_uhc  # noqa: E402
 from common import rows, taxonomy  # noqa: E402
 
@@ -91,7 +92,22 @@ class Activity(unittest.TestCase):
         with_trials = [c for c in atlas["countries"].values() if c.get("activity")]
         self.assertGreater(len(with_trials), 100)
         curated = {r["iso3"] for r in rows("evidence.csv") + rows("searched.csv")}
-        self.assertEqual({k for k, c in atlas["countries"].items() if c.get("cells")}, curated)
+        self.assertEqual({k for k, c in atlas["countries"].items() if c.get("cells")}, curated | set(ema.EEA))
+
+
+class Ema(unittest.TestCase):
+    def test_only_authorised_human_medicines_count(self):
+        def med(area, status="Authorised", category="Human"):
+            return {"category": category, "medicine_status": status, "therapeutic_area_mesh": area}
+        got = ema.tally([med("Psoriasis;Diabetes Mellitus"), med("Psoriasis", "Withdrawn"), med("Psoriasis", category="Veterinary"), med("")])
+        self.assertEqual(got, {"total": 2, "area": {"immuno": 1, "metabolic": 1}})
+
+    def test_fills_the_approved_axis_only(self):
+        snap = {"source_id": "ema_medicines", "data_as_of": "2026-12-31", "countries": {"FRA": {"total": 1, "area": {"immuno": 1}}}}
+        (row,) = build.ema_evidence(snap)
+        self.assertEqual((row["iso3"], row["item"], row["axis"], row["evidence_class"]), ("FRA", "immuno", "approved", "official"))
+        self.assertEqual(len(set(ema.EEA)), 30)
+        self.assertNotIn("GBR", ema.EEA)
 
 
 class Snapshots(unittest.TestCase):

@@ -24,6 +24,9 @@ jobs:
       - id: uhc
         continue-on-error: true
         run: python pipelines/who_uhc.py
+      - id: ema
+        continue-on-error: true
+        run: python pipelines/ema.py
       - run: python -m unittest discover -s tests && python pipelines/build.py
       - name: Publish
         env:
@@ -38,5 +41,5 @@ jobs:
           # A push made with the job's own token does not trigger the deploy workflow.
           gh workflow run deploy.yml --ref main
       - name: Report failed sources
-        if: steps.trials.outcome == 'failure' || steps.uhc.outcome == 'failure'
+        if: steps.trials.outcome == 'failure' || steps.uhc.outcome == 'failure' || steps.ema.outcome == 'failure'
         run: echo "::error::A source failed; see the steps above. Its previous snapshot was kept." && exit 1
