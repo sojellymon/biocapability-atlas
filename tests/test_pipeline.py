@@ -433,6 +433,13 @@ class BatchFiles(unittest.TestCase):
         self.assertEqual(self.read({}), [("1", "2")])
         self.assertEqual(self.read({"t/2.csv": "a,b\n5,6\n", "t/1.csv": "a,b\n3,4\n"}), [("1", "2"), ("3", "4"), ("5", "6")])
 
+    def test_rows_know_their_file_and_line(self):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(common, "CURATED", Path(d)):
+            (Path(d) / "t").mkdir()
+            for name in ("t.csv", "t/1.csv"):
+                (Path(d) / name).write_text("a,b\n1,2\n", encoding="utf-8")
+            self.assertEqual([build.row_label("t", r) for r in common.rows("t.csv")], ["t.csv line 2", "t/1.csv line 2"])
+
     def test_wrong_columns_are_rejected(self):
         for bad in ("a,c\n3,4\n", "a,b\n3,4,5\n", "a,b\n3\n"):
             with self.subTest(bad), self.assertRaises(SystemExit):

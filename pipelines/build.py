@@ -152,8 +152,8 @@ def score(items: list[dict], searched: bool, today: date, shelf: dict[str, int])
 
 
 def row_label(table: str, r: dict) -> str:
-    """Name a row by what it says, because a table can span several files."""
-    return " ".join([table, *(r[k] for k in ("iso3", "item", "axis", "record_url") if r.get(k))])
+    """Give a curated row's file and line, or what an imported row says."""
+    return getattr(r, "where", "") or " ".join([table, *(r[k] for k in ("iso3", "item", "axis", "record_url") if r.get(k))])
 
 
 def by_source_id(table: list[dict]) -> dict[str, dict]:

@@ -21,6 +21,11 @@ def now() -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+class Row(dict):
+    """A curated row that remembers its file and line, for error messages."""
+    where = ""
+
+
 def rows(name: str) -> list[dict[str, str]]:
     """Read a curated table: `name`, then any batch files in the folder of the same name.
 
@@ -30,16 +35,18 @@ def rows(name: str) -> list[dict[str, str]]:
     table: list[dict[str, str]] = []
     header = None
     for path in (main, *sorted(main.with_suffix("").glob("*.csv"))):
-        where = path.relative_to(CURATED).as_posix()
+        file = path.relative_to(CURATED).as_posix()
         with open(path, encoding="utf-8", newline="") as f:
             reader = csv.DictReader(f)
             header = header or reader.fieldnames
             if reader.fieldnames != header:
-                raise SystemExit(f"{where}: columns must match {name}")
+                raise SystemExit(f"{file}: columns must match {name}")
             for r in reader:
+                row = Row(r)
+                row.where = f"{file} line {reader.line_num}"
                 if None in r or None in r.values():
-                    raise SystemExit(f"{where} line {reader.line_num}: wrong number of columns")
-                table.append(r)
+                    raise SystemExit(f"{row.where}: wrong number of columns")
+                table.append(row)
     return table
 
 
