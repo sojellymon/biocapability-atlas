@@ -1,0 +1,75 @@
+// Two or three countries side by side: the same rows for each, in the order chosen. No score, no winner, no ranking.
+import { asOf, used } from './profile.js';
+import { day, esc } from './text.js';
+
+export const MOST = 3;
+const ORDER = ['T1', 'T2', 'T3', 'T0'];
+const n = (x) => x.toLocaleString('en-GB');
+const pc = (x) => (x > 0 && x < 0.1 ? `${(100 * x).toFixed(1)}%` : `${Math.round(100 * x)}%`);
+
+export function renderCompare(el, atlas, picked, { find, onChange, onBack }) {
+  const { taxonomy: tax, average, sources } = atlas;
+  const all = picked.map((k) => atlas.countries[k]);
+  const date = (id) => esc(day(sources[id]?.data_as_of) || 'not loaded');
+  const enough = (c) => (c.trials?.total ?? 0) >= tax.coverage_min_trials;
+  const muted = (t) => `<span class="muted">${t}</span>`;
+  // A table with one row per item and one column per country.
+  const table = (what, rows, extra) => `<div class="scroll"><table class="compare"><thead><tr><th scope="col">${what}</th>${all.map((c) => `<th scope="col">${esc(c.name)}</th>`).join('')}${extra ? `<th scope="col">${extra}</th>` : ''}</tr></thead><tbody>${rows.map(([label, ...cells]) => `<tr><th scope="row">${label}</th>${cells.map((x) => `<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+
+  // Shares need enough trials; the average has a value on every such row.
+  const share = (label, get, usual) => [label, ...all.map((c) => (enough(c) ? pc(get(c.trials)) : muted('Too few trials'))), usual == null ? '' : pc(usual)];
+  const early = (p) => (p.PHASE1 ?? 0) + (p.EARLY_PHASE1 ?? 0);
+  const trials = !average ? '' : table('Trials', [
+    ['Open drug and biologic trials', ...all.map((c) => n(c.trials?.total ?? 0)), ''],
+    share('Led by industry', (t) => t.industry / t.total, average.industry),
+    share('Phase 1 or earlier', (t) => early(t.phase) / t.total, early(average.phase)),
+    share('Phase 3', (t) => (t.phase.PHASE3 ?? 0) / t.total, average.phase.PHASE3),
+  ], 'Average');
+
+  // Rows where at least one country has enough trials in the area or modality to mean something.
+  const mix = !average || !all.some(enough) ? '' : [['area', tax.areas, 'Area'], ['modality', tax.modalities, 'Modality']].map(([g, items, what]) => {
+    const keys = Object.keys(items).filter((k) => all.some((c) => enough(c) && (c.trials[g][k] ?? 0) >= tax.profile_rules.standout_trials));
+    return keys.length ? table(what, keys.map((k) => [esc(items[k].label), ...all.map((c) => (enough(c)
+      ? `${pc((c.trials[g][k] ?? 0) / c.trials.total)} ${muted(`(${n(c.trials[g][k] ?? 0)})`)}${c.profile?.focus.standouts.includes(`${g}/${k}`) ? '<br>Stands out' : ''}` : muted('Too few trials'))), pc(average[g][k] ?? 0)]), 'Average') : '';
+  }).join('');
+
+  const questions = tax.profile_questions && all.every((c) => c.profile) ? table('Question', Object.entries(tax.profile_questions).map(([q, label]) => [esc(label), ...all.map((c) => {
+    const s = c.profile[q];
+    return `${esc(s.short)}<span class="cite">Data as of ${esc(asOf(atlas, q === 'research' ? s.lines[0].sources : used(s)))}</span>`;
+  })])) : '';
+
+  // Tiers by item. Every stage or question keeps its own label, so approved never stands in for available.
+  const tiers = (dim, items, axes, what) => {
+    const keys = Object.keys(items).filter((i) => all.some((c) => Object.keys(axes).some((a) => c.cells?.[`${dim}/${i}/${a}`])));
+    if (!keys.length) return `<p>Not assessed for ${all.length > 2 ? 'any of these countries' : 'either country'} yet.</p>`;
+    return table(what, keys.map((i) => [esc(items[i].label), ...all.map((c) => {
+      const has = Object.keys(axes).map((a) => [a, c.cells?.[`${dim}/${i}/${a}`]]).filter(([, x]) => x).sort((x, y) => ORDER.indexOf(x[1].tier) - ORDER.indexOf(y[1].tier));
+      return has.map(([a, x]) => `<div>${esc(axes[a])}: ${esc(tax.tiers[x.tier].label)}${x.shared ? ', EU-wide' : ''}</div>`).join('') || muted('Not assessed');
+    })]));
+  };
+
+  el.innerHTML = `<div class="wide"><button id="back">Back</button><h2>${esc(new Intl.ListFormat('en-GB').format(all.map((c) => c.name)))}</h2>
+    <form id="add">${picked.length < MOST ? '<label>Compare with <input id="other" list="names" placeholder="Type a name" autocomplete="off"></label> <button>Add</button>' : `<span class="muted">Up to ${MOST} countries.</span>`}
+      ${picked.length > 1 ? picked.map((k, i) => `<button type="button" data-drop="${i}">Remove ${esc(all[i].name)}</button>`).join(' ') : ''}<span id="nomatch" role="status"></span></form>
+    ${picked.length < 2 ? '<p>Choose a second country to see both side by side.</p>' : `
+    <p class="muted">The same facts for each country, in the order you chose them. More evidence can mean more searching, not more capability, so read a gap as a gap in this site.</p>
+    <h3>The six questions</h3>${questions || '<p>Profiles arrive with the next data build.</p>'}
+    <h3>Clinical research</h3>${trials}
+    ${mix ? `<h3>What each country’s trials are about</h3><p class="muted">Share of the country’s own trials, with the number in brackets. A trial can fall in several rows or none, and keyword tags miss some.</p>${mix}` : ''}
+    <p class="cite">ClinicalTrials.gov, data as of ${date('ctgov')}. Percentages need at least ${tax.coverage_min_trials} trials. The average pools every country’s trial listings.</p>
+    <h3>Manufacturing evidence</h3>${tiers('modality', tax.modalities, tax.modality_axes, 'Modality')}
+    ${table('Sites', [['Registered with FDA to supply the US', ...all.map((c) => (c.decrs ? n(c.decrs.sites) : 'None listed'))]])}
+    <p class="cite">Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}. FDA registration, data as of ${date('fda_decrs')}; it names no modality and is not approval.</p>
+    <h3>Treatment evidence</h3>${tiers('treatment', tax.areas, tax.treatment_axes, 'Area')}
+    <p class="cite">Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}. Open a country to read each record and its date.</p>`}</div>`;
+
+  el.querySelector('#back').onclick = onBack;
+  el.querySelector('#add').onsubmit = (e) => {
+    e.preventDefault();
+    const typed = el.querySelector('#other').value.trim(), k = find(typed);
+    if (k && !picked.includes(k)) onChange([...picked, k]);
+    else el.querySelector('#nomatch').textContent = !typed ? '' : k ? ' That country is already here.' : ` No country matches “${typed}”. Try the full name.`;
+  };
+  el.querySelector('#other')?.addEventListener('change', (e) => find(e.target.value) && el.querySelector('#add').requestSubmit());
+  for (const b of el.querySelectorAll('[data-drop]')) b.onclick = () => onChange(picked.filter((_, i) => i !== Number(b.dataset.drop)));
+}

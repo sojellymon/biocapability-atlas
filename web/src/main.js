@@ -6,6 +6,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import './style.css';
 import { Map as GlobeMap, NavigationControl, setWorkerUrl } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
+import { MOST, renderCompare } from './compare.js';
 import { colour, GLOBE, HATCH, makeLayers } from './layers.js';
 import { renderMethods } from './methods.js';
 import { renderPanel } from './panel.js';
@@ -31,7 +32,8 @@ const asked = new URLSearchParams(hash.includes('=') ? hash : { country: hash })
 let layer = layers.find((l) => l.ready && l.id === asked.get('layer')) ?? layers[0];
 let map = null;
 let selected = null;
-let page = ''; // the reading page on show: profile, methods or none
+let page = ''; // the reading page on show: profile, compare, methods or none
+let others = []; // countries compared with the selected one
 let drawn = false; // the globe accepts changes only once it has loaded
 
 // Three menus: what to show, then for which modality or area, then at which stage. The last two hide when unused.
@@ -83,6 +85,7 @@ function share() {
   if (selected) p.set('country', selected);
   if (layer !== layers[0]) p.set('layer', layer.id);
   if (page) p.set('view', page);
+  if (page === 'compare' && others.length) p.set('with', others.join());
   else if (!$('table').hidden && map) p.set('view', 'table');
   history.replaceState(null, '', `${location.pathname}${location.search}${p.size ? `#${p}` : ''}`);
 }
@@ -90,8 +93,8 @@ function share() {
 function select(iso3) {
   selected = iso3;
   $('miss').textContent = '';
-  renderPanel($('panel'), atlas, iso3, close, () => showPage('profile'));
-  if (page) showPage('profile');
+  renderPanel($('panel'), atlas, iso3, close, () => showPage('profile'), () => showPage('compare'));
+  if (page) showPage(page === 'compare' ? page : 'profile');
   document.body.classList.add('open');
   map?.resize();
   $('panel').focus({ preventScroll: true });
@@ -120,6 +123,10 @@ function showPage(kind) {
   page = kind;
   const back = () => showPage('');
   if (kind === 'profile') renderProfile($('page'), atlas, selected, back);
+  if (kind === 'compare') {
+    others = others.filter((k) => k !== selected);
+    renderCompare($('page'), atlas, [selected, ...others], { find, onBack: back, onChange: ([first, ...rest]) => { others = rest; if (first !== selected) select(first); else showPage('compare'); } });
+  }
   if (kind === 'methods') renderMethods($('page'), atlas, back);
   $('page').hidden = !kind;
   if (kind) { $('page').scrollTop = 0; $('page').focus({ preventScroll: true }); } else map?.resize();
@@ -183,8 +190,9 @@ draw();
 
 const start = (asked.get('country') ?? '').toUpperCase();
 
+others = [...new Set((asked.get('with') ?? '').toUpperCase().split(','))].filter((k) => atlas.countries[k]).slice(0, MOST - 1);
 const wanted = asked.get('view'); // read now, because choosing a country rewrites the address
-const open = (iso3) => { select(iso3); if (wanted === 'profile') showPage('profile'); };
+const open = (iso3) => { select(iso3); if (['profile', 'compare'].includes(wanted)) showPage(wanted); };
 
 // Diagonal stripes, so "searched, nothing found" does not rest on colour alone.
 function stripes() {
