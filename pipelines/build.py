@@ -443,6 +443,10 @@ def build(today: date) -> dict:
     for e in evidence:
         as_of[e["source_id"]] = max(as_of.get(e["source_id"], ""), e["record_date"]) or "undated"
     makers = companies.by_country(maker_records(), companies.Names(rows("company_names.csv")))
+    for iso3, found in companies.stated_capacity(rows("capacity.csv"), tax, set(countries), sources).items():
+        in_date = [r for r in found if not lapsed({**r, "evidence_class": "proxy"}, today, tax["shelf_life_months"])]
+        if in_date:
+            out[iso3]["capacity"] = in_date
     named: dict[str, list[str]] = defaultdict(list)
     for iso3, found in makers.items():
         out[iso3]["companies"] = found

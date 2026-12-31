@@ -35,7 +35,13 @@ A label gives each establishment's name, DUNS number and task, but no country. F
 
 ## Stated capacity
 
-Not built yet. A figure may be shown only where the company has published it itself, quoted and dated. Never estimate, add up, rank or score capacity.
+`data/curated/capacity.csv` holds figures a company has published about its own plants, word for word, with a link and the date they describe. Never estimate, convert, add up, rank or score them.
+
+- Capacity that exists, not capacity that is planned, expected or "potential".
+- Leave town and site names out of the quote.
+- `item` and `axis` are our reading of what the plant makes.
+- A figure is dropped from the site 24 months after its record date.
+- The first batch comes from annual reports filed with the US SEC. Long filings are cut short by our reading tool, so a company with no row may still state a figure.
 
 ## Refresh
 
