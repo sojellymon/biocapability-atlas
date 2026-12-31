@@ -43,6 +43,32 @@ def ema_evidence(snap: dict) -> list[dict]:
     } for iso3, c in snap["countries"].items() for area, n in c["area"].items()]
 
 
+PQ_PAGE = "https://extranet.who.int/prequal/"
+PQ_WORDS = {
+    "vaccine": ("proxy", PQ_PAGE + "vaccines/prequalified-vaccines",
+                "WHO's prequalified vaccines list links {n} manufacturer{s} to this country, by company address or responsible regulator. It does not say where each step is done."),
+    "api": ("official", PQ_PAGE + "medicines/prequalified/active-pharmaceutical-ingredients",
+            "WHO's prequalified APIs list has {n} supplier{s} with a manufacturing site here."),
+    "fpp": ("official", PQ_PAGE + "medicines/prequalified/finished-pharmaceutical-products",
+            "WHO's prequalified medicines list has {n} supplier{s} with a finished-product manufacturing site here."),
+}
+
+
+def who_pq_evidence(snap: dict) -> list[dict]:
+    """Manufacturing records from the WHO prequalification snapshot, as counts of makers per country."""
+    out = []
+    for iso3, counts in snap["countries"].items():
+        for key, n in counts.items():
+            kind, item, axis = key.split("/")
+            cls, url, words = PQ_WORDS[kind]
+            out.append({
+                "iso3": iso3, "dimension": "modality", "item": item, "axis": axis, "evidence_class": cls,
+                "source_id": snap["source_id"], "record_url": url, "record_date": snap["data_as_of"], "reviewed_on": "",
+                "summary": words.format(n=n, s="s" * (n != 1)),
+            })
+    return out
+
+
 def score(items: list[dict], searched: bool, today: date, shelf: dict[str, int]) -> dict:
     """Tier for one cell. The rules are written out in docs/scoring.md; keep the two in step."""
     if not items:
@@ -105,11 +131,12 @@ def build(today: date) -> dict:
         path = REFRESHED / f"{key}.json"
         refreshed[key] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
-    ema = REFRESHED / "ema.json"
     snapshots = dict(refreshed)
-    if ema.exists():
-        snapshots["ema"] = json.loads(ema.read_text(encoding="utf-8"))
-        evidence = evidence + ema_evidence(snapshots["ema"])
+    for name, to_evidence in (("ema", ema_evidence), ("who_pq", who_pq_evidence)):
+        path = REFRESHED / f"{name}.json"
+        if path.exists():
+            snapshots[name] = json.loads(path.read_text(encoding="utf-8"))
+            evidence = evidence + to_evidence(snapshots[name])
     validate(evidence, searched, regulatory, tax, set(countries), sources)
     for name, snap in snapshots.items():
         if snap and sources.get(snap["source_id"], {}).get("status") != "live":
