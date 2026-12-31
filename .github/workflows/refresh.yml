@@ -46,6 +46,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Data refresh $(date -u +%Y-%m)"
+          # Pull requests may have merged while the sources were being read.
+          git pull --rebase origin main
+          python -m unittest discover -s tests
+          python pipelines/build.py
           git push origin HEAD:main
           # A push made with the job's own token does not trigger the deploy workflow.
           gh workflow run deploy.yml --ref main
