@@ -1,0 +1,847 @@
+{
+ "countries": {
+  "AUS": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "atenolol",
+     "prednisone",
+     "allopurinol"
+    ],
+    "medicines": 14
+   }
+  },
+  "AUT": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "ephedrine sulfate",
+     "succinylcholine chloride"
+    ],
+    "medicines": 2
+   }
+  },
+  "BEL": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "gepotidacin",
+     "canagliflozin",
+     "cabotegravir and rilpivirine"
+    ],
+    "medicines": 3
+   }
+  },
+  "BGD": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "carvedilol",
+     "methocarbamol",
+     "flecainide acetate"
+    ],
+    "medicines": 12
+   }
+  },
+  "BGR": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "duloxetine",
+     "topiramate",
+     "erythromycin"
+    ],
+    "medicines": 10
+   }
+  },
+  "BRA": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "cefepime",
+     "ceftazidime",
+     "cefepime hydrochloride"
+    ],
+    "medicines": 4
+   }
+  },
+  "CAN": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "busulfan",
+     "caffeine citrate",
+     "ganciclovir sodium"
+    ],
+    "medicines": 5
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "octreotide acetate"
+    ],
+    "medicines": 1
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "mupirocin",
+     "furosemide",
+     "benzoyl peroxide"
+    ],
+    "medicines": 6
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "desonide",
+     "naproxen",
+     "acyclovir"
+    ],
+    "medicines": 35
+   }
+  },
+  "CHE": {
+   "adc/commercial_ds": {
+    "examples": [
+     "tisotumab vedotin"
+    ],
+    "medicines": 1
+   },
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "linezolid",
+     "midazolam",
+     "vancomycin"
+    ],
+    "medicines": 22
+   },
+   "mab_mamm/commercial_ds": {
+    "examples": [
+     "avelumab"
+    ],
+    "medicines": 1
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "mitapivat",
+     "erdafitinib",
+     "phytonadione"
+    ],
+    "medicines": 8
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "timolol",
+     "erythromycin",
+     "isotretinoin"
+    ],
+    "medicines": 8
+   }
+  },
+  "CHN": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "cisplatin",
+     "docetaxel",
+     "etoposide"
+    ],
+    "medicines": 40
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "bivalirudin"
+    ],
+    "medicines": 1
+   },
+   "peptide/commercial_ds": {
+    "examples": [
+     "liraglutide"
+    ],
+    "medicines": 1
+   },
+   "protein_micro/commercial_ds": {
+    "examples": [
+     "efbemalenograstim alfa-vuxw"
+    ],
+    "medicines": 1
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "bleomycin",
+     "celecoxib",
+     "mitapivat"
+    ],
+    "medicines": 27
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "clonidine",
+     "entecavir",
+     "ibuprofen"
+    ],
+    "medicines": 27
+   }
+  },
+  "CZE": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "magnesium sulfate in water",
+     "magnesium sulfate in dextrose"
+    ],
+    "medicines": 2
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "cyclosporine",
+     "ergocalciferol capsules"
+    ],
+    "medicines": 2
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "atenolol",
+     "diazepam",
+     "lorazepam"
+    ],
+    "medicines": 27
+   }
+  },
+  "DEU": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "mesna",
+     "digoxin",
+     "dextrose"
+    ],
+    "medicines": 24
+   },
+   "mab_mamm/commercial_ds": {
+    "examples": [
+     "denosumab-adet",
+     "tafasitamab-cxix",
+     "antihemophilic factor recombinant"
+    ],
+    "medicines": 3
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "baclofen",
+     "estradiol",
+     "tacrolimus"
+    ],
+    "medicines": 20
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "alcohol",
+     "busulfan",
+     "imatinib"
+    ],
+    "medicines": 24
+   }
+  },
+  "ESP": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "ibuprofen",
+     "fulvestrant",
+     "progesterone"
+    ],
+    "medicines": 13
+   },
+   "mab_mamm/commercial_ds": {
+    "examples": [
+     "denosumab-mobz",
+     "bevacizumab-maly"
+    ],
+    "medicines": 2
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "leuprolide acetate"
+    ],
+    "medicines": 1
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "captopril",
+     "ofloxacin",
+     "budesonide"
+    ],
+    "medicines": 20
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "riluzole",
+     "deflazacort",
+     "lansoprazole"
+    ],
+    "medicines": 14
+   }
+  },
+  "FIN": {
+   "sm_api/commercial_ds": {
+    "examples": [
+     "estradiol",
+     "ciclopirox",
+     "glycopyrrolate"
+    ],
+    "medicines": 5
+   }
+  },
+  "FRA": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "difelikefalin",
+     "setmelanotide",
+     "indocyanine green"
+    ],
+    "medicines": 8
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "setmelanotide"
+    ],
+    "medicines": 1
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "cyclosporine",
+     "cholestyramine",
+     "cyanocobalamin"
+    ],
+    "medicines": 6
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "tretinoin",
+     "acoltremon",
+     "tafluprost"
+    ],
+    "medicines": 13
+   }
+  },
+  "GBR": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "tranexamic acid",
+     "citric acid monohydrate, dextrose monohydrate, and trisodium citrate dihydrate",
+     "dextrose monohydrate, sodium citrate, unspecified form, and citric acid monohydrate"
+    ],
+    "medicines": 4
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "estradiol acetate",
+     "naloxone hydrochloride"
+    ],
+    "medicines": 2
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "budesonide",
+     "ospemifene",
+     "zonisamide"
+    ],
+    "medicines": 4
+   }
+  },
+  "GRC": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "risperidone",
+     "tobramycin and dexamethasone"
+    ],
+    "medicines": 2
+   }
+  },
+  "HRV": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "liraglutide",
+     "teriparatide",
+     "metoclopramide"
+    ],
+    "medicines": 4
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "liraglutide",
+     "teriparatide"
+    ],
+    "medicines": 2
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "baclofen",
+     "dasatinib",
+     "glyburide"
+    ],
+    "medicines": 23
+   }
+  },
+  "HUN": {
+   "mab_mamm/commercial_ds": {
+    "examples": [
+     "denosumab-qbde"
+    ],
+    "medicines": 1
+   }
+  },
+  "IND": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "mesna",
+     "baclofen",
+     "diazepam"
+    ],
+    "medicines": 163
+   },
+   "mab_mamm/commercial_ds": {
+    "examples": [
+     "ustekinumab",
+     "denosumab-kyqq",
+     "bevacizumab-nwgd"
+    ],
+    "medicines": 4
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "glucagon",
+     "bivalirudin",
+     "liraglutide"
+    ],
+    "medicines": 6
+   },
+   "peptide/commercial_ds": {
+    "examples": [
+     "liraglutide"
+    ],
+    "medicines": 1
+   },
+   "protein_micro/commercial_ds": {
+    "examples": [
+     "pegfilgrastim-jmdb"
+    ],
+    "medicines": 1
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "pimozide",
+     "celecoxib",
+     "silodosin"
+    ],
+    "medicines": 125
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "dapsone",
+     "digoxin",
+     "bosentan"
+    ],
+    "medicines": 349
+   }
+  },
+  "IRL": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "epinephrine",
+     "ziprasidone",
+     "posaconazole"
+    ],
+    "medicines": 8
+   },
+   "mab_mamm/commercial_ds": {
+    "examples": [
+     "donanemab-azbt",
+     "amivantamab-vmjw"
+    ],
+    "medicines": 2
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "risperidone",
+     "itraconazole",
+     "lefamulin acetate"
+    ],
+    "medicines": 4
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "exemestane",
+     "temozolomide",
+     "albuterol sulfate"
+    ],
+    "medicines": 9
+   }
+  },
+  "ISL": {
+   "mab_mamm/commercial_ds": {
+    "examples": [
+     "adalimumab-ryvk",
+     "ustekinumab-aekn"
+    ],
+    "medicines": 2
+   }
+  },
+  "ISR": {
+   "cell_allo/commercial_ds": {
+    "examples": [
+     "omidubicel-onlv"
+    ],
+    "medicines": 1
+   },
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "dalbavancin",
+     "sulfamethoxazole and trimethoprim"
+    ],
+    "medicines": 2
+   },
+   "peptide/commercial_ds": {
+    "examples": [
+     "glatiramer acetate"
+    ],
+    "medicines": 1
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "tigecycline",
+     "potassium chloride"
+    ],
+    "medicines": 2
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "imiquimod",
+     "letrozole",
+     "mupirocin"
+    ],
+    "medicines": 30
+   }
+  },
+  "ITA": {
+   "adc/commercial_ds": {
+    "examples": [
+     "belantamab mafodotin"
+    ],
+    "medicines": 1
+   },
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "propofol",
+     "cefazolin",
+     "cefoxitin"
+    ],
+    "medicines": 46
+   },
+   "protein_micro/commercial_ds": {
+    "examples": [
+     "pegflilgrastim-fpgk"
+    ],
+    "medicines": 1
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "doxepin",
+     "gepirone",
+     "ursodiol"
+    ],
+    "medicines": 46
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "ursodiol",
+     "minoxidil",
+     "tretinoin"
+    ],
+    "medicines": 16
+   }
+  },
+  "JPN": {
+   "mab_mamm/commercial_ds": {
+    "examples": [
+     "adalimumab-fkjp"
+    ],
+    "medicines": 1
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "tafluprost",
+     "sevoflurane",
+     "ceftobiprole medocaril sodium"
+    ],
+    "medicines": 3
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "lubiprostone",
+     "acetylcysteine",
+     "dolutegravir sodium"
+    ],
+    "medicines": 5
+   }
+  },
+  "KOR": {
+   "mab_mamm/commercial_ds": {
+    "examples": [
+     "cosibelimab",
+     "donanemab-azbt",
+     "adalimumab-aqvh"
+    ],
+    "medicines": 5
+   }
+  },
+  "MEX": {
+   "sm_api/commercial_ds": {
+    "examples": [
+     "naproxen sodium",
+     "potassium chloride, sodium chloride, sodium bicarbonate, calcium chloride, magnesium chloride, dextrose monohydrate"
+    ],
+    "medicines": 2
+   }
+  },
+  "MYS": {
+   "protein_micro/commercial_ds": {
+    "examples": [
+     "insulin aspart-xjhz",
+     "insulin glargine-yfgn"
+    ],
+    "medicines": 2
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "everolimus",
+     "lenalidomide",
+     "sunitinib malate"
+    ],
+    "medicines": 6
+   }
+  },
+  "NLD": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "paclitaxel",
+     "methotrexate"
+    ],
+    "medicines": 2
+   },
+   "mab_mamm/commercial_ds": {
+    "examples": [
+     "ustekinumab-aauz"
+    ],
+    "medicines": 1
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "budesonide",
+     "calcitriol",
+     "ethosuximide"
+    ],
+    "medicines": 3
+   }
+  },
+  "NOR": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "levetiracetam",
+     "tranexamic acid"
+    ],
+    "medicines": 2
+   }
+  },
+  "NZL": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "clobazam",
+     "exemestane",
+     "isotretinoin"
+    ],
+    "medicines": 5
+   }
+  },
+  "POL": {
+   "sm_api/commercial_ds": {
+    "examples": [
+     "baclofen",
+     "acetazolamide"
+    ],
+    "medicines": 2
+   }
+  },
+  "PRI": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "prazosin hydrochloride",
+     "loperamide hydrochloride"
+    ],
+    "medicines": 2
+   }
+  },
+  "PRT": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "tobramycin",
+     "tofacitinib",
+     "fluticasone propionate"
+    ],
+    "medicines": 4
+   }
+  },
+  "ROU": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "linezolid",
+     "ampicillin",
+     "azacitidine"
+    ],
+    "medicines": 6
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "azithromycin",
+     "clarithromycin"
+    ],
+    "medicines": 2
+   }
+  },
+  "SGP": {
+   "mab_mamm/commercial_ds": {
+    "examples": [
+     "denosumab"
+    ],
+    "medicines": 1
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "cabotegravir",
+     "umeclidinium",
+     "cabotegravir sodium"
+    ],
+    "medicines": 7
+   }
+  },
+  "SVN": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "zolpidem tartrate",
+     "amoxicillin and clavulanate potassium"
+    ],
+    "medicines": 2
+   }
+  },
+  "SWE": {
+   "sm_api/commercial_ds": {
+    "examples": [
+     "budesonide",
+     "metoprolol succinate"
+    ],
+    "medicines": 2
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "mesalamine",
+     "momelotinib",
+     "omeprazole magnesium, amoxicillin and rifabutin"
+    ],
+    "medicines": 3
+   }
+  },
+  "TUR": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "levocarnitine",
+     "isosulfan blue",
+     "pantoprazole sodium"
+    ],
+    "medicines": 4
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "cyclosporine",
+     "lenalidomide",
+     "temozolomide"
+    ],
+    "medicines": 8
+   }
+  },
+  "TWN": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "meropenem",
+     "olanzapine",
+     "eribulin mesylate"
+    ],
+    "medicines": 4
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "leuprolide acetate"
+    ],
+    "medicines": 1
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "meropenem",
+     "benzonatate",
+     "temozolomide"
+    ],
+    "medicines": 12
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "guanfacine",
+     "nifedipine",
+     "topiramate"
+    ],
+    "medicines": 15
+   }
+  },
+  "USA": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "cefepime",
+     "ioversol",
+     "mannitol"
+    ],
+    "medicines": 40
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "isatuximab-irfc"
+    ],
+    "medicines": 1
+   },
+   "mab_mamm/commercial_ds": {
+    "examples": [
+     "zenocutuzumab"
+    ],
+    "medicines": 1
+   },
+   "peptide/commercial_ds": {
+    "examples": [
+     "vasopressin in 0.9% sodium chloride"
+    ],
+    "medicines": 1
+   },
+   "protein_micro/commercial_ds": {
+    "examples": [
+     "insulin human",
+     "filgrastim-txid"
+    ],
+    "medicines": 2
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "tacrolimus",
+     "dexamethasone",
+     "nitroglycerin"
+    ],
+    "medicines": 9
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "urea",
+     "lithium",
+     "baclofen"
+    ],
+    "medicines": 108
+   }
+  }
+ },
+ "data_as_of": "2026-12-31",
+ "from": "20241201",
+ "retrieved_at": "2026-12-31T17:31:40Z",
+ "source_id": "openfda_labels"
+}

@@ -5,9 +5,11 @@ import json
 import re
 from collections import defaultdict
 from datetime import date
+from urllib.parse import urlencode
 
 import insight
 from common import REFRESHED, ROOT, now, rows, taxonomy
+from fda_labels import PHRASES, URL, search, spellings
 
 OUT = ROOT / "web" / "public" / "data" / "atlas.json"
 ISO_DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
@@ -109,6 +111,30 @@ def who_ncd_evidence(snap: dict) -> list[dict]:
     return out
 
 
+LABEL_WORDS = {
+    "commercial_dp": "Current US prescription labels name this country as where {n} medicine{s} in this group {are} made, such as {eg}. "
+                     "Labels do not always say which manufacturing step.",
+    "commercial_ds": "Current US prescription labels name this country as the origin of {n} medicine{s} in this group, such as {eg}. "
+                     "Customs origin usually follows the active ingredient, so the step is inferred.",
+}
+
+
+def fda_label_evidence(snap: dict) -> list[dict]:
+    """Manufacturing records from US drug labels. Always proxies: the label names a country, and the step is inferred."""
+    out = []
+    for iso3, cells in snap["countries"].items():
+        for key, found in cells.items():
+            item, axis = key.split("/")
+            n = found["medicines"]
+            query = urlencode({"search": search(spellings(iso3), PHRASES[axis], snap["from"]), "limit": 5})
+            out.append({
+                "iso3": iso3, "dimension": "modality", "item": item, "axis": axis, "evidence_class": "proxy",
+                "source_id": snap["source_id"], "record_url": f"{URL}?{query}", "record_date": snap["data_as_of"], "reviewed_on": "",
+                "summary": LABEL_WORDS[axis].format(n=n, s="s" * (n != 1), are="are" if n != 1 else "is", eg=", ".join(found["examples"])),
+            })
+    return out
+
+
 def score(items: list[dict], searched: bool, today: date, shelf: dict[str, int]) -> dict:
     """Tier for one cell. The rules are written out in docs/scoring.md; keep the two in step."""
     if not items:
@@ -172,7 +198,7 @@ def build(today: date) -> dict:
         refreshed[key] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
     snapshots = dict(refreshed)
-    for name, to_evidence in (("ema", ema_evidence), ("who_pq", who_pq_evidence), ("who_ncd", who_ncd_evidence)):
+    for name, to_evidence in (("ema", ema_evidence), ("who_pq", who_pq_evidence), ("who_ncd", who_ncd_evidence), ("fda_labels", fda_label_evidence)):
         path = REFRESHED / f"{name}.json"
         if path.exists():
             snapshots[name] = json.loads(path.read_text(encoding="utf-8"))

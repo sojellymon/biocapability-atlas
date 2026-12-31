@@ -14,6 +14,7 @@ import common  # noqa: E402
 import ctgov  # noqa: E402
 import decrs  # noqa: E402
 import ema  # noqa: E402
+import fda_labels  # noqa: E402
 import insight  # noqa: E402
 import openalex  # noqa: E402
 import who_ncd  # noqa: E402
@@ -190,9 +191,9 @@ class Activity(unittest.TestCase):
         with_trials = [c for c in atlas["countries"].values() if c.get("activity")]
         self.assertGreater(len(with_trials), 100)
         curated = {r["iso3"] for r in rows("evidence.csv") + rows("searched.csv")}
-        snap = {n: json.loads((common.REFRESHED / f"{n}.json").read_text(encoding="utf-8")) for n in ("who_pq", "who_ncd")}
+        snap = {n: json.loads((common.REFRESHED / f"{n}.json").read_text(encoding="utf-8")) for n in ("who_pq", "who_ncd", "fda_labels")}
         surveyed = {r["iso3"] for r in build.who_ncd_evidence(snap["who_ncd"])}
-        self.assertEqual({k for k, c in atlas["countries"].items() if c.get("cells")}, curated | set(ema.EEA) | set(snap["who_pq"]["countries"]) | surveyed)
+        self.assertEqual({k for k, c in atlas["countries"].items() if c.get("cells")}, curated | set(ema.EEA) | set(snap["who_pq"]["countries"]) | set(snap["fda_labels"]["countries"]) | surveyed)
 
 
 class Coverage(unittest.TestCase):
@@ -315,6 +316,32 @@ class WhoPrequalification(unittest.TestCase):
         rows_ = build.who_pq_evidence({"source_id": "who_pq", "data_as_of": "2026-12-31", "countries": {
             "IND": {"vaccine/vaccine/commercial_dp": 2, "api/sm_api/commercial_ds": 1}}})
         self.assertEqual([r["evidence_class"] for r in rows_], ["proxy", "official"])
+
+
+class FdaLabels(unittest.TestCase):
+    def test_classify(self):
+        injected = {"denosumab-adet", "cisplatin", "docetaxel", "tisotumab vedotin"}
+        everything = injected | {"baclofen", "riluzole", "albumin human", "interferon beta-1b", "omidubicel-onlv"}
+        got = fda_labels.classify("commercial_dp", everything, injected, {"albumin human"})
+        self.assertEqual({k: len(v) for k, v in got.items()},
+                         {"mab_mamm": 1, "adc": 1, "plasma": 1, "cell_allo": 1, "fillfinish": 4, "sm_dp": 2})
+        got = fda_labels.classify("commercial_ds", everything, injected, set())
+        self.assertEqual(got["sm_api"], {"cisplatin", "docetaxel", "baclofen", "riluzole"})
+        self.assertNotIn("fillfinish", got)
+
+    def test_one_stray_phrase_is_not_enough_for_a_broad_group(self):
+        self.assertEqual(fda_labels.classify("commercial_dp", {"baclofen"}, set(), set()), {})
+
+    def test_search_terms(self):
+        self.assertEqual(fda_labels.since(date(2026, 12, 31)), "20241201")
+        self.assertEqual(fda_labels.plain("Türkiye"), "turkiye")
+        self.assertIn('"product of ireland"', fda_labels.search(fda_labels.spellings("IRL"), ["product of"], "20241201"))
+
+    def test_labels_are_proxies_and_never_touch_treatment(self):
+        (row,) = build.fda_label_evidence({"source_id": "openfda_labels", "data_as_of": "2026-12-31", "from": "20241201", "countries": {
+            "IRL": {"mab_mamm/commercial_ds": {"medicines": 1, "examples": ["donanemab-azbt"]}}}})
+        self.assertEqual((row["evidence_class"], row["dimension"], row["axis"]), ("proxy", "modality", "commercial_ds"))
+        self.assertIn("origin of 1 medicine in", row["summary"])
 
 
 class WhoNcdSurvey(unittest.TestCase):
