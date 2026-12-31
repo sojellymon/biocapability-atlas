@@ -76,4 +76,4 @@ def tally(products: Iterable[tuple[str, str]]) -> dict:
         for a in areas(code):
             area[a].append(seen[code].most_common(1)[0][0])
     return {"total": len(seen), "placed": sum(bool(areas(c)) for c in seen), "area": {a: len(names) for a, names in area.items()},
-            "examples": {a: list(dict.fromkeys(n for n in names if n and not re.search("combination|preparations", n)))[:EXAMPLES] for a, names in area.items()}}
+            "examples": {a: list(dict.fromkeys(n for n in names if n and not re.search("combina|prepara[tc]|inhibidores", n)))[:EXAMPLES] for a, names in area.items()}}
