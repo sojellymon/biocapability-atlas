@@ -1,0 +1,10 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+blood_advances,Blood Advances,https://ashpublications.org/bloodadvances,continuous,quarterly manual,live,Paper used is CC BY-NC-ND; facts in our own words; confirm the licence on each paper and credit its authors,
+npj_vaccines,npj Vaccines,https://www.nature.com/npjvaccines/,continuous,quarterly manual,live,Paper used is CC BY-NC-ND; facts in our own words; confirm the licence on each paper and credit its authors,
+sci_reports,Scientific Reports,https://www.nature.com/srep/,continuous,quarterly manual,live,Paper used is CC BY-NC-ND; facts in our own words; confirm the licence on each paper and credit its authors,
+biopreparations,"Biological Products. Prevention, Diagnosis, Treatment (Russia)",https://www.biopreparations.ru/,continuous,quarterly manual,live,"Papers to 2026 are CC BY 4.0, later ones CC BY-NC-SA 4.0; facts in our own words; confirm the licence on each paper and credit its authors",
+sphhcj,Social Pharmacy in Health Care (Ukraine),https://sphhcj.nuph.edu.ua/,continuous,quarterly manual,live,Paper used is CC BY 4.0; facts in our own words; confirm the licence on each paper and credit its authors,
+who_lpa,WHO case studies on local production of medicines and vaccines,https://www.who.int/teams/regulation-prequalification/lpa,ad hoc,quarterly manual,live,CC BY-NC-SA 3.0 IGO: non-commercial use only; facts in our own words; credit WHO,
+pharmvestnik,Pharmvestnik (Russian pharmacy news),https://pharmvestnik.ru/,daily,quarterly manual,live,Reproduction allowed with credit and a link; no reworking or commercial use. Single facts in our own words with a link,
+nmrc_hematology,National Medical Research Center for Hematology (Russia),https://blood.ru/en/,ad hoc,quarterly manual,live,No reuse terms found; footer claims copyright. Single facts in our own words with a link,
+ohri,Ottawa Hospital Research Institute news,https://ohri.ca/en/newsroom,ad hoc,quarterly manual,live,Terms allow personal non-commercial use and bar republishing; no clause on links. Single facts in our own words with a link,
