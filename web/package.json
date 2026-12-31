@@ -10,8 +10,7 @@
     "geo": "node scripts/make-geo.mjs"
   },
   "dependencies": {
-    "@fontsource/ibm-plex-mono": "^6.0.2",
-    "@fontsource/ibm-plex-sans": "^6.0.2",
+    "@fontsource/inria-serif": "^6.0.0",
     "maplibre-gl": "^6.23.1"
   },
   "devDependencies": {

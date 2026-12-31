@@ -1,10 +1,10 @@
 import { day } from './text.js';
 
 // Each layer maps a country to a colour, a legend, a plain-words value and a sort key for the table (`order`).
-// The lightest means most. Every step has at least 3:1 contrast with NONE.
-const RAMP = ['#4a8ae0', '#8abcf5', '#dcebfd'];
-const NONE = '#2b3b44';
-export const HATCH = '#8fa3ad'; // stripes over NONE: searched, nothing found
+// The darkest means most. Every step has at least 3:1 contrast with NONE.
+const RAMP = ['#568f57', '#2c6a35', '#0a3a16'];
+const NONE = '#f0e4d6';
+export const HATCH = '#8a7f74'; // stripes over NONE: searched, nothing found
 
 function regulatory(c) {
   const has = (s) => c.regulatory.some((r) => r.status === s);
