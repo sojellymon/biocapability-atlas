@@ -22,6 +22,7 @@
 | Egyptian Drug Authority reports | Licensed or inspected manufacturing activity in Egypt | Capacity; often the exact modality, or whether supply is clinical or commercial |
 | FDA DECRS | How many sites in a country are registered with FDA to make drugs or APIs for the US | Modality, scale, FDA approval, or sites that do not supply the US |
 | US medicine labels (DailyMed), placed by FDA registration | Companies a current US label lists as makers, by country, and so that the country makes that type of medicine | Scale, current output, or medicines not sold in the US. Labels rarely name the API maker |
+| GMP certificates from Anvisa, Brazil's regulator | Companies whose plants, in Brazil or abroad, hold a certificate still in date | Scale, current output, plants that do not supply Brazil, or the modality of a biological active ingredient |
 | ClinicalTrials.gov, ICTRP | Clinical research activity | Local manufacturing |
 | OpenAlex | Research articles by modality and author country, last 24 months | Manufacturing, treatment or clinical activity; phrase matches, not checked for accuracy |
 | WHO prequalification lists | Manufacturing of prequalified medicines and APIs, by country; vaccine makers' home country or regulator | Capacity; products outside WHO's priority list; every site of a maker in the country counts, because they read one product page per maker. Company names come from every product page |
@@ -31,6 +32,7 @@
 | FDA lists of licensed vaccines, and of approved cell and gene therapies | That the product is licensed in the US; for therapies, the area named in its label or on its FDA page | Availability, manufacturing, or that it is still sold: older vaccines stay on the list |
 | EMA centrally authorised medicines | Medicines approved across the EU and EEA, by area | National authorisations, availability, delivery or manufacturing |
 | FACT, JACIE, health-service lists | Centres designated or accredited for cell therapy | Patient throughput |
+| National approvals lists with ATC codes (Health Canada) | Medicines approved in that country, by area read from the code | Availability, supply or manufacturing; every use a medicine is approved for |
 | EFPIA W.A.I.T. | Availability of new medicines in Europe | Anything outside Europe |
 | WHO regional office papers | Which countries make vaccines, as reported by WHO | Products, makers, scale or current output |
 | News reports (national newspapers listed in `sources.csv`) | That an approval, plant or product was reported | The regulator's own decision, or current output |

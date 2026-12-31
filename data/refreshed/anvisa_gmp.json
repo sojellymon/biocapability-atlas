@@ -1,0 +1,11276 @@
+{
+ "certificates": [
+  [
+   "AARTI DRUGS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351059803202235",
+   "2027-05-22"
+  ],
+  [
+   "AARTI DRUGS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351076406202317",
+   "2027-01-27"
+  ],
+  [
+   "AARTI DRUGS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351313827202245",
+   "2028-08-05"
+  ],
+  [
+   "AARTI DRUGS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351442339202244",
+   "2027-03-24"
+  ],
+  [
+   "AARTI DRUGS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351584562202268",
+   "2028-07-29"
+  ],
+  [
+   "AARTI DRUGS LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351183790201339",
+   "2027-12-04"
+  ],
+  [
+   "AARTI DRUGS LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351212290202205",
+   "2028-09-02"
+  ],
+  [
+   "AARTI DRUGS LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351406695201674",
+   "2028-12-02"
+  ],
+  [
+   "AARTI DRUGS LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351581739201715",
+   "2028-07-22"
+  ],
+  [
+   "AARTI PHARMALABS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351257714202252",
+   "2027-01-27"
+  ],
+  [
+   "AARTI PHARMALABS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351275304202374",
+   "2027-01-27"
+  ],
+  [
+   "ABBVIE IRELAND NL B.V.",
+   "IRL",
+   "sm_api",
+   "commercial_ds",
+   "25351128201202588",
+   "2028-03-23"
+  ],
+  [
+   "ABBVIE IRELAND NL B.V.",
+   "IRL",
+   "sm_api",
+   "commercial_ds",
+   "25351364452202443",
+   "2028-09-09"
+  ],
+  [
+   "ABBVIE S.R.L.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351258297201457",
+   "2028-06-24"
+  ],
+  [
+   "ABBVIE S.R.L.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351307475202299",
+   "2028-09-30"
+  ],
+  [
+   "ABBVIE S.R.L.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351312446202419",
+   "2028-07-22"
+  ],
+  [
+   "ACS DOBFAR S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351068489202613",
+   "2028-12-23"
+  ],
+  [
+   "ACS DOBFAR S.P.A. ACSD2",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351001747202592",
+   "2027-03-24"
+  ],
+  [
+   "ACS DOBFAR S.P.A. ACSD2",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351274980201662",
+   "2027-01-27"
+  ],
+  [
+   "ACS DOBFAR S.P.A. ACSD4",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351002460202580",
+   "2027-03-24"
+  ],
+  [
+   "ACS DOBFAR S.P.A. ACSD4",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351022587201656",
+   "2028-10-21"
+  ],
+  [
+   "ACS DOBFAR S.P.A. ACSD4",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351216429202281",
+   "2028-11-04"
+  ],
+  [
+   "ACS DOBFAR S.P.A. ACSD4",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351418197201818",
+   "2027-01-27"
+  ],
+  [
+   "ACS DOBFAR S.P.A. ACSD4",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351418197201818",
+   "2029-01-27"
+  ],
+  [
+   "AGILENT TECHNOLOGIES, INC.",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351014261202514",
+   "2028-01-19"
+  ],
+  [
+   "AJINOMOTO CO., INC.",
+   "JPN",
+   "sm_api",
+   "commercial_ds",
+   "25351367099202453",
+   "2028-12-02"
+  ],
+  [
+   "AJINOMOTO DO BRASIL IND. E COM. DE ALIMENTOS LTDA.",
+   "BRA",
+   "sm_api",
+   "commercial_ds",
+   "25351600910202171",
+   "2028-01-08"
+  ],
+  [
+   "ALCALIBER S.A.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351701006202181",
+   "2028-03-04"
+  ],
+  [
+   "ALCHEM INTERNATIONAL PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351268767202380",
+   "2028-04-08"
+  ],
+  [
+   "ALEMBIC PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351071968201707",
+   "2027-03-20"
+  ],
+  [
+   "ALEMBIC PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351099872202281",
+   "2027-05-08"
+  ],
+  [
+   "ALEMBIC PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351269965202107",
+   "2027-09-04"
+  ],
+  [
+   "ALEMBIC PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351750035202339",
+   "2028-12-09"
+  ],
+  [
+   "ALEMBIC PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351801262202259",
+   "2028-07-22"
+  ],
+  [
+   "ALIVUS LIFE SCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351031440202192",
+   "2028-03-11"
+  ],
+  [
+   "ALIVUS LIFE SCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351307311202261",
+   "2028-03-18"
+  ],
+  [
+   "ALIVUS LIFE SCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351524770202046",
+   "2027-06-12"
+  ],
+  [
+   "ALIVUS LIFE SCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351613313202114",
+   "2028-09-02"
+  ],
+  [
+   "ALMELO PRIVATE LIMITED, UNIT-II",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351094589202697",
+   "2028-12-14"
+  ],
+  [
+   "AMI LIFESCIENCE PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351124569202577",
+   "2028-06-22"
+  ],
+  [
+   "AMI LIFESCIENCE PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351230714202558",
+   "2028-11-09"
+  ],
+  [
+   "AMI LIFESCIENCE PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351304888202483",
+   "2028-09-08"
+  ],
+  [
+   "AMI LIFESCIENCE PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351401084202260",
+   "2028-09-16"
+  ],
+  [
+   "AMI LIFESCIENCE PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351821820202383",
+   "2028-09-16"
+  ],
+  [
+   "AMOLI ORGANICS",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351018275202515",
+   "2027-05-05"
+  ],
+  [
+   "AMOLI ORGANICS",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351140878202594",
+   "2027-10-28"
+  ],
+  [
+   "AMOLI ORGANICS",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351216861202515",
+   "2028-05-04"
+  ],
+  [
+   "AMOLI ORGANICS",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351295207202306",
+   "2027-07-14"
+  ],
+  [
+   "AMOLI ORGANICS",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351522067202265",
+   "2027-10-30"
+  ],
+  [
+   "AMOLI ORGANICS",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351522242202214",
+   "2028-10-21"
+  ],
+  [
+   "AMOLI ORGANICS",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351620256202383",
+   "2028-10-21"
+  ],
+  [
+   "AMOLI ORGANICS",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351664721202045",
+   "2027-02-10"
+  ],
+  [
+   "AMOLI ORGANICS",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351853865202317",
+   "2028-03-11"
+  ],
+  [
+   "AMPAC FINE CHEMICALS LLC",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351087185202485",
+   "2028-06-19"
+  ],
+  [
+   "AMPAC FINE CHEMICALS LLC",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351120729202517",
+   "2028-02-18"
+  ],
+  [
+   "AMPAC FINE CHEMICALS LLC",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351188782202426",
+   "2028-07-29"
+  ],
+  [
+   "ANDHRA ORGANICS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351160319202509",
+   "2028-09-08"
+  ],
+  [
+   "ANDHRA ORGANICS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351306241202313",
+   "2027-04-07"
+  ],
+  [
+   "ANEK PRAYOG PVT LTD",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351024886202594",
+   "2027-04-14"
+  ],
+  [
+   "ANEK PRAYOG PVT LTD",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351397394202272",
+   "2027-01-27"
+  ],
+  [
+   "ANHUI POLY PHARM. CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351126442202592",
+   "2028-08-24"
+  ],
+  [
+   "ANHUI POLY PHARM. CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351458993202431",
+   "2028-08-24"
+  ],
+  [
+   "ANIDRO DO BRASIL EXTRAÇÕES S.A.",
+   "BRA",
+   "sm_api",
+   "commercial_ds",
+   "25351438586201716",
+   "2027-12-04"
+  ],
+  [
+   "ANIDRO DO BRASIL EXTRAÇÕES S.A.",
+   "BRA",
+   "sm_api",
+   "commercial_ds",
+   "25351600608202201",
+   "2028-02-14"
+  ],
+  [
+   "ANLON HEALTCARE PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351470269202214",
+   "2028-07-29"
+  ],
+  [
+   "ANQIU LU’AN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351145001202590",
+   "2028-03-16"
+  ],
+  [
+   "ANQIU LU’AN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351240928202532",
+   "2028-04-27"
+  ],
+  [
+   "ANQIU LU’AN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351275581202468",
+   "2028-07-22"
+  ],
+  [
+   "ANTHEM BIOSCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351046002202633",
+   "2028-05-25"
+  ],
+  [
+   "ANTHEM BIOSCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351052590202300",
+   "2028-05-27"
+  ],
+  [
+   "ANTHEM BIOSCIENCES PVT LTD",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351052548202381",
+   "2028-05-27"
+  ],
+  [
+   "APITORIA PHARMA PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351568398202322",
+   "2027-10-30"
+  ],
+  [
+   "APITORIA PHARMA PRIVATE LIMITED, UNIT I",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351194000202145",
+   "2027-06-05"
+  ],
+  [
+   "APITORIA PHARMA PRIVATE LIMITED, UNIT II",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351167695201731",
+   "2027-12-04"
+  ],
+  [
+   "APITORIA PHARMA PRIVATE LIMITED, UNIT II",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351732397202186",
+   "2027-02-22"
+  ],
+  [
+   "APITORIA PHARMA PRIVATE LIMITED, UNIT-IV",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351297354201602",
+   "2027-06-01"
+  ],
+  [
+   "APITORIA PHARMA PRIVATE LIMITED, UNIT-IV",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351684574202119",
+   "2027-05-22"
+  ],
+  [
+   "APITORIA PHARMA PRIVATE LIMITED, UNIT-V",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351051245201738",
+   "2027-09-04"
+  ],
+  [
+   "APITORIA PHARMA PRIVATE LIMITED, UNIT-V",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351227741202624",
+   "2028-12-23"
+  ],
+  [
+   "APTUIT (OXFORD) LIMITED",
+   "GBR",
+   "sm_api",
+   "commercial_ds",
+   "25351143283202418",
+   "2027-03-24"
+  ],
+  [
+   "ARAGEN LIFE SCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351352659202211",
+   "2027-04-07"
+  ],
+  [
+   "ARCHIMICA S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351763100202396",
+   "2028-02-26"
+  ],
+  [
+   "ARENE LIFE SCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351259080202272",
+   "2027-09-11"
+  ],
+  [
+   "ASAHI KASEI FINECHEM CO., LTD.",
+   "JPN",
+   "sm_api",
+   "commercial_ds",
+   "25351051819202623",
+   "2028-05-18"
+  ],
+  [
+   "ASOLUTION PHARMACEUTICALS PVT. LTD",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351383928202364",
+   "2027-06-09"
+  ],
+  [
+   "ASPEN OSS B.V.",
+   "NLD",
+   "sm_api",
+   "commercial_ds",
+   "25351205098202173",
+   "2028-06-24"
+  ],
+  [
+   "ASPEN OSS B.V.",
+   "NLD",
+   "sm_api",
+   "commercial_ds",
+   "25351205157202111",
+   "2028-06-24"
+  ],
+  [
+   "ASTRAZENECA  AB",
+   "SWE",
+   "sm_api",
+   "commercial_ds",
+   "25351677366202155",
+   "2028-08-12"
+  ],
+  [
+   "AURISCO PHARMACEUTICAL LIMITED",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351623935202142",
+   "2028-01-08"
+  ],
+  [
+   "AURORE PHARMACEUTICALS PRIVATE LIMITED, UNIT-1",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351574740202242",
+   "2028-02-14"
+  ],
+  [
+   "AUSTRALIAN ALKALOIDS PTY. LTD.",
+   "AUS",
+   "sm_api",
+   "commercial_ds",
+   "25351011501202529",
+   "2027-03-24"
+  ],
+  [
+   "AVIK PHARMACEUTICAL LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351155148202326",
+   "2028-05-20"
+  ],
+  [
+   "AZICO BIOPHORE INDIA PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351144888202337",
+   "2027-08-21"
+  ],
+  [
+   "AZIENDE CHIMICHE RIUNITE ANGELINI FRANCESCO - A.C.R.A.F. S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351654448202211",
+   "2027-05-22"
+  ],
+  [
+   "BACHEM AG",
+   "CHE",
+   "sm_api",
+   "commercial_ds",
+   "25351071204202532",
+   "2028-09-08"
+  ],
+  [
+   "BACHEM AG",
+   "CHE",
+   "sm_api",
+   "commercial_ds",
+   "25351123500202615",
+   "2028-11-30"
+  ],
+  [
+   "BACHEM AG",
+   "CHE",
+   "sm_api",
+   "commercial_ds",
+   "25351197294202591",
+   "2028-08-24"
+  ],
+  [
+   "BACHEM AG",
+   "CHE",
+   "sm_api",
+   "commercial_ds",
+   "25351624290202165",
+   "2028-04-15"
+  ],
+  [
+   "BAL PHARMA LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351694666202107",
+   "2027-09-04"
+  ],
+  [
+   "BASF CORPORATION",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351612653202209",
+   "2027-04-24"
+  ],
+  [
+   "BAXTER DEUTSCHLAND GMBH",
+   "DEU",
+   "sm_api",
+   "commercial_ds",
+   "25351486852201780",
+   "2028-02-14"
+  ],
+  [
+   "BAYER AG",
+   "DEU",
+   "sm_api",
+   "commercial_ds",
+   "25351200343201634",
+   "2027-03-17"
+  ],
+  [
+   "BAYER AG",
+   "DEU",
+   "sm_api",
+   "commercial_ds",
+   "25351405036201702",
+   "2028-02-20"
+  ],
+  [
+   "BAYER DE MÉXICO, S.A. DE C.V.",
+   "MEX",
+   "sm_api",
+   "commercial_ds",
+   "25351109790202686",
+   "2028-09-21"
+  ],
+  [
+   "BDR LIFESCIENCES PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351230659202504",
+   "2028-05-18"
+  ],
+  [
+   "BDR LIFESCIENCES PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351342838202402",
+   "2028-05-18"
+  ],
+  [
+   "BDR LIFESCIENCES PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351420516202401",
+   "2028-05-18"
+  ],
+  [
+   "BEC CHEMICALS PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351161865202397",
+   "2028-09-16"
+  ],
+  [
+   "BEECHAM PHARMACEUTICALS (PTE) LTD.",
+   "SGP",
+   "sm_api",
+   "commercial_ds",
+   "25351850406202110",
+   "2027-01-13"
+  ],
+  [
+   "BENECHIM S.A.",
+   "BEL",
+   "sm_api",
+   "commercial_ds",
+   "25351659895202339",
+   "2028-06-22"
+  ],
+  [
+   "BGP HEALTHCARE PVT. LTD. - B5",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351561805202371",
+   "2028-05-27"
+  ],
+  [
+   "BGP HEALTHCARE PVT. LTD. - B5",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351655700202209",
+   "2028-05-27"
+  ],
+  [
+   "BIDACHEM S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351634895202326",
+   "2027-11-13"
+  ],
+  [
+   "BIOCON BIOSPHERE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351425121202497",
+   "2028-11-16"
+  ],
+  [
+   "BIOCON BIOSPHERE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351899497202434",
+   "2028-02-18"
+  ],
+  [
+   "BIOCON LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351375588202489",
+   "2028-11-18"
+  ],
+  [
+   "BIOCON LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351383855202491",
+   "2027-02-24"
+  ],
+  [
+   "BIOCON LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351387190202495",
+   "2027-09-30"
+  ],
+  [
+   "BIOCON LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351406225202401",
+   "2027-12-01"
+  ],
+  [
+   "BIOCON LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351420652202493",
+   "2027-11-24"
+  ],
+  [
+   "BIOCON LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351425112202404",
+   "2027-02-03"
+  ],
+  [
+   "BIOCON LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351425892202484",
+   "2027-08-04"
+  ],
+  [
+   "BIOCON LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351427490202414",
+   "2027-12-01"
+  ],
+  [
+   "BIOCON LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351543498202346",
+   "2027-08-04"
+  ],
+  [
+   "BIOCON LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351643484202241",
+   "2028-05-27"
+  ],
+  [
+   "BIOCON LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351846080202398",
+   "2028-03-25"
+  ],
+  [
+   "BIOCON LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351903531202482",
+   "2027-12-01"
+  ],
+  [
+   "BIOCON LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351941079202457",
+   "2028-03-18"
+  ],
+  [
+   "BIOCON LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351941260202463",
+   "2027-12-01"
+  ],
+  [
+   "BIOFER S.P.A",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351203601202580",
+   "2028-11-03"
+  ],
+  [
+   "BIOGEN MA INC.",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351670774202348",
+   "2028-02-26"
+  ],
+  [
+   "BIOGEN U.S CORPORATION",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351670800202338",
+   "2027-02-10"
+  ],
+  [
+   "BIOPHORE INDIA PHARMACEUTICALS PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351294728202338",
+   "2028-02-26"
+  ],
+  [
+   "BIOSPRING BIOTECHNOLOGY GMBH",
+   "DEU",
+   "sm_api",
+   "commercial_ds",
+   "25351620480202375",
+   "2027-10-28"
+  ],
+  [
+   "BOEHRINGER INGELHEIM PHARMA GMBH & CO. KG",
+   "DEU",
+   "sm_api",
+   "commercial_ds",
+   "25351066397202518",
+   "2027-07-14"
+  ],
+  [
+   "BRIGHTGENE PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351718504202325",
+   "2028-12-16"
+  ],
+  [
+   "BUSCHLE  LEPPER SA.",
+   "BRA",
+   "sm_api",
+   "commercial_ds",
+   "25351451683202143",
+   "2027-06-05"
+  ],
+  [
+   "CADILA PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351041130202518",
+   "2027-05-26"
+  ],
+  [
+   "CADILA PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351258151202210",
+   "2027-02-03"
+  ],
+  [
+   "CADILA PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351453235202427",
+   "2027-09-22"
+  ],
+  [
+   "CAMBREX CHARLES CITY INC.",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351072740202636",
+   "2028-12-14"
+  ],
+  [
+   "CAMBREX CHARLES CITY INC.",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351184853202683",
+   "2028-12-14"
+  ],
+  [
+   "CAMBREX CHARLES CITY INC.",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351227214202377",
+   "2028-04-29"
+  ],
+  [
+   "CAMBREX CHARLES CITY INC.",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351430523202411",
+   "2028-04-22"
+  ],
+  [
+   "CAMBREX KARLSKOGA AB",
+   "SWE",
+   "sm_api",
+   "commercial_ds",
+   "25351439205202416",
+   "2027-07-21"
+  ],
+  [
+   "CAMBREX PROFARMACO MILANO S.R.L.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351377788202476",
+   "2027-04-07"
+  ],
+  [
+   "CAQ CASA DA QUÍMICA INDÚSTRIA E COMÉRCIO LTDA",
+   "BRA",
+   "sm_api",
+   "commercial_ds",
+   "25351143377202641",
+   "2028-02-18"
+  ],
+  [
+   "CARBOGEN AMCIS (SHANGHAI) CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351524416202101",
+   "2028-01-22"
+  ],
+  [
+   "CARBOGEN AMCIS AG",
+   "CHE",
+   "sm_api",
+   "commercial_ds",
+   "25351108420202541",
+   "2027-10-20"
+  ],
+  [
+   "CARBOGEN AMCIS AG",
+   "CHE",
+   "sm_api",
+   "commercial_ds",
+   "25351220400202547",
+   "2028-05-18"
+  ],
+  [
+   "CARBOGEN AMCIS AG",
+   "CHE",
+   "sm_api",
+   "commercial_ds",
+   "25351332762202318",
+   "2028-03-11"
+  ],
+  [
+   "CARBOGEN AMCIS AG",
+   "CHE",
+   "sm_api",
+   "commercial_ds",
+   "25351624283202163",
+   "2028-02-05"
+  ],
+  [
+   "CARBOGEN AMCIS AG",
+   "CHE",
+   "sm_api",
+   "commercial_ds",
+   "25351624291202118",
+   "2028-02-05"
+  ],
+  [
+   "CATALENT MICRON TECHNOLOGIES LTD.",
+   "GBR",
+   "sm_api",
+   "commercial_ds",
+   "25351053166202374",
+   "2027-08-07"
+  ],
+  [
+   "CATALENT MICRON TECHNOLOGIES, INC.",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351846627202355",
+   "2028-11-25"
+  ],
+  [
+   "CAYMAN CHEMICAL COMPANY, INC.",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351012703202679",
+   "2028-04-22"
+  ],
+  [
+   "CAYMAN PHARMA S.R.O.",
+   "CZE",
+   "sm_api",
+   "commercial_ds",
+   "25351221054202271",
+   "2028-10-07"
+  ],
+  [
+   "CDYMAX (INDIA) PHARMA PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351061600202551",
+   "2028-04-22"
+  ],
+  [
+   "CDYMAX (INDIA) PHARMA PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351404733202446",
+   "2028-10-29"
+  ],
+  [
+   "CENTAUR PHARMACEUTICALS PRIVATE LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351534705202291",
+   "2027-06-19"
+  ],
+  [
+   "CENTRIENT PHARMACEUTICALS INDIA PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351449768202323",
+   "2027-09-04"
+  ],
+  [
+   "CENTRIENT PHARMACEUTICALS SPAIN S.A.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351076530202455",
+   "2028-07-22"
+  ],
+  [
+   "CENTRIENT PHARMACEUTICALS SPAIN S.A.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351327777201604",
+   "2027-03-17"
+  ],
+  [
+   "CENTRIENT PHARMACEUTICALS SPAIN S.A.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351342172201699",
+   "2027-03-17"
+  ],
+  [
+   "CENTRIENT PHARMACEUTICALS SPAIN S.A.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351362553201609",
+   "2028-04-22"
+  ],
+  [
+   "CENTRIENT PHARMACEUTICALS SPAIN S.A.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351390685201853",
+   "2027-03-17"
+  ],
+  [
+   "CF PHARMA LTD",
+   "HUN",
+   "sm_api",
+   "commercial_ds",
+   "25351111620202408",
+   "2028-05-20"
+  ],
+  [
+   "CF PHARMA LTD",
+   "HUN",
+   "sm_api",
+   "commercial_ds",
+   "25351260171202331",
+   "2028-01-22"
+  ],
+  [
+   "CHANGZHOU PHARMACEUTICAL FACTORY CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351434079202403",
+   "2028-08-03"
+  ],
+  [
+   "CHANGZHOU PHARMACEUTICAL FACTORY CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351617136202307",
+   "2027-11-06"
+  ],
+  [
+   "CHANGZHOU PHARMACEUTICAL FACTORY CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351617501202375",
+   "2027-10-30"
+  ],
+  [
+   "CHANGZHOU PHARMACEUTICAL FACTORY CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351628097202365",
+   "2027-10-30"
+  ],
+  [
+   "CHANGZHOU PHARMACEUTICAL FACTORY CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351645328202303",
+   "2027-11-27"
+  ],
+  [
+   "CHANGZHOU PHARMACEUTICAL FACTORY CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351850687202372",
+   "2027-01-27"
+  ],
+  [
+   "CHANGZHOU SUNLIGHT PHARMACEUTICAL CO. LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351407595202457",
+   "2027-01-27"
+  ],
+  [
+   "CHANGZHOU SYNTHEALL PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351041183202521",
+   "2027-05-26"
+  ],
+  [
+   "CHANGZHOU SYNTHEALL PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351083558202520",
+   "2027-10-28"
+  ],
+  [
+   "CHANGZHOU SYNTHEALL PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351122666202525",
+   "2027-09-22"
+  ],
+  [
+   "CHANGZHOU SYNTHEALL PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351182436202353",
+   "2028-02-14"
+  ],
+  [
+   "CHANGZHOU SYNTHEALL PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351219123202520",
+   "2028-11-03"
+  ],
+  [
+   "CHANGZHOU SYNTHEALL PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351233336202564",
+   "2028-04-22"
+  ],
+  [
+   "CHANGZHOU SYNTHEALL PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351393823202402",
+   "2028-10-21"
+  ],
+  [
+   "CHANGZHOU SYNTHEALL PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351436982202409",
+   "2027-01-27"
+  ],
+  [
+   "CHANGZHOU SYNTHEALL PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351450256202318",
+   "2028-02-14"
+  ],
+  [
+   "CHANGZHOU SYNTHEALL PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351457023202419",
+   "2027-05-26"
+  ],
+  [
+   "CHANGZHOU SYNTHEALL PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351497080202279",
+   "2028-02-14"
+  ],
+  [
+   "CHANGZHOU SYNTHEALL PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351763464202376",
+   "2028-03-04"
+  ],
+  [
+   "CHATTEM CHEMICALS, INC.",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351135160202586",
+   "2028-10-05"
+  ],
+  [
+   "CHEMI S.P.A",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351041194202519",
+   "2027-05-26"
+  ],
+  [
+   "CHEMISCHE FABRIK BERG GMBH",
+   "DEU",
+   "sm_api",
+   "commercial_ds",
+   "25351202444202595",
+   "2028-10-19"
+  ],
+  [
+   "CHEMISCHE FABRIK BERG GMBH",
+   "DEU",
+   "sm_api",
+   "commercial_ds",
+   "25351631418202317",
+   "2027-11-24"
+  ],
+  [
+   "CHEMO BIOSYNTHESIS S.R.L.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351084494202584",
+   "2028-03-16"
+  ],
+  [
+   "CHEMO BIOSYNTHESIS S.R.L.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351131753202310",
+   "2028-09-16"
+  ],
+  [
+   "CHIFENG ARKER PHARMACEUTICAL TECHNOLOGY CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351536689202351",
+   "2028-03-04"
+  ],
+  [
+   "CHIROGATE INTERNATIONAL INC.",
+   "TWN",
+   "sm_api",
+   "commercial_ds",
+   "25351028317202518",
+   "2027-04-14"
+  ],
+  [
+   "CHIROGATE INTERNATIONAL INC.",
+   "TWN",
+   "sm_api",
+   "commercial_ds",
+   "25351435704202264",
+   "2028-10-07"
+  ],
+  [
+   "CHONGQING CARELIFE PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351291642201896",
+   "2028-11-18"
+  ],
+  [
+   "CHONGQING KANGLE PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351467030202267",
+   "2027-02-10"
+  ],
+  [
+   "CHROMO LABORATORIES INDIA PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351028333202519",
+   "2027-04-14"
+  ],
+  [
+   "CHROMO LABORATORIES INDIA PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351065520202222",
+   "2027-03-24"
+  ],
+  [
+   "CHROMO LABORATORIES INDIA PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351122028202423",
+   "2028-05-20"
+  ],
+  [
+   "CHROMO LABORATORIES INDIA PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351155291202318",
+   "2027-07-10"
+  ],
+  [
+   "CIPLA  LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351495130202364",
+   "2027-10-02"
+  ],
+  [
+   "CIPLA LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351343060202360",
+   "2028-01-29"
+  ],
+  [
+   "CIPLA LTD",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351074828202269",
+   "2027-08-21"
+  ],
+  [
+   "CIPLA LTD",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351264850202380",
+   "2027-09-25"
+  ],
+  [
+   "CIPLA LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351200222202295",
+   "2027-08-21"
+  ],
+  [
+   "COHANCE LIFESCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351022243202182",
+   "2027-04-17"
+  ],
+  [
+   "COHANCE LIFESCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351158658202193",
+   "2027-11-06"
+  ],
+  [
+   "CONCORD BIOTECH LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351053164202547",
+   "2028-11-09"
+  ],
+  [
+   "CONCORD BIOTECH LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351057292202560",
+   "2028-11-09"
+  ],
+  [
+   "CONCORD BIOTECH LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351519081202281",
+   "2028-03-04"
+  ],
+  [
+   "CONCORD BIOTECH LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351519468202319",
+   "2028-03-04"
+  ],
+  [
+   "CORAL DRUGS PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351457823202430",
+   "2028-05-18"
+  ],
+  [
+   "CORDEN PHARMA CHENÔVE SAS",
+   "FRA",
+   "sm_api",
+   "commercial_ds",
+   "25351322306202441",
+   "2028-07-29"
+  ],
+  [
+   "CORDEN PHARMA COLORADO INC.",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351048648202493",
+   "2027-12-01"
+  ],
+  [
+   "CORDEN PHARMA COLORADO INC.",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351387191202430",
+   "2027-08-25"
+  ],
+  [
+   "COVALENT LABORATORIES PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351144334202500",
+   "2028-08-17"
+  ],
+  [
+   "CSPC INNOVATION PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351586908202262",
+   "2027-03-24"
+  ],
+  [
+   "CSPC OUYI  PHARMACEUTICAL  CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351164914202513",
+   "2028-07-20"
+  ],
+  [
+   "CSPC OUYI  PHARMACEUTICAL  CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351444298202069",
+   "2028-09-09"
+  ],
+  [
+   "CSPC OUYI  PHARMACEUTICAL  CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351713574202044",
+   "2028-10-29"
+  ],
+  [
+   "CSPC ZHONGNUO PHARMACEUTICAL (SHIJIAZHUANG) CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351037753202669",
+   "2028-12-23"
+  ],
+  [
+   "CSPC ZHONGNUO PHARMACEUTICAL (SHIJIAZHUANG) CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351070156202131",
+   "2028-10-19"
+  ],
+  [
+   "CSPC ZHONGNUO PHARMACEUTICAL (SHIJIAZHUANG) CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351673284201917",
+   "2028-04-22"
+  ],
+  [
+   "CTX LIFESCIENCES PVT. LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351030858202263",
+   "2028-12-23"
+  ],
+  [
+   "CURIA FRANCE S.A.S.",
+   "FRA",
+   "sm_api",
+   "commercial_ds",
+   "25351795002202318",
+   "2028-06-10"
+  ],
+  [
+   "CURIA ITALY S.R.L.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351140481202683",
+   "2028-07-27"
+  ],
+  [
+   "CURIA ITALY S.R.L.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351175464202667",
+   "2028-10-05"
+  ],
+  [
+   "CURIA ITALY S.R.L.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351449806201708",
+   "2028-05-27"
+  ],
+  [
+   "CURIA SPAIN S.A.U.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351106927202489",
+   "2027-08-18"
+  ],
+  [
+   "CURIA SPAIN S.A.U.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351429101202495",
+   "2027-08-18"
+  ],
+  [
+   "CYG BIOTECH QUMICA & FARMACEUTICA LTDA.",
+   "BRA",
+   "sm_api",
+   "commercial_ds",
+   "25351085108201644",
+   "2027-06-12"
+  ],
+  [
+   "CZECH-GEN, A.S.",
+   "CZE",
+   "sm_api",
+   "commercial_ds",
+   "25351228555202289",
+   "2028-01-15"
+  ],
+  [
+   "DASAMI LAB PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351297336202410",
+   "2027-06-09"
+  ],
+  [
+   "DELTA SYNTHETIC CO., LTD.",
+   "TWN",
+   "sm_api",
+   "commercial_ds",
+   "25351521954202305",
+   "2028-01-29"
+  ],
+  [
+   "DERETIL S.A.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351869583202331",
+   "2028-05-27"
+  ],
+  [
+   "DERIVADOS QUIMICOS S.A.U.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351155015202511",
+   "2028-02-18"
+  ],
+  [
+   "DIPHARMA FRANCIS S.R.L",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351180790202262",
+   "2028-11-11"
+  ],
+  [
+   "DIPHARMA FRANCIS S.R.L.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351220814202312",
+   "2027-10-02"
+  ],
+  [
+   "DIVI'S LABORATORIES LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351192544202334",
+   "2027-06-05"
+  ],
+  [
+   "DIVI'S LABORATORIES LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351277286201806",
+   "2027-04-03"
+  ],
+  [
+   "DIVI'S LABORATORIES LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351381960202496",
+   "2028-10-29"
+  ],
+  [
+   "DIVI´S LABORATORIES LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351134435202483",
+   "2028-08-17"
+  ],
+  [
+   "DIVI´S LABORATORIES LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351205850202348",
+   "2027-06-05"
+  ],
+  [
+   "DIVI´S LABORATORIES LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351230753202555",
+   "2028-09-14"
+  ],
+  [
+   "DIVI´S LABORATORIES LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351372514202491",
+   "2027-08-25"
+  ],
+  [
+   "DOTTIKON EXCLUSIVE SYNTHESIS AG",
+   "CHE",
+   "sm_api",
+   "commercial_ds",
+   "25351909108202496",
+   "2028-09-23"
+  ],
+  [
+   "DR. REDDY'S LABORATORIES LIMITED (CHEMICAL TECHNICAL OPERATIONS",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351919757202152",
+   "2027-06-26"
+  ],
+  [
+   "DR. REDDY'S LABORATORIES LTD (CTO",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351232291202187",
+   "2027-06-26"
+  ],
+  [
+   "DR. REDDY'S LABORATORIES LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351156176202361",
+   "2028-01-29"
+  ],
+  [
+   "DR. REDDY'S LABORATORIES LTD. - (CHEMICALTECNICAL OPERATIONS",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351821354202336",
+   "2027-07-21"
+  ],
+  [
+   "DR. REDDY'S LABORATORIES LTD. - (CHEMICALTECNICAL OPERATIONS",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351963314202018",
+   "2027-06-26"
+  ],
+  [
+   "DR. REDDY'S LABORATORIES LTD. - CTO",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351643421202022",
+   "2027-06-12"
+  ],
+  [
+   "DSM NUTRITIONAL PRODUCTS AG",
+   "CHE",
+   "sm_api",
+   "commercial_ds",
+   "25351180719201629",
+   "2027-03-17"
+  ],
+  [
+   "DUKE CHEM S.A.U.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351641214202386",
+   "2027-07-07"
+  ],
+  [
+   "EDMOND PHARMA S.R.L.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351416299202285",
+   "2027-03-31"
+  ],
+  [
+   "EDMOND PHARMA S.R.L.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351668956202278",
+   "2027-06-26"
+  ],
+  [
+   "EGIS PHARMACEUTICALS PLC",
+   "HUN",
+   "sm_api",
+   "commercial_ds",
+   "25351081620202549",
+   "2028-02-18"
+  ],
+  [
+   "EGIS PHARMACEUTICALS PLC",
+   "HUN",
+   "sm_api",
+   "commercial_ds",
+   "25351350073202476",
+   "2028-09-16"
+  ],
+  [
+   "ELI LILLY AND COMPANY",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351861277202357",
+   "2027-12-08"
+  ],
+  [
+   "ELI LILLY KINSALE LIMITED",
+   "IRL",
+   "sm_api",
+   "commercial_ds",
+   "25351321598202232",
+   "2027-03-24"
+  ],
+  [
+   "EMBIO LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351083807202404",
+   "2028-04-22"
+  ],
+  [
+   "EMBIO LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351095307202598",
+   "2028-10-19"
+  ],
+  [
+   "EMBIO LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351794803202366",
+   "2028-04-22"
+  ],
+  [
+   "EMCURE PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351243255202149",
+   "2028-06-10"
+  ],
+  [
+   "ENALTEC LABS PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351605812202391",
+   "2028-03-16"
+  ],
+  [
+   "ERCROS S.A.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351003380202541",
+   "2028-07-20"
+  ],
+  [
+   "ERREGIERRE S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351435532202491",
+   "2027-01-27"
+  ],
+  [
+   "ESCIENTIA ADVANCED SCIENCES PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351053459202351",
+   "2027-07-24"
+  ],
+  [
+   "ESKAY IODINE PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351742848202355",
+   "2028-02-26"
+  ],
+  [
+   "ESTEVE HUAYI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351056504202672",
+   "2028-10-26"
+  ],
+  [
+   "ESTEVE HUAYI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351100091202166",
+   "2027-10-02"
+  ],
+  [
+   "ESTEVE QUÍMICA S.A.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351003333202506",
+   "2027-02-24"
+  ],
+  [
+   "ESTEVE QUÍMICA S.A.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351243482202255",
+   "2027-03-10"
+  ],
+  [
+   "ESTEVE QUÍMICA S.A.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351243528202236",
+   "2027-03-24"
+  ],
+  [
+   "EUROAPI FRANCE",
+   "FRA",
+   "sm_api",
+   "commercial_ds",
+   "25351007543202301",
+   "2027-07-10"
+  ],
+  [
+   "EUROAPI GERMANY GMBH GMBH",
+   "DEU",
+   "sm_api",
+   "commercial_ds",
+   "25351298683202371",
+   "2028-07-29"
+  ],
+  [
+   "EUROAPI HUNGARY LTD.",
+   "HUN",
+   "sm_api",
+   "commercial_ds",
+   "25351031491202629",
+   "2028-04-27"
+  ],
+  [
+   "EUROAPI HUNGARY LTD.",
+   "HUN",
+   "sm_api",
+   "commercial_ds",
+   "25351056358202332",
+   "2027-06-05"
+  ],
+  [
+   "EUROAPI HUNGARY LTD.",
+   "HUN",
+   "sm_api",
+   "commercial_ds",
+   "25351128202202522",
+   "2028-06-15"
+  ],
+  [
+   "EUROAPI HUNGARY LTD.",
+   "HUN",
+   "sm_api",
+   "commercial_ds",
+   "25351310090202390",
+   "2027-07-10"
+  ],
+  [
+   "EUROAPI ITALY",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351358448201783",
+   "2028-04-08"
+  ],
+  [
+   "EUROAPI ITALY",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351499100201641",
+   "2027-12-11"
+  ],
+  [
+   "EUROFINS CDMO ALPHORA INCORPORATED",
+   "CAN",
+   "sm_api",
+   "commercial_ds",
+   "25351142330202660",
+   "2028-12-07"
+  ],
+  [
+   "EXCELLA GMBH & CO. KG",
+   "DEU",
+   "sm_api",
+   "commercial_ds",
+   "25351004204202527",
+   "2028-11-16"
+  ],
+  [
+   "EXCELLA GMBH & CO. KG",
+   "DEU",
+   "sm_api",
+   "commercial_ds",
+   "25351038157202604",
+   "2028-10-19"
+  ],
+  [
+   "EXCELLA GMBH & CO. KG",
+   "DEU",
+   "sm_api",
+   "commercial_ds",
+   "25351182779202661",
+   "2028-12-14"
+  ],
+  [
+   "EXCELLA GMBH & CO. KG",
+   "DEU",
+   "sm_api",
+   "commercial_ds",
+   "25351262110202228",
+   "2028-07-08"
+  ],
+  [
+   "EXCELLA GMBH & CO. KG",
+   "DEU",
+   "sm_api",
+   "commercial_ds",
+   "25351309853201745",
+   "2028-02-14"
+  ],
+  [
+   "EXCELLA GMBH & CO. KG",
+   "DEU",
+   "sm_api",
+   "commercial_ds",
+   "25351468369201713",
+   "2028-12-16"
+  ],
+  [
+   "EXEMED PHARMACEUTICALS",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351312746202317",
+   "2027-07-07"
+  ],
+  [
+   "F. HOFFMANN-LA ROCHE AG",
+   "CHE",
+   "sm_api",
+   "commercial_ds",
+   "25351375612202480",
+   "2028-09-16"
+  ],
+  [
+   "F. I. S. - FABBRICA ITALIANA SINTETICI S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351094256202668",
+   "2028-10-19"
+  ],
+  [
+   "F. I. S. - FABBRICA ITALIANA SINTETICI S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351137508202570",
+   "2027-09-22"
+  ],
+  [
+   "F. I. S. - FABBRICA ITALIANA SINTETICI S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351263441202447",
+   "2028-06-24"
+  ],
+  [
+   "F. I. S. - FABBRICA ITALIANA SINTETICI S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351362741202416",
+   "2028-08-05"
+  ],
+  [
+   "F. I. S. - FABBRICA ITALIANA SINTETICI S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351623675202113",
+   "2028-02-05"
+  ],
+  [
+   "F. I. S. - FABBRICA ITALIANA SINTETICI S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351678767202394",
+   "2027-12-04"
+  ],
+  [
+   "F.I.S. - FABBRICA ITALIANA SINTETICI S.P.A",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351122723202657",
+   "2028-09-28"
+  ],
+  [
+   "F.I.S. - FABBRICA ITALIANA SINTETICI S.P.A",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351188729202182",
+   "2028-02-05"
+  ],
+  [
+   "FAES FARMA, S.A",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351106446202635",
+   "2028-12-07"
+  ],
+  [
+   "FARMABIOS S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351134377202650",
+   "2028-11-03"
+  ],
+  [
+   "FARMABIOS S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351645355202297",
+   "2027-03-24"
+  ],
+  [
+   "FARMAUSA LIFE SCIENCE LTDA",
+   "BRA",
+   "sm_api",
+   "commercial_ds",
+   "25351413595202496",
+   "2027-07-21"
+  ],
+  [
+   "FARMHISPANIA, S.A.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351167244202155",
+   "2027-02-03"
+  ],
+  [
+   "FARMSON BASIC DRUGS PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351572130202395",
+   "2027-06-02"
+  ],
+  [
+   "FDC LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351165772202251",
+   "2028-05-06"
+  ],
+  [
+   "FDC LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351596271202301",
+   "2027-11-06"
+  ],
+  [
+   "FERMIC, S.A. DE C.V.",
+   "MEX",
+   "sm_api",
+   "commercial_ds",
+   "25351115051202461",
+   "2028-03-02"
+  ],
+  [
+   "FERMION OY",
+   "FIN",
+   "sm_api",
+   "commercial_ds",
+   "25351142828202207",
+   "2027-01-13"
+  ],
+  [
+   "FERMION OY, HANKO PLANT",
+   "FIN",
+   "sm_api",
+   "commercial_ds",
+   "25351117273202257",
+   "2028-09-30"
+  ],
+  [
+   "FERSINSA GB, S.A. DE C.V.",
+   "MEX",
+   "sm_api",
+   "commercial_ds",
+   "25351104861201689",
+   "2027-03-10"
+  ],
+  [
+   "FERSINSA GB, S.A. DE C.V.",
+   "MEX",
+   "sm_api",
+   "commercial_ds",
+   "25351479671202345",
+   "2027-10-02"
+  ],
+  [
+   "FERSINSA GB, S.A. DE C.V.",
+   "MEX",
+   "sm_api",
+   "commercial_ds",
+   "25351680285202051",
+   "2027-02-24"
+  ],
+  [
+   "FLAMMA S.P.A",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351508301202322",
+   "2027-09-25"
+  ],
+  [
+   "FLAMMA S.P.A",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351787956202357",
+   "2028-03-11"
+  ],
+  [
+   "FLEMING LABORATORIES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351167886202588",
+   "2028-03-16"
+  ],
+  [
+   "FORMOSA LABORATORIES, INC.",
+   "TWN",
+   "sm_api",
+   "commercial_ds",
+   "25351003562202601",
+   "2028-04-27"
+  ],
+  [
+   "FORMOSA LABORATORIES, INC.",
+   "TWN",
+   "sm_api",
+   "commercial_ds",
+   "25351691625202312",
+   "2027-10-13"
+  ],
+  [
+   "FRESENIUS KABI ONCOLOGY LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351035756202587",
+   "2027-08-18"
+  ],
+  [
+   "FRESENIUS KABI ONCOLOGY LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351040245202668",
+   "2028-06-15"
+  ],
+  [
+   "FRESENIUS KABI ONCOLOGY LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351598572201713",
+   "2028-04-29"
+  ],
+  [
+   "FUJIAN SOUTH PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351367917202418",
+   "2028-09-08"
+  ],
+  [
+   "FUJIMOTO CHEMICALS CO.,",
+   "JPN",
+   "sm_api",
+   "commercial_ds",
+   "25351031267202394",
+   "2027-07-10"
+  ],
+  [
+   "FUJIMOTO CHEMICALS CO.,",
+   "JPN",
+   "sm_api",
+   "commercial_ds",
+   "25351704821202364",
+   "2027-12-04"
+  ],
+  [
+   "GEDEON RICHTER PLC., BUDAPEST SITE",
+   "HUN",
+   "sm_api",
+   "commercial_ds",
+   "25351106823202474",
+   "2028-04-22"
+  ],
+  [
+   "GEDEON RICHTER PLC., DOROG SITE",
+   "HUN",
+   "sm_api",
+   "commercial_ds",
+   "25351107302202434",
+   "2028-05-04"
+  ],
+  [
+   "GEMINI PHARMCHEM MANNHEIM GMBH",
+   "DEU",
+   "sm_api",
+   "commercial_ds",
+   "25351459499202141",
+   "2028-10-07"
+  ],
+  [
+   "GILEAD ALBERTA ULC",
+   "CAN",
+   "sm_api",
+   "commercial_ds",
+   "25351423591202416",
+   "2027-02-10"
+  ],
+  [
+   "GLAND PHARMA LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351047771202225",
+   "2027-10-30"
+  ],
+  [
+   "GLAXO OPERATIONS UK LIMITED",
+   "GBR",
+   "sm_api",
+   "commercial_ds",
+   "25351505354202391",
+   "2028-05-27"
+  ],
+  [
+   "GLAXO WELLCOME MANUFACTURING PTE LTD.",
+   "SGP",
+   "sm_api",
+   "commercial_ds",
+   "25351611941201771",
+   "2028-07-22"
+  ],
+  [
+   "GLOBAL CALCIUM PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351022628202573",
+   "2028-09-28"
+  ],
+  [
+   "GLOCHEM INDUSTRIES PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351070051202514",
+   "2027-07-21"
+  ],
+  [
+   "GLOCHEM INDUSTRIES PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351378063202403",
+   "2027-07-21"
+  ],
+  [
+   "GRANULES INDIA LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351274628202395",
+   "2027-06-19"
+  ],
+  [
+   "GRANULES INDIA LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351309173202417",
+   "2027-03-24"
+  ],
+  [
+   "GRANULES INDIA LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351834040202301",
+   "2028-04-22"
+  ],
+  [
+   "GREAT PACIFIC EXPORTS PVT., LTD",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351381944202401",
+   "2028-12-07"
+  ],
+  [
+   "GUERBET",
+   "FRA",
+   "sm_api",
+   "commercial_ds",
+   "25351442387202402",
+   "2027-06-09"
+  ],
+  [
+   "GUILIN HWASUN PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351028202202523",
+   "2028-02-18"
+  ],
+  [
+   "GÊNIX INDÚSTRIA FARMACÊUTICA LTDA",
+   "BRA",
+   "sm_api",
+   "commercial_ds",
+   "25351417774202401",
+   "2027-06-09"
+  ],
+  [
+   "HAINAN POLY PHARM, CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351472116202392",
+   "2027-07-14"
+  ],
+  [
+   "HALCYON LABS PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351079259202591",
+   "2028-09-21"
+  ],
+  [
+   "HALEOS LABS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351119182202507",
+   "2028-02-18"
+  ],
+  [
+   "HALEOS LABS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351825638202300",
+   "2027-11-24"
+  ],
+  [
+   "HANGZHOU ZHONGMEI HUADONG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351460745202370",
+   "2027-10-28"
+  ],
+  [
+   "HARMAN FINOCHEM LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351077281202334",
+   "2027-05-22"
+  ],
+  [
+   "HARMAN FINOCHEM LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351183115202295",
+   "2028-11-11"
+  ],
+  [
+   "HARMAN FINOCHEM LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351267530202209",
+   "2028-11-11"
+  ],
+  [
+   "HEALTHTECH BIOACTIVES, S.L.U.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351190077202570",
+   "2028-09-08"
+  ],
+  [
+   "HEBEI JIHENG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351380976202139",
+   "2027-12-18"
+  ],
+  [
+   "HEBEI JIHENG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351389859202483",
+   "2028-10-07"
+  ],
+  [
+   "HEBEI JIHENG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351878834202115",
+   "2028-01-08"
+  ],
+  [
+   "HEC PHARM CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351572350201651",
+   "2027-08-02"
+  ],
+  [
+   "HENAN DONGTAI PHARM CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351088428202664",
+   "2028-10-05"
+  ],
+  [
+   "HENAN DONGTAI PHARM CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351101268202575",
+   "2027-08-18"
+  ],
+  [
+   "HENAN DONGTAI PHARM CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351215654202209",
+   "2028-11-11"
+  ],
+  [
+   "HENAN DONGTAI PHARM CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351294852202301",
+   "2028-11-18"
+  ],
+  [
+   "HENAN DONGTAI PHARM CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351460694202467",
+   "2027-07-07"
+  ],
+  [
+   "HENAN LIHUA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351041993202587",
+   "2028-12-14"
+  ],
+  [
+   "HENAN TOPFOND SCI-TECH CO LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351319675202375",
+   "2027-08-25"
+  ],
+  [
+   "HERAEUS PRECIOUS METALS GMBH & CO. KG",
+   "DEU",
+   "sm_api",
+   "commercial_ds",
+   "25351111437201712",
+   "2027-02-03"
+  ],
+  [
+   "HERAEUS PRECIOUS METALS GMBH & CO. KG",
+   "DEU",
+   "sm_api",
+   "commercial_ds",
+   "25351122738202534",
+   "2028-10-05"
+  ],
+  [
+   "HERAEUS PRECIOUS METALS GMBH & CO. KG",
+   "DEU",
+   "sm_api",
+   "commercial_ds",
+   "25351661990202211",
+   "2027-05-15"
+  ],
+  [
+   "HETERO DRUGS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351439249202276",
+   "2027-07-14"
+  ],
+  [
+   "HETERO DRUGS LTD. UNIT IX",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351390306202210",
+   "2028-10-07"
+  ],
+  [
+   "HETERO DRUGS LTD. UNIT IX",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351411006202273",
+   "2027-01-13"
+  ],
+  [
+   "HETERO LABS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351024879202592",
+   "2027-04-07"
+  ],
+  [
+   "HETERO LABS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351104184202241",
+   "2028-11-11"
+  ],
+  [
+   "HETERO LABS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351216623202267",
+   "2028-03-04"
+  ],
+  [
+   "HIGH TECH PHARM CO., LTD.",
+   "KOR",
+   "sm_api",
+   "commercial_ds",
+   "25351107607202527",
+   "2027-10-20"
+  ],
+  [
+   "HIKAL LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351245706202344",
+   "2027-08-07"
+  ],
+  [
+   "HIKAL LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351309237202480",
+   "2028-05-18"
+  ],
+  [
+   "HK INNO.N CORPORATION",
+   "KOR",
+   "sm_api",
+   "commercial_ds",
+   "25351397686202477",
+   "2027-09-29"
+  ],
+  [
+   "HONOUR LAB LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351000338202226",
+   "2027-07-14"
+  ],
+  [
+   "HONOUR LAB LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351454704202425",
+   "2028-08-24"
+  ],
+  [
+   "HOVIONE FARMACIÊNCIA, S.A.",
+   "PRT",
+   "sm_api",
+   "commercial_ds",
+   "25351087065202488",
+   "2028-09-09"
+  ],
+  [
+   "HOVIONE LLC",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351135714202545",
+   "2028-03-23"
+  ],
+  [
+   "HOVIONE LLC",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351490835202395",
+   "2028-10-07"
+  ],
+  [
+   "HUBEI BIOCAUSE HEILEN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351208857202401",
+   "2028-04-22"
+  ],
+  [
+   "HUBEI BIOCAUSE HEILEN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351359956202280",
+   "2027-06-05"
+  ],
+  [
+   "HUBEI BIOCAUSE HEILEN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351718241202354",
+   "2027-11-27"
+  ],
+  [
+   "HUBEI GEDIAN HUMANWELL PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351372478202465",
+   "2027-12-22"
+  ],
+  [
+   "HUBEI HAOSUN PHARMACEUTICAL CO. LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351099489202576",
+   "2028-05-11"
+  ],
+  [
+   "HUBEI HONCH PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351126465202505",
+   "2027-09-30"
+  ],
+  [
+   "HUBEI HONGYUAN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351454220202303",
+   "2027-05-26"
+  ],
+  [
+   "HUBEI YITAI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351699931201759",
+   "2027-01-13"
+  ],
+  [
+   "HUBEI YITAI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351699931201759",
+   "2029-01-13"
+  ],
+  [
+   "HUBEI YITAI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351850523202183",
+   "2027-09-04"
+  ],
+  [
+   "HUNAN JIUDIAN HONGYANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351159018202524",
+   "2028-02-18"
+  ],
+  [
+   "HUNAN JIUDIAN HONGYANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351447474202448",
+   "2028-07-06"
+  ],
+  [
+   "HUNAN WARRANT CHIRAL PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351853554202358",
+   "2028-01-19"
+  ],
+  [
+   "HUNAN YUXIN PHARMACEUTICAL CO. LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351102562202332",
+   "2027-04-07"
+  ],
+  [
+   "HUZHOU ZHANWANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351038184202679",
+   "2028-06-15"
+  ],
+  [
+   "HUZHOU ZHANWANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351229436202243",
+   "2028-02-14"
+  ],
+  [
+   "HUZHOU ZHANWANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351379077202436",
+   "2028-09-16"
+  ],
+  [
+   "HY-GRO CHEMICALS PHARMTEK PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351077615202451",
+   "2028-07-22"
+  ],
+  [
+   "HY-GRO CHEMICALS PHARMTEK PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351179439202571",
+   "2028-04-22"
+  ],
+  [
+   "HY-GRO CHEMICALS PHARMTEK PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351363502202394",
+   "2028-07-08"
+  ],
+  [
+   "HYBIO PHARMACEUTICAL (WUHAN) CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351105732202683",
+   "2028-12-07"
+  ],
+  [
+   "HYBIO PHARMACEUTICAL (WUHAN) CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351397754202406",
+   "2027-04-14"
+  ],
+  [
+   "I.M.S. S.R.L.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351452007202430",
+   "2027-09-22"
+  ],
+  [
+   "ICROM S.R.L",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351099527202418",
+   "2028-05-18"
+  ],
+  [
+   "IDT AUSTRALIA LIMITED",
+   "AUS",
+   "sm_api",
+   "commercial_ds",
+   "25351031338202511",
+   "2028-03-16"
+  ],
+  [
+   "INDENA SPA",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351353230202403",
+   "2028-11-25"
+  ],
+  [
+   "INDENA SPA",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351415775202411",
+   "2027-03-05"
+  ],
+  [
+   "INDUSTRIALE CHIMICA S.R.L.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351038217202681",
+   "2028-06-22"
+  ],
+  [
+   "INDUSTRIALE CHIMICA S.R.L.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351778569202168",
+   "2028-07-29"
+  ],
+  [
+   "INDUSTRIAS QUIMICAS TAUBATE SA",
+   "BRA",
+   "sm_api",
+   "commercial_ds",
+   "25351639512202225",
+   "2027-03-06"
+  ],
+  [
+   "INDUSTRIAS QUÍMICAS FALCON DE MEXICO, S.A. DE C.V.",
+   "MEX",
+   "sm_api",
+   "commercial_ds",
+   "25351056380202111",
+   "2027-06-12"
+  ],
+  [
+   "INKE OPHTHALMICS S.L.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351142424202639",
+   "2028-11-09"
+  ],
+  [
+   "INNER MONGOLIA CHANGSHENG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351673285201961",
+   "2028-04-22"
+  ],
+  [
+   "INTAS PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351010999202260",
+   "2027-03-24"
+  ],
+  [
+   "INTAS PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351552570202245",
+   "2027-06-02"
+  ],
+  [
+   "INTERQUIM S.A. DE C.V.",
+   "MEX",
+   "sm_api",
+   "commercial_ds",
+   "25351206336202591",
+   "2028-10-19"
+  ],
+  [
+   "IOL CHEMICALS AND PHARMACEUTICALS LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351439999202329",
+   "2028-04-29"
+  ],
+  [
+   "IOL CHEMICALS AND PHARMACEUTICALS LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351607094202215",
+   "2028-05-06"
+  ],
+  [
+   "IPCA LABORATORIES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351587034202261",
+   "2027-04-07"
+  ],
+  [
+   "IPCA LABORATORIES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351891872202155",
+   "2028-08-26"
+  ],
+  [
+   "IPSEN MANUFACTURING IRELAND LTD",
+   "IRL",
+   "sm_api",
+   "commercial_ds",
+   "25351233547202416",
+   "2028-06-19"
+  ],
+  [
+   "ITF CHEMICAL LTDA",
+   "BRA",
+   "sm_api",
+   "commercial_ds",
+   "25351031210202557",
+   "2027-09-01"
+  ],
+  [
+   "JANSSEN PHARMACEUTICA N.V.",
+   "BEL",
+   "sm_api",
+   "commercial_ds",
+   "25351322494202164",
+   "2027-06-29"
+  ],
+  [
+   "JANSSEN PHARMACEUTICAL SCIENCES UNLIMITED COMPANY",
+   "IRL",
+   "sm_api",
+   "commercial_ds",
+   "25351243011202166",
+   "2027-06-26"
+  ],
+  [
+   "JANSSEN PHARMACEUTICALS",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351556507202288",
+   "2028-10-21"
+  ],
+  [
+   "JIANGSU GRAND XIANLE PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351625052202258",
+   "2027-01-13"
+  ],
+  [
+   "JIANGSU HANSOH PHARMACEUTICAL GROUP CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351162400202353",
+   "2028-07-22"
+  ],
+  [
+   "JIANGSU HENGRUI PHARMACEUTICALS CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351677231202351",
+   "2028-11-18"
+  ],
+  [
+   "JIANGSU JIAERKE PHARMACEUTICALS GROUP CORP., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351206667202360",
+   "2028-06-03"
+  ],
+  [
+   "JIANGSU NHWA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351156437202512",
+   "2028-03-02"
+  ],
+  [
+   "JIANGSU NHWA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351640453202076",
+   "2028-02-14"
+  ],
+  [
+   "JIANGSU WEIQIDA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351175257202017",
+   "2028-11-18"
+  ],
+  [
+   "JIANGSU WEIQIDA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351334599202085",
+   "2028-07-01"
+  ],
+  [
+   "JIANGSU WEIQIDA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351375987202016",
+   "2027-01-13"
+  ],
+  [
+   "JIANGSU WEIQIDA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351850359201667",
+   "2028-08-12"
+  ],
+  [
+   "JIANGSU XIDI PHARMACEUTICALS CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351027396202540",
+   "2027-09-01"
+  ],
+  [
+   "JIANGSU XIDI PHARMACEUTICALS CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351202903202379",
+   "2027-07-07"
+  ],
+  [
+   "JIANGXI DESANO PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351449032202436",
+   "2028-03-16"
+  ],
+  [
+   "JIANGXI FUSHINE PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351058096202693",
+   "2028-09-08"
+  ],
+  [
+   "JIANGXI FUSHINE PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351274471202306",
+   "2027-09-30"
+  ],
+  [
+   "JIANGXI SYNERGY PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351136201202632",
+   "2028-08-03"
+  ],
+  [
+   "JIANGXI SYNERGY PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351389932202417",
+   "2028-12-14"
+  ],
+  [
+   "JILIN ASYMCHEM LABORATORIES CO. LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351057273202452",
+   "2027-09-22"
+  ],
+  [
+   "JOINT STOCK COMPANY OLPHA",
+   "LVA",
+   "sm_api",
+   "commercial_ds",
+   "25351330620202405",
+   "2028-12-14"
+  ],
+  [
+   "JUBILANT BIOSYS LIMITED.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351151174201732",
+   "2028-07-01"
+  ],
+  [
+   "JUBILANT BIOSYS LIMITED.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351167699201748",
+   "2027-09-25"
+  ],
+  [
+   "JUBILANT BIOSYS LIMITED.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351213864201706",
+   "2027-09-25"
+  ],
+  [
+   "JUBILANT BIOSYS LIMITED.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351470183202291",
+   "2028-10-07"
+  ],
+  [
+   "JUZEN CHEMICAL CORPORATION",
+   "JPN",
+   "sm_api",
+   "commercial_ds",
+   "25351031117202381",
+   "2027-07-10"
+  ],
+  [
+   "KESHAVA ORGANICS PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351274652202324",
+   "2027-06-26"
+  ],
+  [
+   "KIYAN PHARMA CO., LTD.",
+   "JPN",
+   "sm_api",
+   "commercial_ds",
+   "25351875062202151",
+   "2028-02-05"
+  ],
+  [
+   "KOLON LIFE SCIENCE CHUNGJU PLANT",
+   "KOR",
+   "sm_api",
+   "commercial_ds",
+   "25351346041202395",
+   "2027-07-14"
+  ],
+  [
+   "KOPRAN LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351676772202362",
+   "2028-03-25"
+  ],
+  [
+   "KREATIVE ORGANICS PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351186780202583",
+   "2028-03-16"
+  ],
+  [
+   "KREATIVE ORGANICS PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351198795202241",
+   "2027-03-24"
+  ],
+  [
+   "KUMAR ORGANIC PRODUCTS LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351633767202284",
+   "2027-07-17"
+  ],
+  [
+   "KUNMING GUIYAN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351047769202418",
+   "2028-04-22"
+  ],
+  [
+   "LAB-SERVICE SAS",
+   "FRA",
+   "sm_api",
+   "commercial_ds",
+   "25351865083202321",
+   "2027-01-27"
+  ],
+  [
+   "LABORATORIOS SERVIER S.L.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351097039202620",
+   "2028-11-30"
+  ],
+  [
+   "LAKE CHEMICALS PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351565133202372",
+   "2027-04-28"
+  ],
+  [
+   "LAKE CHEMICALS PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351585536202338",
+   "2027-04-22"
+  ],
+  [
+   "LAURUS LABS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351064331202666",
+   "2028-08-03"
+  ],
+  [
+   "LAURUS LABS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351177203202258",
+   "2027-12-26"
+  ],
+  [
+   "LAURUS LABS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351200967202505",
+   "2028-03-30"
+  ],
+  [
+   "LAURUS LABS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351243391202481",
+   "2028-06-19"
+  ],
+  [
+   "LAURUS LABS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351263930202237",
+   "2027-12-26"
+  ],
+  [
+   "LAURUS LABS LIMITED, UNIT-2",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351903954202401",
+   "2027-06-02"
+  ],
+  [
+   "LAURUS LABS PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351351693201697",
+   "2027-03-17"
+  ],
+  [
+   "LEBSA",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351260203202307",
+   "2027-07-31"
+  ],
+  [
+   "LEE PHARMA LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351049257202658",
+   "2028-08-17"
+  ],
+  [
+   "LEE PHARMA LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351329010202299",
+   "2028-05-20"
+  ],
+  [
+   "LEK PHARMACEUTICALS D.D.",
+   "SVN",
+   "sm_api",
+   "commercial_ds",
+   "25351007020202519",
+   "2027-03-24"
+  ],
+  [
+   "LEO PHARMA A/S",
+   "DNK",
+   "sm_api",
+   "commercial_ds",
+   "25351640618202271",
+   "2027-04-24"
+  ],
+  [
+   "LEWENS LABS PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351888504202472",
+   "2027-11-24"
+  ],
+  [
+   "LIANHE AIGEN PHARMA CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351840457202303",
+   "2028-05-13"
+  ],
+  [
+   "LIANYUNGANG RUNZHONG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351376398202489",
+   "2028-11-25"
+  ],
+  [
+   "LIBBS FARMACÊUTICA LTDA",
+   "BRA",
+   "sm_api",
+   "commercial_ds",
+   "25351140234202504",
+   "2028-02-18"
+  ],
+  [
+   "LIBBS FARMACÊUTICA LTDA",
+   "BRA",
+   "sm_api",
+   "commercial_ds",
+   "25351591371201795",
+   "2027-01-20"
+  ],
+  [
+   "LIVZON GROUP (NINGXIA) PHARMACEUTICAL CO., LIMITED.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351172010202634",
+   "2028-10-05"
+  ],
+  [
+   "LIVZON GROUP FUZHOU FUXING PHARMACEUTICAL CO. LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351082280202654",
+   "2028-11-16"
+  ],
+  [
+   "LIVZON GROUP FUZHOU FUXING PHARMACEUTICAL CO. LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351134629202489",
+   "2028-07-01"
+  ],
+  [
+   "LIVZON GROUP FUZHOU FUXING PHARMACEUTICAL CO. LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351160111202581",
+   "2027-12-19"
+  ],
+  [
+   "LIVZON GROUP FUZHOU FUXING PHARMACEUTICAL CO. LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351184524202217",
+   "2028-07-08"
+  ],
+  [
+   "LIVZON GROUP FUZHOU FUXING PHARMACEUTICAL CO. LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351460767202411",
+   "2028-11-23"
+  ],
+  [
+   "LIVZON GROUP FUZHOU FUXING PHARMACEUTICAL CO. LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351635478202309",
+   "2028-07-01"
+  ],
+  [
+   "LIVZON SYNTPHARM CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351354149202432",
+   "2028-10-19"
+  ],
+  [
+   "LIVZON SYNTPHARM CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351354173202471",
+   "2028-11-03"
+  ],
+  [
+   "LONZA AG.",
+   "CHE",
+   "sm_api",
+   "commercial_ds",
+   "25351670392202152",
+   "2028-01-08"
+  ],
+  [
+   "LONZA AG.",
+   "CHE",
+   "sm_api",
+   "commercial_ds",
+   "25351817037202315",
+   "2028-04-15"
+  ],
+  [
+   "LUPIN LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351661903201769",
+   "2028-06-24"
+  ],
+  [
+   "LUPIN LTD. T1/T3",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351293779202423",
+   "2028-08-10"
+  ],
+  [
+   "LUPIN LTD. T1/T3",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351769046201589",
+   "2027-03-17"
+  ],
+  [
+   "LUPIN MANUFACTURING SOLUTIONS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351151286202255",
+   "2027-02-10"
+  ],
+  [
+   "LUPIN MANUFACTURING SOLUTIONS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351242900202459",
+   "2028-06-19"
+  ],
+  [
+   "LUPIN MANUFACTURING SOLUTIONS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351491609202321",
+   "2027-11-24"
+  ],
+  [
+   "M/S RAJASTHAN ANTIBIOTICS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351342186201617",
+   "2028-09-30"
+  ],
+  [
+   "M/S RAJASTHAN ANTIBIOTICS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351455992201714",
+   "2028-05-04"
+  ],
+  [
+   "M/S RAJASTHAN ANTIBIOTICS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351472036201799",
+   "2028-02-19"
+  ],
+  [
+   "M/S. VALARY LAB PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351042999202652",
+   "2028-10-19"
+  ],
+  [
+   "MAC-CHEM PRODUCTS (INDIA) PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351317597202455",
+   "2027-01-27"
+  ],
+  [
+   "MAC-CHEM PRODUCTS (INDIA) PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351564639202364",
+   "2028-10-29"
+  ],
+  [
+   "MACFARLAN SMITH LIMITED",
+   "GBR",
+   "sm_api",
+   "commercial_ds",
+   "25351380606202444",
+   "2028-11-04"
+  ],
+  [
+   "MACFARLAN SMITH LIMITED",
+   "GBR",
+   "sm_api",
+   "commercial_ds",
+   "25351432398202476",
+   "2027-01-27"
+  ],
+  [
+   "MACLEODS PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351173774202566",
+   "2028-10-19"
+  ],
+  [
+   "MACLEODS PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351379168202471",
+   "2027-04-14"
+  ],
+  [
+   "MAITHRI DRUGS PRIVATE LIMITED - B0001058",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351058164202533",
+   "2028-03-16"
+  ],
+  [
+   "MAITHRI DRUGS PRIVATE LIMITED - B0001058",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351229923202559",
+   "2028-07-20"
+  ],
+  [
+   "MAITHRI LABORATORIES PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351394485202418",
+   "2027-12-22"
+  ],
+  [
+   "MALLADI DRUGS & PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351130933202538",
+   "2027-11-03"
+  ],
+  [
+   "MALLADI DRUGS & PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351130934202582",
+   "2028-03-23"
+  ],
+  [
+   "MALLADI DRUGS & PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351454016202384",
+   "2027-07-07"
+  ],
+  [
+   "MANGALAM DRUGS AND ORGANICS LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351627189202247",
+   "2028-03-18"
+  ],
+  [
+   "MAPRIMED S.A.",
+   "ARG",
+   "sm_api",
+   "commercial_ds",
+   "25351498523202320",
+   "2027-08-18"
+  ],
+  [
+   "MATRIX PHARMACORP PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351004301202277",
+   "2027-04-17"
+  ],
+  [
+   "MATRIX PHARMACORP PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351216149202516",
+   "2028-02-18"
+  ],
+  [
+   "MATRIX PHARMACORP PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351261541201642",
+   "2027-03-17"
+  ],
+  [
+   "MATRIX PHARMACORP PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351280424202211",
+   "2028-05-13"
+  ],
+  [
+   "MATRIX PHARMACORP PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351283582202303",
+   "2028-05-13"
+  ],
+  [
+   "MATRIX PHARMACORP PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351292272202291",
+   "2027-04-17"
+  ],
+  [
+   "MATRIX PHARMACORP PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351342182201617",
+   "2028-12-02"
+  ],
+  [
+   "MATRIX PHARMACORP PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351398643202417",
+   "2028-11-04"
+  ],
+  [
+   "MATRIX PHARMACORP PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351432471202329",
+   "2027-11-06"
+  ],
+  [
+   "MATRIX PHARMACORP PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351482493202178",
+   "2027-12-04"
+  ],
+  [
+   "MATRIX PHARMACORP PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351531966201628",
+   "2027-06-12"
+  ],
+  [
+   "MATRIX PHARMACORP PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351532823201666",
+   "2027-11-20"
+  ],
+  [
+   "MATRIX PHARMACORP PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351572076201626",
+   "2027-05-22"
+  ],
+  [
+   "MATRIX PHARMACORP PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351606993201814",
+   "2027-03-05"
+  ],
+  [
+   "MATRIX PHARMACORP PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351704500202360",
+   "2027-11-27"
+  ],
+  [
+   "MEDICHEM MANUFACTURING (MALTA) LTD",
+   "MLT",
+   "sm_api",
+   "commercial_ds",
+   "25351077612202689",
+   "2028-12-14"
+  ],
+  [
+   "MEDICHEM MANUFACTURING (MALTA) LTD",
+   "MLT",
+   "sm_api",
+   "commercial_ds",
+   "25351537401202285",
+   "2027-06-19"
+  ],
+  [
+   "MEDICHEM S.A.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351183117202284",
+   "2028-05-13"
+  ],
+  [
+   "MEDICHEM S.A.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351990751202012",
+   "2027-05-08"
+  ],
+  [
+   "MEGAFINE PHARMA (P) LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351494512202371",
+   "2027-03-24"
+  ],
+  [
+   "MEGAFINE PHARMA (P) LTD",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351059990202338",
+   "2027-10-30"
+  ],
+  [
+   "MEGAFINE PHARMA (P) LTD",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351227305202141",
+   "2028-11-04"
+  ],
+  [
+   "MENADIONA, S.L.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351616566202212",
+   "2028-10-26"
+  ],
+  [
+   "MERCK LIFE SCIENCE TECHNOLOGIES (NANTONG) CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351159183202586",
+   "2028-06-22"
+  ],
+  [
+   "METROCHEM API PRIVATE LIMITED UNIT- IV",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351048677202617",
+   "2028-09-08"
+  ],
+  [
+   "METROCHEM API PRIVATE LIMITED UNIT- IV",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351459029202421",
+   "2027-03-05"
+  ],
+  [
+   "MICRO LABS LIMITED, API - DIVISION",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351267577202426",
+   "2028-07-01"
+  ],
+  [
+   "MICROBIOLOGICA QUIMICA E FARMACEUTICA LTDA",
+   "BRA",
+   "sm_api",
+   "commercial_ds",
+   "25351189669202549",
+   "2028-12-07"
+  ],
+  [
+   "MOEHS BCN, S.L.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351746313202353",
+   "2028-02-26"
+  ],
+  [
+   "MOEHS CANTABRA, S. L.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351169229202141",
+   "2027-07-03"
+  ],
+  [
+   "MOEHS CATALANA, S. L.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351169537202177",
+   "2027-07-03"
+  ],
+  [
+   "MOEHS IBERICA, S.L. MGRC",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351016556202444",
+   "2027-01-27"
+  ],
+  [
+   "MOREPEN LABORATORIES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351006970202526",
+   "2027-04-07"
+  ],
+  [
+   "MOREPEN LABORATORIES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351030127202480",
+   "2028-04-22"
+  ],
+  [
+   "MOREPEN LABORATORIES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351198803202250",
+   "2027-01-13"
+  ],
+  [
+   "MSD INTERNATIONAL GMBH",
+   "SGP",
+   "sm_api",
+   "commercial_ds",
+   "25351025795202495",
+   "2027-12-22"
+  ],
+  [
+   "MSN LABORATORIES PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351053060202451",
+   "2028-05-20"
+  ],
+  [
+   "MSN LABORATORIES PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351164743202433",
+   "2028-07-22"
+  ],
+  [
+   "MSN LABORATORIES PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351239579202425",
+   "2028-06-24"
+  ],
+  [
+   "MSN LABORATORIES PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351653308202217",
+   "2027-04-24"
+  ],
+  [
+   "MSN LIFE SCIENCES PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351117057202554",
+   "2028-02-18"
+  ],
+  [
+   "MSN LIFE SCIENCES PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351140230202518",
+   "2027-10-28"
+  ],
+  [
+   "MSN LIFE SCIENCES PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351421362202467",
+   "2028-11-25"
+  ],
+  [
+   "MSN LIFE SCIENCES PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351546985202361",
+   "2027-12-08"
+  ],
+  [
+   "MSN ORGANICS PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351462601202439",
+   "2027-02-24"
+  ],
+  [
+   "MSN PHARMACHEM PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351188693202480",
+   "2028-06-19"
+  ],
+  [
+   "NANTONG CHANYOO PHARMATECH CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351311129202213",
+   "2027-11-27"
+  ],
+  [
+   "NANTONG CHANYOO PHARMATECH CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351443053202448",
+   "2028-03-02"
+  ],
+  [
+   "NANTONG JINGHUA PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351089364202538",
+   "2028-03-02"
+  ],
+  [
+   "NANTONG JINGHUA PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351417340202401",
+   "2027-12-01"
+  ],
+  [
+   "NANTONG JINGHUA PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351894838202485",
+   "2027-12-01"
+  ],
+  [
+   "NATCO PHARMA LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351076491202496",
+   "2027-08-04"
+  ],
+  [
+   "NATCO PHARMA LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351151672202417",
+   "2028-07-22"
+  ],
+  [
+   "NATCO PHARMA LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351288368202254",
+   "2027-07-31"
+  ],
+  [
+   "NCPC HEBEI HUAMIN PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351535270201734",
+   "2028-04-22"
+  ],
+  [
+   "NECTAR LIFESCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351349729201641",
+   "2027-09-04"
+  ],
+  [
+   "NECTAR LIFESCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351483227201690",
+   "2027-04-24"
+  ],
+  [
+   "NEULAND LABORATORIES LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351100117202176",
+   "2028-04-15"
+  ],
+  [
+   "NEULAND LABORATORIES LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351189806202201",
+   "2028-05-06"
+  ],
+  [
+   "NEULAND LABORATORIES LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351376952202266",
+   "2028-11-25"
+  ],
+  [
+   "NEULAND LABORATORIES LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351410840202241",
+   "2027-01-20"
+  ],
+  [
+   "NEULAND LABORATORIES LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351523807202281",
+   "2028-07-01"
+  ],
+  [
+   "NEULAND LABORATORIES LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351772664202310",
+   "2028-11-25"
+  ],
+  [
+   "NEWCHEM S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351104676202589",
+   "2027-09-30"
+  ],
+  [
+   "NEWCHEM S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351354935202430",
+   "2027-01-27"
+  ],
+  [
+   "NEWCHEM S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351354975202481",
+   "2028-07-29"
+  ],
+  [
+   "NITTO DENKO AVECIA INC.",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351414099202450",
+   "2027-07-21"
+  ],
+  [
+   "NORAMCO LLC",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351514825202271",
+   "2027-02-24"
+  ],
+  [
+   "NORTEC QUÍMICA S.A",
+   "BRA",
+   "sm_api",
+   "commercial_ds",
+   "25351188244201601",
+   "2028-12-23"
+  ],
+  [
+   "NORTH CHINA PHARMACEUTICAL GROUP SEMISYNTECH CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351155632201691",
+   "2027-05-22"
+  ],
+  [
+   "NORTH CHINA PHARMACEUTICAL GROUP SEMISYNTECH CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351758255202068",
+   "2027-01-27"
+  ],
+  [
+   "NORTH CHINA PHARMACEUTICAL GROUP SEMISYNTECH CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351799720201681",
+   "2027-05-22"
+  ],
+  [
+   "NORTHEAST PHARMACEUTICAL GROUP CO.- LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351655732202204",
+   "2027-04-14"
+  ],
+  [
+   "NOSCH LABS PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351178797202133",
+   "2028-11-04"
+  ],
+  [
+   "NOSCH LABS PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351210548202221",
+   "2028-05-20"
+  ],
+  [
+   "NOVACYL",
+   "FRA",
+   "sm_api",
+   "commercial_ds",
+   "25351087482202340",
+   "2028-03-18"
+  ],
+  [
+   "NOVARTIS PHARMA SCHWEIZERHALLE AG",
+   "CHE",
+   "sm_api",
+   "commercial_ds",
+   "25351476186202310",
+   "2028-05-13"
+  ],
+  [
+   "NOVARTIS PHARMACEUTICAL MANUFACTURING LLC",
+   "SVN",
+   "sm_api",
+   "commercial_ds",
+   "25351159405202641",
+   "2028-10-19"
+  ],
+  [
+   "NOVARTIS PHARMACEUTICAL MANUFACTURING LLC",
+   "SVN",
+   "sm_api",
+   "commercial_ds",
+   "25351396025202424",
+   "2028-11-25"
+  ],
+  [
+   "NOVARTIS PHARMACEUTICAL MANUFACTURING LLC",
+   "SVN",
+   "sm_api",
+   "commercial_ds",
+   "25351476250202362",
+   "2028-04-22"
+  ],
+  [
+   "NURAY CHEMICALS PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351635022202331",
+   "2027-10-28"
+  ],
+  [
+   "OLON ACTIVE PHARMACEUTICAL INGREDIENTS INDIA PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351113006202553",
+   "2027-12-01"
+  ],
+  [
+   "OLON ACTIVE PHARMACEUTICAL INGREDIENTS INDIA PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351204142202551",
+   "2028-03-23"
+  ],
+  [
+   "OLON ACTIVE PHARMACEUTICAL INGREDIENTS INDIA PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351953500201620",
+   "2027-04-24"
+  ],
+  [
+   "OLON S.P.A",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351126701201856",
+   "2028-11-25"
+  ],
+  [
+   "OLON S.P.A",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351331654202328",
+   "2027-07-03"
+  ],
+  [
+   "OLON S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351021240202636",
+   "2028-08-03"
+  ],
+  [
+   "OLON S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351108676202639",
+   "2028-12-07"
+  ],
+  [
+   "OLON S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351168659202316",
+   "2027-06-19"
+  ],
+  [
+   "OLON S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351373322202400",
+   "2028-01-19"
+  ],
+  [
+   "OLON S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351381630202409",
+   "2027-07-21"
+  ],
+  [
+   "OLON S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351452617202433",
+   "2027-02-24"
+  ],
+  [
+   "OLON S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351459828202405",
+   "2027-08-18"
+  ],
+  [
+   "OLON S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351874986202131",
+   "2027-10-02"
+  ],
+  [
+   "OPTIMUS DRUGS PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351007675202597",
+   "2027-02-24"
+  ],
+  [
+   "OPTIMUS DRUGS PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351061699202419",
+   "2027-02-24"
+  ],
+  [
+   "ORCHEV PHARMA PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351167330202591",
+   "2028-04-08"
+  ],
+  [
+   "ORCHID PHARMA LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351250358201716",
+   "2027-11-06"
+  ],
+  [
+   "ORCHID PHARMA LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351259081201743",
+   "2027-11-06"
+  ],
+  [
+   "ORIL INDUSTRIE",
+   "FRA",
+   "sm_api",
+   "commercial_ds",
+   "25351308496202493",
+   "2028-11-04"
+  ],
+  [
+   "ORIL INDUSTRIE",
+   "FRA",
+   "sm_api",
+   "commercial_ds",
+   "25351308703202418",
+   "2028-11-04"
+  ],
+  [
+   "OTSUKA PHARMACEUTICAL CO., LTD, SAGA PLANT",
+   "JPN",
+   "sm_api",
+   "commercial_ds",
+   "25351568266202309",
+   "2027-10-30"
+  ],
+  [
+   "OTSUKA PHARMACEUTICAL CO., LTD.",
+   "JPN",
+   "sm_api",
+   "commercial_ds",
+   "25351772490202395",
+   "2028-05-13"
+  ],
+  [
+   "PALLA PHARMA NORWAY AS",
+   "NOR",
+   "sm_api",
+   "commercial_ds",
+   "25351142137202548",
+   "2028-10-05"
+  ],
+  [
+   "PATHEON AUSTRIA GMBH & CO KG",
+   "AUT",
+   "sm_api",
+   "commercial_ds",
+   "25351118342202673",
+   "2028-10-19"
+  ],
+  [
+   "PATHEON AUSTRIA GMBH & CO KG",
+   "AUT",
+   "sm_api",
+   "commercial_ds",
+   "25351230815202529",
+   "2028-08-03"
+  ],
+  [
+   "PATHEON AUSTRIA GMBH & CO KG",
+   "AUT",
+   "sm_api",
+   "commercial_ds",
+   "25351232873202597",
+   "2028-05-25"
+  ],
+  [
+   "PATHEON AUSTRIA GMBH & CO KG",
+   "AUT",
+   "sm_api",
+   "commercial_ds",
+   "25351427539202439",
+   "2028-12-09"
+  ],
+  [
+   "PATHEON AUSTRIA GMBH & CO KG",
+   "AUT",
+   "sm_api",
+   "commercial_ds",
+   "25351800507202310",
+   "2028-03-04"
+  ],
+  [
+   "PCAS",
+   "FRA",
+   "sm_api",
+   "commercial_ds",
+   "25351864969202357",
+   "2028-11-11"
+  ],
+  [
+   "PCAS FINLAND OY",
+   "FIN",
+   "sm_api",
+   "commercial_ds",
+   "25351222681202220",
+   "2027-01-27"
+  ],
+  [
+   "PFIZER ASIA MANUFACTURING PTE LTD.",
+   "SGP",
+   "sm_api",
+   "commercial_ds",
+   "25351187938202613",
+   "2028-12-23"
+  ],
+  [
+   "PFIZER ASIA MANUFACTURING PTE LTD.",
+   "SGP",
+   "sm_api",
+   "commercial_ds",
+   "25351808750202378",
+   "2028-03-11"
+  ],
+  [
+   "PFIZER IRELAND PHARMACEUTICALS UNLIMITED COMPANY",
+   "IRL",
+   "sm_api",
+   "commercial_ds",
+   "25351117276202291",
+   "2028-08-05"
+  ],
+  [
+   "PFIZER IRELAND PHARMACEUTICALS UNLIMITED COMPANY",
+   "IRL",
+   "sm_api",
+   "commercial_ds",
+   "25351213867202531",
+   "2028-02-18"
+  ],
+  [
+   "PFIZER IRELAND PHARMACEUTICALS UNLIMITED COMPANY",
+   "IRL",
+   "sm_api",
+   "commercial_ds",
+   "25351319503201712",
+   "2027-11-06"
+  ],
+  [
+   "PHARCO-B INTERNATIONAL (2) FOR CHEMICALS",
+   "EGY",
+   "sm_api",
+   "commercial_ds",
+   "25351637837202273",
+   "2028-04-15"
+  ],
+  [
+   "PHARMA MAR S.A.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351196068202592",
+   "2028-10-05"
+  ],
+  [
+   "PHARMASYNTHESE S.A.S",
+   "FRA",
+   "sm_api",
+   "commercial_ds",
+   "25351322307202495",
+   "2028-09-16"
+  ],
+  [
+   "PHARMAZELL (INDIA) PRIVATE LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351059969202251",
+   "2027-08-14"
+  ],
+  [
+   "PHARMAZELL (INDIA) PRIVATE LTD. - AN AXPLORA COMPANY",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351425581202253",
+   "2028-02-05"
+  ],
+  [
+   "PHARMAZELL GMBH",
+   "DEU",
+   "sm_api",
+   "commercial_ds",
+   "25351183274202532",
+   "2028-09-08"
+  ],
+  [
+   "PIRAMAL HEALTHCARE (CANADA) LIMITED",
+   "CAN",
+   "sm_api",
+   "commercial_ds",
+   "25351180574202560",
+   "2028-04-22"
+  ],
+  [
+   "PIRAMAL PHARMA LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351284837202266",
+   "2028-09-30"
+  ],
+  [
+   "POLYPEPTIDE LABORATORIES (SWEDEN) AB",
+   "SWE",
+   "sm_api",
+   "commercial_ds",
+   "25351379544202428",
+   "2028-10-07"
+  ],
+  [
+   "POLYPEPTIDE LABORATORIES, INC.",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351853837202308",
+   "2027-11-24"
+  ],
+  [
+   "POLYPEPTIDE SA",
+   "BEL",
+   "sm_api",
+   "commercial_ds",
+   "25351378013202418",
+   "2028-02-18"
+  ],
+  [
+   "POLYPEPTIDE SA",
+   "BEL",
+   "sm_api",
+   "commercial_ds",
+   "25351783791202344",
+   "2028-02-18"
+  ],
+  [
+   "PORTON PHARMA SOLUTIONS LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351823297202087",
+   "2028-12-09"
+  ],
+  [
+   "PRATI DONADUZZI & CIA LTDA",
+   "BRA",
+   "sm_api",
+   "commercial_ds",
+   "25351504234202024",
+   "2028-10-29"
+  ],
+  [
+   "PRAVEEN LABORATORIES PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351065201202641",
+   "2028-08-17"
+  ],
+  [
+   "PRECISE BIOPHARMA PVT LTD",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351620490202319",
+   "2028-12-16"
+  ],
+  [
+   "PROCOS S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351220366202519",
+   "2028-03-30"
+  ],
+  [
+   "PROCOS S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351310363202304",
+   "2027-07-31"
+  ],
+  [
+   "QILU ANTIBIOTICS PHARMACEUTICAL CO., LTD..",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351336797201869",
+   "2028-10-29"
+  ],
+  [
+   "QILU ANTIBIOTICS PHARMACEUTICAL CO., LTD..",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351592905202268",
+   "2027-05-08"
+  ],
+  [
+   "QILU PHARMACEUTICAL CO. LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351217995202120",
+   "2028-04-15"
+  ],
+  [
+   "QINHUANGDAO ZIZHU PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351688114202071",
+   "2028-02-14"
+  ],
+  [
+   "QUÍMICA SINTÉTICA S.A.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351432249202415",
+   "2027-06-02"
+  ],
+  [
+   "QUÍMICA SINTÉTICA S.A.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351728875202315",
+   "2027-12-11"
+  ],
+  [
+   "RAKSHIT PHARMACEUTICALS LTD",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351037358202333",
+   "2027-04-14"
+  ],
+  [
+   "RAKSHIT PHARMACEUTICALS LTD",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351038148202613",
+   "2028-06-22"
+  ],
+  [
+   "RAKSHIT PHARMACEUTICALS LTD",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351825142202328",
+   "2027-04-14"
+  ],
+  [
+   "RAKSHIT PHARMACEUTICALS LTD",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351954903202439",
+   "2027-04-14"
+  ],
+  [
+   "RANKE QUÍMICA S.A.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351230312202391",
+   "2028-12-16"
+  ],
+  [
+   "RANKE QUÍMICA, S.A.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351230784202344",
+   "2028-12-16"
+  ],
+  [
+   "RECORDATI INDUSTRIA  CHIMICA E FARMACEUTICA SPA",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351150673202517",
+   "2028-02-18"
+  ],
+  [
+   "RECORDATI INDUSTRIA  CHIMICA E FARMACEUTICA SPA",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351411706201700",
+   "2028-04-02"
+  ],
+  [
+   "RECORDATI INDUSTRIA  CHIMICA E FARMACEUTICA SPA",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351548674201422",
+   "2027-04-10"
+  ],
+  [
+   "RECORDATI INDUSTRIA  CHIMICA E FARMACEUTICA SPA",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351625194202215",
+   "2027-07-24"
+  ],
+  [
+   "RELIANCE LIFE SCIENCES PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351609458202374",
+   "2028-02-14"
+  ],
+  [
+   "RL FINE CHEM PVT. LTD",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351096424202315",
+   "2027-12-01"
+  ],
+  [
+   "ROLABO OUTSOURCING, S.L.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351705152202348",
+   "2027-12-04"
+  ],
+  [
+   "RUSAN PHARMA LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351534998202214",
+   "2027-06-05"
+  ],
+  [
+   "RUYUAN HEC PHARM CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351339023202276",
+   "2027-12-26"
+  ],
+  [
+   "S.A. AJINOMOTO OMNICHEM N.V.",
+   "BEL",
+   "sm_api",
+   "commercial_ds",
+   "25351038662202217",
+   "2027-02-10"
+  ],
+  [
+   "S.A. AJINOMOTO OMNICHEM N.V.",
+   "BEL",
+   "sm_api",
+   "commercial_ds",
+   "25351704737202341",
+   "2027-12-04"
+  ],
+  [
+   "SAFC INC.",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351024813202501",
+   "2027-08-18"
+  ],
+  [
+   "SANDOZ GMBH",
+   "AUT",
+   "sm_api",
+   "commercial_ds",
+   "25351007055202558",
+   "2027-04-14"
+  ],
+  [
+   "SANDOZ GMBH",
+   "AUT",
+   "sm_api",
+   "commercial_ds",
+   "25351069941201781",
+   "2028-01-22"
+  ],
+  [
+   "SANECA PHARMACEUTICALS A.S.",
+   "SVK",
+   "sm_api",
+   "commercial_ds",
+   "25351342612202312",
+   "2028-09-16"
+  ],
+  [
+   "SAVIOR LIFETEC CORPORATION",
+   "TWN",
+   "sm_api",
+   "commercial_ds",
+   "25351457249202339",
+   "2027-07-21"
+  ],
+  [
+   "SCI PHARMTECH, INC.",
+   "TWN",
+   "sm_api",
+   "commercial_ds",
+   "25351733706202305",
+   "2028-02-26"
+  ],
+  [
+   "SCINOPHARM TAIWAN LTD.",
+   "TWN",
+   "sm_api",
+   "commercial_ds",
+   "25351087679202621",
+   "2028-10-05"
+  ],
+  [
+   "SCINOPHARM TAIWAN LTD.",
+   "TWN",
+   "sm_api",
+   "commercial_ds",
+   "25351182475202351",
+   "2027-02-24"
+  ],
+  [
+   "SCINOPHARM TAIWAN LTD.",
+   "TWN",
+   "sm_api",
+   "commercial_ds",
+   "25351198203202534",
+   "2028-03-23"
+  ],
+  [
+   "SCINOPHARM TAIWAN LTD.",
+   "TWN",
+   "sm_api",
+   "commercial_ds",
+   "25351440940202464",
+   "2027-04-07"
+  ],
+  [
+   "SCINOPHARM TAIWAN LTD.",
+   "TWN",
+   "sm_api",
+   "commercial_ds",
+   "25351561634202207",
+   "2027-02-24"
+  ],
+  [
+   "SCINOPHARM TAIWAN LTD.",
+   "TWN",
+   "sm_api",
+   "commercial_ds",
+   "25351726261202307",
+   "2027-02-24"
+  ],
+  [
+   "SCL LIFESCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351623262202121",
+   "2028-06-10"
+  ],
+  [
+   "SEMEYA INSUMOS BOTANICOS SA",
+   "BRA",
+   "sm_api",
+   "commercial_ds",
+   "25351010664202594",
+   "2028-06-01"
+  ],
+  [
+   "SERIPHARM",
+   "FRA",
+   "sm_api",
+   "commercial_ds",
+   "25351817867202342",
+   "2028-05-20"
+  ],
+  [
+   "SHAKTI LIFESCIENCE PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351457816202438",
+   "2027-06-02"
+  ],
+  [
+   "SHAKTI LIFESCIENCE PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351460795202357",
+   "2027-04-07"
+  ],
+  [
+   "SHANDONG ANHONG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351477433202214",
+   "2028-02-26"
+  ],
+  [
+   "SHANDONG ANSHUN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351012168202222",
+   "2028-08-26"
+  ],
+  [
+   "SHANDONG ANSHUN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351105599202584",
+   "2027-09-15"
+  ],
+  [
+   "SHANDONG ANSHUN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351393885202414",
+   "2028-10-21"
+  ],
+  [
+   "SHANDONG ANXIN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351102541202317",
+   "2027-09-01"
+  ],
+  [
+   "SHANDONG ANXIN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351109518202604",
+   "2028-10-19"
+  ],
+  [
+   "SHANDONG ANXIN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351843578202307",
+   "2027-09-01"
+  ],
+  [
+   "SHANDONG ERYE PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351312148202411",
+   "2028-07-06"
+  ],
+  [
+   "SHANDONG NEW TIME PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351284454202298",
+   "2028-03-04"
+  ],
+  [
+   "SHANDONG NEW TIME PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351524722202058",
+   "2028-02-26"
+  ],
+  [
+   "SHANDONG RUIYING PIONEER PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351138907202477",
+   "2028-05-27"
+  ],
+  [
+   "SHANDONG XINHUA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351135511202478",
+   "2028-07-22"
+  ],
+  [
+   "SHANDONG XINHUA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351143508202517",
+   "2028-04-22"
+  ],
+  [
+   "SHANDONG XINHUA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351232694202550",
+   "2028-04-22"
+  ],
+  [
+   "SHANDONG XINHUA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351379151202414",
+   "2028-09-16"
+  ],
+  [
+   "SHANDONG XINHUA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351386444202458",
+   "2028-09-16"
+  ],
+  [
+   "SHANDONG XINHUA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351624473202342",
+   "2028-07-22"
+  ],
+  [
+   "SHANDONG XINHUA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351627267202211",
+   "2028-07-22"
+  ],
+  [
+   "SHANDONG XINHUA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351846651202394",
+   "2028-07-22"
+  ],
+  [
+   "SHANGHAI DESANO CHEMICAL PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351353043201710",
+   "2027-12-18"
+  ],
+  [
+   "SHANGHAI DESANO CHEMICAL PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351921864202493",
+   "2028-06-19"
+  ],
+  [
+   "SHANGHAI PHARMA GROUP CHANGZHOU KONY PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351119945202692",
+   "2028-09-08"
+  ],
+  [
+   "SHANGHAI PHARMA GROUP CHANGZHOU KONY PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351122528202546",
+   "2028-06-15"
+  ],
+  [
+   "SHANGHAI PHARMA GROUP CHANGZHOU KONY PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351390634202470",
+   "2028-10-21"
+  ],
+  [
+   "SHANGHAI PHARMA GROUP CHANGZHOU KONY PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351604896202265",
+   "2027-03-05"
+  ],
+  [
+   "SHANGHAI PHARMA GROUP CHANGZHOU KONY PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351776221201517",
+   "2028-01-08"
+  ],
+  [
+   "SHANGHAI SYNTHEALL PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351014327202657",
+   "2028-09-08"
+  ],
+  [
+   "SHANGHAI SYNTHEALL PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351110356202215",
+   "2028-07-29"
+  ],
+  [
+   "SHANGHAI SYNTHEALL PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351869228202362",
+   "2028-02-26"
+  ],
+  [
+   "SHAOXING JINGXIN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351104629202535",
+   "2027-10-28"
+  ],
+  [
+   "SHAOXING JINGXIN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351391460202462",
+   "2028-09-16"
+  ],
+  [
+   "SHAOXING JINGXIN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351414729202496",
+   "2028-11-25"
+  ],
+  [
+   "SHAOXING JINGXIN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351550089202304",
+   "2027-09-25"
+  ],
+  [
+   "SHAOXING JINGXIN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351733964201735",
+   "2028-03-11"
+  ],
+  [
+   "SHARON BIO-MEDICINE LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351166604202282",
+   "2028-09-16"
+  ],
+  [
+   "SHENZHEN SALUBRIS PHARMACEUTICALS CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351026636202599",
+   "2027-09-01"
+  ],
+  [
+   "SHENZHEN SALUBRIS PHARMACEUTICALS CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351365473202052",
+   "2027-07-31"
+  ],
+  [
+   "SHILPA PHARMA LIFESCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351027362202555",
+   "2027-10-28"
+  ],
+  [
+   "SHILPA PHARMA LIFESCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351258015202220",
+   "2028-06-03"
+  ],
+  [
+   "SHILPA PHARMA LIFESCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351788006202340",
+   "2027-10-28"
+  ],
+  [
+   "SHIONO FINESSE LTD.",
+   "JPN",
+   "sm_api",
+   "commercial_ds",
+   "25351069695202632",
+   "2028-12-07"
+  ],
+  [
+   "SHODHANA LABORATORIES PRIVATE LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351288189202217",
+   "2027-09-18"
+  ],
+  [
+   "SHOUGUANG FUKANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351076868202245",
+   "2028-05-06"
+  ],
+  [
+   "SICHUAN RENAN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351462165202406",
+   "2028-09-08"
+  ],
+  [
+   "SICOR SOCIETÁ ITALIANA CORTICOSTEROIDI S.R.L.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351371007202430",
+   "2028-11-11"
+  ],
+  [
+   "SICOR SOCIETÁ ITALIANA CORTICOSTEROIDI S.R.L.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351552843202251",
+   "2028-02-14"
+  ],
+  [
+   "SIEGFRIED EVIONNAZ S.A.",
+   "CHE",
+   "sm_api",
+   "commercial_ds",
+   "25351049444202127",
+   "2028-08-19"
+  ],
+  [
+   "SIEGFRIED PHARMACHEMIKALIEN MINDEN GMBH",
+   "DEU",
+   "sm_api",
+   "commercial_ds",
+   "25351093976202282",
+   "2028-06-19"
+  ],
+  [
+   "SIMS SOCIETA' ITALIANA MEDICINALI SCANDICCI S.R.L.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351631573202325",
+   "2028-06-10"
+  ],
+  [
+   "SINBIOTIK S.A. DE C.V.",
+   "MEX",
+   "sm_api",
+   "commercial_ds",
+   "25351495281201774",
+   "2027-04-17"
+  ],
+  [
+   "SINOPEP-ALLSINO BIOPHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351024792202515",
+   "2027-07-21"
+  ],
+  [
+   "SINOPEP-ALLSINO BIOPHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351113501202562",
+   "2027-09-22"
+  ],
+  [
+   "SINOPEP-ALLSINO BIOPHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351120957202589",
+   "2027-09-30"
+  ],
+  [
+   "SINOPEP-ALLSINO BIOPHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351149070202653",
+   "2028-11-03"
+  ],
+  [
+   "SINOPEP-ALLSINO BIOPHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351505530202395",
+   "2027-07-28"
+  ],
+  [
+   "SINTENOVO S.A. DE C.V.",
+   "MEX",
+   "sm_api",
+   "commercial_ds",
+   "25351371548202468",
+   "2028-12-09"
+  ],
+  [
+   "SIONC PHARMACEUTICAIS PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351082806202515",
+   "2028-10-19"
+  ],
+  [
+   "SK BIOTEK CO., LTD.",
+   "KOR",
+   "sm_api",
+   "commercial_ds",
+   "25351251713202466",
+   "2028-09-16"
+  ],
+  [
+   "SK BIOTEK CO., LTD.",
+   "KOR",
+   "sm_api",
+   "commercial_ds",
+   "25351510641202232",
+   "2027-06-05"
+  ],
+  [
+   "SK BIOTEK IRELAND LIMITED",
+   "IRL",
+   "sm_api",
+   "commercial_ds",
+   "25351582472202313",
+   "2027-11-27"
+  ],
+  [
+   "SMILAX LABORATORIES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351429208202433",
+   "2027-03-24"
+  ],
+  [
+   "SMRUTHI ORGANICS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351126431202421",
+   "2028-10-26"
+  ],
+  [
+   "SMRUTHI ORGANICS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351857165202300",
+   "2028-10-26"
+  ],
+  [
+   "SMS PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351263992202419",
+   "2028-07-08"
+  ],
+  [
+   "SMS PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351288772202490",
+   "2028-07-01"
+  ],
+  [
+   "SMS PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351812118202329",
+   "2028-02-26"
+  ],
+  [
+   "SOLARA ACTIVE PHARMA SCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351002517202460",
+   "2028-07-29"
+  ],
+  [
+   "SOLARA ACTIVE PHARMA SCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351034406202684",
+   "2028-11-16"
+  ],
+  [
+   "SOLARA ACTIVE PHARMA SCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351082301202631",
+   "2028-10-05"
+  ],
+  [
+   "SOLARA ACTIVE PHARMA SCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351382718202430",
+   "2028-11-03"
+  ],
+  [
+   "SOLARA ACTIVE PHARMA SCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351451055202249",
+   "2027-02-03"
+  ],
+  [
+   "SOLARA ACTIVE PHARMA SCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351658869202211",
+   "2027-05-08"
+  ],
+  [
+   "SOLARA ACTIVE PHARMA SCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351661629202295",
+   "2028-08-24"
+  ],
+  [
+   "SOLARA ACTIVE PHARMA SCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351840489202309",
+   "2028-09-08"
+  ],
+  [
+   "SPECGX LCC",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351454014202476",
+   "2027-12-22"
+  ],
+  [
+   "SPECGX LCC",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351455489202480",
+   "2027-12-22"
+  ],
+  [
+   "SPECGX LCC",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351645368202347",
+   "2028-01-22"
+  ],
+  [
+   "SPIN S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351084535202613",
+   "2028-10-05"
+  ],
+  [
+   "ST PHARM CO., LTD.",
+   "KOR",
+   "sm_api",
+   "commercial_ds",
+   "25351110332202266",
+   "2028-05-20"
+  ],
+  [
+   "ST PHARM CO., LTD.",
+   "KOR",
+   "sm_api",
+   "commercial_ds",
+   "25351429206202444",
+   "2027-07-07"
+  ],
+  [
+   "ST PHARM CO., LTD.",
+   "KOR",
+   "sm_api",
+   "commercial_ds",
+   "25351443073202419",
+   "2027-02-24"
+  ],
+  [
+   "STERLING PHARMA RINGASKIDDY LIMITED",
+   "IRL",
+   "sm_api",
+   "commercial_ds",
+   "25351538362201776",
+   "2028-03-11"
+  ],
+  [
+   "STERLING PHARMA SOLUTIONS LTD.",
+   "GBR",
+   "sm_api",
+   "commercial_ds",
+   "25351426785202473",
+   "2027-01-27"
+  ],
+  [
+   "STERLING S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351374845202465",
+   "2028-11-25"
+  ],
+  [
+   "STERLING WISCONSIN, LLC",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351156564202694",
+   "2028-10-19"
+  ],
+  [
+   "STERLING WISCONSIN, LLC",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351237988202578",
+   "2028-04-22"
+  ],
+  [
+   "STEROID S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351064611202593",
+   "2027-09-08"
+  ],
+  [
+   "STEROID S.P.A.",
+   "ITA",
+   "sm_api",
+   "commercial_ds",
+   "25351839572202327",
+   "2028-05-13"
+  ],
+  [
+   "STYRAX LIFE SCIENCES PVT LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351376650202379",
+   "2027-05-26"
+  ],
+  [
+   "STYRAX PHARMA PVT LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351376445202311",
+   "2027-03-24"
+  ],
+  [
+   "SUMITOMO CHEMICAL CO., LTD. OKAYAMA WORKS",
+   "JPN",
+   "sm_api",
+   "commercial_ds",
+   "25351708754202357",
+   "2028-01-08"
+  ],
+  [
+   "SUN PHARMACEUTICAL INDUSTRIES",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351083653202281",
+   "2028-11-18"
+  ],
+  [
+   "SUN PHARMACEUTICAL INDUSTRIES (AUSTRALIA) PTY LTD - CONTROLLED SUBSTANCES DIVISION",
+   "AUS",
+   "sm_api",
+   "commercial_ds",
+   "25351002966202670",
+   "2028-04-22"
+  ],
+  [
+   "SUN PHARMACEUTICAL INDUSTRIES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351505904202291",
+   "2027-05-29"
+  ],
+  [
+   "SUN PHARMACEUTICAL INDUSTRIES LTD",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351058697201896",
+   "2028-08-12"
+  ],
+  [
+   "SUN PHARMACEUTICAL INDUSTRIES LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351140082202299",
+   "2028-04-29"
+  ],
+  [
+   "SUN PHARMACEUTICAL INDUSTRIES LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351230624202214",
+   "2028-10-07"
+  ],
+  [
+   "SUN PHARMACEUTICAL INDUSTRIES LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351366053202255",
+   "2028-05-13"
+  ],
+  [
+   "SUN PHARMACEUTICAL INDUSTRIES LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351646010202331",
+   "2027-05-05"
+  ],
+  [
+   "SUPRIYA LIFESCIENCE LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351319299202319",
+   "2028-02-26"
+  ],
+  [
+   "SWATI SPENTOSE PVT.LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351083477202449",
+   "2027-03-24"
+  ],
+  [
+   "SWATI SPENTOSE PVT.LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351119148202613",
+   "2028-10-19"
+  ],
+  [
+   "SWATI SPENTOSE PVT.LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351525614202345",
+   "2027-03-24"
+  ],
+  [
+   "SWATI SPENTOSE PVT.LTD. UNIT I",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351118169202611",
+   "2028-10-19"
+  ],
+  [
+   "SWATI SPENTOSE PVT.LTD. UNIT I",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351342190202385",
+   "2027-02-03"
+  ],
+  [
+   "SWATI SPENTOSE PVT.LTD. UNIT I",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351646038202379",
+   "2027-01-27"
+  ],
+  [
+   "SYMBIOTEC PHARMALAB PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351072211202471",
+   "2027-08-18"
+  ],
+  [
+   "SYMBIOTEC PHARMALAB PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351091400202442",
+   "2028-05-20"
+  ],
+  [
+   "SYMBIOTEC PHARMALAB PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351295097202374",
+   "2027-07-10"
+  ],
+  [
+   "SYN TECH CHEM & PHARM CO., LTD.",
+   "TWN",
+   "sm_api",
+   "commercial_ds",
+   "25351398679202492",
+   "2028-10-29"
+  ],
+  [
+   "SYNERGENE ACTIVE INGREDIENTS PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351071179202597",
+   "2027-09-15"
+  ],
+  [
+   "SYNERGENE ACTIVE INGREDIENTS PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351575182202232",
+   "2028-11-11"
+  ],
+  [
+   "SYNTHIMED LABS PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351263881202232",
+   "2028-07-22"
+  ],
+  [
+   "SYNTHON ARGENTINA S.A.",
+   "ARG",
+   "sm_api",
+   "commercial_ds",
+   "25351163559202638",
+   "2028-09-14"
+  ],
+  [
+   "SYNTHON S.R.O.",
+   "CZE",
+   "sm_api",
+   "commercial_ds",
+   "25351185896202252",
+   "2028-10-07"
+  ],
+  [
+   "SYNTHON S.R.O.",
+   "CZE",
+   "sm_api",
+   "commercial_ds",
+   "25351843101202151",
+   "2028-10-14"
+  ],
+  [
+   "TAPI CROATIA INDUSTRIES LTD.",
+   "HRV",
+   "sm_api",
+   "commercial_ds",
+   "25351072053201760",
+   "2027-09-25"
+  ],
+  [
+   "TAPI CROATIA INDUSTRIES LTD.",
+   "HRV",
+   "sm_api",
+   "commercial_ds",
+   "25351140191202559",
+   "2027-10-28"
+  ],
+  [
+   "TAPI CROATIA INDUSTRIES LTD.",
+   "HRV",
+   "sm_api",
+   "commercial_ds",
+   "25351288322202316",
+   "2027-10-30"
+  ],
+  [
+   "TAPI CROATIA INDUSTRIES LTD.",
+   "HRV",
+   "sm_api",
+   "commercial_ds",
+   "25351345570201671",
+   "2027-03-17"
+  ],
+  [
+   "TAPI CZECH INDUSTRIES S.R.O.",
+   "CZE",
+   "sm_api",
+   "commercial_ds",
+   "25351085981201671",
+   "2028-11-25"
+  ],
+  [
+   "TAPI CZECH INDUSTRIES S.R.O.",
+   "CZE",
+   "sm_api",
+   "commercial_ds",
+   "25351215475202000",
+   "2028-09-23"
+  ],
+  [
+   "TAPI CZECH INDUSTRIES S.R.O.",
+   "CZE",
+   "sm_api",
+   "commercial_ds",
+   "25351300267201882",
+   "2028-11-25"
+  ],
+  [
+   "TAPI CZECH INDUSTRIES S.R.O.",
+   "CZE",
+   "sm_api",
+   "commercial_ds",
+   "25351613883202368",
+   "2027-11-13"
+  ],
+  [
+   "TAPI HUNGARY INDUSTRIES KFT.",
+   "HUN",
+   "sm_api",
+   "commercial_ds",
+   "25351184720202526",
+   "2028-10-05"
+  ],
+  [
+   "TARO PHARMACEUTICAL INDUSTRIES LTD.",
+   "ISR",
+   "sm_api",
+   "commercial_ds",
+   "25351352643202209",
+   "2028-06-19"
+  ],
+  [
+   "TEVA API INDIA LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351042722202204",
+   "2028-11-18"
+  ],
+  [
+   "TEVA API INDIA LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351158331202626",
+   "2028-10-19"
+  ],
+  [
+   "TEVA API INDIA PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351181489202519",
+   "2028-06-29"
+  ],
+  [
+   "TEVA API INDIA PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351228550202256",
+   "2028-04-01"
+  ],
+  [
+   "TEVA API INDIA PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351432316202221",
+   "2027-03-31"
+  ],
+  [
+   "THE UNITED LABORATORIES (INNER MONGOLIA) CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351097560202314",
+   "2027-08-04"
+  ],
+  [
+   "THERMO FISHER SCIENTIFIC CORK LIMITED",
+   "IRL",
+   "sm_api",
+   "commercial_ds",
+   "25351201158202511",
+   "2028-09-28"
+  ],
+  [
+   "TIANISH LABORATORIES PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351347126201771",
+   "2028-04-05"
+  ],
+  [
+   "TIANJIN ASYMCHEM PHARMACEUTICALS CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351239824202402",
+   "2028-09-16"
+  ],
+  [
+   "TIANJIN TIANYAO PHARMACEUTICALS CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351641225202366",
+   "2027-01-20"
+  ],
+  [
+   "TIANJIN TIANYAO PHARMACEUTICALS CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351641902202346",
+   "2027-01-20"
+  ],
+  [
+   "TITAN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351233299202411",
+   "2028-01-19"
+  ],
+  [
+   "TORRENT PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351237187202260",
+   "2027-07-17"
+  ],
+  [
+   "TORRENT PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351694550202160",
+   "2028-03-11"
+  ],
+  [
+   "TYCHE INDUSTRIES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351637694202381",
+   "2028-03-16"
+  ],
+  [
+   "ULKAR KIMYA SANAYI VE TICARET A. S.",
+   "TUR",
+   "sm_api",
+   "commercial_ds",
+   "25351674080202207",
+   "2027-06-19"
+  ],
+  [
+   "UNICHEM LABORATORIES LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351617858202353",
+   "2027-06-02"
+  ],
+  [
+   "UNIQUE CHEMICALS",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351053345202654",
+   "2028-08-31"
+  ],
+  [
+   "UNIQUE CHEMICALS",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351885046202177",
+   "2028-10-07"
+  ],
+  [
+   "UNITED THERAPEUTICS CORPORATION",
+   "USA",
+   "sm_api",
+   "commercial_ds",
+   "25351917707202483",
+   "2027-03-17"
+  ],
+  [
+   "URQUIMA S.A.",
+   "ESP",
+   "sm_api",
+   "commercial_ds",
+   "25351370374202254",
+   "2028-04-15"
+  ],
+  [
+   "USV PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351865313202351",
+   "2028-12-09"
+  ],
+  [
+   "VASUDHA PHARMA CHEM LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351133298202206",
+   "2027-07-03"
+  ],
+  [
+   "VASUDHA PHARMA CHEM LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351185056202371",
+   "2027-02-03"
+  ],
+  [
+   "VASUDHA PHARMA CHEM LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351185056202371",
+   "2029-02-03"
+  ],
+  [
+   "VASUDHA PHARMA CHEM LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351194903202550",
+   "2028-02-18"
+  ],
+  [
+   "VASUDHA PHARMA CHEM LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351198276202364",
+   "2027-06-05"
+  ],
+  [
+   "VASUDHA PHARMA CHEM LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351600639202254",
+   "2027-02-03"
+  ],
+  [
+   "VERDANT LIFE SCIENCE PVT LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351287303202372",
+   "2027-04-07"
+  ],
+  [
+   "VIATRIS PHARMACEUTICALS LLC",
+   "PRI",
+   "sm_api",
+   "commercial_ds",
+   "25351503681201761",
+   "2028-02-20"
+  ],
+  [
+   "VIRCHOW LABORATORIES LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351302609202366",
+   "2027-06-02"
+  ],
+  [
+   "VIRUPAKSHA ORGANICS LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351080398202133",
+   "2028-04-01"
+  ],
+  [
+   "VISTIN PHARMA AS",
+   "NOR",
+   "sm_api",
+   "commercial_ds",
+   "25351180024202460",
+   "2028-06-10"
+  ],
+  [
+   "VITAL LABORATORIES PRIVATE LIMITED - 0258",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351836360202398",
+   "2027-03-24"
+  ],
+  [
+   "VIYASH LIFE SCIENCES PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351023408202567",
+   "2027-04-07"
+  ],
+  [
+   "VIYASH SCIENTIFIC LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351022600202536",
+   "2027-03-24"
+  ],
+  [
+   "VIYASH SCIENTIFIC LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351126891202379",
+   "2027-09-25"
+  ],
+  [
+   "VIYASH SCIENTIFIC LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351284214202293",
+   "2028-09-30"
+  ],
+  [
+   "VIYASH SCIENTIFIC LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351333575202190",
+   "2028-02-14"
+  ],
+  [
+   "VIYASH SCIENTIFIC LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351575897202295",
+   "2027-10-02"
+  ],
+  [
+   "VIYASH SCIENTIFIC LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351598989202324",
+   "2027-10-30"
+  ],
+  [
+   "VIYASH SCIENTIFIC LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351311881202418",
+   "2028-09-16"
+  ],
+  [
+   "VPL CHEMICALS PRIVATE LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351260709202316",
+   "2027-06-02"
+  ],
+  [
+   "WANBURY LIMITED DOCTORS ORGANIC CHEMICALS DIVISION",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351415862202206",
+   "2027-01-27"
+  ],
+  [
+   "WANBURY LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351099958202395",
+   "2027-05-12"
+  ],
+  [
+   "WAVELENGHT ENTERPRISES LTD.",
+   "ISR",
+   "sm_api",
+   "commercial_ds",
+   "25351243709202424",
+   "2028-11-25"
+  ],
+  [
+   "WISDOM PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351049127202534",
+   "2028-09-14"
+  ],
+  [
+   "WUHAN BIOCAUSE PHARMACEUTICAL DEVELOPMENT CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351088606202576",
+   "2028-03-09"
+  ],
+  [
+   "WUHAN BIOCAUSE PHARMACEUTICAL DEVELOPMENT CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351213580202519",
+   "2028-10-19"
+  ],
+  [
+   "WUHAN WUYAO PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351147595202492",
+   "2028-07-22"
+  ],
+  [
+   "WUHAN WUYAO PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351151702202487",
+   "2028-07-22"
+  ],
+  [
+   "WUHAN WUYAO PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351444273202499",
+   "2027-11-17"
+  ],
+  [
+   "WUHAN WUYAO PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351445942202440",
+   "2027-11-24"
+  ],
+  [
+   "XELLIA (TAIZHOU) PHARMACEUTICALS CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351397611202313",
+   "2028-03-11"
+  ],
+  [
+   "XELLIA PHARMACEUTICALS APS",
+   "DNK",
+   "sm_api",
+   "commercial_ds",
+   "25351884748202303",
+   "2028-03-18"
+  ],
+  [
+   "XELLIA PHARMACEUTICALS LTD.",
+   "HUN",
+   "sm_api",
+   "commercial_ds",
+   "25351078887202630",
+   "2028-10-05"
+  ],
+  [
+   "XELLIA PHARMACEUTICALS LTD.",
+   "HUN",
+   "sm_api",
+   "commercial_ds",
+   "25351606630202338",
+   "2027-11-24"
+  ],
+  [
+   "XELLIA PHARMACEUTICALS LTD.",
+   "HUN",
+   "sm_api",
+   "commercial_ds",
+   "25351883912202357",
+   "2027-11-24"
+  ],
+  [
+   "XUCHANG HENGSHENG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351139279202447",
+   "2028-03-16"
+  ],
+  [
+   "YABAO PHARMACEUTICAL GROUP CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351029264202552",
+   "2027-06-09"
+  ],
+  [
+   "YANTAI VALIANT PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351344156202426",
+   "2028-09-08"
+  ],
+  [
+   "YICHANG HEC CHANGJIANG PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351387840202401",
+   "2028-10-26"
+  ],
+  [
+   "YICHANG HUMANWELL PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351132796202576",
+   "2028-09-28"
+  ],
+  [
+   "YICHANG SANXIA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351033700202679",
+   "2028-08-10"
+  ],
+  [
+   "YICHANG SANXIA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351216917202451",
+   "2028-06-10"
+  ],
+  [
+   "YS LIFE SCIENCE CO., LTD.",
+   "KOR",
+   "sm_api",
+   "commercial_ds",
+   "25351593023202210",
+   "2027-02-24"
+  ],
+  [
+   "YUHAN CHEMICAL, INC.",
+   "KOR",
+   "sm_api",
+   "commercial_ds",
+   "25351423622202439",
+   "2027-08-25"
+  ],
+  [
+   "YUHAN CHEMICAL, INC.",
+   "KOR",
+   "sm_api",
+   "commercial_ds",
+   "25351601224202206",
+   "2028-04-15"
+  ],
+  [
+   "YUHAN CHEMICAL, INC.",
+   "KOR",
+   "sm_api",
+   "commercial_ds",
+   "25351825000202361",
+   "2028-10-21"
+  ],
+  [
+   "ZAKł-ADY FARMACEUTYCZNE POLPHARMA S.A.",
+   "POL",
+   "sm_api",
+   "commercial_ds",
+   "25351073941202227",
+   "2028-12-09"
+  ],
+  [
+   "ZHEJIANG AUSUN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351505532202384",
+   "2027-07-07"
+  ],
+  [
+   "ZHEJIANG CHANGHAI PHARMACEUTICALS CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351239087202511",
+   "2028-09-08"
+  ],
+  [
+   "ZHEJIANG CHARIOTEER PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351028424202112",
+   "2027-04-17"
+  ],
+  [
+   "ZHEJIANG CHARIOTEER PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351140482202628",
+   "2028-07-27"
+  ],
+  [
+   "ZHEJIANG CHARIOTEER PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351261548201636",
+   "2027-03-17"
+  ],
+  [
+   "ZHEJIANG CHARIOTEER PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351437030202402",
+   "2027-01-27"
+  ],
+  [
+   "ZHEJIANG CHARIOTEER PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351547368201734",
+   "2028-04-08"
+  ],
+  [
+   "ZHEJIANG CHARIOTEER PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351614868201799",
+   "2028-04-15"
+  ],
+  [
+   "ZHEJIANG CHARIOTEER PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351889008202436",
+   "2027-10-28"
+  ],
+  [
+   "ZHEJIANG CHIRAL MEDICE CHEMICALS CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351072212202504",
+   "2028-04-22"
+  ],
+  [
+   "ZHEJIANG EAST-ASIA PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351159789202511",
+   "2028-03-16"
+  ],
+  [
+   "ZHEJIANG EAST-ASIA PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351419608202350",
+   "2027-02-24"
+  ],
+  [
+   "ZHEJIANG EAST-ASIA PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351595450202232",
+   "2027-02-24"
+  ],
+  [
+   "ZHEJIANG GUOBANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351058480201886",
+   "2028-07-29"
+  ],
+  [
+   "ZHEJIANG GUOBANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351073072202664",
+   "2028-12-07"
+  ],
+  [
+   "ZHEJIANG GUOBANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351099554202563",
+   "2027-08-18"
+  ],
+  [
+   "ZHEJIANG GUOBANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351113729201823",
+   "2028-08-26"
+  ],
+  [
+   "ZHEJIANG GUOBANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351122913202674",
+   "2028-05-11"
+  ],
+  [
+   "ZHEJIANG GUOBANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351135593202299",
+   "2028-09-23"
+  ],
+  [
+   "ZHEJIANG GUOBANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351136271202691",
+   "2028-11-16"
+  ],
+  [
+   "ZHEJIANG GUOBANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351158674202267",
+   "2027-11-13"
+  ],
+  [
+   "ZHEJIANG GUOBANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351379070202414",
+   "2027-01-27"
+  ],
+  [
+   "ZHEJIANG GUOBANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351399362202473",
+   "2027-05-26"
+  ],
+  [
+   "ZHEJIANG GUOBANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351460929202330",
+   "2027-01-27"
+  ],
+  [
+   "ZHEJIANG GUOBANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351598305202211",
+   "2027-03-10"
+  ],
+  [
+   "ZHEJIANG GUOBANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351628682202365",
+   "2027-10-30"
+  ],
+  [
+   "ZHEJIANG GUOBANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351774654202076",
+   "2027-02-10"
+  ],
+  [
+   "ZHEJIANG GUOBANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351790679201801",
+   "2027-04-24"
+  ],
+  [
+   "ZHEJIANG HENGKANG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351271897202481",
+   "2028-11-03"
+  ],
+  [
+   "ZHEJIANG HICHI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351002838202464",
+   "2027-09-01"
+  ],
+  [
+   "ZHEJIANG HISOAR CHUANNAN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351056653202127",
+   "2027-10-02"
+  ],
+  [
+   "ZHEJIANG HISOAR CHUANNAN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351316347201785",
+   "2027-12-26"
+  ],
+  [
+   "ZHEJIANG HISOAR CHUANNAN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351316388201781",
+   "2028-05-27"
+  ],
+  [
+   "ZHEJIANG HISOAR CHUANNAN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351316437201778",
+   "2027-12-04"
+  ],
+  [
+   "ZHEJIANG HISOAR CHUANNAN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351324073201796",
+   "2027-12-04"
+  ],
+  [
+   "ZHEJIANG HISUN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351083670202218",
+   "2028-02-26"
+  ],
+  [
+   "ZHEJIANG HISUN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351222444202510",
+   "2028-08-17"
+  ],
+  [
+   "ZHEJIANG HISUN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351309257202451",
+   "2028-07-22"
+  ],
+  [
+   "ZHEJIANG HISUN PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351589948202266",
+   "2028-02-26"
+  ],
+  [
+   "ZHEJIANG HUAHAI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351055933202622",
+   "2028-12-14"
+  ],
+  [
+   "ZHEJIANG HUAHAI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351059099202563",
+   "2027-07-14"
+  ],
+  [
+   "ZHEJIANG HUAHAI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351115325202501",
+   "2028-11-09"
+  ],
+  [
+   "ZHEJIANG HUAHAI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351125884202601",
+   "2028-10-19"
+  ],
+  [
+   "ZHEJIANG HUAHAI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351152890202380",
+   "2028-09-16"
+  ],
+  [
+   "ZHEJIANG HUAHAI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351206743202337",
+   "2028-06-24"
+  ],
+  [
+   "ZHEJIANG HUAHAI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351290568202013",
+   "2027-06-19"
+  ],
+  [
+   "ZHEJIANG HUAHAI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351369723202376",
+   "2027-08-07"
+  ],
+  [
+   "ZHEJIANG HUAHAI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351432377202451",
+   "2027-01-27"
+  ],
+  [
+   "ZHEJIANG HUAHAI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351432377202451",
+   "2029-01-27"
+  ],
+  [
+   "ZHEJIANG HUAHAI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351464546202250",
+   "2027-02-17"
+  ],
+  [
+   "ZHEJIANG HUAHAI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351497691202306",
+   "2027-09-25"
+  ],
+  [
+   "ZHEJIANG HUAHAI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351504253202131",
+   "2028-03-04"
+  ],
+  [
+   "ZHEJIANG HUAHAI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351752160202111",
+   "2027-10-09"
+  ],
+  [
+   "ZHEJIANG HUAHAI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351812293202316",
+   "2028-02-26"
+  ],
+  [
+   "ZHEJIANG JIANGBEI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351211899202259",
+   "2027-09-18"
+  ],
+  [
+   "ZHEJIANG JIANGBEI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351543001202390",
+   "2027-09-25"
+  ],
+  [
+   "ZHEJIANG JIANGBEI PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351604945202260",
+   "2027-09-18"
+  ],
+  [
+   "ZHEJIANG JINHUA CONBA BIO-PHARM. CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351393067202411",
+   "2028-05-18"
+  ],
+  [
+   "ZHEJIANG JIUZHOU PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351237300202215",
+   "2027-01-13"
+  ],
+  [
+   "ZHEJIANG LANGHUA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351182444202308",
+   "2027-07-31"
+  ],
+  [
+   "ZHEJIANG LANGHUA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351191828202575",
+   "2028-03-23"
+  ],
+  [
+   "ZHEJIANG LANGHUA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351291541201815",
+   "2027-04-10"
+  ],
+  [
+   "ZHEJIANG LANGHUA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351293092201751",
+   "2028-01-15"
+  ],
+  [
+   "ZHEJIANG MENOVO PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351131664202616",
+   "2028-12-07"
+  ],
+  [
+   "ZHEJIANG MENOVO PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351156249202667",
+   "2028-10-19"
+  ],
+  [
+   "ZHEJIANG RAYBOW PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351121698201697",
+   "2027-03-05"
+  ],
+  [
+   "ZHEJIANG RAYBOW PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351132168201686",
+   "2027-03-05"
+  ],
+  [
+   "ZHEJIANG RAYBOW PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351230455202565",
+   "2028-12-07"
+  ],
+  [
+   "ZHEJIANG RAYBOW PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351261898201659",
+   "2027-03-05"
+  ],
+  [
+   "ZHEJIANG RAYBOW PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351542985202391",
+   "2027-10-09"
+  ],
+  [
+   "ZHEJIANG SYNCOTIDE BIO-PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351053171202468",
+   "2028-03-23"
+  ],
+  [
+   "ZHEJIANG SYNCOTIDE BIO-PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351058625202659",
+   "2028-09-08"
+  ],
+  [
+   "ZHEJIANG SYNCOTIDE BIO-PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351114228202674",
+   "2028-10-26"
+  ],
+  [
+   "ZHEJIANG SYNCOTIDE BIO-PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351239993202272",
+   "2027-01-13"
+  ],
+  [
+   "ZHEJIANG SYNCOTIDE BIO-PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351239993202272",
+   "2029-01-13"
+  ],
+  [
+   "ZHEJIANG SYNCOTIDE BIO-PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351457105202463",
+   "2028-03-23"
+  ],
+  [
+   "ZHEJIANG TIANYU PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351067688202191",
+   "2028-02-26"
+  ],
+  [
+   "ZHEJIANG TIANYU PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351096707202600",
+   "2028-12-07"
+  ],
+  [
+   "ZHEJIANG TIANYU PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351106811202369",
+   "2028-02-26"
+  ],
+  [
+   "ZHEJIANG TIANYU PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351274702202373",
+   "2028-03-04"
+  ],
+  [
+   "ZHEJIANG TIANYU PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351377580202295",
+   "2028-02-26"
+  ],
+  [
+   "ZHEJIANG TIANYU PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351410712202460",
+   "2028-12-02"
+  ],
+  [
+   "ZHEJIANG TIANYU PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351452030202424",
+   "2027-02-24"
+  ],
+  [
+   "ZHEJIANG TIANYU PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351455423202490",
+   "2028-02-18"
+  ],
+  [
+   "ZHEJIANG WILD WIND PHARMACEUTICAL CO.,LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351145305202395",
+   "2027-08-14"
+  ],
+  [
+   "ZHEJIANG WILD WIND PHARMACEUTICAL CO.,LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351413614202484",
+   "2028-12-02"
+  ],
+  [
+   "ZHEJIANG WILD WIND PHARMACEUTICAL CO.,LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351497984202113",
+   "2027-08-07"
+  ],
+  [
+   "ZHEJIANG XIANJU PHARMACEUTICAL CO., LTD",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351111137202415",
+   "2028-05-27"
+  ],
+  [
+   "ZHUHAI RUNDU PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351053901202510",
+   "2027-09-01"
+  ],
+  [
+   "ZHUHAI RUNDU PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351148063202391",
+   "2027-06-09"
+  ],
+  [
+   "ZHUHAI RUNDU PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351428283202487",
+   "2027-05-26"
+  ],
+  [
+   "ZHUHAI RUNDU PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351428338202459",
+   "2027-06-09"
+  ],
+  [
+   "ZHUHAI RUNDU PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351532372202001",
+   "2027-06-05"
+  ],
+  [
+   "ZHUHAI UNITED LABORATORIES CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351023203201679",
+   "2027-06-26"
+  ],
+  [
+   "ZHUHAI UNITED LABORATORIES CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351030656202645",
+   "2028-04-27"
+  ],
+  [
+   "ZHUHAI UNITED LABORATORIES CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351139774202456",
+   "2028-07-22"
+  ],
+  [
+   "ZHUHAI UNITED LABORATORIES CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351302014201661",
+   "2028-07-22"
+  ],
+  [
+   "ZHUHAI UNITED LABORATORIES CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351456273202016",
+   "2028-07-22"
+  ],
+  [
+   "ZHUHAI UNITED LABORATORIES CO., LTD.",
+   "CHN",
+   "sm_api",
+   "commercial_ds",
+   "25351803383201606",
+   "2028-07-08"
+  ],
+  [
+   "ZYDUS LIFESCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351384671202449",
+   "2028-04-22"
+  ],
+  [
+   "ZYDUS LIFESCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351398049202337",
+   "2027-03-24"
+  ],
+  [
+   "ZYDUS LIFESCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351412549202399",
+   "2027-02-10"
+  ],
+  [
+   "ZYDUS LIFESCIENCES LIMITED",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351662057202261",
+   "2027-03-24"
+  ],
+  [
+   "ZYDUS TAKEDA HEALTHCARE PVT. LTD.",
+   "IND",
+   "sm_api",
+   "commercial_ds",
+   "25351033410202463",
+   "2028-04-22"
+  ],
+  [
+   "ABBOTT BIOLOGICALS B.V.",
+   "NLD",
+   "fillfinish",
+   "commercial_dp",
+   "25351929685202071",
+   "2027-01-13"
+  ],
+  [
+   "ABBOTT LABORATORIES DE MÉXICO, S. A. DE C. V.",
+   "MEX",
+   "sm_dp",
+   "commercial_dp",
+   "25351414856201631",
+   "2027-04-28"
+  ],
+  [
+   "ABBVIE IRELAND NL B.V.",
+   "IRL",
+   "sm_dp",
+   "commercial_dp",
+   "25351748412201578",
+   "2027-01-27"
+  ],
+  [
+   "ACHE LABORATÓRIOS FARMACÊUTICOS SA",
+   "BRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351856588201837",
+   "2027-04-28"
+  ],
+  [
+   "ACHE LABORATÓRIOS FARMACÊUTICOS SA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351856334201819",
+   "2027-04-28"
+  ],
+  [
+   "ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A.",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351241418201644",
+   "2027-03-31"
+  ],
+  [
+   "ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A.",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351241419201615",
+   "2027-03-31"
+  ],
+  [
+   "ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A.",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351241434201613",
+   "2027-03-31"
+  ],
+  [
+   "ACME GENERICS PRIVATE LIMITED",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351051695202252",
+   "2027-04-07"
+  ],
+  [
+   "ACS DOBFAR S.P.A.",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351126705201834",
+   "2027-03-31"
+  ],
+  [
+   "ACULIFE HEALTHCARE PVT. LTD.",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351907367202482",
+   "2027-01-20"
+  ],
+  [
+   "ADIUM S.A.",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351400444201633",
+   "2027-03-31"
+  ],
+  [
+   "AJINOMOTO ALTHEA, INC.",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351127472202354",
+   "2027-06-02"
+  ],
+  [
+   "ALCAMI CAROLINAS CORPORATION",
+   "USA",
+   "sm_dp",
+   "commercial_dp",
+   "25351204998202446",
+   "2027-05-12"
+  ],
+  [
+   "ALEMBIC PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351371633202001",
+   "2027-02-10"
+  ],
+  [
+   "ALFASIGMA S.P.A.",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351342127201635",
+   "2027-03-10"
+  ],
+  [
+   "ALKERMES, INC.",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351157418201876",
+   "2027-02-03"
+  ],
+  [
+   "ALLERGAN PRODUTOS FARMACÊUTICOS LTDA",
+   "BRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351112623201811",
+   "2027-03-10"
+  ],
+  [
+   "ALVOTECH HF.",
+   "ISL",
+   "fillfinish",
+   "commercial_dp",
+   "25351007571202582",
+   "2027-03-31"
+  ],
+  [
+   "AMBERMAX S.A.S",
+   "URY",
+   "sm_dp",
+   "commercial_dp",
+   "25351410669202432",
+   "2027-03-17"
+  ],
+  [
+   "AMBERMAX S.A.S",
+   "URY",
+   "sm_dp",
+   "commercial_dp",
+   "25351792359202344",
+   "2027-03-17"
+  ],
+  [
+   "AMOL PHARMACEUTICALS PRIVATE LIMITED",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351061594202451",
+   "2027-02-03"
+  ],
+  [
+   "ANOVIS INDUSTRIAL FARMACÊUTICA LTDA.",
+   "BRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351055105202007",
+   "2027-02-24"
+  ],
+  [
+   "APOTHECON PHARMACEUTICALS PVT. LIMITED",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351356011202214",
+   "2027-05-12"
+  ],
+  [
+   "ASOFARMA S.A.I. Y C.",
+   "ARG",
+   "sm_dp",
+   "commercial_dp",
+   "25351046888201813",
+   "2027-01-20"
+  ],
+  [
+   "ASPEN PHARMA INDÚSTRIA FARMACÊUTICA LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351033259201904",
+   "2027-04-28"
+  ],
+  [
+   "ASPEN PHARMA INDÚSTRIA FARMACÊUTICA LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351642352201734",
+   "2027-04-28"
+  ],
+  [
+   "ASTELLAS IRELAND CO. LTD",
+   "IRL",
+   "fillfinish",
+   "commercial_dp",
+   "25351489773201721",
+   "2027-05-05"
+  ],
+  [
+   "ASTELLAS PHARMA INC. TAKAOKA PLANT",
+   "JPN",
+   "fillfinish",
+   "commercial_dp",
+   "25351291593201660",
+   "2027-04-14"
+  ],
+  [
+   "ASTRAZENECA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_dp",
+   "commercial_dp",
+   "25351457966201629",
+   "2027-05-05"
+  ],
+  [
+   "ASTRAZENECA PHARMACEUTICALS LP",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351001806201797",
+   "2027-04-14"
+  ],
+  [
+   "ASTRAZENECA PHARMACEUTICALS LP",
+   "USA",
+   "sm_dp",
+   "commercial_dp",
+   "25351441761202444",
+   "2027-04-14"
+  ],
+  [
+   "ASTRAZENECA UK LIMITED",
+   "GBR",
+   "fillfinish",
+   "commercial_dp",
+   "25351350041201822",
+   "2027-02-24"
+  ],
+  [
+   "ASTRAZENECA UK LIMITED",
+   "GBR",
+   "sm_dp",
+   "commercial_dp",
+   "25351350039201853",
+   "2027-02-24"
+  ],
+  [
+   "ASTREA FONTAINE",
+   "FRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351427617202403",
+   "2027-01-27"
+  ],
+  [
+   "ATHENA DRUG DELIVERY SOLUTIONS PVT. LTD.",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351399343202447",
+   "2027-05-19"
+  ],
+  [
+   "ATHENA DRUG DELIVERY SOLUTIONS PVT. LTD.",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351728906201790",
+   "2027-05-19"
+  ],
+  [
+   "ATLANTE BALAS E CARAMELOS LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351302022201625",
+   "2027-03-10"
+  ],
+  [
+   "ATLANTIC PHARMA - PRODUÇÕES FARMACÊUTICAS, S.A.",
+   "PRT",
+   "sm_dp",
+   "commercial_dp",
+   "25351237936202330",
+   "2027-05-19"
+  ],
+  [
+   "AUROBINDO PHARMA LIMITED - UNIDADE VI",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351914847202157",
+   "2027-03-31"
+  ],
+  [
+   "AVARA LISCATE PHARMACEUTICAL SERVICES S.P.A.,",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351224333201608",
+   "2027-04-14"
+  ],
+  [
+   "AVARA LISCATE PHARMACEUTICAL SERVICES S.P.A.,",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351269281202369",
+   "2027-06-02"
+  ],
+  [
+   "AZIENDE CHIMICHE RIUNITE ANGELINI FRANCESCO ACRAF SPA",
+   "ITA",
+   "sm_dp",
+   "commercial_dp",
+   "25351609238202006",
+   "2027-03-31"
+  ],
+  [
+   "Althaia S.A Indústria Farmacêutica",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351131679201672",
+   "2027-01-13"
+  ],
+  [
+   "B. BRAUN MELSUNGEN AG",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351624997202252",
+   "2027-01-27"
+  ],
+  [
+   "BALKANPHARMA-DUPNITSA AD",
+   "BGR",
+   "sm_dp",
+   "commercial_dp",
+   "25351102771201908",
+   "2027-06-02"
+  ],
+  [
+   "BAXALTA BELGIUM MANUFACTURING S.A",
+   "BEL",
+   "fillfinish",
+   "commercial_dp",
+   "25351543637201793",
+   "2027-02-03"
+  ],
+  [
+   "BAXTER ONCOLOGY GMBH",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351849263202101",
+   "2027-02-10"
+  ],
+  [
+   "BAXTER PHARMACEUTICAL SOLUTIONS LLC",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351441777202457",
+   "2027-04-14"
+  ],
+  [
+   "BAXTER PHARMACEUTICAL SOLUTIONS LLC",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351747465201814",
+   "2027-04-22"
+  ],
+  [
+   "BAXTER PHARMACEUTICALS INDIA PRIVATE LIMITED-UNIDADE 1",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351237723202146",
+   "2027-04-22"
+  ],
+  [
+   "BAYER AG",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351169801201614",
+   "2027-01-20"
+  ],
+  [
+   "BAYER DE MEXICO, S.A. DE C.V.",
+   "MEX",
+   "sm_dp",
+   "commercial_dp",
+   "25351345577201664",
+   "2027-03-10"
+  ],
+  [
+   "BAYER DE MÉXICO, S.A. DE C.V.",
+   "MEX",
+   "sm_dp",
+   "commercial_dp",
+   "25351457128202478",
+   "2027-04-14"
+  ],
+  [
+   "BAYER S.A.",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351359530201840",
+   "2027-02-03"
+  ],
+  [
+   "BEKER PRODUTOS FÁRMACO HOSPITALARES LTDA",
+   "BRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351703457201777",
+   "2027-02-24"
+  ],
+  [
+   "BENUVIA OPERATIONS, LLC",
+   "USA",
+   "sm_dp",
+   "commercial_dp",
+   "25351522201202317",
+   "2027-03-10"
+  ],
+  [
+   "BESINS MANUFACTURING ESPAÑA S.L.",
+   "ESP",
+   "sm_dp",
+   "commercial_dp",
+   "25351448297202417",
+   "2027-04-14"
+  ],
+  [
+   "BESINS MANUFACTURING ESPAÑA S.L.",
+   "ESP",
+   "sm_dp",
+   "commercial_dp",
+   "25351965036202467",
+   "2027-04-14"
+  ],
+  [
+   "BEXIMCO PHARMACEUTICALS LIMITED",
+   "BGD",
+   "fillfinish",
+   "commercial_dp",
+   "25351801645202065",
+   "2027-03-31"
+  ],
+  [
+   "BIO SIDUS S.A.U.",
+   "ARG",
+   "fillfinish",
+   "commercial_dp",
+   "25351532991201792",
+   "2027-04-22"
+  ],
+  [
+   "BIOCODEX",
+   "FRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351093102201675",
+   "2027-02-03"
+  ],
+  [
+   "BIOCON BIOLOGICS  LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351310202201845",
+   "2027-02-03"
+  ],
+  [
+   "BIOCON BIOLOGICS  LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351397057202447",
+   "2027-03-24"
+  ],
+  [
+   "BIOGEN U.S CORPORATION",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351593568202064",
+   "2027-02-03"
+  ],
+  [
+   "BIOLAB SANUS FARMACÊUTICA LTDA.",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351038458201810",
+   "2027-02-27"
+  ],
+  [
+   "BIOLAB SANUS FARMACÊUTICA LTDA.",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351038486201837",
+   "2027-02-27"
+  ],
+  [
+   "BIOLAB SANUS FARMACÊUTICA LTDA.",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351038506201870",
+   "2027-02-27"
+  ],
+  [
+   "BIOLOGICAL E. LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351016540202512",
+   "2027-03-31"
+  ],
+  [
+   "BIOLOGICAL E. LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351974099202081",
+   "2027-05-27"
+  ],
+  [
+   "BIOLOGISCHE HEILMITTEL HEEL GMBH",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351367872202481",
+   "2027-01-20"
+  ],
+  [
+   "BIOLOGISCHE HEILMITTEL HEEL GMBH",
+   "DEU",
+   "sm_dp",
+   "commercial_dp",
+   "25351367834202429",
+   "2027-01-20"
+  ],
+  [
+   "BIOLOGISCHE HEILMITTEL HEEL GMBH",
+   "DEU",
+   "sm_dp",
+   "commercial_dp",
+   "25351367879202401",
+   "2027-01-20"
+  ],
+  [
+   "BIONATUS LABORATÓRIO BOTÂNICO LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351195346201713",
+   "2027-04-07"
+  ],
+  [
+   "BIONOVIS S.A. - COMPANHIA BRASILEIRA DE BIOTECNOLOGIA FARMACEUTICA",
+   "BRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351363758202300",
+   "2027-03-31"
+  ],
+  [
+   "BLAU FARMACÊUTICA S.A.",
+   "BRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351306730202286",
+   "2027-02-27"
+  ],
+  [
+   "BOEHRINGER INGELHEIM PHARMA GMBH & CO. KG",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351196513201639",
+   "2027-04-22"
+  ],
+  [
+   "BOEHRINGER INGELHEIM PHARMA GMBH & CO. KG",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351199004202110",
+   "2027-06-02"
+  ],
+  [
+   "BOEHRINGER INGELHEIM PHARMA GMBH & CO. KG",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351271618201685",
+   "2027-02-24"
+  ],
+  [
+   "BOEHRINGER INGELHEIM PHARMA GMBH & CO. KG",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351480424201620",
+   "2027-05-12"
+  ],
+  [
+   "BORA PHARMACEUTICALS INJECTABLES INC.",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351016569202502",
+   "2027-05-27"
+  ],
+  [
+   "BRISTOL-MYERS SQUIBB HOLDINGS PHARMA, LTD. LIABILITY COMPANY",
+   "PRI",
+   "fillfinish",
+   "commercial_dp",
+   "25351302485201651",
+   "2027-02-24"
+  ],
+  [
+   "BSP PHARMACEUTICALS S.P.A.",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351270009202321",
+   "2027-05-19"
+  ],
+  [
+   "BSP PHARMACEUTICALS S.P.A.",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351330870201614",
+   "2027-03-10"
+  ],
+  [
+   "CAPLIN STERILES LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351433297202412",
+   "2027-02-10"
+  ],
+  [
+   "CARDINAL HEALTH 414, LLC",
+   "USA",
+   "radio",
+   "commercial_dp",
+   "25351058787201887",
+   "2027-03-17"
+  ],
+  [
+   "CASA GRANADO LABORATORIOS FARMACIAS E DROGARIAS S A",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351291647201819",
+   "2027-01-27"
+  ],
+  [
+   "CATALENT ARGENTINA S.A.I.C.",
+   "ARG",
+   "sm_dp",
+   "commercial_dp",
+   "25351149575202022",
+   "2027-04-14"
+  ],
+  [
+   "CATALENT BELGIUM S.A.",
+   "BEL",
+   "fillfinish",
+   "commercial_dp",
+   "25351322522202143",
+   "2027-01-13"
+  ],
+  [
+   "CATALENT BRASIL LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351738153201810",
+   "2027-05-12"
+  ],
+  [
+   "CATALENT CTS, LLC",
+   "USA",
+   "sm_dp",
+   "commercial_dp",
+   "25351162535202319",
+   "2027-05-12"
+  ],
+  [
+   "CATALENT CTS, LLC",
+   "USA",
+   "sm_dp",
+   "commercial_dp",
+   "25351325261201674",
+   "2027-05-19"
+  ],
+  [
+   "CATALENT CTS, LLC",
+   "USA",
+   "sm_dp",
+   "commercial_dp",
+   "25351447432202415",
+   "2027-04-14"
+  ],
+  [
+   "CATALENT GERMANY EBERBACH GMBH",
+   "DEU",
+   "sm_dp",
+   "commercial_dp",
+   "25351009096201785",
+   "2027-02-27"
+  ],
+  [
+   "CATALENT GERMANY EBERBACH GMBH",
+   "DEU",
+   "sm_dp",
+   "commercial_dp",
+   "25351211095201645",
+   "2027-02-27"
+  ],
+  [
+   "CATALENT INDIANA,LLC",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351443049202480",
+   "2027-03-24"
+  ],
+  [
+   "CATALENT INDIANA,LLC",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351745881201870",
+   "2027-05-05"
+  ],
+  [
+   "CATALENT PHARMA SOLUTIONS LLC",
+   "USA",
+   "sm_dp",
+   "commercial_dp",
+   "25351442388202449",
+   "2027-04-22"
+  ],
+  [
+   "CATALENT PHARMA SOLUTIONS, L.L.C.",
+   "USA",
+   "sm_dp",
+   "commercial_dp",
+   "25351061814201980",
+   "2027-05-05"
+  ],
+  [
+   "CATALENT PHARMA SOLUTIONS, LLC",
+   "USA",
+   "sm_dp",
+   "commercial_dp",
+   "25351108250201875",
+   "2027-04-22"
+  ],
+  [
+   "CAZI QUIMICA FARMACEUTICA INDUSTRIA E COMERCIO LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351508657201412",
+   "2027-02-10"
+  ],
+  [
+   "CAZI QUIMICA FARMACEUTICA INDUSTRIA E COMERCIO LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351508673201433",
+   "2027-02-10"
+  ],
+  [
+   "CAZI QUIMICA FARMACEUTICA INDUSTRIA E COMERCIO LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351508723201459",
+   "2027-02-10"
+  ],
+  [
+   "CELGENE INTERNATIONAL SÀRL",
+   "CHE",
+   "sm_dp",
+   "commercial_dp",
+   "25351159924202103",
+   "2027-04-22"
+  ],
+  [
+   "CELLERA FARMACÊUTICA S.A.",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351413458201811",
+   "2027-02-10"
+  ],
+  [
+   "CELLERA FARMACÊUTICA S.A.",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351413467201802",
+   "2027-02-10"
+  ],
+  [
+   "CELLERA FARMACÊUTICA S.A.",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351413474201804",
+   "2027-02-10"
+  ],
+  [
+   "CENEXI - LABORATOIRES THISSEN S. A.",
+   "BEL",
+   "fillfinish",
+   "commercial_dp",
+   "25351116338201861",
+   "2027-03-10"
+  ],
+  [
+   "CENEXI FONTENAY SOUS BOIS",
+   "FRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351365169202013",
+   "2027-03-24"
+  ],
+  [
+   "CENEXI FONTENAY SOUS BOIS",
+   "FRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351380285201668",
+   "2027-05-05"
+  ],
+  [
+   "CENEXI FONTENAY SOUS BOIS",
+   "FRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351499168201675",
+   "2027-05-12"
+  ],
+  [
+   "CHIESI FARMACEUTICI S.P.A",
+   "ITA",
+   "sm_dp",
+   "commercial_dp",
+   "25351342110201620",
+   "2027-02-27"
+  ],
+  [
+   "CHIESI FARMACEUTICI S.P.A",
+   "ITA",
+   "sm_dp",
+   "commercial_dp",
+   "25351342116201694",
+   "2027-02-27"
+  ],
+  [
+   "CIFARMA CIENTÍFICA FARMACÊUTICA LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351204518201632",
+   "2027-05-12"
+  ],
+  [
+   "CIFARMA CIENTÍFICA FARMACÊUTICA LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351204520201631",
+   "2027-05-12"
+  ],
+  [
+   "CIPLA LTD",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351543322202211",
+   "2027-02-03"
+  ],
+  [
+   "CSL BEHRING AG",
+   "CHE",
+   "fillfinish",
+   "commercial_dp",
+   "25351658872201840",
+   "2027-03-31"
+  ],
+  [
+   "Cristália Produtos Químicos Farmacêuticos Ltda",
+   "BRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351041065202351",
+   "2027-03-31"
+  ],
+  [
+   "DAEWOONG PHARMACEUTICAL CO., LTD.",
+   "KOR",
+   "fillfinish",
+   "commercial_dp",
+   "25351299167201804",
+   "2027-04-28"
+  ],
+  [
+   "DELPHARM DIJON",
+   "FRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351113352201811",
+   "2027-04-28"
+  ],
+  [
+   "DELPHARM DIJON",
+   "FRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351113354201800",
+   "2027-04-28"
+  ],
+  [
+   "DELPHARM HUNINGUE SAS",
+   "FRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351382792202456",
+   "2027-04-22"
+  ],
+  [
+   "DELPHARM MILANO S.R.L.",
+   "ITA",
+   "sm_dp",
+   "commercial_dp",
+   "25351426705202480",
+   "2027-01-27"
+  ],
+  [
+   "DELPHARM MILANO S.R.L.",
+   "ITA",
+   "sm_dp",
+   "commercial_dp",
+   "25351658535202077",
+   "2027-05-12"
+  ],
+  [
+   "DELPHARM POZNAN SPÓLKA AKCYJNA",
+   "POL",
+   "sm_dp",
+   "commercial_dp",
+   "25351219863201612",
+   "2027-05-12"
+  ],
+  [
+   "DELPHARM REIMS",
+   "FRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351986682202115",
+   "2027-04-22"
+  ],
+  [
+   "DELPHARM SAINT REMY",
+   "FRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351007514201662",
+   "2027-04-28"
+  ],
+  [
+   "DONGKOOK PHARMACEUTICAL COMPANY, LTD.",
+   "KOR",
+   "fillfinish",
+   "commercial_dp",
+   "25351893994202003",
+   "2027-02-03"
+  ],
+  [
+   "DR. REDDY'S LABORATORIES LTD. FORMULATION UNIT 6",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351114625202484",
+   "2027-04-14"
+  ],
+  [
+   "EASELABS LABORATORIO FARMACEUTICO LTDA.",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351593561202042",
+   "2027-04-14"
+  ],
+  [
+   "EASELABS LABORATORIO FARMACEUTICO LTDA.",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351593572202022",
+   "2027-04-14"
+  ],
+  [
+   "ECOMEDICS S.A.S",
+   "COL",
+   "sm_dp",
+   "commercial_dp",
+   "25351074951202280",
+   "2027-05-12"
+  ],
+  [
+   "ECOMEDICS S.A.S",
+   "COL",
+   "sm_dp",
+   "commercial_dp",
+   "25351163471202292",
+   "2027-05-12"
+  ],
+  [
+   "ELI LILLY ITALIA S.P.A",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351900985201696",
+   "2027-04-14"
+  ],
+  [
+   "EMCURE PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351631138202058",
+   "2027-03-31"
+  ],
+  [
+   "ENCUBE ETHICALS PRIVATE LTD.",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351397063202402",
+   "2027-03-17"
+  ],
+  [
+   "ERCROS S.A.",
+   "ESP",
+   "fillfinish",
+   "commercial_dp",
+   "25351009908202413",
+   "2027-04-14"
+  ],
+  [
+   "EUGIA PHARMA SPECIALITIES LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351243516201825",
+   "2027-02-10"
+  ],
+  [
+   "EUGIA SEZ PRIVATE LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351590098201862",
+   "2027-04-22"
+  ],
+  [
+   "EUROFARMA LABORATORIOS S.A.",
+   "BRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351133454201689",
+   "2027-01-13"
+  ],
+  [
+   "EXCELLA GMBH & CO. KG",
+   "DEU",
+   "sm_dp",
+   "commercial_dp",
+   "25351042008201736",
+   "2027-06-02"
+  ],
+  [
+   "EXCELLA GMBH & CO. KG",
+   "DEU",
+   "sm_dp",
+   "commercial_dp",
+   "25351307012201841",
+   "2027-02-27"
+  ],
+  [
+   "EXCELLA GMBH & CO. KG",
+   "DEU",
+   "sm_dp",
+   "commercial_dp",
+   "25351600638201742",
+   "2027-02-27"
+  ],
+  [
+   "EXCELLA GMBH & CO. KG",
+   "DEU",
+   "sm_dp",
+   "commercial_dp",
+   "25351667371201773",
+   "2027-02-27"
+  ],
+  [
+   "EXELEAD, INC.",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351499122201633",
+   "2027-05-19"
+  ],
+  [
+   "EXELEAD, INC.",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351833390201611",
+   "2027-05-12"
+  ],
+  [
+   "F.I.S. FABBRICA ITALIANA SINTETICI S.P.A",
+   "ITA",
+   "sm_dp",
+   "commercial_dp",
+   "25351440757202035",
+   "2027-02-10"
+  ],
+  [
+   "FAES FARMA, S.A.",
+   "ESP",
+   "sm_dp",
+   "commercial_dp",
+   "25351250647201624",
+   "2027-01-20"
+  ],
+  [
+   "FAMAR HEALTH CARE SERVICES MADRID, S.A.U.",
+   "ESP",
+   "sm_dp",
+   "commercial_dp",
+   "25351483226201661",
+   "2027-05-19"
+  ],
+  [
+   "FAPASA - FARMACEUTICA PARAGUAYA S.A",
+   "PRY",
+   "fillfinish",
+   "commercial_dp",
+   "25351088143201813",
+   "2027-03-10"
+  ],
+  [
+   "FAREVA AMBOISE",
+   "FRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351303103201622",
+   "2027-04-22"
+  ],
+  [
+   "FAREVA AMBOISE",
+   "FRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351712935202388",
+   "2027-02-24"
+  ],
+  [
+   "FAREVA PAU",
+   "FRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351627487201851",
+   "2027-02-27"
+  ],
+  [
+   "FAREVA PAU 2",
+   "FRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351309060201645",
+   "2027-03-17"
+  ],
+  [
+   "FARGIMED INDUSTRIA DE MEDICAMENTOS LTDA - ME",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351426737202213",
+   "2027-01-20"
+  ],
+  [
+   "FARMACE INDÚSTRIA QUÍMICO-FARMACÊUTICA CEARENSE LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351226704201614",
+   "2027-02-03"
+  ],
+  [
+   "FARMACEUTICI FORMENTI S.P.A",
+   "ITA",
+   "sm_dp",
+   "commercial_dp",
+   "25351250655201698",
+   "2027-04-22"
+  ],
+  [
+   "FARMASIERRA MANUFACTURING, S.L.",
+   "ESP",
+   "sm_dp",
+   "commercial_dp",
+   "25351620171201838",
+   "2027-06-02"
+  ],
+  [
+   "FERRING GMBH",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351231731201670",
+   "2027-05-12"
+  ],
+  [
+   "FERRING GMBH",
+   "DEU",
+   "sm_dp",
+   "commercial_dp",
+   "25351231727201612",
+   "2027-01-20"
+  ],
+  [
+   "FRESENIUS KABI AB",
+   "SWE",
+   "fillfinish",
+   "commercial_dp",
+   "25351367668201661",
+   "2027-03-31"
+  ],
+  [
+   "FRESENIUS KABI AUSTRIA GMBH.",
+   "AUT",
+   "fillfinish",
+   "commercial_dp",
+   "25351099995202301",
+   "2027-04-14"
+  ],
+  [
+   "FRESENIUS USA MANUFACTURING INC.",
+   "USA",
+   "sm_dp",
+   "commercial_dp",
+   "25351827884202045",
+   "2027-04-28"
+  ],
+  [
+   "Fundação Oswaldo Cruz - Instituto de Tecnologia em Fármacos",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351243551201844",
+   "2027-01-20"
+  ],
+  [
+   "Fundação Oswaldo Cruz - Instituto de Tecnologia em Imunobiológicos -",
+   "BRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351131936201716",
+   "2027-05-12"
+  ],
+  [
+   "GC BIOPHARMA CORP.",
+   "KOR",
+   "fillfinish",
+   "commercial_dp",
+   "25351168486201669",
+   "2027-01-27"
+  ],
+  [
+   "GE HEALTHCARE (SHANGHAI) CO, LTD",
+   "CHN",
+   "fillfinish",
+   "commercial_dp",
+   "25351992108201677",
+   "2027-04-14"
+  ],
+  [
+   "GEDEON RICHTER PLC.",
+   "HUN",
+   "sm_dp",
+   "commercial_dp",
+   "25351354955201600",
+   "2027-03-10"
+  ],
+  [
+   "GEDEON RICHTER PLC.  DEBRECEN SITE",
+   "HUN",
+   "fillfinish",
+   "commercial_dp",
+   "25351708672202060",
+   "2027-05-05"
+  ],
+  [
+   "GEDEON RICHTER ROMÂNIA S.A.",
+   "ROU",
+   "sm_dp",
+   "commercial_dp",
+   "25351571081201547",
+   "2027-01-20"
+  ],
+  [
+   "GEOLAB INDUSTRIA FARMACEUTICA S/A",
+   "BRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351872042202048",
+   "2027-04-07"
+  ],
+  [
+   "GEOLAB INDÚSTRIA FARMACÊUTICA S/A",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351160958201612",
+   "2027-01-27"
+  ],
+  [
+   "GEOLAB INDÚSTRIA FARMACÊUTICA S/A",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351161027201648",
+   "2027-01-27"
+  ],
+  [
+   "GILEAD SCIENCES IRELAND UC",
+   "IRL",
+   "sm_dp",
+   "commercial_dp",
+   "25351702464201751",
+   "2027-01-20"
+  ],
+  [
+   "GLAND PHARMA LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351021721202480",
+   "2027-03-24"
+  ],
+  [
+   "GLAND PHARMA LIMITED, UNIT-II",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351332898202328",
+   "2027-03-24"
+  ],
+  [
+   "GLAXO OPERATIONS UK LIMITED",
+   "GBR",
+   "sm_dp",
+   "commercial_dp",
+   "25351309076201621",
+   "2027-05-19"
+  ],
+  [
+   "GLAXOSMITHKLINE BIOLOGICALS S.A.",
+   "BEL",
+   "fillfinish",
+   "commercial_dp",
+   "25351371104201697",
+   "2027-06-02"
+  ],
+  [
+   "GLAXOSMITHKLINE MANUFACTURING S.P.A.",
+   "ITA",
+   "sm_dp",
+   "commercial_dp",
+   "25351584500202094",
+   "2027-03-31"
+  ],
+  [
+   "GLAXOSMITHKLINE VACCINES S.R.L.",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351058026202392",
+   "2027-04-07"
+  ],
+  [
+   "GLENMARK PHARMACEUTICALS LTD",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351483219201626",
+   "2027-02-24"
+  ],
+  [
+   "GLENMARK PHARMACEUTICALS LTD",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351483472201501",
+   "2027-02-24"
+  ],
+  [
+   "GP GRENZACH PRODUKTIONS GMBH",
+   "DEU",
+   "sm_dp",
+   "commercial_dp",
+   "25351223542201612",
+   "2027-02-27"
+  ],
+  [
+   "GREGORY PHARMACEUTICAL HOLDINGS, INC., DBA UPM PHARMACEUTICALS",
+   "USA",
+   "sm_dp",
+   "commercial_dp",
+   "25351821272202391",
+   "2027-02-27"
+  ],
+  [
+   "GUFIC BIOSCIENCES LTD, UNIT-2",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351223602202206",
+   "2027-04-07"
+  ],
+  [
+   "H. LUNDBECK A/S",
+   "DNK",
+   "fillfinish",
+   "commercial_dp",
+   "25351949267201611",
+   "2027-02-10"
+  ],
+  [
+   "H. LUNDBECK A/S",
+   "DNK",
+   "sm_dp",
+   "commercial_dp",
+   "25351948669201600",
+   "2027-02-10"
+  ],
+  [
+   "HALEON CH SARL",
+   "CHE",
+   "sm_dp",
+   "commercial_dp",
+   "25351005576202571",
+   "2027-06-02"
+  ],
+  [
+   "HALO PHARMACEUTICAL INC",
+   "USA",
+   "sm_dp",
+   "commercial_dp",
+   "25351832128202119",
+   "2027-03-10"
+  ],
+  [
+   "HAUPT PHARMA AMAREG GMBH",
+   "DEU",
+   "sm_dp",
+   "commercial_dp",
+   "25351261486201641",
+   "2027-03-10"
+  ],
+  [
+   "HAUPT PHARMA MÜNSTER GMBH",
+   "DEU",
+   "sm_dp",
+   "commercial_dp",
+   "25351088388202065",
+   "2027-01-13"
+  ],
+  [
+   "HBM PHARMA S.R.O.",
+   "SVK",
+   "fillfinish",
+   "commercial_dp",
+   "25351954897202410",
+   "2027-03-24"
+  ],
+  [
+   "HEARST LABORATÓRIOS DO BRASIL LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351264890201638",
+   "2027-04-22"
+  ],
+  [
+   "HELSINN BIREX PHARMACEUTICALS LTD",
+   "IRL",
+   "sm_dp",
+   "commercial_dp",
+   "25351352847202231",
+   "2027-01-13"
+  ],
+  [
+   "HETERO DRUGS LIMITED",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351295406202225",
+   "2027-04-07"
+  ],
+  [
+   "HISAMITSU FARMACÊUTICA DO BRASIL LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351422574202208",
+   "2027-01-20"
+  ],
+  [
+   "HISAMITSU FARMACÊUTICA DO BRASIL LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351422999202217",
+   "2027-01-20"
+  ],
+  [
+   "HISAMITSU FARMACÊUTICA DO BRASIL LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351583616201972",
+   "2027-01-20"
+  ],
+  [
+   "HISAMITSU PHARMACEUTICAL CO., INC.",
+   "JPN",
+   "sm_dp",
+   "commercial_dp",
+   "25351659986201815",
+   "2027-03-31"
+  ],
+  [
+   "HOVIONE FARMACIÊNCIA, S.A.",
+   "PRT",
+   "sm_dp",
+   "commercial_dp",
+   "25351006323202514",
+   "2027-04-22"
+  ],
+  [
+   "HOVIONE FARMACIÊNCIA, S.A.",
+   "PRT",
+   "sm_dp",
+   "commercial_dp",
+   "25351362726202460",
+   "2027-02-24"
+  ],
+  [
+   "HUGEL, INC.",
+   "KOR",
+   "fillfinish",
+   "commercial_dp",
+   "25351832355202314",
+   "2027-01-27"
+  ],
+  [
+   "IBSA FARMACEUTICI ITALIA SRL",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351356150201696",
+   "2027-03-17"
+  ],
+  [
+   "IDT BIOLOGIKA GMBH",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351434144202492",
+   "2027-03-17"
+  ],
+  [
+   "IMMACULE LIFESCIENCES PVT. LTD.",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351194915202312",
+   "2027-04-14"
+  ],
+  [
+   "INDIVIOR MANUFACTURING LLC",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351724369201717",
+   "2027-04-14"
+  ],
+  [
+   "INIBIO CO., LTD.",
+   "KOR",
+   "fillfinish",
+   "commercial_dp",
+   "25351549927202399",
+   "2027-04-07"
+  ],
+  [
+   "INSTITUTO GRIFOLS, SA",
+   "ESP",
+   "fillfinish",
+   "commercial_dp",
+   "25351023894201611",
+   "2027-03-24"
+  ],
+  [
+   "INTAS PHARMACEUTICALS LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351310494201630",
+   "2027-04-22"
+  ],
+  [
+   "INTAS PHARMACEUTICALS LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351833963201693",
+   "2027-01-27"
+  ],
+  [
+   "INTAS PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351310496201698",
+   "2027-04-28"
+  ],
+  [
+   "INTAS PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351833902201653",
+   "2027-01-27"
+  ],
+  [
+   "ISTITUTO DE ANGELI S.R.L.",
+   "ITA",
+   "sm_dp",
+   "commercial_dp",
+   "25351100391201921",
+   "2027-05-27"
+  ],
+  [
+   "JANSSEN CILAG S.P.A.",
+   "ITA",
+   "sm_dp",
+   "commercial_dp",
+   "25351191543201698",
+   "2027-03-10"
+  ],
+  [
+   "JANSSEN PHARMACEUTICA N.V.",
+   "BEL",
+   "fillfinish",
+   "commercial_dp",
+   "25351031166202585",
+   "2027-05-27"
+  ],
+  [
+   "JANSSEN PHARMACEUTICA N.V.",
+   "BEL",
+   "sm_dp",
+   "commercial_dp",
+   "25351031162202505",
+   "2027-05-27"
+  ],
+  [
+   "JANSSEN-CILAG MANUFACTURING LLC",
+   "PRI",
+   "sm_dp",
+   "commercial_dp",
+   "25351047509201646",
+   "2027-04-22"
+  ],
+  [
+   "JAZZ PHARMACEUTICAL OPERATIONS UK LIMITED",
+   "GBR",
+   "sm_dp",
+   "commercial_dp",
+   "25351202136202306",
+   "2027-05-05"
+  ],
+  [
+   "JP INDUSTRIA FARMACEUTICA S/A",
+   "BRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351266694201400",
+   "2027-01-20"
+  ],
+  [
+   "KRESS FARMACEUTICA S.A.",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351422174202456",
+   "2027-04-22"
+  ],
+  [
+   "KWALITY PHARMACEUTICALS LTD.",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351450115202478",
+   "2027-04-22"
+  ],
+  [
+   "KWALITY PHARMACEUTICALS LTD.",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351450134202402",
+   "2027-03-31"
+  ],
+  [
+   "KYOWA KIRIN CO.,LTD",
+   "JPN",
+   "fillfinish",
+   "commercial_dp",
+   "25351346739201843",
+   "2027-05-12"
+  ],
+  [
+   "LABESFAL LABORATÓRIO ALMIRO S.A.",
+   "PRT",
+   "fillfinish",
+   "commercial_dp",
+   "25351276802201877",
+   "2027-03-24"
+  ],
+  [
+   "LABORATOIRES EXPANSCIENCE",
+   "FRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351390837201609",
+   "2027-03-17"
+  ],
+  [
+   "LABORATORIO FARMACEUTICO DO ESTADO DE PERNAMBUCO GOVERNADOR MIGUEL ARRAES S/A - LAFEPE",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351437032202221",
+   "2027-04-07"
+  ],
+  [
+   "LABORATORIO FÁRMACO URUGUAYO",
+   "URY",
+   "fillfinish",
+   "commercial_dp",
+   "25351404034202404",
+   "2027-05-27"
+  ],
+  [
+   "LABORATORIOS LEÓN FARMA S.A.",
+   "ESP",
+   "sm_dp",
+   "commercial_dp",
+   "25351210817202178",
+   "2027-05-12"
+  ],
+  [
+   "LABORATORIOS LEÓN FARMA S.A.",
+   "ESP",
+   "sm_dp",
+   "commercial_dp",
+   "25351348629201630",
+   "2027-03-17"
+  ],
+  [
+   "LABORATORIOS LEÓN FARMA S.A.",
+   "ESP",
+   "sm_dp",
+   "commercial_dp",
+   "25351572354201668",
+   "2027-06-02"
+  ],
+  [
+   "LABORATORIOS LICONSA S.A.",
+   "ESP",
+   "sm_dp",
+   "commercial_dp",
+   "25351632965202221",
+   "2027-04-22"
+  ],
+  [
+   "LABORATORIOS LICONSA S.A.",
+   "ESP",
+   "sm_dp",
+   "commercial_dp",
+   "25351738128201828",
+   "2027-06-02"
+  ],
+  [
+   "LABORATORIOS SILANES, S.A. DE C.V.",
+   "MEX",
+   "sm_dp",
+   "commercial_dp",
+   "25351241840201667",
+   "2027-01-27"
+  ],
+  [
+   "LABORATÓRIO GROSS S. A.",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351326055201825",
+   "2027-04-14"
+  ],
+  [
+   "LABORATÓRIO GROSS S. A.",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351326211201858",
+   "2027-04-14"
+  ],
+  [
+   "LABORATÓRIO QUÍMICO FARMACÊUTICO BERGAMO LTDA",
+   "BRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351500379201751",
+   "2027-03-10"
+  ],
+  [
+   "LABORATÓRIO QUÍMICO FARMACÊUTICO BERGAMO LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351699159201856",
+   "2027-03-10"
+  ],
+  [
+   "LABORATÓRIO SAÚDE LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351011808201735",
+   "2027-02-27"
+  ],
+  [
+   "LABORATÓRIOS FARMALAN S.A.",
+   "ESP",
+   "fillfinish",
+   "commercial_dp",
+   "25351929569202051",
+   "2027-02-24"
+  ],
+  [
+   "LAURUS LABS LIMITED, UNIT-2",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351653305201988",
+   "2027-01-13"
+  ],
+  [
+   "LEO LABORATORIES LTD.",
+   "IRL",
+   "sm_dp",
+   "commercial_dp",
+   "25351016529202218",
+   "2027-02-10"
+  ],
+  [
+   "LEO PHARMA MANUFACTURING (ITALY) S.R.L.",
+   "ITA",
+   "sm_dp",
+   "commercial_dp",
+   "25351823189202012",
+   "2027-01-13"
+  ],
+  [
+   "LG CHEM, LTD.",
+   "KOR",
+   "sm_dp",
+   "commercial_dp",
+   "25351082886202266",
+   "2027-02-03"
+  ],
+  [
+   "LOTUS PHARMACEUTICAL CO., LTD.",
+   "TWN",
+   "sm_dp",
+   "commercial_dp",
+   "25351861823202015",
+   "2027-02-24"
+  ],
+  [
+   "LTS LOHMANN THERAPIE-SYSTEME AG",
+   "DEU",
+   "sm_dp",
+   "commercial_dp",
+   "25351109653202137",
+   "2027-04-22"
+  ],
+  [
+   "LTS LOHMANN THERAPIE-SYSTEME AG",
+   "DEU",
+   "sm_dp",
+   "commercial_dp",
+   "25351996756202121",
+   "2027-04-07"
+  ],
+  [
+   "LUSOMEDICAMENTA SOCIEDADE TÉCNICA FARMACÊUTICA S.A.",
+   "PRT",
+   "sm_dp",
+   "commercial_dp",
+   "25351448594201601",
+   "2027-05-27"
+  ],
+  [
+   "LYOPHILIZATION SERVICES OF NEW ENGLAND, INC.",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351181109202201",
+   "2027-05-05"
+  ],
+  [
+   "M.R. PHARMA S.A.",
+   "ARG",
+   "fillfinish",
+   "commercial_dp",
+   "25351518611201691",
+   "2027-04-22"
+  ],
+  [
+   "M/S BETA DRUGS LTD.",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351461268202441",
+   "2027-02-17"
+  ],
+  [
+   "M/S BETA DRUGS LTD.",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351461281202408",
+   "2027-02-17"
+  ],
+  [
+   "M/S PSYCHOTROPICS INDIA LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351370751202255",
+   "2027-06-02"
+  ],
+  [
+   "M/S TROIKAA PHARMACEUTICALS LTD.",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351466636202013",
+   "2027-03-31"
+  ],
+  [
+   "M/S. OLIVE HEALTHCARE",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351198831202277",
+   "2027-04-07"
+  ],
+  [
+   "MACLEODS PHARMACEUTICALS LTD",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351842684202101",
+   "2027-02-10"
+  ],
+  [
+   "MAX ZELLER SÖHNE AG",
+   "CHE",
+   "sm_dp",
+   "commercial_dp",
+   "25351393650201471",
+   "2027-03-24"
+  ],
+  [
+   "MEDISPRAY LABORATORIES PVT. LTD.",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351027459201839",
+   "2027-03-31"
+  ],
+  [
+   "MEDQUIMICA INDÚSTRIA FARMACÊUTICA LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351615541201815",
+   "2027-02-24"
+  ],
+  [
+   "MERCK HEALTHCARE KGAA",
+   "DEU",
+   "sm_dp",
+   "commercial_dp",
+   "25351383714201719",
+   "2027-01-13"
+  ],
+  [
+   "MERCK S/A",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351183168201633",
+   "2027-01-20"
+  ],
+  [
+   "MERCK SHARP & DOHME LLC.",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351281252201640",
+   "2027-02-10"
+  ],
+  [
+   "MIBE GMBH ARZNEIMITTEL",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351022514202108",
+   "2027-02-24"
+  ],
+  [
+   "MOMENTA FARMACÊUTICA LTDA.",
+   "BRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351031304201766",
+   "2027-01-13"
+  ],
+  [
+   "MSD INTERNATIONAL GMBH",
+   "SGP",
+   "sm_dp",
+   "commercial_dp",
+   "25351200416201671",
+   "2027-02-27"
+  ],
+  [
+   "MSD INTERNATIONAL GMBH (PUERTO RICO BRANCH) LLC",
+   "PRI",
+   "sm_dp",
+   "commercial_dp",
+   "25351928525201625",
+   "2027-05-05"
+  ],
+  [
+   "MSD INTERNATIONAL GMBH (SINGAPORE BRANCH).",
+   "SGP",
+   "sm_dp",
+   "commercial_dp",
+   "25351455509202412",
+   "2027-04-22"
+  ],
+  [
+   "MSN LABORATORIES PRIVATE LIMITED., FORMULATIONS DIVISION, UNIT - II",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351655594202255",
+   "2027-02-10"
+  ],
+  [
+   "MSN LABORATORIES PRIVATE LIMITED., FORMULATIONS DIVISION, UNIT - II",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351423633202419",
+   "2027-02-17"
+  ],
+  [
+   "N.V. ORGANON",
+   "NLD",
+   "sm_dp",
+   "commercial_dp",
+   "25351581686201698",
+   "2027-05-19"
+  ],
+  [
+   "NANJING KING-FRIEND BIOCHEMICAL PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "fillfinish",
+   "commercial_dp",
+   "25351641467202279",
+   "2027-01-27"
+  ],
+  [
+   "NAPROD LIFE SCIENCES PVT. LTD",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351753389201878",
+   "2027-01-13"
+  ],
+  [
+   "NAPROD LIFE SCIENCES PVT. LTD",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351753393201836",
+   "2027-01-13"
+  ],
+  [
+   "NATCO PHARMA LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351220418202115",
+   "2027-05-12"
+  ],
+  [
+   "NATCO PHARMA LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351434100202462",
+   "2027-04-22"
+  ],
+  [
+   "NATCO PHARMA LIMITED",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351434113202431",
+   "2027-04-22"
+  ],
+  [
+   "NATULAB LABORATÓRIO S.A",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351157466201864",
+   "2027-03-10"
+  ],
+  [
+   "NERPHARMA S.R.L.",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351310855202219",
+   "2027-03-31"
+  ],
+  [
+   "NIPRO PHARMA CORPORATION ISE PLANT",
+   "JPN",
+   "fillfinish",
+   "commercial_dp",
+   "25351100142202079",
+   "2027-03-31"
+  ],
+  [
+   "NIPRO PHARMA CORPORATION KAGAMIISHI PLANT.",
+   "JPN",
+   "sm_dp",
+   "commercial_dp",
+   "25351380620201650",
+   "2027-03-31"
+  ],
+  [
+   "NORTIS FARMACEUTICA LTDA EPP",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351066212201791",
+   "2027-05-12"
+  ],
+  [
+   "NORTON HEALTHCARE LIMITED T/A IVAX PHARMACEUTICALS UK",
+   "GBR",
+   "fillfinish",
+   "commercial_dp",
+   "25351535484201433",
+   "2027-04-22"
+  ],
+  [
+   "NOVARTIS MANUFACTURING NV",
+   "BEL",
+   "fillfinish",
+   "commercial_dp",
+   "25351532777201657",
+   "2027-06-02"
+  ],
+  [
+   "NOVARTIS PHARMACEUTICAL MANUFACTURING GMBH",
+   "AUT",
+   "fillfinish",
+   "commercial_dp",
+   "25351087692201693",
+   "2027-03-17"
+  ],
+  [
+   "NOVARTIS PHARMACEUTICAL MANUFACTURING GMBH",
+   "AUT",
+   "sm_dp",
+   "commercial_dp",
+   "25351129214201845",
+   "2027-02-27"
+  ],
+  [
+   "NOVOCOL PHARMACEUTICAL OF CANADA, INC",
+   "CAN",
+   "fillfinish",
+   "commercial_dp",
+   "25351031771202556",
+   "2027-05-27"
+  ],
+  [
+   "ODYSSEA PHARMA SRL",
+   "BEL",
+   "fillfinish",
+   "commercial_dp",
+   "25351152719202290",
+   "2027-02-10"
+  ],
+  [
+   "ONESOURCE SPECIALTY PHARMA LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351454658202464",
+   "2027-04-07"
+  ],
+  [
+   "ONESOURCE SPECIALTY PHARMA LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351701245202301",
+   "2027-04-28"
+  ],
+  [
+   "ONESOURCE SPECIALTY PHARMA LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351839715202309",
+   "2027-04-07"
+  ],
+  [
+   "OPHTHALMOS LTDA",
+   "BRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351026632202519",
+   "2027-05-27"
+  ],
+  [
+   "ORGANON FARMACÊUTICA LTDA.",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351382501201635",
+   "2027-05-27"
+  ],
+  [
+   "PATHEON FRANCE",
+   "FRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351362808202412",
+   "2027-04-07"
+  ],
+  [
+   "PATHEON INC.",
+   "CAN",
+   "sm_dp",
+   "commercial_dp",
+   "25351210894202128",
+   "2027-05-05"
+  ],
+  [
+   "PATHEON INC.",
+   "CAN",
+   "sm_dp",
+   "commercial_dp",
+   "25351341323201641",
+   "2027-04-07"
+  ],
+  [
+   "PATHEON INC.",
+   "CAN",
+   "sm_dp",
+   "commercial_dp",
+   "25351457025201641",
+   "2027-01-27"
+  ],
+  [
+   "PATHEON INC.",
+   "CAN",
+   "sm_dp",
+   "commercial_dp",
+   "25351850374201665",
+   "2027-04-22"
+  ],
+  [
+   "PATHEON ITALIA S.P.A",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351031225201714",
+   "2027-04-22"
+  ],
+  [
+   "PATHEON ITALIA S.P.A",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351103503202110",
+   "2027-04-28"
+  ],
+  [
+   "PATHEON ITALIA S.P.A",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351173211201675",
+   "2027-01-27"
+  ],
+  [
+   "PATHEON ITALIA S.P.A",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351641625202291",
+   "2027-01-27"
+  ],
+  [
+   "PATHEON ITALIA S.P.A.",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351068756202300",
+   "2027-05-27"
+  ],
+  [
+   "PATHEON ITALIA S.P.A.",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351486185201630",
+   "2027-01-13"
+  ],
+  [
+   "PATHEON ITALIA S.P.A.",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351486723201628",
+   "2027-04-28"
+  ],
+  [
+   "PATHEON ITALIA S.P.A.",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351499240201623",
+   "2027-05-05"
+  ],
+  [
+   "PATHEON ITALIA S.P.A.",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351643239201776",
+   "2027-02-10"
+  ],
+  [
+   "PATHEON MANUFACTURING SERVICES LLC",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351029130202531",
+   "2027-04-14"
+  ],
+  [
+   "PATHEON MANUFACTURING SERVICES LLC",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351282044201664",
+   "2027-02-10"
+  ],
+  [
+   "PATHEON MANUFACTURING SERVICES LLC",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351909753202085",
+   "2027-03-17"
+  ],
+  [
+   "PENN PHARMACEUTICAL SERVICES LIMITED",
+   "GBR",
+   "sm_dp",
+   "commercial_dp",
+   "25351036711202015",
+   "2027-04-28"
+  ],
+  [
+   "PENN PHARMACEUTICAL SERVICES LIMITED",
+   "GBR",
+   "sm_dp",
+   "commercial_dp",
+   "25351730432201827",
+   "2027-01-20"
+  ],
+  [
+   "PFIZER ITALIA S.R.L.",
+   "ITA",
+   "sm_dp",
+   "commercial_dp",
+   "25351581814201626",
+   "2027-05-19"
+  ],
+  [
+   "PHARMACIA & UPJOHN COMPANY LLC",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351532765201687",
+   "2027-02-10"
+  ],
+  [
+   "PHARMAESSENTIA CORPORATION, TAICHUNG PLANT",
+   "TWN",
+   "fillfinish",
+   "commercial_dp",
+   "25351961303202427",
+   "2027-02-03"
+  ],
+  [
+   "PHARMATHEN INTERNATIONAL SA",
+   "GRC",
+   "sm_dp",
+   "commercial_dp",
+   "25351028395202199",
+   "2027-04-07"
+  ],
+  [
+   "PIRAMAL PHARMA LIMITED",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351105336201846",
+   "2027-03-31"
+  ],
+  [
+   "PROCTER & GAMBLE DO BRASIL LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351078775201879",
+   "2027-01-20"
+  ],
+  [
+   "PROCTER & GAMBLE DO BRASIL LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351079010201856",
+   "2027-01-20"
+  ],
+  [
+   "PROCTER & GAMBLE DO BRASIL LTDA",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351079086201881",
+   "2027-01-20"
+  ],
+  [
+   "PROCTER & GAMBLE MANUFACTURING MÉXICO, S. DE R.L. DE C.V.",
+   "MEX",
+   "sm_dp",
+   "commercial_dp",
+   "25351393070202427",
+   "2027-06-02"
+  ],
+  [
+   "PROTHYA BIOSOLUTIONS NETHERLANDS B.V.",
+   "NLD",
+   "fillfinish",
+   "commercial_dp",
+   "25351681399201351",
+   "2027-05-05"
+  ],
+  [
+   "QUIMICA MONTPELLIER S.A.",
+   "ARG",
+   "sm_dp",
+   "commercial_dp",
+   "25351380600202477",
+   "2027-05-27"
+  ],
+  [
+   "RECIPHARM LEGANÉS S.L.U.",
+   "ESP",
+   "sm_dp",
+   "commercial_dp",
+   "25351351975201635",
+   "2027-03-17"
+  ],
+  [
+   "RECKITT BENCKISER HEALTHCARE (UK) LIMITED",
+   "GBR",
+   "sm_dp",
+   "commercial_dp",
+   "25351217259201876",
+   "2027-01-20"
+  ],
+  [
+   "RECKITT BENCKISER HEALTHCARE (UK) LIMITED",
+   "GBR",
+   "sm_dp",
+   "commercial_dp",
+   "25351217264201889",
+   "2027-01-20"
+  ],
+  [
+   "RECKITT BENCKISER HEALTHCARE INTERNATIONAL LIMITED",
+   "GBR",
+   "sm_dp",
+   "commercial_dp",
+   "25351217258201821",
+   "2027-02-24"
+  ],
+  [
+   "RECKITT BENCKISER HEALTHCARE MANUFACTURING (THAILAND) LTD.",
+   "THA",
+   "sm_dp",
+   "commercial_dp",
+   "25351511274201999",
+   "2027-04-22"
+  ],
+  [
+   "REGENERON IRELAND DESIGNATED ACTIVITY COMPANY",
+   "IRL",
+   "fillfinish",
+   "commercial_dp",
+   "25351567293202011",
+   "2027-04-28"
+  ],
+  [
+   "RELIANCE LIFE SCIENCES PVT. LTD",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351659326201915",
+   "2027-03-31"
+  ],
+  [
+   "REMEDICA LTD.",
+   "CYP",
+   "sm_dp",
+   "commercial_dp",
+   "25351633353202093",
+   "2027-05-12"
+  ],
+  [
+   "REYOUNG PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "fillfinish",
+   "commercial_dp",
+   "25351778153202310",
+   "2027-01-27"
+  ],
+  [
+   "RIO BIOFARMA BRASIL LTDA",
+   "BRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351040010202161",
+   "2027-05-19"
+  ],
+  [
+   "ROTTENDORF PHARMA GMBH",
+   "DEU",
+   "sm_dp",
+   "commercial_dp",
+   "25351216711201652",
+   "2027-01-13"
+  ],
+  [
+   "ROTTENDORF PHARMA GMBH",
+   "DEU",
+   "sm_dp",
+   "commercial_dp",
+   "25351433286202432",
+   "2027-01-27"
+  ],
+  [
+   "ROTTENDORF PHARMA GMBH",
+   "DEU",
+   "sm_dp",
+   "commercial_dp",
+   "25351895117202140",
+   "2027-04-28"
+  ],
+  [
+   "ROVI PHARMA INDUSTRIAL SERVICES S.A",
+   "ESP",
+   "sm_dp",
+   "commercial_dp",
+   "25351333125201800",
+   "2027-01-13"
+  ],
+  [
+   "ROVI PHARMA INDUSTRIAL SERVICES S.A.",
+   "ESP",
+   "fillfinish",
+   "commercial_dp",
+   "25351081706202318",
+   "2027-06-02"
+  ],
+  [
+   "ROVI PHARMA INDUSTRIAL SERVICES S.A.",
+   "ESP",
+   "fillfinish",
+   "commercial_dp",
+   "25351438435202026",
+   "2027-01-20"
+  ],
+  [
+   "RUSAN PHARMA LIMITED",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351137432202230",
+   "2027-01-20"
+  ],
+  [
+   "RUSAN PHARMA LTD.",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351011830202227",
+   "2027-02-03"
+  ],
+  [
+   "SAG. MANUFACTURING, S.L.U.",
+   "ESP",
+   "sm_dp",
+   "commercial_dp",
+   "25351036703201935",
+   "2027-05-05"
+  ],
+  [
+   "SAMSUNG BIOLOGICS CO. LTD.",
+   "KOR",
+   "fillfinish",
+   "commercial_dp",
+   "25351015061202589",
+   "2027-04-22"
+  ],
+  [
+   "SAMSUNG BIOLOGICS CO. LTD.",
+   "KOR",
+   "fillfinish",
+   "commercial_dp",
+   "25351339108201878",
+   "2027-05-19"
+  ],
+  [
+   "SANDOZ S.R.L",
+   "ROU",
+   "sm_dp",
+   "commercial_dp",
+   "25351187978201855",
+   "2027-01-20"
+  ],
+  [
+   "SANICO NV",
+   "BEL",
+   "sm_dp",
+   "commercial_dp",
+   "25351457090202433",
+   "2027-04-14"
+  ],
+  [
+   "SANOFI ILAÇ SANAYI VE TICARET ANONIM SIRKETI",
+   "TUR",
+   "sm_dp",
+   "commercial_dp",
+   "25351407722201676",
+   "2027-03-31"
+  ],
+  [
+   "SANOFI MEDLEY FARMACÊUTICA LTDA.",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351157102201697",
+   "2027-01-27"
+  ],
+  [
+   "SANOFI MEDLEY FARMACÊUTICA LTDA.",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351157103201616",
+   "2027-01-27"
+  ],
+  [
+   "SANOFI WINTHROP INDUSTRIE",
+   "FRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351378856201603",
+   "2027-03-17"
+  ],
+  [
+   "SANOFI WINTHROP INDUSTRIE",
+   "FRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351380326201691",
+   "2027-03-17"
+  ],
+  [
+   "SANOFI WINTHROP INDUSTRIE",
+   "FRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351035840201542",
+   "2027-05-05"
+  ],
+  [
+   "SEQIRUS INC",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351689966201780",
+   "2027-04-14"
+  ],
+  [
+   "SEQIRUS VACCINES LIMITED",
+   "GBR",
+   "fillfinish",
+   "commercial_dp",
+   "25351263319201822",
+   "2027-01-13"
+  ],
+  [
+   "SERDALE S.A.S.",
+   "COL",
+   "sm_dp",
+   "commercial_dp",
+   "25351437840202451",
+   "2027-02-24"
+  ],
+  [
+   "SERVIER (IRELAND) INDUSTRIES LTD.",
+   "IRL",
+   "sm_dp",
+   "commercial_dp",
+   "25351446681201612",
+   "2027-04-22"
+  ],
+  [
+   "SHANDONG ANXIN PHARMACEUTICAL CO. LTD",
+   "CHN",
+   "fillfinish",
+   "commercial_dp",
+   "25351878040202313",
+   "2027-03-10"
+  ],
+  [
+   "SHARP PACKAGING SERVICES, LLC",
+   "USA",
+   "sm_dp",
+   "commercial_dp",
+   "25351447483202439",
+   "2027-05-27"
+  ],
+  [
+   "SHENZHEN ZHONGHE HEADWAY BIO-SCI & TECH CO., LTD.",
+   "CHN",
+   "radio",
+   "commercial_dp",
+   "25351856828202361",
+   "2027-03-31"
+  ],
+  [
+   "SHILPA MEDICARE LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351808425202143",
+   "2027-05-19"
+  ],
+  [
+   "SHINLIN SINSENG PHARMACEUTICAL CO., LTD.",
+   "TWN",
+   "fillfinish",
+   "commercial_dp",
+   "25351533005201711",
+   "2027-02-27"
+  ],
+  [
+   "SIEGFRIED HAMELN GMBH",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351044726202219",
+   "2027-01-13"
+  ],
+  [
+   "SIMILASAN AG",
+   "CHE",
+   "fillfinish",
+   "commercial_dp",
+   "25351352755201680",
+   "2027-02-03"
+  ],
+  [
+   "SINOCELLTECH, LTD.",
+   "CHN",
+   "fillfinish",
+   "commercial_dp",
+   "25351451936202421",
+   "2027-02-24"
+  ],
+  [
+   "SOCIETAL CDMO GAINESVILLE, LLC",
+   "USA",
+   "sm_dp",
+   "commercial_dp",
+   "25351369159201620",
+   "2027-04-14"
+  ],
+  [
+   "SOFTGEL HEALTHCARE PRIVATE LTD.",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351562193202333",
+   "2027-01-13"
+  ],
+  [
+   "SOPHARTEX",
+   "FRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351824894201671",
+   "2027-02-03"
+  ],
+  [
+   "SUN PHARMACEUTICAL INDUSTRIES LTD.",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351638573202356",
+   "2027-05-19"
+  ],
+  [
+   "SUN PHARMACEUTICAL INDUSTRIES LTD.",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351860905202387",
+   "2027-03-24"
+  ],
+  [
+   "SUPERA FARMA LABORATÓRIOS S.A",
+   "BRA",
+   "sm_dp",
+   "commercial_dp",
+   "25351268855201601",
+   "2027-02-03"
+  ],
+  [
+   "TAIHO PHARMACEUTICAL CO.,LTD",
+   "JPN",
+   "sm_dp",
+   "commercial_dp",
+   "25351158446201819",
+   "2027-01-13"
+  ],
+  [
+   "TAKEDA GMBH",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351679092201752",
+   "2027-03-17"
+  ],
+  [
+   "TAKEDA MANUFACTURING AUSTRIA AG",
+   "AUT",
+   "fillfinish",
+   "commercial_dp",
+   "25351499150202312",
+   "2027-03-17"
+  ],
+  [
+   "TAKEDA MANUFACTURING AUSTRIA AG",
+   "AUT",
+   "fillfinish",
+   "commercial_dp",
+   "25351590110201839",
+   "2027-02-24"
+  ],
+  [
+   "TAKEDA PHARMACEUTICAL COMPANY LIMITED",
+   "JPN",
+   "fillfinish",
+   "commercial_dp",
+   "25351061970201641",
+   "2027-01-13"
+  ],
+  [
+   "TECNANDINA S.A.",
+   "ECU",
+   "sm_dp",
+   "commercial_dp",
+   "25351191611201699",
+   "2027-04-28"
+  ],
+  [
+   "TECNANDINA S.A.",
+   "ECU",
+   "sm_dp",
+   "commercial_dp",
+   "25351673418202033",
+   "2027-02-27"
+  ],
+  [
+   "TEIKOKU SEIYAKU CO., LTD.",
+   "JPN",
+   "sm_dp",
+   "commercial_dp",
+   "25351237769201641",
+   "2027-03-31"
+  ],
+  [
+   "TEMMLER ITALIA S.R.L.",
+   "ITA",
+   "sm_dp",
+   "commercial_dp",
+   "25351063015202243",
+   "2027-01-20"
+  ],
+  [
+   "TEMMLER PHARMA GMBH",
+   "DEU",
+   "sm_dp",
+   "commercial_dp",
+   "25351573608201837",
+   "2027-02-03"
+  ],
+  [
+   "THE RITEDOSE CORPORATION",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351957641202031",
+   "2027-03-31"
+  ],
+  [
+   "TOLMAR, INC",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351573856202001",
+   "2027-05-19"
+  ],
+  [
+   "TORRENT PHARMACEUTICALS LTD.",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351365357201465",
+   "2027-03-24"
+  ],
+  [
+   "TOT BIOPHARM CO., LTD",
+   "CHN",
+   "fillfinish",
+   "commercial_dp",
+   "25351734018202354",
+   "2027-02-24"
+  ],
+  [
+   "UCB FARCHIM SA",
+   "CHE",
+   "sm_dp",
+   "commercial_dp",
+   "25351357770201684",
+   "2027-03-10"
+  ],
+  [
+   "UNIAO QUIMICA FARMACEUTICA NACIONAL S/A",
+   "BRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351986725202162",
+   "2027-04-07"
+  ],
+  [
+   "UNICHEM LABORATORIES LIMITED",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351007136202213",
+   "2027-02-03"
+  ],
+  [
+   "UNICHEM LABORATORIES LIMITED",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351830235201815",
+   "2027-03-17"
+  ],
+  [
+   "UNIQUE PHARMACEUTICAL LABORATORIES (A DIVISION OF J.B. CHEMICALS & PHARMACEUTICALS LIMITED",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351853468202345",
+   "2027-05-19"
+  ],
+  [
+   "UNITED THERAPEUTICS CORPORATION",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351918243202422",
+   "2027-03-17"
+  ],
+  [
+   "UNIVERSAL FARMA, S.L.",
+   "ESP",
+   "fillfinish",
+   "commercial_dp",
+   "25351088431202092",
+   "2027-01-20"
+  ],
+  [
+   "UNIVERSAL FARMA, S.L.",
+   "ESP",
+   "fillfinish",
+   "commercial_dp",
+   "25351423590202471",
+   "2027-05-05"
+  ],
+  [
+   "UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A",
+   "BRA",
+   "fillfinish",
+   "commercial_dp",
+   "25351173362201604",
+   "2027-03-24"
+  ],
+  [
+   "VALPHARMA S.P.A.",
+   "SMR",
+   "sm_dp",
+   "commercial_dp",
+   "25351426688201610",
+   "2027-05-05"
+  ],
+  [
+   "VETTER PHARMA-FERTIGUNG GMBH & CO. KG",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351151410201681",
+   "2027-05-12"
+  ],
+  [
+   "VETTER PHARMA-FERTIGUNG GMBH & CO. KG",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351232311202110",
+   "2027-05-19"
+  ],
+  [
+   "VETTER PHARMA-FERTIGUNG GMBH & CO. KG",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351237451202265",
+   "2027-01-20"
+  ],
+  [
+   "VETTER PHARMA-FERTIGUNG GMBH & CO. KG",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351347481201801",
+   "2027-02-24"
+  ],
+  [
+   "VETTER PHARMA-FERTIGUNG GMBH & CO. KG",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351487466201656",
+   "2027-05-12"
+  ],
+  [
+   "VETTER PHARMA-FERTIGUNG GMBH & CO. KG",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351499132201655",
+   "2027-01-13"
+  ],
+  [
+   "VETTER PHARMA-FERTIGUNG GMBH & CO. KG",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351962877201662",
+   "2027-04-22"
+  ],
+  [
+   "VETTER PHARMA-FERTIGUNG GMBH & CO. KG.",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351177310202103",
+   "2027-05-19"
+  ],
+  [
+   "VETTER PHARMA-FERTIGUNG GMBH & CO. KG.",
+   "DEU",
+   "fillfinish",
+   "commercial_dp",
+   "25351469360201991",
+   "2027-04-28"
+  ],
+  [
+   "WOCKHARDT LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351036518202599",
+   "2027-06-02"
+  ],
+  [
+   "WUXI STA PHARMACEUTICAL CO., LTD.",
+   "CHN",
+   "sm_dp",
+   "commercial_dp",
+   "25351165783202231",
+   "2027-06-02"
+  ],
+  [
+   "WYETH LEDERLE S.P.A.",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351418227201656",
+   "2027-03-24"
+  ],
+  [
+   "WYETH PHARMACEUTICAL DIVISION OF WYETH HOLDINGS LLC",
+   "USA",
+   "fillfinish",
+   "commercial_dp",
+   "25351846490201871",
+   "2027-04-22"
+  ],
+  [
+   "XL LABORATORIES PVT. LTD",
+   "IND",
+   "sm_dp",
+   "commercial_dp",
+   "25351151239202210",
+   "2027-03-31"
+  ],
+  [
+   "ZAMBON S.P.A.",
+   "ITA",
+   "fillfinish",
+   "commercial_dp",
+   "25351540289202006",
+   "2027-02-03"
+  ],
+  [
+   "ZAMBON S.P.A.",
+   "ITA",
+   "sm_dp",
+   "commercial_dp",
+   "25351247723201859",
+   "2027-03-10"
+  ],
+  [
+   "ZAMBON SWITZERLAND LTD.",
+   "CHE",
+   "sm_dp",
+   "commercial_dp",
+   "25351169683201604",
+   "2027-01-27"
+  ],
+  [
+   "ZEISS PHARMA LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351064889202480",
+   "2027-05-27"
+  ],
+  [
+   "ZHUHAI UNITED LABORATORIES CO., LTD.",
+   "CHN",
+   "fillfinish",
+   "commercial_dp",
+   "25351958720202492",
+   "2027-05-12"
+  ],
+  [
+   "ZYDUS HOSPIRA ONCOLOGY PRIVATE LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351246831202291",
+   "2027-02-03"
+  ],
+  [
+   "ZYDUS HOSPIRA ONCOLOGY PRIVATE LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351339226201621",
+   "2027-04-28"
+  ],
+  [
+   "ZYDUS LIFESCIENCES LIMITED",
+   "IND",
+   "fillfinish",
+   "commercial_dp",
+   "25351397691202480",
+   "2027-01-20"
+  ]
+ ],
+ "countries": {
+  "ARG": 7,
+  "AUS": 3,
+  "AUT": 5,
+  "BEL": 11,
+  "BGD": 1,
+  "BGR": 1,
+  "BRA": 63,
+  "CAN": 5,
+  "CHE": 15,
+  "CHN": 125,
+  "COL": 2,
+  "CYP": 1,
+  "CZE": 4,
+  "DEU": 29,
+  "DNK": 3,
+  "ECU": 1,
+  "EGY": 1,
+  "ESP": 39,
+  "FIN": 3,
+  "FRA": 24,
+  "GBR": 12,
+  "GRC": 1,
+  "HRV": 1,
+  "HUN": 9,
+  "IND": 213,
+  "IRL": 14,
+  "ISL": 1,
+  "ISR": 2,
+  "ITA": 57,
+  "JPN": 17,
+  "KOR": 14,
+  "LVA": 1,
+  "MEX": 11,
+  "MLT": 1,
+  "NLD": 4,
+  "NOR": 2,
+  "POL": 2,
+  "PRI": 4,
+  "PRT": 4,
+  "PRY": 1,
+  "ROU": 2,
+  "SGP": 5,
+  "SMR": 1,
+  "SVK": 2,
+  "SVN": 2,
+  "SWE": 4,
+  "THA": 1,
+  "TUR": 2,
+  "TWN": 10,
+  "URY": 2,
+  "USA": 48
+ },
+ "data_as_of": "2026-12-31",
+ "retrieved_at": "2026-12-31T22:23:39Z",
+ "source_id": "anvisa_gmp"
+}
