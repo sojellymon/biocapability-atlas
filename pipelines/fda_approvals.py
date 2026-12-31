@@ -11,7 +11,7 @@ sold without a prescription.
 
 Drugs@FDA holds nothing from FDA's biologics centre (CBER). Where openFDA has a label for one of its
 licences, such as a cell therapy or a plasma product, the licence is counted. openFDA has almost no
-vaccine labels, so vaccines are missing, and every published count says so.
+vaccine labels: vaccines, and the full list of cell and gene therapies, come from fda_biologics.py.
 """
 from __future__ import annotations
 

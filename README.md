@@ -40,6 +40,7 @@ python pipelines/ema_sites.py   # by hand, quarterly: where EU-authorised biolog
 python pipelines/who_ncd.py     # optional: WHO survey of treatment availability
 python pipelines/ema.py         # optional: EMA approvals
 python pipelines/fda_approvals.py  # optional: US approvals, about 2 minutes
+python pipelines/fda_biologics.py  # optional: US vaccines, cell and gene therapies; 12 minutes the first time
 python pipelines/openalex.py    # optional: research articles
 python pipelines/who_pq.py      # optional: WHO prequalification; slow the first time
 python pipelines/trade.py       # optional: imports and exports; 300 MB when there is a new release

@@ -45,6 +45,9 @@ jobs:
       - id: fda_approvals
         continue-on-error: true
         run: python pipelines/fda_approvals.py
+      - id: fda_biologics
+        continue-on-error: true
+        run: python pipelines/fda_biologics.py
       - id: openalex
         continue-on-error: true
         run: python pipelines/openalex.py
@@ -69,5 +72,5 @@ jobs:
           # A push made with the job's own token does not trigger the deploy workflow.
           gh workflow run deploy.yml --ref main
       - name: Report failed sources
-        if: steps.trials.outcome == 'failure' || steps.trends.outcome == 'failure' || steps.population.outcome == 'failure' || steps.uhc.outcome == 'failure' || steps.ema.outcome == 'failure' || steps.who_pq.outcome == 'failure' || steps.who_ncd.outcome == 'failure' || steps.fda_labels.outcome == 'failure' || steps.fda_approvals.outcome == 'failure' || steps.openalex.outcome == 'failure' || steps.trade.outcome == 'failure'
+        if: steps.trials.outcome == 'failure' || steps.trends.outcome == 'failure' || steps.population.outcome == 'failure' || steps.uhc.outcome == 'failure' || steps.ema.outcome == 'failure' || steps.who_pq.outcome == 'failure' || steps.who_ncd.outcome == 'failure' || steps.fda_labels.outcome == 'failure' || steps.fda_approvals.outcome == 'failure' || steps.fda_biologics.outcome == 'failure' || steps.openalex.outcome == 'failure' || steps.trade.outcome == 'failure'
         run: echo "::error::A source failed; see the steps above. Its previous snapshot was kept." && exit 1

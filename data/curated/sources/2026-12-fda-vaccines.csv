@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+fda_vaccines,FDA vaccines licensed for use in the United States,https://www.fda.gov/vaccines-blood-biologics/vaccines/vaccines-licensed-use-united-states,ad hoc,monthly automated,live,"FDA website policy: public domain unless noted, free to reuse; credit appreciated. robots.txt asks for 30 seconds between requests",
