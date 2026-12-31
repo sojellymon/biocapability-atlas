@@ -1,5 +1,5 @@
 // How the atlas works, in plain words. Numbers come from the data file, so this page cannot drift from the rules.
-import { day, esc, reportLink } from './text.js';
+import { day, DOWNLOAD, esc, reportLink } from './text.js';
 
 const table = (heads, rows) => `<div class="scroll"><table><thead><tr>${heads.map((h) => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(([first, ...rest]) => `<tr><th scope="row">${first}</th>${rest.map((x) => `<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 
@@ -74,6 +74,14 @@ export function renderMethods(el, atlas, onBack) {
     <p>Rates are compared with the typical country in the region: the middle one when its countries are put in order, so a few very large countries do not set the mark. A region needs at least ${rules.region_countries ?? 5} countries with enough trials. Otherwise the comparison is worldwide.</p>` : ''}
 
     ${bands(atlas)}
+
+    <h3 id="data">Download the data</h3>
+    <p><a href="${DOWNLOAD}" download>Download the data</a> (a zip of four spreadsheets and a README): countries, graded entries, the records behind them, and the sources. It holds every country, whatever filters are set on the table.</p>
+    <ul>
+      <li>The atlas’s own work, meaning its grades, bands, summaries and selection, is under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>. Reuse it with credit, but not commercially.</li>
+      <li>Facts and figures from the sources stay under each source’s own terms, which the download lists.</li>
+      <li>As we read them, WHO’s terms do not let us pass on its datasets. Its service coverage index, treatment survey and prequalification counts are shown here but left out of the download. Trade figures are not in it yet.</li>
+    </ul>
 
     <h3>Report a mistake or suggest a source</h3>
     <p>${reportLink('the atlas', [], 'Open an issue on GitHub')}. It is public and needs a free account. A link to a public record helps most.</p>

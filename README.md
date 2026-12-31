@@ -48,7 +48,7 @@ cd web && npm install && npm run dev
 
 ## Add evidence
 
-Put each batch of rows in a new file of its own, such as `data/curated/evidence/2026-12-europe.csv`, with the same header as `data/curated/evidence.csv`. New sources and empty searches work the same way, in `sources/` and `searched/`. The build reads the main file and every batch file together. Do not add rows to the end of the main files: two pull requests that do so conflict. To correct a row, edit it where it is.
+Put each batch of rows in a new file of its own, such as `data/curated/evidence/2026-12-europe.csv`, with the same header as `data/curated/evidence.csv`. New sources and empty searches work the same way, in `sources/` and `searched/`. So does a line for "What changed" on the methods page: give each pull request its own file, such as `changes/2026-12-31-download.csv`. The build reads the main file and every batch file together. Do not add rows to the end of the main files: two pull requests that do so conflict. To correct a row, edit it where it is.
 
 Valid items and axes are in `taxonomy.json`. The tier comes from the record's class, age and agreement with other sources. `reviewed_on` is optional: date it if you have opened the record yourself. `docs/scoring.md` has the rules.
 
@@ -60,7 +60,7 @@ Valid items and axes are in `taxonomy.json`. The tier comes from the record's cl
 | `data/refreshed/` | Monthly snapshots written by the refresh job |
 | `pipelines/` | Source connectors and scoring |
 | `web/` | The site |
-| `web/public/data/` | Built, not committed: `atlas.json` (a summary of every country, loaded at the start), `country/XXX.json` (everything on one country, loaded when opened) and `index/` (shared look-ups, loaded on demand). New data set on a country in `build.py` goes to its own file; add it to `summary()` only if the globe, table or search needs it |
+| `web/public/data/` | Built, not committed: `atlas.json` (a summary of every country, loaded at the start), `country/XXX.json` (everything on one country, loaded when opened) and `index/` (shared look-ups, loaded on demand), and `download/` (the spreadsheets readers can take away, from `pipelines/download.py`). New data set on a country in `build.py` goes to its own file; add it to `summary()` only if the globe, table or search needs it |
 | `docs/` | Instructions, scoring, sources, roadmap |
 
-Boundaries come from Natural Earth. No licence is set yet, so others have no right to reuse the code until you add one. The data stays under each source's own terms.
+Boundaries come from Natural Earth. The atlas's own data (grades, bands, summaries and selection) is under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Facts and figures from the sources stay under each source's own terms. No licence is set for the code, so others have no right to reuse it until you add one.

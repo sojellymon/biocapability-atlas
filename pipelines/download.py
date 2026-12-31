@@ -1,0 +1,129 @@
+"""Write the data download: spreadsheets of what the site shows, with a README and the terms of each source.
+
+Columns are listed one by one, so data newly set on a country is not given away until someone adds it here.
+"""
+from __future__ import annotations
+
+import csv
+import io
+import zipfile
+from pathlib import Path
+
+LICENCE = "CC BY-NC 4.0"
+LICENCE_URL = "https://creativecommons.org/licenses/by-nc/4.0/"
+SITE = "https://sojellymon.github.io/biocapability-atlas/"
+
+# WHO's dataset terms (clause 5) bar passing the data on to others, and do not clearly cover its prequalification lists.
+# The site cites these figures; the download leaves them out and says so.
+HELD_BACK = {"who_uhc", "who_ncd", "who_pq"}
+
+README = """BioCapability Atlas: data download
+Built {built}
+
+WHAT THIS IS
+Public evidence of each country's pharma and biotech capability, at country level.
+It shows evidence, not capability itself. A missing entry means nobody has recorded
+evidence here, not that a country lacks the capability. Most records have not been
+checked by a person.
+
+FILES
+countries.csv  One row per country or territory: overview band, regulator, open drug and
+               biologic trials, US-registered sites, research articles (last 24 months).
+               An empty number means the source gives none.
+entries.csv    One row per country, topic and stage (or question) that has a record or a
+               logged search, with its grade. Anything not listed is "Not assessed".
+evidence.csv   The records behind the grades, each with a link and a date.
+sources.csv    Every source used here, its date, and our reading of its terms.
+Files are UTF-8, with commas between columns.
+
+READ WITH CARE
+- Trials show research activity. They are never evidence of manufacturing or treatment.
+- Approved, available and deliverable are separate questions.
+- An article on two modalities is counted under both in research_articles.
+- US registration names no modality and is not approval by the FDA.
+- shared_eu_eea = yes marks EU-wide approvals, which are the same for 30 countries.
+- Bands are broad groups. Countries inside a band are in no order.
+
+LEFT OUT
+As we read them, WHO's terms do not let us pass on its datasets. Its service coverage index, its survey
+of treatment availability and its prequalification counts are on the site but not here.
+In entries.csv, records_left_out counts the records behind a grade that are missing
+from evidence.csv for this reason. Get them from WHO:
+{held}
+
+Trade figures are not in this download yet. They come from CEPII's BACI, which publishes
+them openly: https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37
+
+LICENCE
+The atlas's own work (grades, bands, summaries, selection and arrangement) is under
+{licence}: {licence_url}
+Reuse it with credit, for non-commercial purposes, and say if you changed it.
+Suggested credit: BioCapability Atlas, {site}, data of {day}.
+
+This licence does not cover the sources. Facts and figures taken from them stay under
+each source's own terms, summarised in sources.csv. Our reading is not legal advice.
+- Trial counts come from ClinicalTrials.gov. We counted and tagged the trials; the
+  registry's own data is unchanged. Its processed date is in sources.csv.
+- US site counts come from the FDA's establishment registration file and are not under
+  the non-commercial licence.
+- No source endorses this atlas.
+"""
+
+
+def yes(x: object) -> str:
+    return "yes" if x else ""
+
+
+def tables(atlas: dict, terms: dict[str, str]) -> dict[str, list[list]]:
+    """Every sheet, by file name, with its header first."""
+    tax, sources = atlas["taxonomy"], atlas["sources"]
+    named = {"modality": (tax["modalities"], tax["modality_axes"]), "treatment": (tax["areas"], tax["treatment_axes"])}
+    countries = [["iso3", "country", "region", "overview_band", "regulator_status", "regulator", "on_who_transitional_list",
+                  "open_trials", "us_registered_sites", "research_articles"]]
+    entries = [["iso3", "country", "dimension", "topic", "stage_or_question", "grade", "confidence", "records",
+                "records_left_out", "shared_eu_eea", "searched_on"]]
+    evidence = [["iso3", "country", "dimension", "topic", "stage_or_question", "kind_of_record", "summary", "source_id", "source",
+                 "link", "record_date", "past_shelf_life", "checked_by_owner_on", "shared_eu_eea"]]
+    used = {"ctgov", "fda_decrs", "openalex"}
+    for iso3, c in sorted(atlas["countries"].items(), key=lambda x: x[1]["name"]):
+        band = c["overview"]["band"]
+        regulators = c["regulatory"]
+        used |= {r["source_id"] for r in regulators} | ({c["transitional"]["source_id"]} if "transitional" in c else set())
+        countries.append([
+            iso3, c["name"], c["region"], "Not enough evidence" if band is None else tax["overview"]["bands"][band],
+            "; ".join(dict.fromkeys(r["status"] for r in regulators)), "; ".join(dict.fromkeys(r["authority"] for r in regulators)),
+            yes("transitional" in c), c.get("trials", {}).get("total", ""), c.get("decrs", {}).get("sites", ""),
+            sum(c["openalex"]["modality"].values()) if "openalex" in c else "",
+        ])
+        for key, cell in c.get("cells", {}).items():
+            dimension, item, axis = key.split("/")
+            things, axes = named[dimension]
+            where = [iso3, c["name"], dimension, things[item]["label"], axes[axis]]
+            kept = [e for e in cell["evidence"] if e["source_id"] not in HELD_BACK]
+            entries.append([*where, tax["tiers"][cell["tier"]]["label"], cell["confidence"] or "", len(cell["evidence"]),
+                            len(cell["evidence"]) - len(kept), yes(cell.get("shared")), cell.get("searched_on", "")])
+            for e in kept:
+                used.add(e["source_id"])
+                evidence.append([*where, e["evidence_class"], e["summary"], e["source_id"], sources[e["source_id"]]["name"], e["record_url"],
+                                 e["record_date"], yes(e["lapsed"]), e["reviewed_on"], yes(cell.get("shared"))])
+    listed = [["source_id", "source", "link", "data_as_of", "terms_as_we_read_them"]]
+    listed += [[k, sources[k]["name"], sources[k]["url"], sources[k]["data_as_of"], terms[k]] for k in sorted(used)]
+    return {"countries.csv": countries, "entries.csv": entries, "evidence.csv": evidence, "sources.csv": listed}
+
+
+def write(atlas: dict, terms: dict[str, str], path: Path) -> None:
+    held = "\n".join(f"- {atlas['sources'][k]['name']}: {atlas['sources'][k]['url']}" for k in sorted(HELD_BACK) if k in atlas["sources"])
+    day = atlas["built_at"][:10]
+    text = README.format(built=day, day=day, held=held, licence=LICENCE, licence_url=LICENCE_URL, site=SITE)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    stamp = tuple(int(x) for x in day.split("-")) + (0, 0, 0)  # a fixed time, so the same data gives the same file
+    with zipfile.ZipFile(path, "w") as z:
+        def add(name: str, content: str) -> None:
+            info = zipfile.ZipInfo(f"biocapability-atlas/{name}", stamp)
+            info.external_attr = 0o644 << 16
+            z.writestr(info, content.encode("utf-8-sig"), zipfile.ZIP_DEFLATED)  # the mark at the start lets Excel read accents
+        add("README.txt", text.replace("\n", "\r\n"))
+        for name, sheet in tables(atlas, terms).items():
+            f = io.StringIO(newline="")
+            csv.writer(f).writerows(sheet)
+            add(name, f.getvalue())

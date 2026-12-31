@@ -3,6 +3,7 @@
 atlas.json           what the globe, table and search need for every country; loaded at the start
 country/XXX.json     everything held on one country; loaded when a reader opens or compares it
 index/NAME.json      shared look-ups, such as company names; loaded only when asked for
+download/            the spreadsheets readers can take away; see download.py
 """
 from __future__ import annotations
 
@@ -12,6 +13,7 @@ from collections import defaultdict
 from datetime import date
 from urllib.parse import urlencode
 
+import download
 import ema_sites
 import fda_labels
 import insight
@@ -378,7 +380,7 @@ def build(today: date) -> dict:
     return {
         "built_at": now(),
         "taxonomy": tax,
-        "changes": rows("changes.csv"),
+        "changes": sorted(rows("changes.csv"), key=lambda r: r["date"], reverse=True),  # newest first, whichever file each is in
         "sources": {k: {"name": v["name"], "url": v["url"], "cadence": v["cadence"], "data_as_of": as_of.get(k, "")}
                     for k, v in sources.items() if v["status"] == "live"},
         "scans": {"sources": scans(), "not_covered": {"openfda_labels": sorted(fda_labels.SKIP)}},
@@ -407,4 +409,5 @@ if __name__ == "__main__":
     for name, content in written.items():
         (OUT / name).parent.mkdir(parents=True, exist_ok=True)
         (OUT / name).write_text(json.dumps(content, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    download.write(atlas, {r["source_id"]: r["terms_note"] for r in rows("sources.csv")}, OUT / "download" / "biocapability-atlas.zip")
     print(f"atlas.json: {len(atlas['countries'])} countries, {(OUT / 'atlas.json').stat().st_size // 1024} KB; {len(written) - 1} other files")
