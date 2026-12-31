@@ -21,7 +21,7 @@ WHO_HELD = {"who_uhc", "who_ncd", "who_stats", "who_pq", "who_pir", "who_wla", "
 # Sources whose terms are missing, unconfirmed or unclear on passing records on, or which bar republishing. Read from `terms_note`.
 UNCLEAR = {
     # Regulators, ministries, health services and other official or research bodies
-    "cchen", "cgtc_gmp", "chai_rvmc", "cofepris", "eda_licensing", "equinet", "fda_ghana", "hse_nccp", "moph_lbn", "nhse_cart",
+    "cchen", "cgtc_gmp", "chai_rvmc", "cofepris", "eda_licensing", "equinet", "fda_ghana", "rwanda_fda", "hse_nccp", "moph_lbn", "nhse_cart",
     "nmrc_hematology", "ohri", "who_emro", "who_opt",
     "akppm", "almbih", "amdm", "gov_uz", "tkm_gov", "ugd_eprints",
     # News sites and companies

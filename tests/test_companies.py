@@ -135,6 +135,21 @@ class AnvisaCertificates(unittest.TestCase):
         self.assertEqual(self.read("commercial_ds", RAZAOSOCIAL_INSPECIONADA="SCINOPHARM TAIWAN LTD. - B0244")[0][1], "TWN")
 
 
+class LicensedMakers(unittest.TestCase):
+    ROW = {"iso3": "GHA", "company": "Acme Limited", "item": "sm_dp", "axis": "commercial_dp", "covers": "oral medicines", "valid_to": "2027-02-02", "source_id": "s", "record_url": "https://x", "record_date": "2026-09-04"}
+
+    def read(self, **change):
+        return list(companies.licensed_records([self.ROW | change], common.taxonomy(), {"GHA"}, {"s": {"status": "live"}}))
+
+    def test_a_licence_prints_its_last_valid_day(self):
+        self.assertEqual(self.read()[0][-1], ("Licence for oral medicines, valid to 2 Feb 2027", "https://x"))
+
+    def test_bad_rows_stop_the_build(self):
+        for change in ({"iso3": "XXX"}, {"item": "x"}, {"axis": "x"}, {"source_id": "x"}, {"record_url": "http://x"}, {"valid_to": ""}, {"company": ""}, {"covers": ""}):
+            with self.assertRaises(SystemExit, msg=change):
+                self.read(**change)
+
+
 class StatedCapacity(unittest.TestCase):
     ROW = {"iso3": "IRL", "company": "A", "item": "mab_mamm", "axis": "commercial_ds", "quote": "about 5 liters", "source_id": "s", "record_url": "https://x", "record_date": "2025-12-31"}
 

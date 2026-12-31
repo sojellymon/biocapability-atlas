@@ -98,6 +98,18 @@ def stated_capacity(table: Iterable[dict[str, str]], tax: dict, known: set[str],
     return {iso3: sorted(found, key=lambda r: (fold(r["company"]), r["item"], r["axis"])) for iso3, found in out.items()}
 
 
+def licensed_records(table: Iterable[dict[str, str]], tax: dict, known: set[str], sources: dict[str, dict]) -> Iterator[tuple]:
+    """Companies on a national regulator's list of licensed manufacturers, copied by hand from a document."""
+    for r in table:
+        problem = ("unknown country" if r["iso3"] not in known else "unknown modality or stage" if r["item"] not in tax["modalities"] or r["axis"] not in tax["modality_axes"]
+                   else "source not live" if sources.get(r["source_id"], {}).get("status") != "live" else "record_url must be an https link" if not r["record_url"].startswith("https://")
+                   else "dates must be YYYY-MM-DD" if not all(re.fullmatch(r"\d{4}-\d\d-\d\d", r[k]) for k in ("record_date", "valid_to")) else "company or covers is missing" if not (r["company"].strip() and r["covers"].strip()) else "")
+        if problem:
+            raise SystemExit(f"licensed_makers.csv, {r['company'] or 'unnamed'}, {r['iso3']}: {problem}")
+        day = date.fromisoformat(r["valid_to"])
+        yield r["iso3"], r["company"], r["item"], r["axis"], "official", r["source_id"], (f"Licence for {r['covers']}, valid to {day.day} {day:%b %Y}", r["record_url"])
+
+
 def us_records(snap: dict) -> Iterator[tuple]:
     for iso3, firms in snap["countries"].items():
         for name, makes in firms.items():
