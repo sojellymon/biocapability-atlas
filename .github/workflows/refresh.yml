@@ -33,6 +33,9 @@ jobs:
       - id: who_ncd
         continue-on-error: true
         run: python pipelines/who_ncd.py
+      - id: fda_labels
+        continue-on-error: true
+        run: python pipelines/fda_labels.py
       - id: openalex
         continue-on-error: true
         run: python pipelines/openalex.py
@@ -54,5 +57,5 @@ jobs:
           # A push made with the job's own token does not trigger the deploy workflow.
           gh workflow run deploy.yml --ref main
       - name: Report failed sources
-        if: steps.trials.outcome == 'failure' || steps.uhc.outcome == 'failure' || steps.ema.outcome == 'failure' || steps.who_pq.outcome == 'failure' || steps.who_ncd.outcome == 'failure' || steps.openalex.outcome == 'failure'
+        if: steps.trials.outcome == 'failure' || steps.uhc.outcome == 'failure' || steps.ema.outcome == 'failure' || steps.who_pq.outcome == 'failure' || steps.who_ncd.outcome == 'failure' || steps.fda_labels.outcome == 'failure' || steps.openalex.outcome == 'failure'
         run: echo "::error::A source failed; see the steps above. Its previous snapshot was kept." && exit 1
