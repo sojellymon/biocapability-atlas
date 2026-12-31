@@ -136,6 +136,16 @@ def fda_label_evidence(snap: dict) -> list[dict]:
     return out
 
 
+def ema_site_evidence(snap: dict) -> list[dict]:
+    """Official drug-substance records from EMA product information, one per country and modality."""
+    return [{
+        "iso3": iso3, "dimension": "modality", "item": item, "axis": "commercial_ds", "evidence_class": "official",
+        "source_id": snap["source_id"], "record_url": EMA_PAGE, "record_date": snap["data_as_of"], "reviewed_on": "",
+        "summary": f"EMA product information names a maker of the active substance in this country for {n} EU-authorised medicine{'s' * (n != 1)} "
+                   f"of this type. It does not show current output.",
+    } for iso3, items in snap["countries"].items() for item, n in items.items()]
+
+
 def score(items: list[dict], searched: bool, today: date, shelf: dict[str, int]) -> dict:
     """Tier for one cell. The rules are written out in docs/scoring.md; keep the two in step."""
     if not items:
@@ -222,7 +232,7 @@ def build(today: date) -> dict:
         refreshed[key] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
     snapshots = dict(refreshed)
-    for name, to_evidence in (("ema", ema_evidence), ("who_pq", who_pq_evidence), ("who_ncd", who_ncd_evidence), ("fda_labels", fda_label_evidence)):
+    for name, to_evidence in (("ema", ema_evidence), ("who_pq", who_pq_evidence), ("who_ncd", who_ncd_evidence), ("fda_labels", fda_label_evidence), ("ema_sites", ema_site_evidence)):
         path = REFRESHED / f"{name}.json"
         if path.exists():
             snapshots[name] = json.loads(path.read_text(encoding="utf-8"))

@@ -1,0 +1,4960 @@
+{
+ "countries": {
+  "ARG": {
+   "mab_mamm": 3,
+   "vaccine": 2
+  },
+  "AUS": {
+   "mab_mamm": 2,
+   "plasma": 3,
+   "vaccine": 1
+  },
+  "AUT": {
+   "mab_mamm": 8,
+   "peptide": 2,
+   "plasma": 1,
+   "protein_micro": 9,
+   "vaccine": 3
+  },
+  "BEL": {
+   "cell_auto": 1,
+   "mab_mamm": 3,
+   "plasma": 3,
+   "protein_micro": 1,
+   "vaccine": 9
+  },
+  "CAN": {
+   "cell_allo": 1,
+   "vaccine": 1
+  },
+  "CHE": {
+   "adc": 7,
+   "cell_auto": 1,
+   "mab_mamm": 21,
+   "plasma": 3,
+   "protein_micro": 3,
+   "vaccine": 2
+  },
+  "CHN": {
+   "mab_mamm": 22,
+   "protein_micro": 6
+  },
+  "DEU": {
+   "cell_auto": 1,
+   "gene": 1,
+   "mab_mamm": 41,
+   "mrna": 1,
+   "peptide": 2,
+   "plasma": 2,
+   "protein_micro": 11,
+   "vaccine": 5,
+   "vector": 1
+  },
+  "DNK": {
+   "mab_mamm": 15,
+   "peptide": 6,
+   "protein_micro": 15,
+   "vaccine": 1
+  },
+  "ESP": {
+   "mab_mamm": 11,
+   "plasma": 2,
+   "protein_micro": 2,
+   "vaccine": 1
+  },
+  "FIN": {
+   "gene": 1,
+   "vector": 1
+  },
+  "FRA": {
+   "cell_auto": 1,
+   "mab_mamm": 8,
+   "protein_micro": 1,
+   "vaccine": 4
+  },
+  "GBR": {
+   "adc": 1,
+   "cell_auto": 2,
+   "mab_mamm": 2,
+   "plasma": 1,
+   "protein_micro": 2,
+   "vaccine": 8
+  },
+  "HRV": {
+   "protein_micro": 2
+  },
+  "HUN": {
+   "mab_mamm": 3,
+   "vaccine": 2
+  },
+  "IND": {
+   "mab_mamm": 17,
+   "peptide": 2,
+   "protein_micro": 12,
+   "vaccine": 1
+  },
+  "IRL": {
+   "mab_mamm": 31,
+   "mrna": 1,
+   "vaccine": 5
+  },
+  "IRN": {
+   "peptide": 1
+  },
+  "ISL": {
+   "mab_mamm": 11
+  },
+  "ISR": {
+   "mab_mamm": 2
+  },
+  "ITA": {
+   "adc": 6,
+   "cell_auto": 4,
+   "vaccine": 2
+  },
+  "JPN": {
+   "adc": 1,
+   "mab_mamm": 7,
+   "vaccine": 2
+  },
+  "KOR": {
+   "mab_mamm": 48
+  },
+  "LTU": {
+   "protein_micro": 5
+  },
+  "MYS": {
+   "protein_micro": 2
+  },
+  "NLD": {
+   "cell_auto": 3,
+   "mab_mamm": 7,
+   "plasma": 1
+  },
+  "POL": {
+   "mab_mamm": 1,
+   "protein_micro": 2
+  },
+  "PRI": {
+   "mab_mamm": 4,
+   "protein_micro": 6
+  },
+  "PRT": {
+   "peptide": 2
+  },
+  "SGP": {
+   "mab_mamm": 16,
+   "protein_micro": 2,
+   "vaccine": 2
+  },
+  "SVN": {
+   "mab_mamm": 10,
+   "protein_micro": 1
+  },
+  "SWE": {
+   "mab_mamm": 2,
+   "protein_micro": 1,
+   "vaccine": 2
+  },
+  "THA": {
+   "vaccine": 1
+  },
+  "TWN": {
+   "mab_mamm": 3,
+   "protein_micro": 1
+  },
+  "USA": {
+   "adc": 2,
+   "cell_allo": 1,
+   "cell_auto": 7,
+   "gene": 8,
+   "mab_mamm": 111,
+   "mrna": 6,
+   "peptide": 3,
+   "plasma": 2,
+   "protein_micro": 9,
+   "vaccine": 15,
+   "vector": 8
+  }
+ },
+ "data_as_of": "2026-12-31",
+ "medicines": {
+  "abasaglar": {
+   "countries": [
+    "PRI",
+    "USA"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "14"
+  },
+  "abecma": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "cell_auto"
+   ],
+   "revision": "14"
+  },
+  "abevmy": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "14"
+  },
+  "ablymico": {
+   "countries": [],
+   "items": [
+    "peptide"
+   ],
+   "revision": "1"
+  },
+  "abrysvo": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "17"
+  },
+  "abseamed": {
+   "countries": [
+    "SVN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "26"
+  },
+  "accofil": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "19"
+  },
+  "actraphane": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "20"
+  },
+  "actrapid": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "17"
+  },
+  "acvybra": {
+   "countries": [
+    "ISL"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "1"
+  },
+  "adcetris": {
+   "countries": [
+    "CHE",
+    "GBR",
+    "ITA"
+   ],
+   "items": [
+    "adc"
+   ],
+   "revision": "38"
+  },
+  "adjupanrix": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "12"
+  },
+  "adstiladrin": {
+   "countries": [
+    "FIN"
+   ],
+   "items": [
+    "vector",
+    "gene"
+   ],
+   "revision": ""
+  },
+  "adtralza": {
+   "countries": [
+    "KOR",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "10"
+  },
+  "advate": {
+   "countries": [
+    "CHE",
+    "SGP"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "35"
+  },
+  "adynovi": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "16"
+  },
+  "afiveg": {
+   "countries": [
+    "ISL"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  },
+  "aflunov": {
+   "countries": [
+    "GBR"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "16"
+  },
+  "afqlir": {
+   "countries": [
+    "SVN",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "7"
+  },
+  "afstyla": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "13"
+  },
+  "ahzantive": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "7"
+  },
+  "aimovig": {
+   "countries": [
+    "SGP",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "15"
+  },
+  "ajovy": {
+   "countries": [
+    "KOR",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "14"
+  },
+  "aldurazyme": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "28"
+  },
+  "alhemo": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "1"
+  },
+  "alprolix": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "12"
+  },
+  "altuvoct": {
+   "countries": [
+    "BEL",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "5"
+  },
+  "alymsys": {
+   "countries": [
+    "ARG",
+    "ESP"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "12"
+  },
+  "ambirix": {
+   "countries": [
+    "BEL"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "19"
+  },
+  "amgevita": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "16"
+  },
+  "amsparity": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "10"
+  },
+  "andembry": {
+   "countries": [
+    "AUS"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "3"
+  },
+  "anktiva": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "1"
+  },
+  "apidra": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "35"
+  },
+  "aranesp": {
+   "countries": [
+    "PRI"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "47"
+  },
+  "arexvy": {
+   "countries": [
+    "BEL"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "12"
+  },
+  "aucatzyl": {
+   "countries": [
+    "GBR"
+   ],
+   "items": [
+    "cell_auto"
+   ],
+   "revision": ""
+  },
+  "aujemflu": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": ""
+  },
+  "avastin": {
+   "countries": [
+    "CHE",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "68"
+  },
+  "avonex": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "41"
+  },
+  "avtozma": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "8"
+  },
+  "avzivi": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  },
+  "awiqli": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "2"
+  },
+  "aybintio": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "13"
+  },
+  "baiama": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "6"
+  },
+  "baqsimi": {
+   "countries": [],
+   "items": [
+    "peptide"
+   ],
+   "revision": "6"
+  },
+  "bavencio": {
+   "countries": [
+    "CHE"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "25"
+  },
+  "bekemv": {
+   "countries": [
+    "SGP"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "8"
+  },
+  "bemfola": {
+   "countries": [
+    "AUT"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "13"
+  },
+  "benefix": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "43"
+  },
+  "benepali": {
+   "countries": [
+    "DNK",
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "28"
+  },
+  "benlysta": {
+   "countries": [
+    "KOR",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "42"
+  },
+  "beovu": {
+   "countries": [
+    "AUT",
+    "CHE"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "18"
+  },
+  "besponsa": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "adc"
+   ],
+   "revision": "12"
+  },
+  "besremi": {
+   "countries": [
+    "TWN"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "11"
+  },
+  "betaferon": {
+   "countries": [
+    "AUT"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "36"
+  },
+  "bexsero": {
+   "countries": [
+    "AUT",
+    "ITA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "38"
+  },
+  "beyfortus": {
+   "countries": [
+    "KOR",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "15"
+  },
+  "bildyos": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "6"
+  },
+  "bilprevda": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "6"
+  },
+  "bimervax": {
+   "countries": [
+    "ESP"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "17"
+  },
+  "bimzelx": {
+   "countries": [
+    "DEU",
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "14"
+  },
+  "binocrit": {
+   "countries": [
+    "SVN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "25"
+  },
+  "biopoin": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "15"
+  },
+  "blenrep": {
+   "countries": [
+    "ITA"
+   ],
+   "items": [
+    "adc"
+   ],
+   "revision": "3"
+  },
+  "blincyto": {
+   "countries": [
+    "GBR",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "26"
+  },
+  "blitzima": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "24"
+  },
+  "bomyntra": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  },
+  "breyanzi": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "cell_auto"
+   ],
+   "revision": "12"
+  },
+  "brineura": {
+   "countries": [
+    "IRL",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "8"
+  },
+  "briumvi": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "7"
+  },
+  "byooviz": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "14"
+  },
+  "bysumlog": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "2"
+  },
+  "cablivi": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "12"
+  },
+  "capvaxive": {
+   "countries": [
+    "IRL"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "5"
+  },
+  "carvykti": {
+   "countries": [
+    "BEL",
+    "USA"
+   ],
+   "items": [
+    "cell_auto"
+   ],
+   "revision": "19"
+  },
+  "casgevy": {
+   "countries": [
+    "GBR",
+    "NLD",
+    "USA"
+   ],
+   "items": [
+    "cell_auto"
+   ],
+   "revision": "8"
+  },
+  "cavoley": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "1"
+  },
+  "cegfila": {
+   "countries": [
+    "ESP"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "10"
+  },
+  "cejemly": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "9"
+  },
+  "celldemic": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "1"
+  },
+  "ceprotin": {
+   "countries": [
+    "AUT"
+   ],
+   "items": [
+    "plasma"
+   ],
+   "revision": "21"
+  },
+  "cerezyme": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "35"
+  },
+  "cervarix": {
+   "countries": [
+    "BEL"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "43"
+  },
+  "cevenfacta": {
+   "countries": [
+    "FRA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": ""
+  },
+  "cimzia": {
+   "countries": [
+    "CHE"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "41"
+  },
+  "cinqaero": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "12"
+  },
+  "cinryze": {
+   "countries": [
+    "NLD",
+    "USA"
+   ],
+   "items": [
+    "plasma"
+   ],
+   "revision": "25"
+  },
+  "coagadex": {
+   "countries": [
+    "GBR"
+   ],
+   "items": [
+    "plasma"
+   ],
+   "revision": "12"
+  },
+  "columvi": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "6"
+  },
+  "comirnaty": {
+   "countries": [
+    "DEU",
+    "IRL",
+    "USA"
+   ],
+   "items": [
+    "mrna"
+   ],
+   "revision": "64"
+  },
+  "conexxence": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  },
+  "cosentyx": {
+   "countries": [
+    "AUT",
+    "FRA",
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "45"
+  },
+  "crysvita": {
+   "countries": [
+    "JPN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "18"
+  },
+  "cyramza": {
+   "countries": [
+    "IRL",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "22"
+  },
+  "darzalex": {
+   "countries": [
+    "DNK",
+    "IRL",
+    "KOR",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "30"
+  },
+  "datroway": {
+   "countries": [
+    "CHE",
+    "JPN"
+   ],
+   "items": [
+    "adc"
+   ],
+   "revision": "5"
+  },
+  "dazparda": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "1"
+  },
+  "dazublys": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  },
+  "degevma": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  },
+  "denbrayce": {
+   "countries": [
+    "ESP"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "4"
+  },
+  "denosumab-ascend": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": ""
+  },
+  "deqsiga": {
+   "countries": [
+    "BEL"
+   ],
+   "items": [
+    "plasma"
+   ],
+   "revision": ""
+  },
+  "dukoral": {
+   "countries": [
+    "SWE"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "14"
+  },
+  "dupixent": {
+   "countries": [
+    "BEL",
+    "CHE",
+    "IRL",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "49"
+  },
+  "dyrupeg": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "5"
+  },
+  "ebglyss": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "7"
+  },
+  "ebvallo": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "cell_allo"
+   ],
+   "revision": "10"
+  },
+  "eiyzey": {
+   "countries": [
+    "TWN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "1"
+  },
+  "elahere": {
+   "countries": [
+    "ITA"
+   ],
+   "items": [
+    "adc"
+   ],
+   "revision": "3"
+  },
+  "elaprase": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "29"
+  },
+  "elfabrio": {
+   "countries": [
+    "ISR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "4"
+  },
+  "elocta": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "16"
+  },
+  "elonva": {
+   "countries": [
+    "NLD"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "25"
+  },
+  "elrexfio": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "5"
+  },
+  "emgality": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "15"
+  },
+  "empliciti": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "13"
+  },
+  "enbrel": {
+   "countries": [
+    "IRL"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "76"
+  },
+  "enflonsia": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "1"
+  },
+  "enhertu": {
+   "countries": [
+    "CHE"
+   ],
+   "items": [
+    "adc"
+   ],
+   "revision": "24"
+  },
+  "enjaymo": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "8"
+  },
+  "enrylaze": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "1"
+  },
+  "enspryng": {
+   "countries": [
+    "CHN",
+    "JPN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "9"
+  },
+  "entyvio": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "35"
+  },
+  "enwylma": {
+   "countries": [
+    "ESP"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "3"
+  },
+  "epoetin-alfa-hexal": {
+   "countries": [
+    "SVN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "27"
+  },
+  "eporatio": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "13"
+  },
+  "epruvy": {
+   "countries": [
+    "POL"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "6"
+  },
+  "epysqli": {
+   "countries": [
+    "AUS"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "6"
+  },
+  "erbitux": {
+   "countries": [
+    "CHE",
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "36"
+  },
+  "erelzi": {
+   "countries": [
+    "AUT"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "19"
+  },
+  "ervebo": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "14"
+  },
+  "esperoct": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "8"
+  },
+  "evenity": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "9"
+  },
+  "evfraxy": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  },
+  "evkeeza": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "12"
+  },
+  "exdensur": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  },
+  "eydenzelt": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "6"
+  },
+  "eylea": {
+   "countries": [
+    "IRL",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "41"
+  },
+  "eyluxvi": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "1"
+  },
+  "fabrazyme": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "37"
+  },
+  "fasenra": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "17"
+  },
+  "fasturtec": {
+   "countries": [
+    "FRA"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "31"
+  },
+  "fendrix": {
+   "countries": [
+    "BEL"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "13"
+  },
+  "fiasp": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "8"
+  },
+  "filgrastim-hexal": {
+   "countries": [
+    "AUT"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "27"
+  },
+  "flebogamma-dif": {
+   "countries": [
+    "ESP"
+   ],
+   "items": [
+    "plasma"
+   ],
+   "revision": "19"
+  },
+  "flixabi": {
+   "countries": [
+    "DNK",
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "31"
+  },
+  "fluad": {
+   "countries": [
+    "GBR"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "2"
+  },
+  "flucelvax": {
+   "countries": [
+    "AUS",
+    "USA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "5"
+  },
+  "fluenz": {
+   "countries": [
+    "GBR"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "8"
+  },
+  "foclivia": {
+   "countries": [
+    "GBR"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "14"
+  },
+  "forsteo": {
+   "countries": [
+    "AUT"
+   ],
+   "items": [
+    "peptide"
+   ],
+   "revision": "25"
+  },
+  "fovlussea": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": ""
+  },
+  "frehemgo": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": ""
+  },
+  "fubelv": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "1"
+  },
+  "fulphila": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "15"
+  },
+  "fymskina": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "8"
+  },
+  "gardasil": {
+   "countries": [
+    "AUT",
+    "USA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "52"
+  },
+  "gardasil-9": {
+   "countries": [
+    "AUT",
+    "USA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "30"
+  },
+  "gazyvaro": {
+   "countries": [
+    "DEU",
+    "DNK"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "21"
+  },
+  "gobivaz": {
+   "countries": [
+    "ISL"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "1"
+  },
+  "gohibic": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "3"
+  },
+  "gonal-f": {
+   "countries": [
+    "CHE",
+    "ESP"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "28"
+  },
+  "gotenfia": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "1"
+  },
+  "grasustek": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "9"
+  },
+  "hbvaxpro": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "35"
+  },
+  "hefiya": {
+   "countries": [
+    "AUT",
+    "SVN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "19"
+  },
+  "hemgenix": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "vector",
+    "gene"
+   ],
+   "revision": "10"
+  },
+  "hemlibra": {
+   "countries": [
+    "CHE",
+    "JPN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "21"
+  },
+  "heplisav-b": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "8"
+  },
+  "herceptin": {
+   "countries": [
+    "DEU",
+    "SGP",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "48"
+  },
+  "herwenda": {
+   "countries": [
+    "TWN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "4"
+  },
+  "herzuma": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "26"
+  },
+  "hetronifly": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "7"
+  },
+  "hexacima": {
+   "countries": [
+    "ARG",
+    "FRA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "37"
+  },
+  "hexyon": {
+   "countries": [
+    "ARG",
+    "FRA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "38"
+  },
+  "hizentra": {
+   "countries": [
+    "AUS",
+    "CHE"
+   ],
+   "items": [
+    "plasma"
+   ],
+   "revision": "28"
+  },
+  "holoclar": {
+   "countries": [
+    "ITA"
+   ],
+   "items": [
+    "cell_auto"
+   ],
+   "revision": "13"
+  },
+  "hukyndra": {
+   "countries": [
+    "ISL"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "12"
+  },
+  "hulio": {
+   "countries": [
+    "JPN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "21"
+  },
+  "humalog": {
+   "countries": [
+    "PRI",
+    "USA"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "37"
+  },
+  "humira": {
+   "countries": [
+    "PRI",
+    "SGP",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "99"
+  },
+  "hympavzi": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "4"
+  },
+  "hyqvia": {
+   "countries": [
+    "BEL"
+   ],
+   "items": [
+    "plasma"
+   ],
+   "revision": "28"
+  },
+  "hyrimoz": {
+   "countries": [
+    "AUT",
+    "SVN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "18"
+  },
+  "idacio": {
+   "countries": [
+    "CHE",
+    "ESP"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "17"
+  },
+  "idefirix": {
+   "countries": [
+    "LTU"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "11"
+  },
+  "idelvion": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "14"
+  },
+  "ilaris": {
+   "countries": [
+    "FRA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "35"
+  },
+  "ilumetri": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "17"
+  },
+  "imaavy": {
+   "countries": [
+    "CHN",
+    "IRL"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  },
+  "imdylltra": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": ""
+  },
+  "imfinzi": {
+   "countries": [
+    "DEU",
+    "KOR",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "29"
+  },
+  "imjudo": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "9"
+  },
+  "imlygic": {
+   "countries": [
+    "DEU",
+    "USA"
+   ],
+   "items": [
+    "vector",
+    "gene"
+   ],
+   "revision": "17"
+  },
+  "imraldi": {
+   "countries": [
+    "DNK",
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "26"
+  },
+  "imuldosa": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "7"
+  },
+  "imvanex": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "33"
+  },
+  "incellipan": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "2"
+  },
+  "inductos": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "23"
+  },
+  "infanrix-hexa": {
+   "countries": [
+    "BEL",
+    "HUN",
+    "SGP"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "51"
+  },
+  "insulatard": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "20"
+  },
+  "insulin-aspart-sanofi": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "7"
+  },
+  "insulin-lispro-sanofi": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "11"
+  },
+  "insuman": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "36"
+  },
+  "ituxredi": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "1"
+  },
+  "itvisma": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "vector",
+    "gene"
+   ],
+   "revision": "2"
+  },
+  "ixchiq": {
+   "countries": [
+    "GBR"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "8"
+  },
+  "ixiaro": {
+   "countries": [
+    "GBR"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "18"
+  },
+  "izamby": {
+   "countries": [
+    "ESP"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "4"
+  },
+  "jemperli": {
+   "countries": [
+    "CHN",
+    "KOR",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "18"
+  },
+  "jivi": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "10"
+  },
+  "jubbonti": {
+   "countries": [
+    "SVN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "3"
+  },
+  "jubereq": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  },
+  "junod": {
+   "countries": [
+    "HUN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  },
+  "kadcyla": {
+   "countries": [
+    "CHE"
+   ],
+   "items": [
+    "adc"
+   ],
+   "revision": "18"
+  },
+  "kanjinti": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "13"
+  },
+  "kauliv": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "peptide"
+   ],
+   "revision": "4"
+  },
+  "kavigale": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "5"
+  },
+  "kayshild": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "peptide"
+   ],
+   "revision": ""
+  },
+  "kefdensis": {
+   "countries": [
+    "ISL"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "4"
+  },
+  "kesimpta": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "17"
+  },
+  "kevzara": {
+   "countries": [
+    "FRA",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "17"
+  },
+  "keytruda": {
+   "countries": [
+    "DEU",
+    "IRL",
+    "KOR",
+    "NLD",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "73"
+  },
+  "kineret": {
+   "countries": [
+    "AUT",
+    "SWE"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "39"
+  },
+  "kiovig": {
+   "countries": [
+    "BEL"
+   ],
+   "items": [
+    "plasma"
+   ],
+   "revision": "26"
+  },
+  "kirsty": {
+   "countries": [
+    "MYS"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "6"
+  },
+  "kisunla": {
+   "countries": [
+    "IRL",
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "4"
+  },
+  "klygefa": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": ""
+  },
+  "korjuny": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "5"
+  },
+  "kostaive": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mrna"
+   ],
+   "revision": "6"
+  },
+  "kovaltry": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "15"
+  },
+  "kyinsu": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "2"
+  },
+  "kymriah": {
+   "countries": [
+    "CHE",
+    "FRA",
+    "USA"
+   ],
+   "items": [
+    "cell_auto"
+   ],
+   "revision": "24"
+  },
+  "kyntheum": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "7"
+  },
+  "lamzede": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "8"
+  },
+  "lantus": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "43"
+  },
+  "lemtrada": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "28"
+  },
+  "leqembi": {
+   "countries": [
+    "CHE"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "5"
+  },
+  "levemir": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "29"
+  },
+  "libmeldy": {
+   "countries": [
+    "ITA"
+   ],
+   "items": [
+    "cell_auto"
+   ],
+   "revision": "10"
+  },
+  "libmyris": {
+   "countries": [
+    "ISL"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "10"
+  },
+  "libtayo": {
+   "countries": [
+    "IRL",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "23"
+  },
+  "liprolog": {
+   "countries": [
+    "PRI",
+    "USA"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "31"
+  },
+  "liraglutide-stada": {
+   "countries": [],
+   "items": [
+    "peptide"
+   ],
+   "revision": "1"
+  },
+  "livogiva": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "peptide"
+   ],
+   "revision": "2"
+  },
+  "loargys": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "6"
+  },
+  "lonquex": {
+   "countries": [
+    "LTU"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "29"
+  },
+  "loqtorzi": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "5"
+  },
+  "lucentis": {
+   "countries": [
+    "SGP"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "50"
+  },
+  "lunsumio": {
+   "countries": [
+    "CHE",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "9"
+  },
+  "luveris": {
+   "countries": [
+    "CHE"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "22"
+  },
+  "luxturna": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "vector",
+    "gene"
+   ],
+   "revision": "12"
+  },
+  "lynozyfic": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  },
+  "lytenava": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "6"
+  },
+  "lyumjev": {
+   "countries": [
+    "PRI",
+    "USA"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "9"
+  },
+  "m-m-rvaxpro": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "36"
+  },
+  "mabthera": {
+   "countries": [
+    "KOR",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "65"
+  },
+  "mcombriax": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mrna"
+   ],
+   "revision": "2"
+  },
+  "menquadfi": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "27"
+  },
+  "menveo": {
+   "countries": [
+    "ITA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "41"
+  },
+  "mepsevii": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "9"
+  },
+  "metalyse": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "25"
+  },
+  "minjuvi": {
+   "countries": [
+    "CHE",
+    "DEU",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "12"
+  },
+  "mircera": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "32"
+  },
+  "mixtard": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "20"
+  },
+  "mnexspike": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mrna"
+   ],
+   "revision": "2"
+  },
+  "mounjaro": {
+   "countries": [],
+   "items": [
+    "peptide"
+   ],
+   "revision": "23"
+  },
+  "movymia": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "peptide"
+   ],
+   "revision": "13"
+  },
+  "mresvia": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mrna"
+   ],
+   "revision": "13"
+  },
+  "mvasi": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "19"
+  },
+  "myalepta": {
+   "countries": [
+    "AUT"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "17"
+  },
+  "mylotarg": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "adc"
+   ],
+   "revision": "14"
+  },
+  "mynzepli": {
+   "countries": [
+    "ISL"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "3"
+  },
+  "myozyme": {
+   "countries": [
+    "BEL",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "31"
+  },
+  "naglazyme": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "20"
+  },
+  "nemluvio": {
+   "countries": [
+    "JPN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "8"
+  },
+  "neorecormon": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "36"
+  },
+  "nepexto": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "17"
+  },
+  "neulasta": {
+   "countries": [
+    "PRI",
+    "USA"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "41"
+  },
+  "nexviadyme": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "7"
+  },
+  "nimenrix": {
+   "countries": [
+    "IRL"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "41"
+  },
+  "nivestim": {
+   "countries": [
+    "HRV"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "33"
+  },
+  "novoeight": {
+   "countries": [
+    "GBR",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "13"
+  },
+  "novomix": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "29"
+  },
+  "novorapid": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "34"
+  },
+  "novoseven": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "38"
+  },
+  "nplate": {
+   "countries": [
+    "PRI",
+    "USA"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "30"
+  },
+  "nucala": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "29"
+  },
+  "nulojix": {
+   "countries": [
+    "KOR",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "23"
+  },
+  "nutropinaq": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "20"
+  },
+  "nuvaxovid": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "23"
+  },
+  "nuwiq": {
+   "countries": [
+    "SWE"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "14"
+  },
+  "nylaspeg": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": ""
+  },
+  "nyvepria": {
+   "countries": [
+    "HRV"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "9"
+  },
+  "obizur": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "13"
+  },
+  "obodence": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "5"
+  },
+  "ocrevus": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "29"
+  },
+  "ogivri": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "13"
+  },
+  "ogluo": {
+   "countries": [],
+   "items": [
+    "peptide"
+   ],
+   "revision": "8"
+  },
+  "omlyclo": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "5"
+  },
+  "omnitrope": {
+   "countries": [
+    "AUT"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "23"
+  },
+  "omvoh": {
+   "countries": [
+    "IRL"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "9"
+  },
+  "ondibta": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "3"
+  },
+  "ontruzant": {
+   "countries": [
+    "DNK",
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "17"
+  },
+  "opdivo": {
+   "countries": [
+    "IRL",
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "77"
+  },
+  "opdualag": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "10"
+  },
+  "opuviz": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "7"
+  },
+  "ordspono": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  },
+  "orencia": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "45"
+  },
+  "osenvelt": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "7"
+  },
+  "osqay": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": ""
+  },
+  "osvyrti": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "3"
+  },
+  "otulfi": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "8"
+  },
+  "ovaleap": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "14"
+  },
+  "ovitrelle": {
+   "countries": [
+    "CHE"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "23"
+  },
+  "oyavas": {
+   "countries": [
+    "ARG",
+    "ESP"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "9"
+  },
+  "ozempic": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "peptide"
+   ],
+   "revision": "22"
+  },
+  "padcev": {
+   "countries": [
+    "CHE",
+    "ITA"
+   ],
+   "items": [
+    "adc"
+   ],
+   "revision": "12"
+  },
+  "palynziq": {
+   "countries": [
+    "AUT",
+    "USA"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "9"
+  },
+  "pandemic-influenza-vaccine-h5n1-astrazeneca": {
+   "countries": [
+    "GBR"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "13"
+  },
+  "pavblu": {
+   "countries": [
+    "SGP"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "3"
+  },
+  "pebrilzo": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": ""
+  },
+  "pegasys": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "49"
+  },
+  "pelgraz": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "14"
+  },
+  "pelmeg": {
+   "countries": [
+    "ESP"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "12"
+  },
+  "pergoveris": {
+   "countries": [
+    "CHE",
+    "ESP"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "17"
+  },
+  "perjeta": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "27"
+  },
+  "phesgo": {
+   "countries": [
+    "DEU",
+    "SGP",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "8"
+  },
+  "piasky": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "4"
+  },
+  "plegridy": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "31"
+  },
+  "poherdy": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  },
+  "polivy": {
+   "countries": [
+    "CHE"
+   ],
+   "items": [
+    "adc"
+   ],
+   "revision": "9"
+  },
+  "pombiliti": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "1"
+  },
+  "ponlimsi": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "1"
+  },
+  "poteligeo": {
+   "countries": [
+    "CHE",
+    "JPN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "11"
+  },
+  "praluent": {
+   "countries": [
+    "FRA",
+    "IRL",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "26"
+  },
+  "praxbind": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "14"
+  },
+  "prevenar-13": {
+   "countries": [
+    "IRL",
+    "USA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "51"
+  },
+  "prevenar-20": {
+   "countries": [
+    "IRL",
+    "USA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "14"
+  },
+  "privigen": {
+   "countries": [
+    "AUS",
+    "CHE"
+   ],
+   "items": [
+    "plasma"
+   ],
+   "revision": "34"
+  },
+  "prolia": {
+   "countries": [
+    "SGP",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "36"
+  },
+  "proquad": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "36"
+  },
+  "protaphane": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "18"
+  },
+  "puregon": {
+   "countries": [
+    "NLD"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "38"
+  },
+  "pyzchiva": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "16"
+  },
+  "qarziba": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "19"
+  },
+  "qdenga": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "9"
+  },
+  "ranivisio": {
+   "countries": [
+    "POL"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "9"
+  },
+  "ranluspec": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "3"
+  },
+  "ratiograstim": {
+   "countries": [
+    "LTU"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "18"
+  },
+  "rebif": {
+   "countries": [
+    "CHE"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "43"
+  },
+  "reblozyl": {
+   "countries": [
+    "IRL",
+    "SGP",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "10"
+  },
+  "refacto-af": {
+   "countries": [
+    "IRL"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "42"
+  },
+  "refixia": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "8"
+  },
+  "rekovelle": {
+   "countries": [
+    "ISR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "7"
+  },
+  "remicade": {
+   "countries": [
+    "NLD",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "71"
+  },
+  "remsima": {
+   "countries": [
+    "KOR",
+    "SGP"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "48"
+  },
+  "repatha": {
+   "countries": [
+    "PRI",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "29"
+  },
+  "replagal": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "30"
+  },
+  "respreeza": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "plasma"
+   ],
+   "revision": "15"
+  },
+  "retacrit": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "35"
+  },
+  "revestive": {
+   "countries": [
+    "AUT"
+   ],
+   "items": [
+    "peptide"
+   ],
+   "revision": "27"
+  },
+  "rexatilux": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "1"
+  },
+  "rimmyrah": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "7"
+  },
+  "rixathon": {
+   "countries": [
+    "AUT"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "17"
+  },
+  "riximyo": {
+   "countries": [
+    "AUT"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "19"
+  },
+  "rixubis": {
+   "countries": [
+    "AUT",
+    "SGP"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "13"
+  },
+  "roactemra": {
+   "countries": [
+    "JPN",
+    "KOR",
+    "SGP",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "51"
+  },
+  "roctavian": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "vector",
+    "gene"
+   ],
+   "revision": "10"
+  },
+  "rolcya": {
+   "countries": [
+    "SVN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  },
+  "rotarix": {
+   "countries": [
+    "BEL"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "48"
+  },
+  "rotateq": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "39"
+  },
+  "ruxience": {
+   "countries": [
+    "DEU",
+    "IRL",
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "14"
+  },
+  "rybelsus": {
+   "countries": [
+    "DNK",
+    "PRT",
+    "USA"
+   ],
+   "items": [
+    "peptide"
+   ],
+   "revision": "17"
+  },
+  "rybrevant": {
+   "countries": [
+    "IRL",
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "11"
+  },
+  "rystiggo": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "10"
+  },
+  "ryzneuta": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "6"
+  },
+  "ryzodeg": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "15"
+  },
+  "saphnelo": {
+   "countries": [
+    "KOR",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "13"
+  },
+  "sarclisa": {
+   "countries": [
+    "FRA",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "15"
+  },
+  "saxenda": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "peptide"
+   ],
+   "revision": "19"
+  },
+  "scintimun": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "9"
+  },
+  "semglee": {
+   "countries": [
+    "MYS"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "13"
+  },
+  "shingrix": {
+   "countries": [
+    "BEL",
+    "DEU"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "17"
+  },
+  "silapo": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "19"
+  },
+  "simponi": {
+   "countries": [
+    "IRL",
+    "NLD"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "54"
+  },
+  "simulect": {
+   "countries": [
+    "FRA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "30"
+  },
+  "skyrizi": {
+   "countries": [
+    "DEU",
+    "PRI",
+    "SGP",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "33"
+  },
+  "skytrofa": {
+   "countries": [
+    "CHE",
+    "GBR"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "7"
+  },
+  "soliris": {
+   "countries": [
+    "ESP",
+    "IRL",
+    "SGP"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "42"
+  },
+  "sondelbay": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "peptide"
+   ],
+   "revision": "5"
+  },
+  "spectrila": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "7"
+  },
+  "spevigo": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "7"
+  },
+  "spherox": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "cell_auto"
+   ],
+   "revision": "9"
+  },
+  "spikevax": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mrna"
+   ],
+   "revision": "65"
+  },
+  "stelara": {
+   "countries": [
+    "IRL",
+    "NLD"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "55"
+  },
+  "steqeyma": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "12"
+  },
+  "stimufend": {
+   "countries": [
+    "GBR"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "2"
+  },
+  "stoboclo": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "5"
+  },
+  "strensiq": {
+   "countries": [
+    "IRL",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "18"
+  },
+  "strimvelis": {
+   "countries": [
+    "ITA"
+   ],
+   "items": [
+    "cell_auto"
+   ],
+   "revision": "14"
+  },
+  "suliqua": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "16"
+  },
+  "supemtek": {
+   "countries": [
+    "JPN"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "1"
+  },
+  "supemtek-tetra": {
+   "countries": [
+    "JPN"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "10"
+  },
+  "susvimo": {
+   "countries": [
+    "SGP"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": ""
+  },
+  "sylvant": {
+   "countries": [
+    "IRL",
+    "NLD",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "16"
+  },
+  "synagis": {
+   "countries": [
+    "DEU",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "47"
+  },
+  "synflorix": {
+   "countries": [
+    "HUN",
+    "SGP"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "37"
+  },
+  "tachosil": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "plasma"
+   ],
+   "revision": "27"
+  },
+  "takhzyro": {
+   "countries": [
+    "DEU",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "27"
+  },
+  "taltz": {
+   "countries": [
+    "IRL"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "22"
+  },
+  "talvey": {
+   "countries": [
+    "IRL"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "8"
+  },
+  "tecartus": {
+   "countries": [
+    "NLD",
+    "USA"
+   ],
+   "items": [
+    "cell_auto"
+   ],
+   "revision": "18"
+  },
+  "tecentriq": {
+   "countries": [
+    "CHE",
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "40"
+  },
+  "tecvayli": {
+   "countries": [
+    "IRL"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "11"
+  },
+  "teduglutide-viatris": {
+   "countries": [],
+   "items": [
+    "peptide"
+   ],
+   "revision": "3"
+  },
+  "teizeild": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  },
+  "tepezza": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "1"
+  },
+  "tepkinly": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "8"
+  },
+  "teriparatide-sun": {
+   "countries": [],
+   "items": [
+    "peptide"
+   ],
+   "revision": "4"
+  },
+  "terrosa": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "peptide"
+   ],
+   "revision": "8"
+  },
+  "tevagrastim": {
+   "countries": [
+    "LTU"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "20"
+  },
+  "tevimbra": {
+   "countries": [
+    "CHN",
+    "SVN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "18"
+  },
+  "tezspire": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "15"
+  },
+  "thyrogen": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "33"
+  },
+  "tivdak": {
+   "countries": [
+    "CHE"
+   ],
+   "items": [
+    "adc"
+   ],
+   "revision": "4"
+  },
+  "tosmova": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "5"
+  },
+  "toujeo": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "38"
+  },
+  "trazimera": {
+   "countries": [
+    "DEU",
+    "IRL",
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "17"
+  },
+  "tremfya": {
+   "countries": [
+    "IRL",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "17"
+  },
+  "tresiba": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "19"
+  },
+  "trodelvy": {
+   "countries": [
+    "ITA"
+   ],
+   "items": [
+    "adc"
+   ],
+   "revision": "9"
+  },
+  "trulicity": {
+   "countries": [
+    "IRL",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "21"
+  },
+  "trumenba": {
+   "countries": [
+    "SWE"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "23"
+  },
+  "truxima": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "26"
+  },
+  "tuyory": {
+   "countries": [
+    "HUN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  },
+  "tuznue": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "5"
+  },
+  "twinrix-adult": {
+   "countries": [
+    "BEL"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "25"
+  },
+  "twinrix-paediatric": {
+   "countries": [
+    "BEL"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "25"
+  },
+  "tyenne": {
+   "countries": [
+    "ARG",
+    "CHE"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "6"
+  },
+  "tyruko": {
+   "countries": [
+    "POL"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "4"
+  },
+  "tysabri": {
+   "countries": [
+    "CHE",
+    "DNK",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "53"
+  },
+  "ultomiris": {
+   "countries": [
+    "ESP",
+    "IRL"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "21"
+  },
+  "uplizna": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "10"
+  },
+  "upstaza": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "vector",
+    "gene"
+   ],
+   "revision": "10"
+  },
+  "usgena": {
+   "countries": [
+    "ISL"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  },
+  "usrenty": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "3"
+  },
+  "usymro": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "4"
+  },
+  "uzpruvo": {
+   "countries": [
+    "ISL"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "12"
+  },
+  "vabysmo": {
+   "countries": [
+    "CHE",
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "12"
+  },
+  "vacpertagen": {
+   "countries": [
+    "THA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "1"
+  },
+  "vaxchora": {
+   "countries": [
+    "CHE"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "11"
+  },
+  "vaxelis": {
+   "countries": [
+    "CAN",
+    "FRA",
+    "USA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "19"
+  },
+  "vaxneuvance": {
+   "countries": [
+    "IRL"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "10"
+  },
+  "vaxrabeo": {
+   "countries": [
+    "FRA"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": ""
+  },
+  "vectibix": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "35"
+  },
+  "vegzelma": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "14"
+  },
+  "veraseal": {
+   "countries": [
+    "ESP"
+   ],
+   "items": [
+    "plasma"
+   ],
+   "revision": "10"
+  },
+  "vevzuo": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "5"
+  },
+  "veyvondi": {
+   "countries": [
+    "CHE"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "15"
+  },
+  "vgenfli": {
+   "countries": [
+    "TWN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "1"
+  },
+  "victoza": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "peptide"
+   ],
+   "revision": "26"
+  },
+  "vihuma": {
+   "countries": [
+    "SWE"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "8"
+  },
+  "vimizim": {
+   "countries": [
+    "IRL",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "13"
+  },
+  "vimkunya": {
+   "countries": [
+    "CHE"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "1"
+  },
+  "vislyfa": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "2"
+  },
+  "vivlipeg": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "1"
+  },
+  "voncento": {
+   "countries": [
+    "AUS",
+    "CHE"
+   ],
+   "items": [
+    "plasma"
+   ],
+   "revision": "16"
+  },
+  "voraxaze": {
+   "countries": [
+    "BEL"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "3"
+  },
+  "vpriv": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "22"
+  },
+  "vyjuvek": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "vector",
+    "gene"
+   ],
+   "revision": "2"
+  },
+  "vyloy": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "5"
+  },
+  "vysribli": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "1"
+  },
+  "vyvgart": {
+   "countries": [
+    "DNK",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "12"
+  },
+  "waskyra": {
+   "countries": [
+    "ITA"
+   ],
+   "items": [
+    "cell_auto"
+   ],
+   "revision": ""
+  },
+  "wegovy": {
+   "countries": [
+    "DNK",
+    "PRT",
+    "USA"
+   ],
+   "items": [
+    "peptide"
+   ],
+   "revision": "20"
+  },
+  "wezenla": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "10"
+  },
+  "winrevair": {
+   "countries": [
+    "KOR",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "5"
+  },
+  "wyost": {
+   "countries": [
+    "SVN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "5"
+  },
+  "xbonzy": {
+   "countries": [
+    "ISL"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "4"
+  },
+  "xbryk": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "3"
+  },
+  "xenpozyme": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "8"
+  },
+  "xgeva": {
+   "countries": [
+    "SGP",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "29"
+  },
+  "ximluci": {
+   "countries": [
+    "LTU"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "3"
+  },
+  "xolair": {
+   "countries": [
+    "FRA",
+    "SGP"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "53"
+  },
+  "xultophy": {
+   "countries": [
+    "DNK"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "19"
+  },
+  "yaxwer": {
+   "countries": [
+    "HUN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "3"
+  },
+  "yervoy": {
+   "countries": [
+    "KOR",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "60"
+  },
+  "yesafili": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "9"
+  },
+  "yescarta": {
+   "countries": [
+    "NLD",
+    "USA"
+   ],
+   "items": [
+    "cell_auto"
+   ],
+   "revision": "24"
+  },
+  "yesintek": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "6"
+  },
+  "yorvipath": {
+   "countries": [],
+   "items": [
+    "peptide"
+   ],
+   "revision": "7"
+  },
+  "yuflyma": {
+   "countries": [
+    "KOR"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "22"
+  },
+  "zadenvi": {
+   "countries": [
+    "ESP"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "3"
+  },
+  "zaltrap": {
+   "countries": [
+    "IRL",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "15"
+  },
+  "zandoriah": {
+   "countries": [
+    "IRN"
+   ],
+   "items": [
+    "peptide"
+   ],
+   "revision": "1"
+  },
+  "zarzio": {
+   "countries": [
+    "AUT"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "29"
+  },
+  "zefylti": {
+   "countries": [
+    "IND"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "3"
+  },
+  "zegalogue": {
+   "countries": [],
+   "items": [
+    "peptide"
+   ],
+   "revision": "3"
+  },
+  "zemcelpro": {
+   "countries": [
+    "CAN"
+   ],
+   "items": [
+    "cell_allo"
+   ],
+   "revision": "3"
+  },
+  "zercepac": {
+   "countries": [
+    "CHN",
+    "IND"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "16"
+  },
+  "zessly": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "16"
+  },
+  "zeydovio": {
+   "countries": [],
+   "items": [
+    "peptide"
+   ],
+   "revision": ""
+  },
+  "ziextenzo": {
+   "countries": [
+    "AUT",
+    "SVN"
+   ],
+   "items": [
+    "protein_micro"
+   ],
+   "revision": "11"
+  },
+  "ziihera": {
+   "countries": [
+    "CHN"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  },
+  "zirabev": {
+   "countries": [
+    "KOR",
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "19"
+  },
+  "zolgensma": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "vector",
+    "gene"
+   ],
+   "revision": "24"
+  },
+  "zoonotic-influenza-vaccine-seqirus": {
+   "countries": [
+    "GBR"
+   ],
+   "items": [
+    "vaccine"
+   ],
+   "revision": "3"
+  },
+  "zutectra": {
+   "countries": [
+    "DEU"
+   ],
+   "items": [
+    "plasma"
+   ],
+   "revision": "20"
+  },
+  "zvogra": {
+   "countries": [
+    "ISL"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  },
+  "zynlonta": {
+   "countries": [
+    "ITA"
+   ],
+   "items": [
+    "adc"
+   ],
+   "revision": "8"
+  },
+  "zynyz": {
+   "countries": [
+    "USA"
+   ],
+   "items": [
+    "mab_mamm"
+   ],
+   "revision": "2"
+  }
+ },
+ "retrieved_at": "2026-12-31T18:38:28Z",
+ "source_id": "ema_sites"
+}
