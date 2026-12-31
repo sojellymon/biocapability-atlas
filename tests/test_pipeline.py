@@ -17,6 +17,7 @@ import decrs  # noqa: E402
 import download  # noqa: E402
 import ema  # noqa: E402
 import ema_sites  # noqa: E402
+import fda_approvals  # noqa: E402
 import fda_labels  # noqa: E402
 import insight  # noqa: E402
 import openalex  # noqa: E402
@@ -385,6 +386,49 @@ class Ema(unittest.TestCase):
         self.assertTrue(all(v.get("shared") for k, v in cells["LUX"]["cells"].items() if k.endswith("/approved")))
         self.assertFalse(any(v.get("shared") for k, v in cells["LUX"]["cells"].items() if not k.endswith("/approved")))
         self.assertFalse(any(c.get("shared") for c in cells["EGY"]["cells"].values()))
+
+
+class FdaApprovals(unittest.TestCase):
+    @staticmethod
+    def app(number, *ingredients, status="Prescription", brand="BRAND", on="20200101"):
+        return {"application_number": number, "submissions": [{"submission_type": "ORIG", "submission_status": "AP", "submission_status_date": on}],
+                "products": [{"marketing_status": status, "brand_name": brand, "active_ingredients": [{"name": i} for i in ingredients]}]}
+
+    @staticmethod
+    def label(number, text, brand="BRAND"):
+        return {"openfda": {"application_number": [number], "brand_name": [brand]}, "indications_and_usage": [text]}
+
+    def test_counts_each_ingredient_once_and_only_if_marketed(self):
+        got = fda_approvals.tally(
+            [self.app("BLA1", "ADALIMUMAB"), self.app("BLA2", "ADALIMUMAB-ADBM"), self.app("NDA3", "OLD", status="Discontinued"), self.app("NDA4", "NEW", on="20260101", brand="NEWBRAND")],
+            [self.label("BLA1", "Treatment of plaque psoriasis."), self.label("NDA3", "Treatment of asthma."), self.label("NDA4", "Treatment of psoriasis.")])
+        self.assertEqual((got["total"], got["area"], got["biologics_centre"]), (2, {"immuno": 2}, 0))
+        self.assertEqual(got["examples"]["immuno"][0], {"name": "Newbrand", "application": "NDA4"})
+
+    def test_biologics_centre_licences_come_from_labels(self):
+        got = fda_approvals.tally([self.app("NDA1", "X")], [self.label("BLA9", "Treatment of hemophilia B.")])
+        self.assertEqual((got["total"], got["biologics_centre"], got["with_indication"], got["area"]), (2, 1, 1, {"rare": 1}))
+
+    def test_ignores_text_that_is_not_an_indication(self):
+        areas = matcher(taxonomy()["areas"])
+        def tags(text, brand="BRAND"):
+            said = fda_approvals.indications(self.label("NDA1", text, brand))
+            return {k for k, rx in areas.items() if rx.search(said)}
+        self.assertEqual(tags("BRAND is indicated for asthma. Limitations of Use: not for diabetes. 1.2 Psoriasis BRAND is indicated for psoriasis."), {"resp", "immuno"})
+        self.assertEqual(tags("Treatment of hypertension. Control should be part of comprehensive cardiovascular risk management, including diabetes management and smoking cessation."), {"cardio"})
+        self.assertEqual(tags("Anaplastic lymphoma kinase (ALK)-positive non-small cell lung cancer."), {"solid_onc"})
+        self.assertEqual(tags("PANRETIN is indicated for Kaposi's sarcoma.", "Panretin"), {"solid_onc"})
+        self.assertEqual(tags("Prevention of pregnancy."), set())
+
+    def test_fills_the_approved_axis_for_the_us_only_and_says_what_is_missing(self):
+        snap = {"source_id": "openfda_approvals", "data_as_of": "2026-12-29", "countries": {"USA": {"area": {"immuno": 2}, "examples": {"immuno": [{"name": "A", "application": "NDA4"}]}}}}
+        (row,) = build.fda_approval_evidence(snap)
+        self.assertEqual((row["iso3"], row["item"], row["axis"], row["evidence_class"]), ("USA", "immuno", "approved", "official"))
+        self.assertIn("Vaccines are missing", row["summary"])
+        self.assertIn("NDA4", row["record_url"])
+        cells = {k: v for k, v in build.build(TODAY)["countries"]["USA"]["cells"].items() if k.endswith("/approved")}
+        self.assertEqual(len(cells), len(taxonomy()["areas"]))
+        self.assertFalse(any(v.get("shared") for v in cells.values()))
 
 
 class Snapshots(unittest.TestCase):

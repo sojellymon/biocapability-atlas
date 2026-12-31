@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+openfda_approvals,"FDA approvals (openFDA, Drugs@FDA and labels)",https://api.fda.gov/drug/drugsfda.json?limit=1,daily,monthly automated,live,"CC0 public domain, as for openFDA labels; do not imply FDA endorsement. FDA warns that openFDA results are unvalidated. No vaccines; other biologics centre products only in part",

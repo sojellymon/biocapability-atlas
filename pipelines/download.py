@@ -64,6 +64,8 @@ READ WITH CARE
 - Trade shows goods crossing a border, not where they were made. Exports can include
   goods made elsewhere and passed through. Tonnes are not doses. It feeds no grade or band.
 - shared_eu_eea = yes marks EU-wide approvals, which are the same for 30 countries.
+- US approvals count active ingredients and EU ones count products, so do not compare
+  the totals. The US source has no vaccines.
 - Bands are broad groups. Countries inside a band are in no order.
 
 TRADE GROUPS (customs codes, and what they hold)

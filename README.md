@@ -39,6 +39,7 @@ python pipelines/fda_labels.py  # optional: country of manufacture on US labels,
 python pipelines/ema_sites.py   # by hand, quarterly: where EU-authorised biologics are made
 python pipelines/who_ncd.py     # optional: WHO survey of treatment availability
 python pipelines/ema.py         # optional: EMA approvals
+python pipelines/fda_approvals.py  # optional: US approvals, about 2 minutes
 python pipelines/openalex.py    # optional: research articles
 python pipelines/who_pq.py      # optional: WHO prequalification; slow the first time
 python pipelines/trade.py       # optional: imports and exports; 300 MB when there is a new release
