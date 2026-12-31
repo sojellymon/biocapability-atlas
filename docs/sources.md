@@ -23,6 +23,7 @@
 | WHO regional office papers | Which countries make vaccines, as reported by WHO | Products, makers, scale or current output |
 | News reports (national newspapers listed in `sources.csv`) | That an approval, plant or product was reported | The regulator's own decision, or current output |
 | Peer-reviewed papers (MDPI and single journals listed in `sources.csv`) | What the authors report, at the paper's date | A regulator's decision; reviews may repeat older figures |
+| Government country reports (Danish Immigration Service) | Medicines in stock and services provided at the facilities surveyed | National coverage, quality or patient numbers |
 | WHO service coverage index | General health-system context | Specialist or biotech capability |
 
 ## IHME Global Burden of Disease: blocked
