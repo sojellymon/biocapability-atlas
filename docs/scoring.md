@@ -71,13 +71,14 @@ Conventions: stroke counts as cardiovascular, inflammatory bowel disease as immu
 
 ## Country profile
 
-Every country gets the same six questions in the same order. `pipelines/insight.py` writes the answers from fixed rules, so two countries with the same data get the same words. Nothing in a profile feeds a tier. It gives no overall score and compares a country with an average, never with a rank.
+Every country gets the same seven questions in the same order. The country panel shows one headline and one line for each; the sentences, counts and records are on the full profile page. `pipelines/insight.py` writes the answers from fixed rules, so two countries with the same data get the same words. Nothing in a profile feeds a tier. It gives no overall score and compares a country with an average, never with a rank.
 
 | Question | Enough data means |
 |---|---|
 | How is the regulator rated? | On a WHO list |
 | What is researched, and by whom? | 20 open drug and biologic trials for any percentage; a count alone below that |
 | What stands out? | 20 trials in all, then at least 10 trials in the area or modality and 1.5 times its average share |
+| Which way is research moving? | 20 trials started in the first three of the ten years |
 | What is made here? | One manufacturing record or US-registered site |
 | What can patients get? | One treatment record, or EU-wide approvals |
 | How sure are we? | Always answered |

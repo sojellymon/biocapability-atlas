@@ -1,4 +1,5 @@
-// The country profile: the same six questions for every country. The sentences come from pipelines/insight.py.
+// The country profile: the same questions for every country. The sentences come from pipelines/insight.py.
+import { bars, chip, matrix, missed, openRecords, PHASES } from './records.js';
 import { day, esc } from './text.js';
 
 // "31 Dec 2026", or a range when a section draws on sources of different ages.
@@ -7,17 +8,9 @@ export function asOf(atlas, ids) {
   const a = dates[0] ?? atlas.built_at.slice(0, 10), b = dates.at(-1) ?? a;
   return a === b ? day(a) : `${day(a)} to ${day(b)}`;
 }
-export const used = (s) => s.lines.flatMap((l) => l.sources);
-
-// Short form at the top of the panel. An atlas saved before profiles existed simply has none.
-export function glance(atlas, c) {
-  const questions = atlas.taxonomy.profile_questions;
-  if (!c.profile || !questions) return '';
-  return `<h3>At a glance</h3><dl class="glance">${Object.entries(questions).map(([q, label]) => {
-    const s = c.profile[q];
-    return `<dt>${esc(label)}</dt><dd class="${s.status}">${esc(s.short)} <span class="muted">Data as of ${esc(asOf(atlas, q === 'research' ? s.lines[0].sources : used(s)))}.</span></dd>`;
-  }).join('')}</dl><button id="full">Read the full profile</button> <button id="versus">Compare</button>`;
-}
+const used = (s) => s.lines.flatMap((l) => l.sources);
+// The research headline rests on its first line only; later lines add population and articles.
+export const headlineSources = (q, s) => (q === 'research' ? s.lines[0].sources : used(s));
 
 // Every area and modality with enough trials, so the reader can see what falls short of standing out.
 function shares(atlas, c) {
@@ -43,6 +36,29 @@ function byYear(atlas, c) {
     <p class="muted">All trials with a site here except withdrawn ones, whether or not still open. Late registration can still raise the latest years, and changes in registration habits can look like changes in research.</p></details>`;
 }
 
+// The counts and records behind each answer, folded away.
+function behind(atlas, c, q) {
+  const { taxonomy: tax } = atlas;
+  const t = c.trials;
+  const fold = (title, inner) => `<details><summary>${title}</summary>${inner}</details>`;
+  if (q === 'research' && t?.total) {
+    return fold('Trials by phase, area and modality', `<h4>Phase</h4>${bars(t.phase, (k) => PHASES[k] ?? k, t.total, Object.keys(PHASES))}
+      <h4>Area</h4>${bars(t.area, (k) => tax.areas[k].label, t.total)}<h4>Modality</h4>${bars(t.modality, (k) => tax.modalities[k].label, t.total)}
+      <p class="muted">Area and modality are keyword matches: a trial can fall in several or none.${missed(tax.tag_check)}${t.other ? ` Not counted: ${t.other.toLocaleString('en-GB')} open trials of devices, surgery, behaviour and other non-drug interventions.` : ''}</p>`);
+  }
+  if (q === 'focus') return shares(atlas, c);
+  if (q === 'trend') return byYear(atlas, c);
+  const key = `<div class="key">${['T1', 'T2', 'T3', 'T0', 'NA'].map((k) => chip(tax, k)).join('')}</div>`;
+  const note = '<p class="muted">Press a tier to read its records. Research activity counts open trials and shows neither manufacturing nor access to treatment.</p>';
+  if (q === 'manufacturing') {
+    return fold('Records by modality', `${note}${matrix(atlas, c, 'modality', tax.modalities, tax.modality_axes)}${key}
+      ${c.decrs ? `<p class="muted">Of the US-registered sites, ${c.decrs.api.toLocaleString('en-GB')} list API manufacture and ${c.decrs.other.toLocaleString('en-GB')} list other drug manufacture. A site can list both. Sites serving only other markets are not registered.</p>` : ''}`);
+  }
+  if (q === 'treatment') return fold('Records by disease area', `${note}${matrix(atlas, c, 'treatment', tax.areas, tax.treatment_axes)}${key}`);
+  if (q === 'regulator' && c.regulatory.length) return `<p class="muted">${c.regulatory.map((r) => `${esc(r.authority)}: announced ${esc(day(r.listed))}.${r.note ? ` ${esc(r.note)}.` : ''}`).join(' ')}</p>`;
+  return '';
+}
+
 export function renderProfile(el, atlas, iso3, onBack) {
   const c = atlas.countries[iso3];
   const { sources, taxonomy: tax } = atlas;
@@ -51,9 +67,12 @@ export function renderProfile(el, atlas, iso3, onBack) {
     const s = c.profile[q];
     const cites = s.lines.map((l) => (l.sources.length ? cite(l.sources) : `Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}`));
     // Neighbouring lines with the same source share one citation, under the last of them.
-    return `<section><h3>${esc(label)}</h3>${s.lines.map((l, i) => `<p>${esc(l.text)}${cites[i] === cites[i + 1] ? '' : `<span class="cite">${cites[i]}</span>`}</p>`).join('')}${q === 'research' ? byYear(atlas, c) : ''}${q === 'focus' ? shares(atlas, c) : ''}</section>`;
+    return `<section><h3>${esc(label)}</h3><p class="headline">${esc(s.headline)}</p>${s.lines.map((l, i) => `<p>${esc(l.text)}${cites[i] === cites[i + 1] ? '' : `<span class="cite">${cites[i]}</span>`}</p>`).join('')}${behind(atlas, c, q)}</section>`;
   }).join('') : '<p>The profile arrives with the next data build.</p>';
+  const ids = [...new Set([...Object.values(c.profile ?? {}).flatMap(used), ...Object.values(c.cells ?? {}).flatMap((x) => x.evidence.map((e) => e.source_id))])];
+  const every = ids.length ? `<h3>Sources</h3><details><summary>${ids.length} source${ids.length === 1 ? '' : 's'} used for this country</summary><ul>${ids.map((id) => `<li>${cite([id])}</li>`).join('')}</ul></details>` : '';
   el.innerHTML = `<div><button id="back">Back</button><h2>${esc(c.name)}</h2>
-    <p class="muted">Every country gets the same six questions, answered by fixed rules from public sources. This is an indicative picture, not a score or a ranking. It sharpens as sources are added.</p>${sections}</div>`;
+    <p class="muted">Every country gets the same questions, answered by fixed rules from public sources. This is an indicative picture, not a score or a ranking. It sharpens as sources are added.</p>${sections}${every}</div>`;
   el.querySelector('#back').onclick = onBack;
+  openRecords(el, atlas, c);
 }

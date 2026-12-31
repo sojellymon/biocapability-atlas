@@ -151,7 +151,7 @@ class Profile(unittest.TestCase):
             p = insight.profile(c, insight.average({"A": country(100, 50, {"infect": 5})}), self.TAX)
             self.assertEqual(list(p), list(self.TAX["profile_questions"]))
             for answer in p.values():
-                self.assertTrue(answer["short"] and answer["lines"])
+                self.assertTrue(answer["headline"] and answer["note"] and answer["lines"])
 
     def test_average_pools_every_listing(self):
         avg = insight.average({"A": country(90, 90, {"infect": 9}), "B": country(10, 0, {"infect": 1}), "C": {"name": "C"}})
@@ -167,7 +167,7 @@ class Profile(unittest.TestCase):
     def test_no_percentages_below_the_minimum(self):
         answer = insight.research(country(19, 10), {"industry": 0.6, "phase": {}}, self.RULES)
         self.assertEqual(answer["status"], "thin")
-        self.assertNotIn("%", " ".join(text for text, _ in answer["lines"]) + answer["short"])
+        self.assertNotIn("%", " ".join(text for text, _ in answer["lines"]) + answer["headline"] + answer["note"])
 
     def test_shared_approvals_are_not_a_countrys_own_evidence(self):
         cell = {"tier": "T1", "shared": True, "evidence": [ev(src="ema_medicines")]}

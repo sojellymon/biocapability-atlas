@@ -87,9 +87,6 @@ summary { cursor: pointer; padding: 6px 0; }
   #legend ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 10px; }
   .bar { grid-template-columns: 140px 1fr 48px; }
 }
-.glance { margin: 0 0 12px; }
-.glance dt { color: var(--muted); font-size: 13px; margin-top: 8px; }
-.glance dd { margin: 0; }
 #page { position: absolute; inset: 0; overflow-y: auto; background: var(--bg); z-index: 4; padding: 22px 22px 60px; }
 #page:focus { outline: none; }
 #page > div { max-width: 720px; margin: 0 auto; }
@@ -117,3 +114,13 @@ button.link { padding: 0; border: 0; background: none; color: var(--accent); tex
 #shown { color: var(--muted); font-size: 13px; }
 #rows thead button { color: inherit; font-size: inherit; font-weight: 500; }
 #rows thead i { font-style: normal; font-size: 10px; margin-left: 5px; }
+.card { margin: 14px 0 0; }
+.fact { display: grid; grid-template-columns: 128px 1fr; gap: 2px 14px; padding: 11px 0; border-top: 1px solid var(--line); }
+.fact dt { color: var(--muted); font-size: 13px; padding-top: 3px; }
+.fact dd { margin: 0; }
+.fact strong { display: block; font-size: 18px; font-weight: 600; line-height: 1.3; }
+.fact.none strong, .fact.thin strong { color: var(--muted); font-weight: 500; font-size: 16px; }
+.fact span { display: block; font-size: 14px; }
+.fact small { color: var(--muted); font-size: 12px; }
+#panel .actions { margin: 14px 0; }
+#page .headline { font-size: 22px; font-weight: 600; margin: 4px 0; }
