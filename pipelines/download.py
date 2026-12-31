@@ -17,8 +17,18 @@ SITE = "https://sojellymon.github.io/biocapability-atlas/"
 # WHO's dataset terms (clause 5) bar passing the data on to others, and do not clearly cover its prequalification lists.
 # The site cites these figures; the download leaves them out and says so.
 WHO_HELD = {"who_uhc", "who_ncd", "who_pq", "who_pir"}
-# Sources that state no clear terms for passing their records on: a regulator, news sites and a research network.
-UNCLEAR = {"beninwebtv", "business_in_cameroon", "equinet", "fda_ghana", "financial_afrik", "lusaka_times", "marcopolis", "namibian"}
+# Sources whose terms are missing, unconfirmed or unclear on passing records on, or which bar republishing. Read from `terms_note`.
+UNCLEAR = {
+    # Regulators, ministries, health services and other official or research bodies
+    "cchen", "cgtc_gmp", "chai_rvmc", "cofepris", "eda_licensing", "equinet", "fda_ghana", "hse_nccp", "moph_lbn", "nhse_cart",
+    "nmrc_hematology", "ohri", "who_emro", "who_opt",
+    # News sites and companies
+    "ada_derana", "beninwebtv", "business_in_cameroon", "el_peruano", "financial_afrik", "gulf_news", "gulf_times", "jw_therapeutics",
+    "kuwait_times", "lusaka_times", "manila_bulletin", "marcopolis", "morocco_world_news", "myanmar_itv", "namibian", "news_of_bahrain",
+    "pharmvestnik", "phnom_penh_post", "times_of_oman", "vientiane_times",
+    # Journals with no open licence found, or a conflicting one
+    "ajtmh", "gabi", "health_physics", "intqhc", "jopp", "mjpms",
+}
 HELD_BACK = WHO_HELD | UNCLEAR
 
 README = """BioCapability Atlas: data download
@@ -62,7 +72,7 @@ LEFT OUT
 As we read them, WHO's terms do not let us pass on its datasets. Its service coverage index, its survey
 of treatment availability, its prequalification counts and its inspection reports are on
 the site but not here. Records from some other sources are left out because their terms
-do not say clearly whether we may pass them on. In entries.csv, records_left_out counts
+do not clearly let us pass them on. In entries.csv, records_left_out counts
 the records behind a grade that are missing from evidence.csv for these reasons. Get
 them from the source:
 {held}
