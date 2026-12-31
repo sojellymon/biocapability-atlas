@@ -16,7 +16,10 @@ SITE = "https://sojellymon.github.io/biocapability-atlas/"
 
 # WHO's dataset terms (clause 5) bar passing the data on to others, and do not clearly cover its prequalification lists.
 # The site cites these figures; the download leaves them out and says so.
-HELD_BACK = {"who_uhc", "who_ncd", "who_pq"}
+WHO_HELD = {"who_uhc", "who_ncd", "who_pq", "who_pir"}
+# Sources that state no clear terms for passing their records on: a regulator, news sites and a research network.
+UNCLEAR = {"beninwebtv", "business_in_cameroon", "equinet", "fda_ghana", "financial_afrik", "lusaka_times", "marcopolis", "namibian"}
+HELD_BACK = WHO_HELD | UNCLEAR
 
 README = """BioCapability Atlas: data download
 Built {built}
@@ -57,9 +60,11 @@ TRADE GROUPS (customs codes, and what they hold)
 
 LEFT OUT
 As we read them, WHO's terms do not let us pass on its datasets. Its service coverage index, its survey
-of treatment availability and its prequalification counts are on the site but not here.
-In entries.csv, records_left_out counts the records behind a grade that are missing
-from evidence.csv for this reason. Get them from WHO:
+of treatment availability, its prequalification counts and its inspection reports are on
+the site but not here. Records from some other sources are left out because their terms
+do not say clearly whether we may pass them on. In entries.csv, records_left_out counts
+the records behind a grade that are missing from evidence.csv for these reasons. Get
+them from the source:
 {held}
 
 LICENCE
