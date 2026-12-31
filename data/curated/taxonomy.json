@@ -69,6 +69,16 @@
     "plasma": {"label": "Plasma-derived products", "match": "immunoglobulin|immune globulin|\\bivig\\b|\\bscig\\b|plasma[- ]derived|convalescent plasma|(human|serum) albumin|prothrombin complex|fibrinogen concentrate", "papers": ["intravenous immunoglobulin", "plasma-derived"]},
     "fillfinish": {"label": "Sterile fill-finish"}
   },
+  "trade_groups": {
+    "all": {"label": "All pharmaceutical products", "codes": ["30"], "note": "Customs chapter 30. Also holds dressings, dental cements and first-aid kits. Most bulk drug substances fall outside it."},
+    "vaccine": {"label": "Human vaccines", "codes": ["300241"], "note": "Conventional and mRNA vaccines together."},
+    "immuno": {"label": "Antibodies and other immunological products", "codes": ["300213", "300214", "300215"], "note": "Antibodies, antibody-drug conjugates, interferons, interleukins and growth factors together."},
+    "blood": {"label": "Blood fractions and antisera", "codes": ["300212"], "note": "Plasma-derived medicines together with raw plasma and animal serum."},
+    "cell": {"label": "Cell therapy products", "codes": ["300251"], "note": "This code began in 2022 and few countries report it, so gaps are likely."},
+    "packed": {"label": "Packaged medicines", "codes": ["3004"], "note": "Medicines in doses or retail packs, apart from vaccines, blood and immunological products."},
+    "unpacked": {"label": "Unpackaged medicines", "codes": ["3003"], "note": "Mixed medicines in bulk, not yet in doses."},
+    "antibiotic": {"label": "Antibiotics in bulk", "codes": ["2941"], "note": "Outside chapter 30, so not part of the total. The only drug-substance group shown: most others share codes with general chemicals."}
+  },
   "areas": {
     "haem_onc": {"label": "Haematological cancers", "icd11": "2", "match": "leuk(a)?emia|lymphoma|myeloma|myelodysplas|myelofibrosis|myeloproliferat|lymphoproliferat|hodgkin|macroglobulina?emia|plasmacytoma|polycythemia vera|thrombocythemia|\\bal amyloid|\\b(aml|cll|dlbcl)\\b|(ha?ematolog\\w*|blood|myeloid|lymphoid|plasma cell) (cancer|neoplas|tumou?r|malignan)"},
     "solid_onc": {"label": "Solid tumours", "icd11": "2", "match": "carcinoma|sarcoma|melanoma|glioma|glioblastoma|neuroblastoma|mesothelioma|(?<!non-)(?<!non )solid (malignan|neoplas|tumou?r)|metasta|neuroendocrine|stromal tumou?r|\\bn?sclc\\b|\\bmcrpc\\b|\\bpdac\\b|(advanced|malignant|recurrent) (cancer|malignan|neoplas|tumou?r)(?! of (blood|bone marrow))|(^|\\| )(neoplasms?|cancer)( \\||$)|(breast|lung|prostate|prostatic|colorectal|colon|colonic|rectal|rectum|gastric|stomach|pancreatic|pancreas|ovarian|cervical|cervix|liver|hepatic|bladder|urothelial|kidney|renal|thyroid|brain|(o)?esophageal|esophagogastric|endometrial|uterine|gyna?ecolog\\w+|biliary( tract)?|bile duct|gallbladder|nasophar\\w+|oral|orophar\\w+|laryngeal|head and neck|skin|anal|vulvar|penile|testicular|thymic|gastrointestinal|digestive system|central nervous system|cns) (cancer|neoplasm|tumou?r|malignan)"},

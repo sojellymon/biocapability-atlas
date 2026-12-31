@@ -41,6 +41,7 @@ python pipelines/who_ncd.py     # optional: WHO survey of treatment availability
 python pipelines/ema.py         # optional: EMA approvals
 python pipelines/openalex.py    # optional: research articles
 python pipelines/who_pq.py      # optional: WHO prequalification; slow the first time
+python pipelines/trade.py       # optional: imports and exports; 300 MB when there is a new release
 python pipelines/build.py
 cd web && npm install && npm run dev
 ```
