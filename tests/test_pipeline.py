@@ -565,6 +565,12 @@ class Build(unittest.TestCase):
         with self.assertRaises(SystemExit):
             build.validate([], [], [bad], taxonomy(), {"GBR"}, {"ihme_gbd": {"status": "blocked"}})
 
+    def test_trade_is_never_evidence(self):
+        row = {"iso3": "BEL", "dimension": "modality", "item": "vaccine", "axis": "commercial_dp", "evidence_class": "proxy",
+               "source_id": "baci", "record_url": "https://example.org", "record_date": "2026-01-22", "reviewed_on": ""}
+        with self.assertRaisesRegex(SystemExit, "trade data"):
+            build.validate([row], [], [], taxonomy(), {"BEL"}, {"baci": {"status": "live"}})
+
     def test_repeated_source_is_rejected(self):
         with self.assertRaises(SystemExit):
             build.by_source_id([{"source_id": "a"}, {"source_id": "a"}])

@@ -10,10 +10,12 @@ One cell is one country, one item and one axis.
 | Class | What counts | Shelf life |
 |---|---|---|
 | `official` | Regulator licence or GMP certificate, accreditor listing, or the health service's own designation | 36 months |
-| `proxy` | Industry survey, company filing, trade figure, peer-reviewed paper | 24 months |
+| `proxy` | Industry survey, company filing, peer-reviewed paper | 24 months |
 | `announcement` | Press release, planned or unlicensed facility | 12 months |
 
 The record must name the activity and place it in the country. A GMP certificate that does not state the modality is not official evidence for that modality. Where the modality or axis is inferred, class the row as `proxy`. One convention on stage: a manufacturing licence or GMP report counts as commercial unless it says the activity is for investigational products.
+
+Trade figures are not evidence in any class. An export can be something made elsewhere and passed through, so it does not show manufacturing, and an import does not show that patients can get a medicine. The build rejects an evidence row that cites a trade source (`TRADE` in `pipelines/build.py`).
 
 Nobody has to review a record. `reviewed_on` is an optional note that the owner has opened it. The panel shows it, and it does not change a tier.
 
