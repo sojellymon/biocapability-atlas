@@ -110,17 +110,23 @@ class Activity(unittest.TestCase):
 
 class Ema(unittest.TestCase):
     def test_only_authorised_human_medicines_count(self):
-        def med(area, status="Authorised", category="Human"):
-            return {"category": category, "medicine_status": status, "therapeutic_area_mesh": area}
-        got = ema.tally([med("Psoriasis;Diabetes Mellitus"), med("Psoriasis", "Withdrawn"), med("Psoriasis", category="Veterinary"), med("")])
-        self.assertEqual(got, {"total": 2, "area": {"immuno": 1, "metabolic": 1}})
+        def med(area, status="Authorised", category="Human", generic="No", biosimilar="No"):
+            return {"category": category, "medicine_status": status, "therapeutic_area_mesh": area, "generic": generic, "biosimilar": biosimilar}
+        got = ema.tally([med("Psoriasis;Diabetes Mellitus"), med("Psoriasis", "Withdrawn"), med("Psoriasis", category="Veterinary"), med("", generic="Yes"),
+                         med("Psoriasis", biosimilar="Yes")])
+        self.assertEqual(got, {"total": 3, "area": {"immuno": 2, "metabolic": 1}, "copies": {"immuno": 1}})
 
     def test_fills_the_approved_axis_only(self):
-        snap = {"source_id": "ema_medicines", "data_as_of": "2026-12-31", "countries": {"FRA": {"total": 1, "area": {"immuno": 1}}}}
+        snap = {"source_id": "ema_medicines", "data_as_of": "2026-12-31", "countries": {"FRA": {"total": 1, "area": {"immuno": 1}, "copies": {}}}}
         (row,) = build.ema_evidence(snap)
         self.assertEqual((row["iso3"], row["item"], row["axis"], row["evidence_class"]), ("FRA", "immuno", "approved", "official"))
         self.assertEqual(len(set(ema.EEA)), 30)
         self.assertNotIn("GBR", ema.EEA)
+
+    def test_eu_wide_approvals_are_marked_as_shared(self):
+        cells = build.build(TODAY)["countries"]
+        self.assertTrue(all(cells["LUX"]["cells"][k].get("shared") for k in cells["LUX"]["cells"]))
+        self.assertFalse(any(c.get("shared") for c in cells["EGY"]["cells"].values()))
 
 
 class Snapshots(unittest.TestCase):

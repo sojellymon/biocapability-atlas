@@ -17,6 +17,20 @@
     "resp": 48,
     "solid_onc": 203
    },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
+   },
    "total": 1575
   },
   "BEL": {
@@ -35,6 +49,20 @@
     "renal": 33,
     "resp": 48,
     "solid_onc": 203
+   },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
    },
    "total": 1575
   },
@@ -55,6 +83,20 @@
     "resp": 48,
     "solid_onc": 203
    },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
+   },
    "total": 1575
   },
   "CYP": {
@@ -73,6 +115,20 @@
     "renal": 33,
     "resp": 48,
     "solid_onc": 203
+   },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
    },
    "total": 1575
   },
@@ -93,6 +149,20 @@
     "resp": 48,
     "solid_onc": 203
    },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
+   },
    "total": 1575
   },
   "DEU": {
@@ -111,6 +181,20 @@
     "renal": 33,
     "resp": 48,
     "solid_onc": 203
+   },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
    },
    "total": 1575
   },
@@ -131,6 +215,20 @@
     "resp": 48,
     "solid_onc": 203
    },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
+   },
    "total": 1575
   },
   "ESP": {
@@ -149,6 +247,20 @@
     "renal": 33,
     "resp": 48,
     "solid_onc": 203
+   },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
    },
    "total": 1575
   },
@@ -169,6 +281,20 @@
     "resp": 48,
     "solid_onc": 203
    },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
+   },
    "total": 1575
   },
   "FIN": {
@@ -187,6 +313,20 @@
     "renal": 33,
     "resp": 48,
     "solid_onc": 203
+   },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
    },
    "total": 1575
   },
@@ -207,6 +347,20 @@
     "resp": 48,
     "solid_onc": 203
    },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
+   },
    "total": 1575
   },
   "GRC": {
@@ -225,6 +379,20 @@
     "renal": 33,
     "resp": 48,
     "solid_onc": 203
+   },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
    },
    "total": 1575
   },
@@ -245,6 +413,20 @@
     "resp": 48,
     "solid_onc": 203
    },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
+   },
    "total": 1575
   },
   "HUN": {
@@ -263,6 +445,20 @@
     "renal": 33,
     "resp": 48,
     "solid_onc": 203
+   },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
    },
    "total": 1575
   },
@@ -283,6 +479,20 @@
     "resp": 48,
     "solid_onc": 203
    },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
+   },
    "total": 1575
   },
   "ISL": {
@@ -301,6 +511,20 @@
     "renal": 33,
     "resp": 48,
     "solid_onc": 203
+   },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
    },
    "total": 1575
   },
@@ -321,6 +545,20 @@
     "resp": 48,
     "solid_onc": 203
    },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
+   },
    "total": 1575
   },
   "LIE": {
@@ -339,6 +577,20 @@
     "renal": 33,
     "resp": 48,
     "solid_onc": 203
+   },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
    },
    "total": 1575
   },
@@ -359,6 +611,20 @@
     "resp": 48,
     "solid_onc": 203
    },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
+   },
    "total": 1575
   },
   "LUX": {
@@ -377,6 +643,20 @@
     "renal": 33,
     "resp": 48,
     "solid_onc": 203
+   },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
    },
    "total": 1575
   },
@@ -397,6 +677,20 @@
     "resp": 48,
     "solid_onc": 203
    },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
+   },
    "total": 1575
   },
   "MLT": {
@@ -415,6 +709,20 @@
     "renal": 33,
     "resp": 48,
     "solid_onc": 203
+   },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
    },
    "total": 1575
   },
@@ -435,6 +743,20 @@
     "resp": 48,
     "solid_onc": 203
    },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
+   },
    "total": 1575
   },
   "NOR": {
@@ -453,6 +775,20 @@
     "renal": 33,
     "resp": 48,
     "solid_onc": 203
+   },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
    },
    "total": 1575
   },
@@ -473,6 +809,20 @@
     "resp": 48,
     "solid_onc": 203
    },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
+   },
    "total": 1575
   },
   "PRT": {
@@ -491,6 +841,20 @@
     "renal": 33,
     "resp": 48,
     "solid_onc": 203
+   },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
    },
    "total": 1575
   },
@@ -511,6 +875,20 @@
     "resp": 48,
     "solid_onc": 203
    },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
+   },
    "total": 1575
   },
   "SVK": {
@@ -529,6 +907,20 @@
     "renal": 33,
     "resp": 48,
     "solid_onc": 203
+   },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
    },
    "total": 1575
   },
@@ -549,6 +941,20 @@
     "resp": 48,
     "solid_onc": 203
    },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
+   },
    "total": 1575
   },
   "SWE": {
@@ -568,10 +974,24 @@
     "resp": 48,
     "solid_onc": 203
    },
+   "copies": {
+    "cardio": 44,
+    "haem_onc": 35,
+    "immuno": 43,
+    "infect": 30,
+    "mental": 18,
+    "metabolic": 41,
+    "neuro": 39,
+    "ophth": 30,
+    "rare": 6,
+    "renal": 7,
+    "resp": 5,
+    "solid_onc": 54
+   },
    "total": 1575
   }
  },
  "data_as_of": "2026-12-31",
- "retrieved_at": "2026-12-31T16:36:52Z",
+ "retrieved_at": "2026-12-31T17:04:23Z",
  "source_id": "ema_medicines"
 }

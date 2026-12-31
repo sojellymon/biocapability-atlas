@@ -6,8 +6,8 @@ export const day = (s) => {
 };
 const PHASES = { EARLY_PHASE1: 'Early phase 1', PHASE1: 'Phase 1', PHASE2: 'Phase 2', PHASE3: 'Phase 3', PHASE4: 'Phase 4', NA: 'No phase given' };
 
-const chip = (tax, tier, key) => {
-  const inner = `<i></i>${esc(tier === 'NA' ? 'Not assessed' : tax.tiers[tier].label)}`;
+const chip = (tax, tier, key, shared) => {
+  const inner = `<i></i>${esc(tier === 'NA' ? 'Not assessed' : tax.tiers[tier].label)}${shared ? ', EU-wide' : ''}`;
   return key ? `<button class="chip ${tier}" data-key="${esc(key)}" aria-expanded="false">${inner}</button>` : `<span class="chip ${tier}">${inner}</span>`;
 };
 
@@ -27,7 +27,7 @@ function matrix(atlas, c, dimension, items, axes) {
   const what = dimension === 'modality' ? 'Modality' : 'Area';
   const body = assessed.map((i) => `<tr><th scope="row">${esc(items[i].label)}</th>${shown.map((a) => {
     const x = cell(i, a);
-    return `<td>${x ? chip(tax, x.tier, `${dimension}/${i}/${a}`) : '<span class="muted">Not assessed</span>'}</td>`;
+    return `<td>${x ? chip(tax, x.tier, `${dimension}/${i}/${a}`, x.shared) : '<span class="muted">Not assessed</span>'}</td>`;
   }).join('')}<td>${band(i)}</td></tr>`).join('');
   return `${assessed.length ? `<div class="scroll"><table class="cells"><thead><tr><th scope="col">${what}</th>${shown.map((a) => `<th scope="col">${esc(axes[a])}</th>`).join('')}<th scope="col">Research activity</th></tr></thead><tbody>${body}</tbody></table></div>
       ${hidden.length ? `<p class="muted">Not assessed for any ${what.toLowerCase()}: ${hidden.map((a) => esc(axes[a])).join(', ')}.</p>` : ''}`

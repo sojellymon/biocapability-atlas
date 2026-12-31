@@ -3,7 +3,8 @@
 A central authorisation covers the whole EU, and the EEA states Iceland,
 Liechtenstein and Norway, so each of the 30 countries gets the same counts. Nationally
 authorised medicines are not in this file. Approved says nothing about available
-or deliverable, or about where a medicine is made.
+or deliverable, or about where a medicine is made. Generics and biosimilars are
+included in the totals and also counted on their own as `copies`.
 """
 from __future__ import annotations
 
@@ -19,13 +20,16 @@ EEA = ("AUT BEL BGR HRV CYP CZE DNK EST FIN FRA DEU GRC HUN IRL ITA LVA LTU LUX 
 
 def tally(medicines: Iterable[dict]) -> dict:
     areas = matcher(taxonomy()["areas"])
-    total, counts = 0, Counter()
+    total, counts, copies = 0, Counter(), Counter()
     for m in medicines:
         if m["category"] != "Human" or m["medicine_status"] != "Authorised":
             continue
         total += 1
-        counts.update(k for k, rx in areas.items() if rx.search(m["therapeutic_area_mesh"] or ""))
-    return {"total": total, "area": counts}
+        matched = [k for k, rx in areas.items() if rx.search(m["therapeutic_area_mesh"] or "")]
+        counts.update(matched)
+        if "Yes" in (m["generic"], m["biosimilar"]):
+            copies.update(matched)
+    return {"total": total, "area": counts, "copies": copies}
 
 
 def main() -> None:
