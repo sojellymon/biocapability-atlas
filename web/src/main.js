@@ -11,7 +11,7 @@ import { colour, GLOBE, HATCH, makeLayers } from './layers.js';
 import { renderMethods } from './methods.js';
 import { renderModality } from './modality.js';
 import { renderPanel } from './panel.js';
-import { asOf, headlineSources, renderProfile } from './profile.js';
+import { asOf, renderProfile } from './profile.js';
 import { makeSearch } from './search.js';
 import { day, esc } from './text.js';
 import { renderWelcome } from './welcome.js';
@@ -19,12 +19,29 @@ import { renderWelcome } from './welcome.js';
 setWorkerUrl(workerUrl);
 const $ = (id) => document.getElementById(id);
 const load = async (f) => {
-  const r = await fetch(`${import.meta.env.BASE_URL}data/${f}?v=${__DATA_VERSION__[f]}`);
+  const r = await fetch(`${import.meta.env.BASE_URL}data/${f}?v=${__DATA_VERSION__[f.split('/')[0]]}`);
   if (!r.ok) throw new Error(`${f}: ${r.status}`);
   return r.json();
 };
 
 const [atlas, shapes] = await Promise.all([load('atlas.json'), load('countries.geojson')]);
+// Records and full answers load country by country, when a reader opens one. They are merged into `atlas.countries`.
+const loading = {}, whole = new Set();
+const detail = (iso3) => (loading[iso3] ??= load(`country/${iso3}.json`)
+  .then((c) => { Object.assign(atlas.countries[iso3], c); whole.add(iso3); })
+  .catch((e) => { delete loading[iso3]; throw e; }));
+const latest = new Map(); // the last thing asked of each element, so a slow answer never replaces a newer one
+function withDetail(el, iso3s, render) {
+  latest.set(el, render);
+  if (iso3s.every((k) => whole.has(k))) return render();
+  const say = (html) => { el.innerHTML = `<div><h2>${esc(iso3s.map((k) => atlas.countries[k].name).join(', '))}</h2><p role="status">${html}</p><p class="actions"><button data-shut>Close</button></p></div>`; el.hidden = false; el.querySelector('[data-shut]').onclick = () => (el === $('panel') ? close() : leave()); };
+  say('Loading…');
+  Promise.all(iso3s.map(detail)).then(() => latest.get(el) === render && !el.hidden && render(), () => {
+    if (latest.get(el) !== render || el.hidden) return;
+    say('This country’s data did not load. Check your connection. <button data-again>Try again</button>');
+    el.querySelector('[data-again]').onclick = () => withDetail(el, iso3s, render);
+  });
+}
 const layers = makeLayers(atlas);
 const list = Object.entries(atlas.countries).sort((a, b) => a[1].name.localeCompare(b[1].name));
 const find = makeSearch(atlas.countries);
@@ -150,11 +167,11 @@ function refocus(where) {
 
 // The sidebar shows the chosen country on the chosen subject.
 function sidebar() {
-  renderPanel($('panel'), atlas, selected, layer, {
+  withDetail($('panel'), [selected], () => renderPanel($('panel'), atlas, selected, layer, {
     onClose: close, onProfile: () => showPage('profile'), onCompare: () => showPage('compare'),
     onItem: (item) => { choose(layer.theme, item, layer.axis); $('panel').focus({ preventScroll: true }); },
     onAxis: (axis) => { choose(layer.theme, layer.item, axis); $('panel').focus({ preventScroll: true }); },
-  });
+  }));
 }
 
 function select(iso3) {
@@ -194,11 +211,13 @@ function showPage(kind) {
   const closing = page && !kind;
   page = kind;
   const back = leave;
-  if (kind === 'profile') renderProfile($('page'), atlas, selected, back);
+  if (kind === 'profile') withDetail($('page'), [selected], () => renderProfile($('page'), atlas, selected, back));
   if (kind === 'compare') {
     others = others.filter((k) => k !== selected);
-    renderCompare($('page'), atlas, selected ? [selected, ...others] : [], { find, onBack: back, onChange: ([first, ...rest]) => { others = rest; if (first !== selected) select(first); else showPage('compare'); } });
+    const picked = selected ? [selected, ...others] : [];
+    withDetail($('page'), picked, () => renderCompare($('page'), atlas, picked, { find, onBack: back, onChange: ([first, ...rest]) => { others = rest; if (first !== selected) select(first); else showPage('compare'); } }));
   }
+  if (kind === 'modality' || kind === 'methods' || !kind) latest.delete($('page'));
   if (kind === 'modality') {
     renderModality($('page'), atlas, modality, {
       onBack: back,
@@ -234,7 +253,7 @@ const paint = () => ['match', ['get', 'iso3'], ...list.flatMap(([k, c]) => [k, c
 
 // The table has the country card's seven headings, so both tell the same story. Sort keys follow the headline shown.
 const started = (c, from) => (c.trends?.started ?? []).slice(from, from + 3 || undefined).reduce((a, b) => a + b, 0);
-const items = (c, dim) => new Set(Object.entries(c.cells ?? {}).filter(([k, x]) => k.startsWith(dim) && x.evidence.length && !x.shared).map(([k]) => k.split('/')[1])).size;
+const items = (c, dim) => new Set(Object.entries(c.cells ?? {}).filter(([k, x]) => k.startsWith(dim) && x.records && !x.shared).map(([k]) => k.split('/')[1])).size;
 const SORT = {
   regulator: (c) => layers.find((l) => l.id === 'regulatory').order(c), research: (c) => c.trials?.total ?? 0,
   trend: (c) => (started(c, 0) >= atlas.taxonomy.coverage_min_trials ? started(c, -3) / started(c, 0) : -1),
@@ -243,11 +262,11 @@ const SORT = {
 const OLD = { regulatory: 'regulator', trials: 'research', made: 'manufacturing', treated: 'treatment' }; // sort names in older links
 const headings = Object.entries(atlas.taxonomy.profile_headings ?? {}).map(([q, label]) => ({
   id: q, label, order: SORT[q], profile: true, words: (c) => c.profile?.[q].headline ?? '', quiet: (c) => c.profile?.[q].status !== 'ok',
-  sub: `as of ${asOf(atlas, ['manufacturing', 'treatment', 'certainty'].includes(q) ? [] : list.flatMap(([, c]) => (c.profile ? headlineSources(q, c.profile[q]) : [])))}`,
+  sub: `as of ${asOf(atlas, ['manufacturing', 'treatment', 'certainty'].includes(q) ? [] : atlas.heading_sources?.[q] ?? [])}`,
 }));
 
 // Cells with at least one record of the country's own.
-const entries = (c, dim) => Object.entries(c.cells ?? {}).filter(([k, x]) => k.startsWith(dim) && x.evidence.length && !x.shared).length;
+const entries = (c, dim) => Object.entries(c.cells ?? {}).filter(([k, x]) => k.startsWith(dim) && x.records && !x.shared).length;
 
 const regions = [...new Set(list.map(([, c]) => c.region).filter(Boolean))].sort();
 $('region').innerHTML = `<option value="">All</option>${regions.map((r) => `<option>${esc(r)}</option>`).join('')}`;

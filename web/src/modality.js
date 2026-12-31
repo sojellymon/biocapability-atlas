@@ -12,9 +12,9 @@ export function renderModality(el, atlas, item, { onPick, onCountry, onBack }) {
   const rows = Object.entries(atlas.countries).map(([iso3, c]) => {
     const cells = Object.keys(axes).map((a) => [a, c.cells?.[`modality/${item}/${a}`]]).filter(([, x]) => x);
     return {
-      iso3, name: c.name, trials: c.activity?.[`modality/${item}`]?.trials ?? 0, ids: cells.flatMap(([, x]) => x.evidence.map((e) => e.source_id)),
-      made: cells.filter(([, x]) => x.evidence.length).sort((a, b) => ORDER.indexOf(a[1].tier) - ORDER.indexOf(b[1].tier)),
-      empty: cells.filter(([, x]) => !x.evidence.length),
+      iso3, name: c.name, trials: c.activity?.[`modality/${item}`]?.trials ?? 0, ids: cells.flatMap(([, x]) => x.sources),
+      made: cells.filter(([, x]) => x.records).sort((a, b) => ORDER.indexOf(a[1].tier) - ORDER.indexOf(b[1].tier)),
+      empty: cells.filter(([, x]) => !x.records),
     };
   }).sort((a, b) => a.name.localeCompare(b.name)); // by name, so the list never reads as a ranking
   const active = (r) => r.trials >= least;

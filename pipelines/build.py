@@ -1,4 +1,9 @@
-"""Score the evidence and write the single file the website reads."""
+"""Score the evidence and write the files the website reads.
+
+atlas.json           what the globe, table and search need for every country; loaded at the start
+country/XXX.json     everything held on one country; loaded when a reader opens or compares it
+index/NAME.json      shared look-ups, such as company names; loaded only when asked for
+"""
 from __future__ import annotations
 
 import json
@@ -14,7 +19,7 @@ import overview
 from common import REFRESHED, ROOT, now, rows, taxonomy
 from fda_labels import PHRASES, URL, naming, search, spellings
 
-OUT = ROOT / "web" / "public" / "data" / "atlas.json"
+OUT = ROOT / "web" / "public" / "data"
 ISO_DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
 
 
@@ -244,6 +249,48 @@ def validate(evidence: list[dict], searched: list[dict], regulatory: list[dict],
         raise SystemExit("\n".join(errors))
 
 
+def outline(items: list[dict]) -> dict:
+    """How many records an entry has, their dates and sources, for views that do not load the records themselves."""
+    dates = sorted(e["record_date"] for e in items if e["record_date"])
+    out: dict = {"records": len(items), "sources": sorted({e["source_id"] for e in items})}
+    return out | ({"dates": [dates[0], dates[-1]]} if dates else {})
+
+
+# Copied whole into the shared file. Anything else set on a country stays in its own file unless `summary` adds it.
+SHARED_KEYS = ("name", "region", "regulatory", "transitional", "activity", "trends", "coverage", "decrs")
+
+
+def summary(c: dict) -> dict:
+    """The part of a country that the globe, table and search need. Keep it small: every reader loads it for every country."""
+    out = {k: c[k] for k in SHARED_KEYS if k in c}
+    out["overview"] = {k: c["overview"][k] for k in ("band", "without_searches") if k in c["overview"]}
+    out["profile"] = {q: {k: a[k] for k in ("headline", "status", "current", "older") if k in a} for q, a in c["profile"].items()}
+    if "trials" in c:
+        out["trials"] = {"total": c["trials"]["total"]}
+    if "cells" in c:
+        out["cells"] = {k: {f: x[f] for f in ("tier", "shared", "records", "sources", "dates") if f in x} for k, x in c["cells"].items()}
+    return out
+
+
+def heading_sources(countries: dict) -> dict[str, list[str]]:
+    """The sources behind each table column, for its date. The research headline rests on its first line only."""
+    out: dict[str, set] = defaultdict(set)
+    for c in countries.values():
+        for q, a in c["profile"].items():
+            for line in a["lines"][:1] if q == "research" else a["lines"]:
+                out[q].update(line["sources"])
+    return {q: sorted(ids) for q, ids in out.items()}
+
+
+def files(atlas: dict) -> dict[str, dict]:
+    """Every file to publish, by path."""
+    shared = {k: v for k, v in atlas.items() if k != "indexes"} | {
+        "countries": {iso3: summary(c) for iso3, c in atlas["countries"].items()},
+        "heading_sources": heading_sources(atlas["countries"]),
+    }
+    return {"atlas.json": shared} | {f"country/{k}.json": c for k, c in atlas["countries"].items()} | {f"index/{k}.json": x for k, x in atlas["indexes"].items()}
+
+
 def build(today: date) -> dict:
     tax = taxonomy()
     places = rows("countries.csv")
@@ -298,6 +345,7 @@ def build(today: date) -> dict:
                                     | {"lapsed": lapsed(e, today, tax["shelf_life_months"])} for e in items]
                 if items and all(e["source_id"] in SHARED for e in items):
                     cell["shared"] = True  # says nothing particular to this country, so the table does not count it
+                cell |= outline(items)
                 if (iso3, key) in looked:
                     cell["searched_on"] = looked[iso3, key]
                 c["cells"][key] = cell
@@ -333,6 +381,7 @@ def build(today: date) -> dict:
         "trend_years": years,
         "highlights": insight.highlights(out, avg, tax, years),
         "countries": out,
+        "indexes": {},  # shared look-ups by name, each published as index/NAME.json
     }
 
 
@@ -342,6 +391,11 @@ if __name__ == "__main__":
         for v in atlas["taxonomy"][group].values():
             v["tracked"] = bool(v.pop("match", None))
             v.pop("papers", None)
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(atlas, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"atlas.json: {len(atlas['countries'])} countries, {OUT.stat().st_size // 1024} KB")
+    for folder in ("country", "index"):  # all generated, so a country or look-up that has gone leaves nothing behind
+        for old in (OUT / folder).glob("*.json"):
+            old.unlink()
+    written = files(atlas)
+    for name, content in written.items():
+        (OUT / name).parent.mkdir(parents=True, exist_ok=True)
+        (OUT / name).write_text(json.dumps(content, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"atlas.json: {len(atlas['countries'])} countries, {(OUT / 'atlas.json').stat().st_size // 1024} KB; {len(written) - 1} other files")
