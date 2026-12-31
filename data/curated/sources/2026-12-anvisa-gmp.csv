@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+anvisa_gmp,"Anvisa (Brazil): GMP certificates in date",https://dados.anvisa.gov.br/dados/CONSULTAS/EMPRESA_FISCALIZACAO_PRODUTO/,daily,monthly automated,live,"Decree 8.777/2016, article 4: data published by Brazil's federal executive is free for anyone to use. Credit Anvisa. Never publish addresses or tax numbers",

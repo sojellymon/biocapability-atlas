@@ -14,12 +14,14 @@ import re
 import unicodedata
 from collections import Counter, defaultdict
 from collections.abc import Iterable, Iterator
+from datetime import date
 
+from anvisa_gmp import FOLDER
 from ema_sites import DOCUMENT
 from who_pq import BASE
 
 LEGAL = (r"limited liability company|unlimited company|designated activity company|joint[- ]stock company|public limited company|"
-         r"co\.?,? ?ltd|company|corporation|corp|limited|ltd|incorporated|inc|llc|l\.l\.c|lp|plc|gmbh|kgaa|kg|ag|se|dac|uc|ulc|"
+         r"co\.?,? ?ltd|company|ltda|limitada|eireli|epp|corporation|corp|limited|ltd|incorporated|inc|llc|l\.l\.c|lp|plc|gmbh|kgaa|kg|ag|se|dac|uc|ulc|"
          r"private|pvt|pte|pty|sdn\.? ?bhd|bhd|s\.? ?p\.? ?a|s\.? ?r\.? ?l|s\.? ?a\.? ?r\.? ?l|s\.? ?à\.? ?r\.? ?l|s\.? ?a\.? ?s|s\.? ?a\.? ?u|"
          r"s\.? ?l\.? ?u|s\.? ?l|s\.? ?a|n\.? ?v|b\.? ?v|a/s|as|ab|oy|kft|d\.? ?o\.? ?o|hf|ehf|zrt|jsc|co|tbk|persero|m/s|uab|pt|l\.? ?p|s/a|a\.? ?s|fze|s\.? ?a\.? de c\.? ?v|aps|sas|srl|spa")
 TAIL = re.compile(rf"[\s,.&(]+(?:{LEGAL})[.)]*$", re.I)
@@ -50,7 +52,7 @@ def tidy(name: str) -> str:
 
 def spoken(name: str) -> str:
     """A name printed all in capitals, in ordinary letters. Short words may be initials, so they stay."""
-    return re.sub(r"[^\W\d_]{4,}", lambda m: m[0].capitalize(), re.sub(r"\b(AND|OF)\b", lambda m: m[0].lower(), name)) if name.isupper() else name
+    return re.sub(r"[^\W\d_]{4,}", lambda m: m[0].capitalize(), re.sub(r"(?<= )(AND|OF|DE|DA|DO|DAS|DOS|DEL|E|Y|ET|UND)(?= )", lambda m: m[0].lower(), name)) if name.isupper() else name
 
 
 class Names:
@@ -103,6 +105,12 @@ def us_records(snap: dict) -> Iterator[tuple]:
                 item, step = cell.split("/")
                 for medicine, label in medicines.items():
                     yield iso3, name, item, step, "proxy", snap["source_id"], (medicine.capitalize(), LABEL + label)
+
+
+def anvisa_records(snap: dict) -> Iterator[tuple]:
+    for name, iso3, item, step, number, until in snap["certificates"]:
+        day = date.fromisoformat(until)
+        yield iso3, name, item, step, "official", snap["source_id"], (f"GMP certificate {number}, valid to {day.day} {day:%b %Y}", FOLDER)
 
 
 def by_country(records: Iterable[tuple], names: Names) -> dict[str, list[dict]]:
