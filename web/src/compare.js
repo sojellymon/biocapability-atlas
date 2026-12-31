@@ -1,5 +1,5 @@
 // Two or three countries side by side: the same rows for each, in the order chosen. No score, no winner, no ranking.
-import { asOf, used } from './profile.js';
+import { asOf, headlineSources } from './profile.js';
 import { day, esc } from './text.js';
 
 export const MOST = 3;
@@ -44,9 +44,9 @@ export function renderCompare(el, atlas, picked, { find, onChange, onBack }) {
       ? `${pc((c.trials[g][k] ?? 0) / c.trials.total)} ${muted(`(${n(c.trials[g][k] ?? 0)})`)}${c.profile?.focus.standouts.includes(`${g}/${k}`) ? '<br>Stands out' : ''}` : muted('Too few trials'))), pc(average[g][k] ?? 0)]), 'Average') : '';
   }).join('');
 
-  const questions = tax.profile_questions && all.every((c) => c.profile) ? table('Question', Object.entries(tax.profile_questions).map(([q, label]) => [esc(label), ...all.map((c) => {
+  const questions = tax.profile_headings && all.every((c) => c.profile) ? table('Heading', Object.entries(tax.profile_headings).map(([q, label]) => [esc(label), ...all.map((c) => {
     const s = c.profile[q];
-    return `${esc(s.short)}<span class="cite">Data as of ${esc(asOf(atlas, q === 'research' ? s.lines[0].sources : used(s)))}</span>`;
+    return `<strong>${esc(s.headline)}</strong><br>${esc(s.note)}<span class="cite">Data as of ${esc(asOf(atlas, headlineSources(q, s)))}</span>`;
   })])) : '';
 
   // Tiers by item. Every stage or question keeps its own label, so approved never stands in for available.
@@ -64,7 +64,7 @@ export function renderCompare(el, atlas, picked, { find, onChange, onBack }) {
       ${picked.length > 1 ? picked.map((k, i) => `<button type="button" data-drop="${i}">Remove ${esc(all[i].name)}</button>`).join(' ') : ''}<span id="nomatch" role="status"></span></form>
     ${picked.length < 2 ? '<p>Choose a second country to see both side by side.</p>' : `
     <p class="muted">The same facts for each country, in the order you chose them. More evidence can mean more searching, not more capability, so read a gap as a gap in this site.</p>
-    <h3>The six questions</h3>${questions || '<p>Profiles arrive with the next data build.</p>'}
+    <h3>At a glance</h3>${questions || '<p>Profiles arrive with the next data build.</p>'}
     <h3>Clinical research</h3>${trials}
     ${mix ? `<h3>What each country’s trials are about</h3><p class="muted">Share of the country’s own trials, with the number in brackets. A trial can fall in several rows or none, and keyword tags miss some.</p>${mix}` : ''}
     <p class="cite">ClinicalTrials.gov, data as of ${date('ctgov')}. Percentages need at least ${tax.coverage_min_trials} trials. The average pools every country’s trial listings.${average?.per_million ? ` Population: World Bank, data as of ${date('wb_population')}.` : ''}</p>

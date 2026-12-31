@@ -13,9 +13,19 @@
     "regulator": "How is the regulator rated?",
     "research": "What is researched, and by whom?",
     "focus": "What stands out?",
+    "trend": "Which way is research moving?",
     "manufacturing": "What is made here?",
     "treatment": "What can patients get?",
     "certainty": "How sure are we?"
+  },
+  "profile_headings": {
+    "regulator": "Regulator",
+    "research": "Clinical research",
+    "focus": "Research focus",
+    "trend": "Research trend",
+    "manufacturing": "Manufacturing",
+    "treatment": "Treatment access",
+    "certainty": "Evidence held"
   },
   "tag_check": {"date": "2026-12-31", "trials": 100, "areas": {"right": 77, "wrong": 0, "missed": 14}, "modalities": {"right": 32, "wrong": 1, "missed": 15}},
   "shelf_life_months": {"official": 36, "proxy": 24, "announcement": 12},
