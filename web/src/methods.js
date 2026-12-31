@@ -1,0 +1,63 @@
+// How the atlas works, in plain words. Numbers come from the data file, so this page cannot drift from the rules.
+import { day, esc } from './text.js';
+
+const table = (heads, rows) => `<div class="scroll"><table><thead><tr>${heads.map((h) => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(([first, ...rest]) => `<tr><th scope="row">${first}</th>${rest.map((x) => `<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+
+function tags(check) {
+  if (!check) return '';
+  const row = (name, { right, wrong, missed }) => [name, right, wrong, missed, `${Math.round((100 * right) / (right + wrong))}%`, `${Math.round((100 * right) / (right + missed))}%`];
+  return `<h4>How accurate the tags are</h4>
+    <p>Claude, the AI that maintains this atlas, read ${check.trials} random trials on ${esc(day(check.date))} and compared its reading with the tags. No person has checked that reading, and the sample is too small to report each area or modality.</p>
+    ${table(['Tags', 'Right', 'Wrong', 'Missed', 'Of tags given, right', 'Of tags due, found'], [row('Area', check.areas), row('Modality', check.modalities)])}
+    <p>So the counts by area and modality are low, often because a trial names only a company code. Shares are safer to compare than counts.</p>`;
+}
+
+export function renderMethods(el, atlas, onBack) {
+  const { taxonomy: tax, sources } = atlas;
+  const rules = tax.profile_rules, shelf = tax.shelf_life_months;
+  const names = { official: ['Official record', 'A regulator’s licence or certificate, an accreditor’s listing, or a health service’s own designation'], proxy: ['Indirect evidence', 'A survey, company filing, trade figure or peer-reviewed paper'], announcement: ['Announcement', 'A press release or news report, or a planned facility'] };
+  const live = Object.values(sources).filter((s) => s.data_as_of).sort((a, b) => a.name.localeCompare(b.name));
+  el.innerHTML = `<div><button id="back">Back</button><h2>Methods and sources</h2>
+    <p>The atlas shows what public sources say about each country’s pharma and biotech capability. It is a low-resolution picture that sharpens as sources are added. It shows evidence, not capability itself, and gives no overall score or ranking.</p>
+
+    <h3>How evidence is graded</h3>
+    <p>Each entry is one country, one modality or disease area, and one stage or question. Its grade is worked out from the records behind it.</p>
+    ${table(['Grade', 'Meaning'], Object.values(tax.tiers).map((t) => [esc(t.label), `${esc(t.meaning)}.`]))}
+    <p>“Not assessed” and “No public evidence” are different. The first means nobody has looked. The second means a search found nothing, which is not proof of absence.</p>
+    ${shelf ? table(['Kind of record', 'What counts', 'Shelf life'], Object.entries(names).filter(([k]) => shelf[k]).map(([k, [n, what]]) => [n, `${what}.`, `${shelf[k]} months`])) : ''}
+    <p>Most records have not been checked by a person. Where one has, the record says so.</p>
+
+    <h3>What is kept apart</h3>
+    <ul>
+      <li>Clinical trials show research activity. They never count as evidence of manufacturing or treatment.</li>
+      <li>Approved, available and deliverable are separate questions. Evidence for one says nothing about the others.</li>
+      <li>US-registered sites are counted, but registration names no modality and is not approval.</li>
+      <li>EU-wide approvals are shared by 30 countries, so they are labelled and left out of a country’s own evidence.</li>
+      <li>Everything is at country level. No cities, site names or site capacity are shown.</li>
+    </ul>
+
+    <h3>How trials are counted</h3>
+    <p>A trial counts if it is open on ClinicalTrials.gov, tests a drug or biologic, and lists a site in the country. A trial with sites in ten countries counts once in each. Keyword rules tag it by area and modality.</p>
+    ${tags(tax.tag_check)}
+
+    ${rules ? `<h3>How the country profiles work</h3>
+    <p>Fixed rules write every sentence, so two countries with the same data get the same words. Percentages need at least ${tax.coverage_min_trials} open trials. An area or modality stands out when it has at least ${rules.standout_trials} trials and ${rules.standout_times} times its average share of trials.</p>
+    <p>The average pools every country’s trial listings. Large multi-country trials, mostly led by industry, weigh more in it, so a country with many local academic trials will look low on industry share.</p>` : ''}
+
+    <h3>Known bias</h3>
+    <ul>
+      <li>ClinicalTrials.gov leans towards the US. China, India and much of the Middle East and Africa will look thinner than they are.</li>
+      <li>Manufacturing evidence comes mostly from WHO’s prequalification lists, which favour makers that supply global health programmes. Large producers that do not take part are under-shown.</li>
+      <li>FDA registration covers only sites that supply the US.</li>
+      <li>Much treatment evidence is what governments told WHO about themselves.</li>
+      <li>Some regions have been searched in more depth than others, so more evidence can mean more searching.</li>
+    </ul>
+
+    ${atlas.changes?.length ? `<h3>What changed</h3>${table(['Date', 'Change to the method'], atlas.changes.map((x) => [esc(day(x.date)), esc(x.change)]))}` : ''}
+
+    <h3>Sources in use</h3>
+    <p>Automated sources refresh monthly. Curated records are reviewed quarterly.</p>
+    ${table(['Source', 'Data as of'], live.map((s) => [`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`, esc(day(s.data_as_of))]))}
+  </div>`;
+  el.querySelector('#back').onclick = onBack;
+}

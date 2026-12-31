@@ -83,3 +83,7 @@ Every country gets the same six questions in the same order. `pipelines/insight.
 | How sure are we? | Always answered |
 
 The average pools every country's trial listings, so a trial run in ten countries counts ten times. Large multi-country trials, mostly industry-led and in phase 3, therefore weigh more in it. A country with many local academic trials will look low on both. "Stands out" is about the mix of a country's trials, not their number. The minimum is `coverage_min_trials`; the other thresholds are in `profile_rules` in `taxonomy.json`.
+
+## Methods page
+
+The site's methods page repeats these rules in plain words and takes its numbers from `taxonomy.json`. When a method change moves figures without new evidence, add a line at the top of `data/curated/changes.csv`; the page lists it under "What changed".
