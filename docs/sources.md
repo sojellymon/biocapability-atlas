@@ -27,6 +27,7 @@
 | WHO country response reports | Services delivered with WHO or partner support, and medicines out of stock | Routine national provision |
 | Peer-reviewed papers (MDPI and single journals listed in `sources.csv`) | What the authors report, at the paper's date | A regulator's decision; reviews may repeat older figures |
 | Government country reports (Danish Immigration Service, UK Home Office) | Medicines in stock and services offered, as surveyed or compiled from hospital websites and other reports | National coverage, quality or patient numbers |
+| WHO NCD Country Capacity Survey | That a government reported a medicine or service as generally available in the public sector, in the survey year | Quality, reach, private provision, or that a "No" means absent |
 | WHO service coverage index | General health-system context | Specialist or biotech capability |
 
 ## IHME Global Burden of Disease: blocked

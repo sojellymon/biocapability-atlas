@@ -15,6 +15,7 @@ import ctgov  # noqa: E402
 import decrs  # noqa: E402
 import ema  # noqa: E402
 import openalex  # noqa: E402
+import who_ncd  # noqa: E402
 import who_pq  # noqa: E402
 import who_uhc  # noqa: E402
 from common import rows, taxonomy  # noqa: E402
@@ -108,7 +109,9 @@ class Activity(unittest.TestCase):
         with_trials = [c for c in atlas["countries"].values() if c.get("activity")]
         self.assertGreater(len(with_trials), 100)
         curated = {r["iso3"] for r in rows("evidence.csv") + rows("searched.csv")}
-        self.assertEqual({k for k, c in atlas["countries"].items() if c.get("cells")}, curated | set(ema.EEA) | set(json.loads((common.REFRESHED / "who_pq.json").read_text(encoding="utf-8"))["countries"]))
+        snap = {n: json.loads((common.REFRESHED / f"{n}.json").read_text(encoding="utf-8")) for n in ("who_pq", "who_ncd")}
+        surveyed = {r["iso3"] for r in build.who_ncd_evidence(snap["who_ncd"])}
+        self.assertEqual({k for k, c in atlas["countries"].items() if c.get("cells")}, curated | set(ema.EEA) | set(snap["who_pq"]["countries"]) | surveyed)
 
 
 class Coverage(unittest.TestCase):
@@ -141,7 +144,8 @@ class Ema(unittest.TestCase):
 
     def test_eu_wide_approvals_are_marked_as_shared(self):
         cells = build.build(TODAY)["countries"]
-        self.assertTrue(all(cells["LUX"]["cells"][k].get("shared") for k in cells["LUX"]["cells"]))
+        self.assertTrue(all(v.get("shared") for k, v in cells["LUX"]["cells"].items() if k.endswith("/approved")))
+        self.assertFalse(any(v.get("shared") for k, v in cells["LUX"]["cells"].items() if not k.endswith("/approved")))
         self.assertFalse(any(c.get("shared") for c in cells["EGY"]["cells"].values()))
 
 
@@ -230,6 +234,23 @@ class WhoPrequalification(unittest.TestCase):
         rows_ = build.who_pq_evidence({"source_id": "who_pq", "data_as_of": "2026-12-31", "countries": {
             "IND": {"vaccine/vaccine/commercial_dp": 2, "api/sm_api/commercial_ds": 1}}})
         self.assertEqual([r["evidence_class"] for r in rows_], ["proxy", "official"])
+
+
+class WhoNcdSurvey(unittest.TestCase):
+    def test_latest_round_only_and_unclear_answers_dropped(self):
+        rec = lambda iso3, value, year=2021: {"SpatialDim": iso3, "Value": value, "TimeDim": year}  # noqa: E731
+        answers = {code: [] for codes in who_ncd.CELLS.values() for code in codes}
+        answers["dialysis"] = [rec("KEN", "No"), rec("KEN", "Yes", 2019), rec("PER", "Don't know"), rec("AFR", "Yes")]
+        answers["renaltrans"] = [rec("KEN", "Yes")]
+        self.assertEqual(who_ncd.tally(answers, {"KEN", "PER"}),
+                         (2021, {"KEN": {"renal/deliverable": {"yes": ["kidney transplantation"], "no": ["dialysis"]}}}))
+
+    def test_a_no_never_creates_a_cell(self):
+        rows_ = build.who_ncd_evidence({"source_id": "who_ncd", "data_as_of": "2021", "countries": {"KEN": {
+            "renal/deliverable": {"yes": ["dialysis"], "no": ["kidney transplantation"]},
+            "ophth/deliverable": {"yes": [], "no": ["retinal photocoagulation"]}}}})
+        self.assertEqual([(r["item"], r["evidence_class"], r["record_date"]) for r in rows_], [("renal", "proxy", "2021-12-31")])
+        self.assertIn("not generally available: kidney transplantation", rows_[0]["summary"])
 
 
 class Uhc(unittest.TestCase):

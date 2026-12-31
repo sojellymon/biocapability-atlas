@@ -86,6 +86,28 @@ def who_pq_evidence(snap: dict) -> list[dict]:
     return out
 
 
+NCD_PAGE = "https://www.who.int/data/gho/data/themes/topics/noncommunicable-diseases-national-capacity"
+
+
+def who_ncd_evidence(snap: dict) -> list[dict]:
+    """Treatment records from WHO's survey of governments. Only a Yes makes a record; a No in the same cell is quoted beside it."""
+    year = snap["data_as_of"]
+    out = []
+    for iso3, cells in snap["countries"].items():
+        for key, said in cells.items():
+            if not said["yes"]:
+                continue
+            item, axis = key.split("/")
+            not_general = f" Reported as not generally available: {', '.join(said['no'])}." if said["no"] else ""
+            out.append({
+                "iso3": iso3, "dimension": "treatment", "item": item, "axis": axis, "evidence_class": "proxy",
+                "source_id": snap["source_id"], "record_url": NCD_PAGE, "record_date": f"{year}-12-31", "reviewed_on": "",
+                "summary": f"In WHO's {year} survey the government reported these as generally available in the public sector: "
+                           f"{', '.join(said['yes'])}.{not_general} Self-reported.",
+            })
+    return out
+
+
 def score(items: list[dict], searched: bool, today: date, shelf: dict[str, int]) -> dict:
     """Tier for one cell. The rules are written out in docs/scoring.md; keep the two in step."""
     if not items:
@@ -149,7 +171,7 @@ def build(today: date) -> dict:
         refreshed[key] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
     snapshots = dict(refreshed)
-    for name, to_evidence in (("ema", ema_evidence), ("who_pq", who_pq_evidence)):
+    for name, to_evidence in (("ema", ema_evidence), ("who_pq", who_pq_evidence), ("who_ncd", who_ncd_evidence)):
         path = REFRESHED / f"{name}.json"
         if path.exists():
             snapshots[name] = json.loads(path.read_text(encoding="utf-8"))
