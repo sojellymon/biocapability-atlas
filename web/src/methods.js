@@ -12,13 +12,34 @@ function tags(check) {
     <p>So the counts by area and modality are low, often because a trial names only a company code. Shares are safer to compare than counts.</p>`;
 }
 
+function bands(tax) {
+  const o = tax.overview;
+  if (!o) return '';
+  const from = (list, unit = '') => list.map((x) => `${x.toLocaleString('en-GB')}${unit}`).join(', ');
+  const s = o.steps;
+  return `<h3>How the overview bands work</h3>
+    <p>The Overview map puts countries into five broad bands: ${esc(new Intl.ListFormat('en-GB').format([...o.bands].reverse()))}. Four themes count, and each is marked in steps from very low to very high.</p>
+    ${table(['Theme', 'Counts for', 'What sets the step'], [
+      [esc(o.labels.research), `${o.weights.research}%`, `Open drug and biologic trials (steps from ${from(s.trials)}) and research articles on the modalities tracked (steps from ${from(s.articles)}), averaged`],
+      [esc(o.labels.manufacturing), `${o.weights.manufacturing}%`, `The higher of two: modalities with manufacturing records (steps from ${from(s.modalities)}, where a modality resting only on signals counts half) and US-registered sites (steps from ${from(s.sites)})`],
+      [esc(o.labels.regulator), `${o.weights.regulator}%`, 'WHO-Listed Authority or maturity level 4: very high. Maturity level 3: high. Not listed: left out, not marked down'],
+      [esc(o.labels.health), `${o.weights.health}%`, `WHO’s service coverage index (steps from ${from(s.health)}). It covers health services in general, because records on treatment are still too uneven to compare`],
+    ])}
+    <ul>
+      <li>A country needs at least ${tax.coverage_min_trials} open trials and some manufacturing evidence. Without both it shows as “Not enough evidence”, never as weak.</li>
+      <li>The steps measure size, so large countries tend to sit higher. They are not adjusted for population.</li>
+      <li>The weights and cut-offs are judgements. Countries near an edge could reasonably sit one band either side.</li>
+      <li>Countries in one band are not placed in order. The article count can include an article under more than one modality.</li>
+    </ul>`;
+}
+
 export function renderMethods(el, atlas, onBack) {
   const { taxonomy: tax, sources } = atlas;
   const rules = tax.profile_rules, shelf = tax.shelf_life_months;
   const names = { official: ['Official record', 'A regulator’s licence or certificate, an accreditor’s listing, or a health service’s own designation'], proxy: ['Indirect evidence', 'A survey, company filing, trade figure or peer-reviewed paper'], announcement: ['Announcement', 'A press release or news report, or a planned facility'] };
   const live = Object.values(sources).filter((s) => s.data_as_of).sort((a, b) => a.name.localeCompare(b.name));
   el.innerHTML = `<div><button id="back">Back</button><h2>Methods and sources</h2>
-    <p>The atlas shows what public sources say about each country’s pharma and biotech capability. It is a low-resolution picture that sharpens as sources are added. It shows evidence, not capability itself, and gives no overall score or ranking.</p>
+    <p>The atlas shows what public sources say about each country’s pharma and biotech capability. It is a low-resolution picture that sharpens as sources are added. It shows evidence, not capability itself, and gives no scores or positions.</p>
 
     <h3>How evidence is graded</h3>
     <p>Each entry is one country, one modality or disease area, and one stage or question. Its grade is worked out from the records behind it.</p>
@@ -43,6 +64,8 @@ export function renderMethods(el, atlas, onBack) {
     ${rules ? `<h3>How the country profiles work</h3>
     <p>Fixed rules write every sentence, so two countries with the same data get the same words. Percentages need at least ${tax.coverage_min_trials} open trials. An area or modality stands out when it has at least ${rules.standout_trials} trials and ${rules.standout_times} times its usual share of trials, which pools every country’s listings.</p>
     <p>Rates are compared with the typical country in the region: the middle one when its countries are put in order, so a few very large countries do not set the mark. A region needs at least ${rules.region_countries ?? 5} countries with enough trials. Otherwise the comparison is worldwide.</p>` : ''}
+
+    ${bands(tax)}
 
     <h3>Known bias</h3>
     <ul>

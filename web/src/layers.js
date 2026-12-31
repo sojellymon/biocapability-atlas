@@ -3,6 +3,8 @@ import { day } from './text.js';
 // Each layer maps a country to a colour, a legend, a plain-words value and a sort key for the table (`order`).
 // The darkest means most. Every step has at least 3:1 contrast with NONE.
 const RAMP = ['#568f57', '#2c6a35', '#0a3a16'];
+const BANDS = ['#8fab52', '#64924b', '#3f7843', '#1f5a36', '#052b18']; // five overview bands; each has a label in the legend, sidebar and table
+export const OVERVIEW = ['ctgov', 'openalex', 'fda_decrs', 'who_wla', 'who_ml', 'who_uhc']; // plus the site's own records
 const NONE = '#f0e4d6';
 export const HATCH = '#8a7f74'; // stripes over NONE: searched, nothing found
 
@@ -98,6 +100,8 @@ export function makeLayers(atlas) {
   const asOf = (id) => day(atlas.sources[id]?.data_as_of) || 'not loaded';
   const words = { 2: 'WHO-Listed Authority', 1: 'WHO maturity level 4', 0: 'WHO maturity level 3', '-1': 'On neither WHO list' };
   const known = (c) => c.coverage ?? [];
+  const bands = atlas.taxonomy.overview?.bands;
+  const dates = OVERVIEW.map((id) => atlas.sources[id]?.data_as_of).filter(Boolean).sort();
   const standing = {
     id: 'regulatory', theme: 'regulatory', label: 'Regulatory standing', ready: true, overview: true,
     asOf: `${asOf('who_wla')} (WHO-Listed Authorities), ${asOf('who_ml')} (maturity levels)`,
@@ -106,8 +110,13 @@ export function makeLayers(atlas) {
     note: 'Shows the first match, top to bottom. The two lists use separate frameworks, and absence from both is not a finding of weakness.',
   };
   return [
-    // The sidebar shows the summary card here. The map keeps regulatory standing until an overview measure is agreed.
-    { ...standing, id: 'overview', theme: 'overview', label: 'Overview, coloured by regulatory standing' },
+    // Older cached data has no bands, so the overview then falls back to regulatory standing.
+    bands ? {
+      id: 'overview', theme: 'overview', label: 'Overview, strongest to weakest', ready: true, ramp: BANDS, asOf: `${day(dates[0])} to ${day(dates.at(-1))}`,
+      bin: (c) => c.overview?.band ?? -1, order: (c) => (c.overview?.band ?? -1) + 1, text: (c) => bands[c.overview?.band] ?? 'Not enough evidence',
+      legend: [...[4, 3, 2, 1, 0].map((b) => [b, bands[b]]), [-1, 'Not enough evidence']],
+      note: 'Broad bands from evidence on R&amp;D, manufacturing, regulator and health services. Not a ranking: countries in one band are not placed in order. Open a country to see why it is there.',
+    } : { ...standing, id: 'overview', theme: 'overview', label: 'Overview, coloured by regulatory standing' },
     standing,
     {
       ...numeric(atlas, 'trials', 'Open drug and biologic trials', (c) => c.trials?.total || null, 'open trials',
@@ -126,4 +135,4 @@ export function makeLayers(atlas) {
   ];
 }
 
-export const colour = (bin) => (bin < 0 ? NONE : RAMP[bin]);
+export const colour = (bin, ramp = RAMP) => (bin < 0 ? NONE : ramp[bin]);

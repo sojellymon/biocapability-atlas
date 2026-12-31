@@ -8,6 +8,7 @@ from datetime import date
 from urllib.parse import urlencode
 
 import insight
+import overview
 from common import REFRESHED, ROOT, now, rows, taxonomy
 from fda_labels import PHRASES, URL, search, spellings
 
@@ -258,6 +259,7 @@ def build(today: date) -> dict:
     typ = insight.typical(out, tax["profile_rules"] | {"min_trials": tax["coverage_min_trials"]})
     ema = (snapshots.get("ema") or {"countries": {}})["countries"]
     for iso3, c in out.items():
+        c["overview"] = overview.band(iso3, c, tax["overview"], tax["coverage_min_trials"])
         c["profile"] = insight.profile(c, avg, tax, ema.get(iso3), years, typ)
 
     as_of = {r["source_id"]: r["data_as_of"] for r in regulatory}

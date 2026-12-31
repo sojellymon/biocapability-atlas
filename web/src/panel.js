@@ -1,6 +1,7 @@
 // The country sidebar. It follows the "Show" menu: Overview gives the summary card, with the same headings for every
 // country. Every other choice gives what is held on that subject, down to the modality or area and stage chosen.
 import { answer, asOf, headlineSources } from './profile.js';
+import { OVERVIEW } from './layers.js';
 import { chip, openRecords, recordList } from './records.js';
 import { day, esc } from './text.js';
 
@@ -8,14 +9,33 @@ const n = (x) => x.toLocaleString('en-GB');
 const pc = (x) => (x > 0 && x < 0.1 ? `${(100 * x).toFixed(1)}%` : `${Math.round(100 * x)}%`);
 const trials = (k) => `${n(k)} open trial${k === 1 ? '' : 's'}`;
 
+// Which band the country falls in, and the four themes that put it there. No combined figure is shown.
+const STEPS = ['Very low', 'Low', 'Moderate', 'High', 'Very high'];
+const level = (s) => (Number.isInteger(s) ? STEPS[s] : `${STEPS[Math.floor(s)]} to ${STEPS[Math.ceil(s)].toLowerCase()}`);
+function band(atlas, c) {
+  const rules = atlas.taxonomy.overview, o = c.overview;
+  if (!rules || !o) return '';
+  const count = (k, one) => `${n(k)} ${one}${k === 1 ? '' : 's'}`;
+  const why = {
+    research: (t) => `${trials(t.trials)}, ${count(t.articles, 'article')} on the modalities tracked`,
+    manufacturing: (t) => `records for ${count(t.modalities, 'modality').replace('modalitys', 'modalities')}, ${count(t.sites, 'US-registered site')}`,
+    regulator: () => 'on a WHO list',
+    health: (t) => `WHO index ${t.value} of 100 (${t.year})`,
+  };
+  const lines = Object.entries(rules.labels).map(([t, label]) => `<div><dt>${esc(label)}</dt><dd>${o.themes[t] ? `<strong>${level(o.themes[t].step)}</strong>: ${why[t](o.themes[t])}` : `<span class="muted">${t === 'regulator' ? 'Not on a WHO list, so left out' : 'Not enough evidence'}</span>`}</dd></div>`).join('');
+  return `<section class="band"><p class="headline${o.band == null ? ' quiet' : ''}">${esc(rules.bands[o.band] ?? 'Not enough evidence')}</p>
+    <p class="muted">${o.band == null ? `${esc(o.why)} This is a gap in the evidence, not a finding of weakness.` : `One of five broad bands, from ${esc(rules.bands[4])} to ${esc(rules.bands[0])}. What put it there:`}</p><dl>${lines}</dl>
+    <p class="cite">Data as of ${esc(asOf(atlas, OVERVIEW))}. The Methods page gives the rules.</p></section>`;
+}
+
 function summary(atlas, c) {
   const headings = atlas.taxonomy.profile_headings;
   const row = ([q, heading]) => {
     const s = c.profile[q];
     return `<div class="fact ${s.status}"><dt>${esc(heading)}</dt><dd><strong>${esc(s.headline)}</strong><span>${esc(s.note)}</span><small>Data as of ${esc(asOf(atlas, headlineSources(q, s)))}</small></dd></div>`;
   };
-  return `<dl class="card">${Object.entries(headings).map(row).join('')}</dl>
-    <p class="muted">Every country has the same headings. This is an indicative picture from public sources, not a score. A gap means this site has no evidence yet.</p>`;
+  return `${band(atlas, c)}<dl class="card">${Object.entries(headings).map(row).join('')}</dl>
+    <p class="muted">Every country has the same headings. This is an indicative picture from public sources. A gap means this site has no evidence yet.</p>`;
 }
 
 // Trials in one modality or area.

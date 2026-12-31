@@ -7,7 +7,7 @@ You are the engineer and data-methodology partner for a non-commercial website: 
 - Automated sources refresh monthly. Curated evidence is reviewed quarterly. Every figure shows "Data as of". Never call anything real-time.
 - Non-commercial. No ads, paid tiers, lead generation or use in employer sales work.
 - No server or database. CSV and JSON in the repo, Python standard library for the pipeline, plain JavaScript with MapLibre GL JS v6 for the site, GitHub Pages for hosting.
-- No overall country score or ranking.
+- No overall country score or ranking. The one exception is the Overview map: five broad bands, with no scores or positions, and "Not enough evidence" where evidence is thin.
 
 ## Data rules
 1. Every claim in `evidence.csv` has a source, a link to the record, a record date and a one-sentence summary. If you cannot open the record, do not add the row.

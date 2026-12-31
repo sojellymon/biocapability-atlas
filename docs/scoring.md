@@ -69,6 +69,26 @@ Conventions: stroke counts as cardiovascular, inflammatory bowel disease as immu
 
 "Not tracked" means no keyword rule exists for that item. "None listed" means no matching trial.
 
+## Overview bands
+
+The Overview map groups countries into five broad bands: Leading, Strong, Established, Developing and Early. `pipelines/overview.py` works them out from `overview` in `taxonomy.json`. The combined value is never published: the site shows the band and the step on each theme, with no scores or positions.
+
+| Theme | Weight | Step from 0 to 4 |
+|---|---|---|
+| R&D | 35 | The mean of two steps: open drug and biologic trials (20, 100, 500, 2,000) and OpenAlex articles on the tracked modalities (20, 100, 400, 1,500) |
+| Manufacturing | 35 | The higher of two steps: modalities with the country's own records (0.5, 1.5, 3, 5) and US-registered sites (1, 10, 50, 150). A modality resting only on signals counts half |
+| Regulator | 15 | WHO-Listed Authority or maturity level 4: 4. Maturity level 3: 3 |
+| Health service coverage | 15 | WHO's service coverage index: 1 below 40, then 2, 3 and 4 from 40, 60 and 80 |
+
+The weighted mean of the steps is cut at 1.5, 2.0, 2.8 and 3.4.
+
+- **Thin evidence is not weakness.** A country needs 20 open trials and one manufacturing record or US-registered site. Otherwise it shows as "Not enough evidence". A theme with no evidence is left out of the mean, not counted as zero, so a regulator that WHO has not listed does not pull a country down.
+- **Trials stay out of manufacturing.** Site registrations count as sites and never name a modality.
+- **Treatment records are not used.** Most are governments reporting on themselves, and some regions were searched much harder than others. WHO's index covers every country in the same way, but it describes health services in general, not access to particular medicines.
+- **Size matters.** Trials, articles and sites are counts, so large countries tend to sit higher. The article count adds up modalities, so one article can count twice.
+- **Puerto Rico has no band**, because FDA's register lists no sites for it separately from the US.
+- **The weights and cuts are judgements.** Counting all four themes equally, or shifting weight between R&D and manufacturing, moves some countries by one band and none by two.
+
 ## Country profile
 
 Every country gets the same seven questions in the same order. The country sidebar shows one headline and one line for each when "Show" is on Overview, and otherwise the details held on the chosen subject; the sentences, counts and records are on the full profile page. `pipelines/insight.py` writes the answers from fixed rules, so two countries with the same data get the same words. Nothing in a profile feeds a tier. It gives no overall score and compares a country with the typical one, never with a rank.
@@ -110,7 +130,7 @@ The manufacturing and treatment maps open on the entry where the most countries 
 
 ## Table
 
-The table has the country card's seven headings and shows each headline. The chosen map joins as a first column unless a heading already shows it. Sorting uses the number in the headline. "Research focus" has no number, so it sorts by name.
+The table has the country card's seven headings and shows each headline. On Overview the band is the first column. The chosen map joins as a first column unless a heading already shows it. Sorting uses the number in the headline. "Research focus" has no number, so it sorts by name.
 
 ## Methods page
 

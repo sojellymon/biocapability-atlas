@@ -76,7 +76,7 @@ export function renderProfile(el, atlas, iso3, onBack) {
   const ids = [...new Set([...Object.values(c.profile ?? {}).flatMap(used), ...Object.values(c.cells ?? {}).flatMap((x) => x.evidence.map((e) => e.source_id))])];
   const every = ids.length ? `<h3>Sources</h3><details><summary>${ids.length} source${ids.length === 1 ? '' : 's'} used for this country</summary><ul>${ids.map((id) => `<li>${cite(atlas, [id])}</li>`).join('')}</ul></details>` : '';
   el.innerHTML = `<div><button id="back">Back</button><h2>${esc(c.name)}</h2>
-    <p class="muted">Every country gets the same questions, answered by fixed rules from public sources. This is an indicative picture, not a score or a ranking. It sharpens as sources are added.</p>${sections}${every}</div>`;
+    <p class="muted">Every country gets the same questions, answered by fixed rules from public sources. This is an indicative picture, with no scores or positions. It sharpens as sources are added.</p>${sections}${every}</div>`;
   el.querySelector('#back').onclick = onBack;
   openRecords(el, atlas, c);
 }

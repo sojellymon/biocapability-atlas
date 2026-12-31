@@ -230,13 +230,13 @@ function close() {
 }
 
 const searched = () => ['in', ['get', 'iso3'], ['literal', list.filter(([, c]) => layer.bin(c) === -2).map(([k]) => k)]];
-const paint = () => ['match', ['get', 'iso3'], ...list.flatMap(([k, c]) => [k, colour(layer.bin(c))]), colour(-1)];
+const paint = () => ['match', ['get', 'iso3'], ...list.flatMap(([k, c]) => [k, colour(layer.bin(c), layer.ramp)]), colour(-1)];
 
 // The table has the country card's seven headings, so both tell the same story. Sort keys follow the headline shown.
 const started = (c, from) => (c.trends?.started ?? []).slice(from, from + 3 || undefined).reduce((a, b) => a + b, 0);
 const items = (c, dim) => new Set(Object.entries(c.cells ?? {}).filter(([k, x]) => k.startsWith(dim) && x.evidence.length && !x.shared).map(([k]) => k.split('/')[1])).size;
 const SORT = {
-  regulator: (c) => layers[0].order(c), research: (c) => c.trials?.total ?? 0,
+  regulator: (c) => layers.find((l) => l.id === 'regulatory').order(c), research: (c) => c.trials?.total ?? 0,
   trend: (c) => (started(c, 0) >= atlas.taxonomy.coverage_min_trials ? started(c, -3) / started(c, 0) : -1),
   manufacturing: (c) => items(c, 'modality'), treatment: (c) => items(c, 'treatment'), certainty: (c) => entries(c, ''),
 };
@@ -245,7 +245,6 @@ const headings = Object.entries(atlas.taxonomy.profile_headings ?? {}).map(([q, 
   id: q, label, order: SORT[q], profile: true, words: (c) => c.profile?.[q].headline ?? '', quiet: (c) => c.profile?.[q].status !== 'ok',
   sub: `as of ${asOf(atlas, ['manufacturing', 'treatment', 'certainty'].includes(q) ? [] : list.flatMap(([, c]) => (c.profile ? headlineSources(q, c.profile[q]) : [])))}`,
 }));
-$('col').innerHTML = headings.map((h) => `<option value="${h.id}">${esc(h.label)}</option>`).join('');
 
 // Cells with at least one record of the country's own.
 const entries = (c, dim) => Object.entries(c.cells ?? {}).filter(([k, x]) => k.startsWith(dim) && x.evidence.length && !x.shared).length;
@@ -257,10 +256,14 @@ let sort = { by: 'name', down: false }; // by name until the reader asks, so the
 
 function fillTable() {
   // The chosen map joins the headings unless one of them already shows it, so the table matches the globe.
-  const extra = ['overview', 'regulatory', 'trials'].includes(layer.id) ? [] : [{ ...layer, sub: `as of ${layer.asOf}`, words: layer.text }];
+  const extra = ['regulatory', 'trials'].includes(layer.id) || (layer.id === 'overview' && !layer.ramp) ? [] : [{ ...layer, label: layer.id === 'overview' ? 'Overview' : layer.label, sub: `as of ${layer.asOf}`, words: layer.text, quiet: (c) => layer.bin(c) < 0 }];
   const cols = [{ id: 'name', label: 'Country' }, ...extra, ...headings];
-  const only = extra[0]?.id ?? $('col').value; // a phone shows one column at a time
-  $('col').parentElement.classList.toggle('mapped', extra.length > 0);
+  const pick = cols.slice(1).map((x) => [x.id, x.label]);
+  if ($('col').dataset.layer !== layer.id) { // a phone shows one column at a time, starting with the map's
+    $('col').innerHTML = options(pick, layer.id === 'trials' ? 'research' : pick[0]?.[0]);
+    $('col').dataset.layer = layer.id;
+  }
+  const only = $('col').value;
   if (!cols.some((x) => x.id === sort.by)) sort = { by: 'name', down: false }; // a layer's column goes when another layer is chosen
   const by = cols.find((x) => x.id === sort.by);
   const blank = (c) => !(c.coverage ?? []).length && !c.trials?.total && !c.regulatory.length && !entries(c, '') && !c.decrs && !(extra[0] && extra[0].bin(c) !== -1);
@@ -274,7 +277,7 @@ function fillTable() {
   const head = (x) => `<th scope="col" class="${off(x)}" aria-sort="${state(x)}"><button data-sort="${esc(x.id)}">${esc(x.label)}<i aria-hidden="true">${arrow(x)}</i></button>${x.sub ? `<span>${esc(x.sub)}</span>` : ''}</th>`;
   const value = (x, c) => `<td class="${off(x)} ${x.quiet?.(c) ? 'quiet' : ''}">${x.profile ? esc(x.words(c)) : x.words(c)}</td>`;
   $('rows').innerHTML = `<table><thead><tr>${cols.map(head).join('')}</tr></thead><tbody>${rows.map(([k, c]) => `<tr><td><button data-iso="${k}">${esc(c.name)}</button></td>${cols.slice(1).map((x) => value(x, c)).join('')}</tr>`).join('')}</tbody></table>`;
-  $('shown').textContent = `Showing ${rows.length} of ${list.length} countries and territories.${['manufacturing', 'treatment', 'certainty', 'coverage'].includes(sort.by) ? ' More entries can mean more searching, not more capability.' : ''}`;
+  $('shown').textContent = `Showing ${rows.length} of ${list.length} countries and territories.${['manufacturing', 'treatment', 'certainty', 'coverage', 'overview'].includes(sort.by) ? ' More entries can mean more searching, not more capability.' : ''}`;
 }
 
 function sortBy(id) {
@@ -288,7 +291,7 @@ function sortBy(id) {
 const topic = () => (layer.item?.startsWith('modality/') ? layer.item.split('/')[1] : null);
 
 function draw() {
-  $('legend').innerHTML = `<h2>${layer.label}</h2><ul>${layer.legend.map(([b, t]) => `<li><i class="${b === -2 ? 'hatch' : ''}" style="background-color:${colour(b)}"></i>${t}</li>`).join('')}</ul><p class="date">Data as of ${esc(layer.asOf)}.</p><p>${layer.note}</p>${topic() ? '<button id="both">Research next to manufacturing</button>' : ''}`;
+  $('legend').innerHTML = `<h2>${layer.label}</h2><ul>${layer.legend.map(([b, t]) => `<li><i class="${b === -2 ? 'hatch' : ''}" style="background-color:${colour(b, layer.ramp)}"></i>${t}</li>`).join('')}</ul><p class="date">Data as of ${esc(layer.asOf)}.</p><p>${layer.note}</p>${topic() ? '<button id="both">Research next to manufacturing</button>' : ''}`;
   $('both')?.addEventListener('click', () => { modality = topic(); showPage('modality'); });
   if (!$('table').hidden) fillTable();
   if (drawn) {
