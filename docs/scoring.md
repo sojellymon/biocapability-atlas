@@ -57,6 +57,10 @@ Some official records are written by a connector, not by hand. EMA's list of cen
 - **Singapore:** the Health Sciences Authority's list of registered therapeutic products on data.gov.sg, which it updates every six months.
 - **Colombia:** INVIMA's list of current medicine codes, products with a current registration and an active presentation, samples left out. Products whose registration is being renewed are on another list and are not counted. Medicine names are in Spanish.
 
+### Brazil's approvals, placed by drug class
+
+Anvisa's open data gives no ATC code, only a drug class in Portuguese. `pipelines/anvisa_classes.py` reads words in the class name. Active registrations count; homeopathic and low-risk products do not. Two salts of one ingredient count as two. **Cancer is left out**, because the class does not separate blood cancers from solid tumours, so those two areas stay "Not assessed" rather than guessed. Claude read every class name against its area on 31 December 2026 and corrected four rules; no person has checked.
+
 ## Evidence coverage
 
 The globe's evidence coverage layer counts how many of four themes have data for a country. It measures how much is known, not how capable the country is, and it never feeds a tier.
