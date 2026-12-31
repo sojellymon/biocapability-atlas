@@ -17,6 +17,7 @@
 | Egyptian Drug Authority reports | Licensed or inspected manufacturing activity in Egypt | Capacity; often the exact modality, or whether supply is clinical or commercial |
 | FDA DECRS | A site is registered to supply the US | Modality or scale |
 | ClinicalTrials.gov, ICTRP | Clinical research activity | Local manufacturing |
+| EMA centrally authorised medicines | Medicines approved across the EU and EEA, by area | National authorisations, availability, delivery or manufacturing |
 | FACT, JACIE, health-service lists | Centres designated or accredited for cell therapy | Patient throughput |
 | EFPIA W.A.I.T. | Availability of new medicines in Europe | Anything outside Europe |
 | WHO regional office papers | Which countries make vaccines, as reported by WHO | Products, makers, scale or current output |

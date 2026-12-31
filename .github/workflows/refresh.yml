@@ -1,18 +1,21 @@
 name: Monthly data refresh
-# Opens a pull request with the new figures. Nothing reaches the site until it is merged.
+# Commits the new figures to main and deploys them. Tests, the build and the 20% drop guard run first.
 on:
   schedule:
     - cron: '17 5 3 * *' # 05:17 UTC on the 3rd
   workflow_dispatch:
 permissions:
   contents: write
-  pull-requests: write
+  actions: write # to start the deploy
+concurrency:
+  group: refresh
 jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v7
+        with: { ref: main }
       - uses: actions/setup-python@v7
         with: { python-version: '3.13' }
       - id: trials
@@ -21,26 +24,22 @@ jobs:
       - id: uhc
         continue-on-error: true
         run: python pipelines/who_uhc.py
+      - id: ema
+        continue-on-error: true
+        run: python pipelines/ema.py
       - run: python -m unittest discover -s tests && python pipelines/build.py
-      - name: Open pull request
+      - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git add data/refreshed
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
-          month=$(date -u +%Y-%m)
-          branch="refresh/$month-${{ github.run_id }}"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -c "$branch"
-          git commit -m "Data refresh $month"
-          git push origin "$branch"
-          {
-            echo "ClinicalTrials.gov: ${{ steps.trials.outcome }}. WHO coverage index: ${{ steps.uhc.outcome }}."
-            echo
-            cat docs/refresh-checklist.md
-          } > /tmp/body.md
-          gh pr create --title "Data refresh $month" --body-file /tmp/body.md
+          git commit -m "Data refresh $(date -u +%Y-%m)"
+          git push origin HEAD:main
+          # A push made with the job's own token does not trigger the deploy workflow.
+          gh workflow run deploy.yml --ref main
       - name: Report failed sources
-        if: steps.trials.outcome == 'failure' || steps.uhc.outcome == 'failure'
+        if: steps.trials.outcome == 'failure' || steps.uhc.outcome == 'failure' || steps.ema.outcome == 'failure'
         run: echo "::error::A source failed; see the steps above. Its previous snapshot was kept." && exit 1

@@ -1,19 +1,25 @@
+import contextlib
+import io
 import sys
+import tempfile
 import unittest
 from datetime import date
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipelines"))
 import build  # noqa: E402
+import common  # noqa: E402
 import ctgov  # noqa: E402
+import ema  # noqa: E402
 import who_uhc  # noqa: E402
-from common import taxonomy  # noqa: E402
+from common import rows, taxonomy  # noqa: E402
 
 TODAY = date(2026, 12, 31)
 SHELF = taxonomy()["shelf_life_months"]
 
 
-def ev(cls="official", src="a", when="2026-06-01", reviewed="2026-12-01"):
+def ev(cls="official", src="a", when="2026-06-01", reviewed=""):
     return {"evidence_class": cls, "source_id": src, "record_date": when, "reviewed_on": reviewed}
 
 
@@ -29,8 +35,17 @@ class Scoring(unittest.TestCase):
     def test_official(self):
         self.assertEqual(tier(ev()), "T1")
         self.assertEqual(tier(ev(when="2023-01-01")), "T2", "lapsed record drops a tier")
-        self.assertEqual(tier(ev(reviewed="")), "T3", "unchecked never confirms")
-        self.assertEqual(tier(ev(when="")), "T3", "undated never confirms")
+        self.assertEqual(tier(ev(when="")), "T3", "an undated record cannot rise above Signal")
+
+    def test_review_does_not_change_a_tier(self):
+        for item in (ev(), ev("proxy"), ev("announcement"), ev(when="")):
+            self.assertEqual(tier(item), tier(item | {"reviewed_on": "2026-12-01"}))
+
+    def test_lapsed(self):
+        old = ev("announcement", when="2025-06-01")
+        self.assertTrue(build.lapsed(old, TODAY, SHELF))
+        self.assertEqual(tier(old), "T3")
+        self.assertFalse(build.lapsed(ev(when=""), TODAY, SHELF), "undated is not the same as lapsed")
 
     def test_proxies(self):
         self.assertEqual(tier(ev("proxy")), "T3")
@@ -64,6 +79,47 @@ class Trials(unittest.TestCase):
         self.assertEqual(out["GBR"]["area"], {"haem_onc": 1})
         self.assertEqual(out["KOR"]["phase"]["PHASE3"], 1)
         self.assertEqual(unknown, {"Atlantis": 1})
+
+
+class Activity(unittest.TestCase):
+    def test_bands(self):
+        bands = taxonomy()["activity_bands"]
+        got = build.activity({"modality": {"adc": 9, "vector": 10}, "area": {"cardio": 100}}, bands)
+        self.assertEqual([got[k]["band"] for k in ("modality/adc", "modality/vector", "treatment/cardio")], [0, 1, 2])
+
+    def test_trials_never_create_evidence_cells(self):
+        atlas = build.build(TODAY)
+        with_trials = [c for c in atlas["countries"].values() if c.get("activity")]
+        self.assertGreater(len(with_trials), 100)
+        curated = {r["iso3"] for r in rows("evidence.csv") + rows("searched.csv")}
+        self.assertEqual({k for k, c in atlas["countries"].items() if c.get("cells")}, curated | set(ema.EEA))
+
+
+class Ema(unittest.TestCase):
+    def test_only_authorised_human_medicines_count(self):
+        def med(area, status="Authorised", category="Human"):
+            return {"category": category, "medicine_status": status, "therapeutic_area_mesh": area}
+        got = ema.tally([med("Psoriasis;Diabetes Mellitus"), med("Psoriasis", "Withdrawn"), med("Psoriasis", category="Veterinary"), med("")])
+        self.assertEqual(got, {"total": 2, "area": {"immuno": 1, "metabolic": 1}})
+
+    def test_fills_the_approved_axis_only(self):
+        snap = {"source_id": "ema_medicines", "data_as_of": "2026-12-31", "countries": {"FRA": {"total": 1, "area": {"immuno": 1}}}}
+        (row,) = build.ema_evidence(snap)
+        self.assertEqual((row["iso3"], row["item"], row["axis"], row["evidence_class"]), ("FRA", "immuno", "approved", "official"))
+        self.assertEqual(len(set(ema.EEA)), 30)
+        self.assertNotIn("GBR", ema.EEA)
+
+
+class Snapshots(unittest.TestCase):
+    def test_a_shrunken_refresh_is_refused(self):
+        snap = lambda n: {"countries": {"GBR": {"total": n}}}  # noqa: E731
+        size = lambda cs: sum(c["total"] for c in cs.values())  # noqa: E731
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(common, "REFRESHED", Path(d)), \
+                contextlib.redirect_stdout(io.StringIO()):
+            common.save_refreshed("x.json", snap(100), size=size)
+            with self.assertRaises(SystemExit):
+                common.save_refreshed("x.json", snap(70), size=size)
+            common.save_refreshed("x.json", snap(90), size=size)
 
 
 class Uhc(unittest.TestCase):
