@@ -52,8 +52,11 @@ button.chip { text-decoration: underline; text-decoration-color: var(--muted); t
 .NA { color: var(--muted); }
 .NA i { border: 0; height: 2px; width: 10px; border-radius: 0; background: var(--muted); }
 .key { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 8px 0; }
-#evidence { margin: 10px 0; padding: 12px 14px; background: var(--raised); border-radius: 6px; font-size: 14px; }
-#evidence ul { margin: 6px 0 0; padding-left: 18px; }
+.evidence td { padding: 12px 14px; background: var(--raised); font-size: 14px; overflow-wrap: anywhere; }
+.evidence ul { margin: 6px 0 0; padding-left: 18px; }
+.cells .chip { white-space: normal; text-align: left; }
+button.chip[aria-expanded=true] { font-weight: 600; }
+summary { cursor: pointer; padding: 6px 0; }
 .bar { display: grid; grid-template-columns: 190px 1fr 56px; gap: 8px; align-items: center; font-size: 13px; padding: 2px 0; }
 .bar b { height: 10px; background: var(--s2); border-radius: 0 4px 4px 0; min-width: 2px; }
 .bar span:last-child { font-family: 'IBM Plex Mono', monospace; text-align: right; }
