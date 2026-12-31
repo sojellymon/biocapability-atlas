@@ -17,6 +17,7 @@ import ema  # noqa: E402
 import fda_labels  # noqa: E402
 import insight  # noqa: E402
 import openalex  # noqa: E402
+import population  # noqa: E402
 import trends  # noqa: E402
 import who_ncd  # noqa: E402
 import who_pq  # noqa: E402
@@ -199,6 +200,18 @@ class Trends(unittest.TestCase):
         self.assertIn("About as many started", line([10] * 10))
         self.assertIn("A trend needs", line([1] * 10))
         self.assertEqual(insight.trend_line({}, avg, years, self.RULES), [])
+
+
+class Population(unittest.TestCase):
+    def test_regions_are_dropped(self):
+        rec = lambda iso3, n: {"countryiso3code": iso3, "value": n, "date": "2025"}  # noqa: E731
+        self.assertEqual(population.latest([rec("AFE", 9), rec("GBR", 5), rec("FRA", None)], {"GBR", "FRA"}), {"GBR": {"value": 5, "year": 2025}})
+
+    def test_rate(self):
+        c = country(50, population={"value": 25_000_000, "year": 2025})
+        self.assertEqual(insight.per_million(c), 2)
+        self.assertIsNone(insight.per_million(country(50)))
+        self.assertEqual(insight.average({"A": c, "B": country(50)})["per_million"], 2)  # B has no population, so it is left out
 
 
 class Activity(unittest.TestCase):

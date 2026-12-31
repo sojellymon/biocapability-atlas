@@ -34,6 +34,7 @@
 | Development bank, CHAI and South Centre reports | That a country has local medicine or vaccine makers, as reported | Products, stage or scale unless the summary says so |
 | Transplant activity survey (LABMT, 12 countries) | Blood stem cell transplants done in 2022 | Use for blood cancers alone, or access since |
 | Government news and agencies (Brazil, Argentina, Chile, Peru) | What the body says it opened, made or delivered | Independent confirmation |
+| World Bank population | People per country, to scale trial counts | Anything about capability |
 | WHO service coverage index | General health-system context | Specialist or biotech capability |
 
 ## IHME Global Burden of Disease: blocked

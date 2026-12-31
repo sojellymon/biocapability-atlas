@@ -15,6 +15,8 @@ WORLD = "average for all countries' trial listings"
 def average(countries: dict) -> dict:
     """Shares over every country's listings pooled, so a trial in ten countries counts ten times, as it does in theirs."""
     started = [sum(year) for year in zip(*(c["trends"]["started"] for c in countries.values() if "trends" in c))]
+    people = sum(c["population"]["value"] for c in countries.values() if "population" in c)
+    listed = sum(c["trials"]["total"] for c in countries.values() if "population" in c and "trials" in c)
     total, industry, groups = 0, 0, {"phase": Counter(), "area": Counter(), "modality": Counter()}
     for c in countries.values():
         t = c.get("trials")
@@ -25,7 +27,12 @@ def average(countries: dict) -> dict:
         for g, counts in groups.items():
             counts.update(t[g])
     share = lambda n: round(n / total, 5) if total else 0  # noqa: E731
-    return {"industry": share(industry), "trend": round(trend(started) or 0, 3)} | {g: {k: share(n) for k, n in sorted(counts.items())} for g, counts in groups.items()}
+    return {"industry": share(industry), "trend": round(trend(started) or 0, 3), "per_million": round(listed / people * 1e6, 2) if people else 0} | {g: {k: share(n) for k, n in sorted(counts.items())} for g, counts in groups.items()}
+
+
+def per_million(c: dict) -> float | None:
+    people = c.get("population", {}).get("value")
+    return c["trials"]["total"] / people * 1e6 if people and c.get("trials") else None
 
 
 def trend(started: list[int]) -> float | None:
@@ -113,6 +120,8 @@ def research(c: dict, avg: dict, rules: dict, years: list[int] = ()) -> dict:
         leads = "Industry leads most of them" if share > 0.5 else "Universities, hospitals, public bodies and other non-industry sponsors lead most of them" if share < 0.5 else "Industry leads half of them"
         status, short = "ok", f"{n:,} open drug and biologic trials, {pct(share)} led by industry (average {pct(usual)})."
         lines.append((f"{n:,} open drug and biologic trials list a site here, and {t['recruiting']:,} are recruiting.", ["ctgov"]))
+        if rate := per_million(c):
+            lines.append((f"That is {rate:,.1f} open trials per million people. Pooled over all countries it is {avg['per_million']:,.1f}.", ["ctgov", "wb_population"]))
         lines.append((f"{leads}: {pct(share)} are industry-led, against {pct(usual)} on {WORLD}.", ["ctgov"]))
         early = lambda p: p.get("PHASE1", 0) + p.get("EARLY_PHASE1", 0)  # noqa: E731
         lines.append((f"{pct(early(t['phase']) / n)} are in phase 1 or earlier (average {pct(early(avg['phase']))}) and "
