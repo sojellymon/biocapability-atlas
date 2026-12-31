@@ -38,6 +38,7 @@ python pipelines/who_uhc.py     # optional: WHO coverage index
 python pipelines/fda_labels.py  # optional: country of manufacture on US labels, about 6 minutes
 python pipelines/ema_sites.py   # by hand, quarterly: where EU-authorised biologics are made
 python pipelines/who_ncd.py     # optional: WHO survey of treatment availability
+python pipelines/who_stats.py   # optional: WHO's yearly treatment figures
 python pipelines/ema.py         # optional: EMA approvals
 python pipelines/fda_approvals.py  # optional: US approvals, about 2 minutes
 python pipelines/fda_biologics.py  # optional: US vaccines, cell and gene therapies; 12 minutes the first time

@@ -21,6 +21,7 @@ import fda_biologics
 import fda_labels
 import insight
 import overview
+import who_stats
 from common import REFRESHED, ROOT, now, rows, taxonomy
 from fda_labels import PHRASES, URL, naming, search, spellings
 
@@ -178,6 +179,22 @@ def who_ncd_evidence(snap: dict) -> list[dict]:
                 "source_id": snap["source_id"], "record_url": NCD_PAGE, "record_date": f"{year}-12-31", "reviewed_on": "",
                 "summary": f"In WHO's {year} survey the government reported these as generally available in the public sector: "
                            f"{', '.join(said['yes'])}.{not_general} Self-reported.",
+            })
+    return out
+
+
+def who_stats_evidence(snap: dict) -> list[dict]:
+    """Treatment records from WHO's routine statistics. Always proxies: countries report on themselves, or WHO estimates."""
+    out = []
+    for iso3, figures in snap["countries"].items():
+        for code, x in figures.items():
+            cell, words = who_stats.INDICATORS[code]
+            item, axis = cell.split("/")
+            query = urlencode({"$filter": f"SpatialDim eq '{iso3}' and TimeDim eq {x['year']}"}, safe="$")
+            out.append({
+                "iso3": iso3, "dimension": "treatment", "item": item, "axis": axis, "evidence_class": "proxy",
+                "source_id": snap["source_id"], "record_url": f"{who_stats.URL}{code}?{query}", "record_date": f"{x['year']}-12-31", "reviewed_on": "",
+                "summary": words.format(n=f"{round(x['value'], 1):,g}" if x["value"] < 1000 else f"{x['value']:,.0f}", year=x["year"]),
             })
     return out
 
@@ -371,7 +388,7 @@ def build(today: date) -> dict:
         refreshed[key] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
     snapshots = dict(refreshed)
-    for name, to_evidence in (("ema", ema_evidence), ("who_pq", who_pq_evidence), ("who_ncd", who_ncd_evidence), ("fda_labels", fda_label_evidence), ("ema_sites", ema_site_evidence)):
+    for name, to_evidence in (("ema", ema_evidence), ("who_pq", who_pq_evidence), ("who_ncd", who_ncd_evidence), ("who_stats", who_stats_evidence), ("fda_labels", fda_label_evidence), ("ema_sites", ema_site_evidence)):
         path = REFRESHED / f"{name}.json"
         if path.exists():
             snapshots[name] = json.loads(path.read_text(encoding="utf-8"))

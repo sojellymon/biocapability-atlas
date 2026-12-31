@@ -81,7 +81,7 @@ export function renderMethods(el, atlas, onBack) {
     <ul>
       <li>The atlas’s own work, meaning its grades, bands, summaries and selection, is under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>. Reuse it with credit, but not commercially.</li>
       <li>Facts and figures from the sources stay under each source’s own terms, which the download lists. Trade figures are from CEPII’s BACI, under the <a href="https://www.data.gouv.fr/pages/legal/licences/etalab-2-0" target="_blank" rel="noopener">Etalab Open Licence 2.0</a>.</li>
-      <li>As we read them, WHO’s terms do not clearly let us pass on its data. Its service coverage index, treatment survey, prequalification counts, inspection reports and lists of regulators are shown here but left out of the download. So are records from sources whose terms do not clearly let us pass them on.</li>
+      <li>As we read them, WHO’s terms do not clearly let us pass on its data. Its service coverage index, treatment survey, routine treatment statistics, prequalification counts, inspection reports and lists of regulators are shown here but left out of the download. So are records from sources whose terms do not clearly let us pass them on.</li>
     </ul>
 
     <h3>Report a mistake or suggest a source</h3>
@@ -92,7 +92,8 @@ export function renderMethods(el, atlas, onBack) {
       <li>ClinicalTrials.gov leans towards the US. China, India and much of the Middle East and Africa will look thinner than they are.</li>
       <li>Manufacturing evidence comes mostly from WHO’s prequalification lists, which favour makers that supply global health programmes. Large producers that do not take part are under-shown.</li>
       <li>FDA registration covers only sites that supply the US.</li>
-      <li>Much treatment evidence is what governments told WHO about themselves in 2021. It is past its shelf life, so profiles count it apart from current records.</li>
+      <li>WHO’s yearly figures cover infectious disease and childbirth in most countries. They show that a treatment is given, not how many people miss out.</li>
+      <li>Much other treatment evidence is what governments told WHO about themselves in 2021. It is past its shelf life, so profiles count it apart from current records.</li>
       <li>Some regions have been searched in more depth than others, so more evidence can mean more searching.</li>
     </ul>
 
