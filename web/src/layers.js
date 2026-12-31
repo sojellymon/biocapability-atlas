@@ -41,7 +41,7 @@ function research(atlas) {
         bin: (c) => get(c)?.band ?? -1,
         text: (c) => (get(c) ? `${bands[get(c).band].label}: ${get(c).trials.toLocaleString('en-GB')} open trial${get(c).trials === 1 ? '' : 's'}` : 'None listed'),
         legend: [...[2, 1, 0].map((b) => [b, `${bands[b].label}: ${range(b)} open trials`]), [-1, 'None listed']],
-        note: 'Trials with a site in the country, tagged by keyword. An indicative picture of clinical research, not of manufacturing or access to treatment. ClinicalTrials.gov only, which leans towards the US.',
+        note: 'Drug and biologic trials with a site in the country, tagged by keyword. An indicative picture of clinical research, not of manufacturing or access to treatment. ClinicalTrials.gov only, which leans towards the US.',
       };
     })).filter((l) => l.ready);
 }
@@ -73,8 +73,8 @@ export function makeLayers(atlas) {
       legend: [2, 1, 0, -1].map((b) => [b, words[b]]),
       note: 'Shows the first match, top to bottom. The two lists use separate frameworks, and absence from both is not a finding of weakness.',
     },
-    numeric(atlas, 'trials', 'Open clinical trials', (c) => c.trials?.total ?? null, 'open trials',
-      'Countries split into three equal groups. ClinicalTrials.gov only, which leans towards the US.', 'None listed'),
+    numeric(atlas, 'trials', 'Open drug and biologic trials', (c) => c.trials?.total || null, 'open trials',
+      'Trials testing a drug, biologic, gene therapy or combination product. Countries split into three equal groups. ClinicalTrials.gov only, which leans towards the US.', 'None listed'),
     numeric(atlas, 'uhc', 'Health service coverage', (c) => c.uhc?.value ?? null, 'out of 100',
       'WHO index of essential services. Context, not biotech capability.', 'No figure'),
     numeric(atlas, 'decrs', 'US-registered manufacturing sites', (c) => c.decrs?.sites ?? null, 'registered site(s)',

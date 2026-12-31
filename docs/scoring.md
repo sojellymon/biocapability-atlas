@@ -35,6 +35,8 @@ Some official records are written by a connector, not by hand. EMA's list of cen
 
 ## Research activity
 
-Each modality and therapeutic area also has a band for open trials with a site in the country: Low (1 to 9), Medium (10 to 99) or High (100 or more). The bands are fixed so that a country's band does not move because another country changed. They are set in `activity_bands` in `taxonomy.json`.
+Each modality and therapeutic area also has a band for open drug and biologic trials with a site in the country: Low (1 to 9), Medium (10 to 99) or High (100 or more). The bands are fixed so that a country's band does not move because another country changed. They are set in `activity_bands` in `taxonomy.json`.
+
+A trial counts if ClinicalTrials.gov lists at least one drug, biological, genetic or combination-product intervention. Other interventional trials (devices, surgery, behaviour, radiation alone, supplements) are totalled separately in the panel and feed no band.
 
 This is the low-resolution layer. It covers most countries, updates itself, and shows clinical research only. It never feeds a tier or creates an evidence cell. Tags are keyword matches whose accuracy has not been measured yet (roadmap step 7). "Not tracked" means no keyword rule exists for that item. "None listed" means no matching trial.

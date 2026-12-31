@@ -42,6 +42,7 @@ ALIASES = {
     "moldova, republic of": "MDA", "macedonia, the former yugoslav republic of": "MKD",
     "former yugoslav republic of macedonia": "MKD", "swaziland": "SWZ",
     "côte d'ivoire": "CIV", "cote d'ivoire": "CIV", "ivory coast": "CIV",
+    "côte d’ivoire": "CIV", "the bahamas": "BHS",
     "congo, the democratic republic of the": "COD", "congo": "COG", "the democratic republic of the congo": "COD",
     "democratic republic of the congo": "COD", "lao people's democratic republic": "LAO",
     "libyan arab jamahiriya": "LBY", "palestinian territories, occupied": "PSE", "palestinian territory, occupied": "PSE",
