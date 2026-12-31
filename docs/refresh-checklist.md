@@ -4,6 +4,7 @@ The monthly refresh publishes itself. A source that fails, or whose countries or
 - [ ] Reopen both WHO lists; update `regulatory.csv` and its `data_as_of`.
 - [ ] In April 2027: WHO's transitional list ends on 31 March 2027 and the build drops it. If WHO extends it, update `transitional.csv` and `TRANSITIONAL_UNTIL` in `pipelines/build.py`; if not, delete the file.
 - [ ] Download the "annual registration status" file from the FDA DECRS page in a browser, then run `python pipelines/decrs.py path/to/drls_reg.txt YYYY-MM-DD` with the file's date. Commit only `data/refreshed/decrs.json`: the FDA file holds contact details. Registrations not renewed by 31 December drop out, so expect a lower count each January.
+- [ ] With the same FDA file, run `python pipelines/us_labels.py path/to/drls_reg.txt YYYY-MM-DD path/to/labels.jsonl`. Keep `labels.jsonl` outside the repository: with it, only new or revised labels are opened; without it, the run takes about an hour. Commit only `data/refreshed/us_labels.json`. Look for new company names that need joining in `company_names.csv`.
 - [ ] Run `python pipelines/ema_sites.py` (needs `pdftotext`). It downloads only the EMA documents revised since the last run. Read the medicines it lists as having no document, an address without a country, or a country without a named maker.
 - [ ] Trade data (BACI) comes out each January, and the monthly job picks it up. Read CEPII's release notes: past years can change between releases.
 - [ ] Recheck the links in `evidence.csv` and look for newer records.

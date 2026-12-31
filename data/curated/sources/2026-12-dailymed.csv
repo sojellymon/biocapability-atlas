@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+dailymed,"US medicine labels (DailyMed), placed by FDA registration",https://dailymed.nlm.nih.gov/dailymed/,daily,quarterly manual,live,"NLM: works of the US government are not under copyright in the US; credit the National Library of Medicine. FDA: public domain unless noted, credit appreciated. data.gov tags both datasets ODbL, so credit both and keep the names out of the CC BY-NC download. NLM does not check labels before posting. Never publish DUNS numbers or contacts",

@@ -8,11 +8,22 @@ The atlas names companies that official records list as makers in a country. Cou
 |---|---|---|
 | EMA product information, Annex II | Makers of the biological active substance | Official: commercial drug substance |
 | WHO prequalification, medicine and API pages | Sites making the finished product and its active ingredient | Official: drug product and drug substance |
+| US medicine labels on DailyMed, placed by FDA registration | Establishments the label lists for manufacture or API manufacture | Indirect: the modality is read from the medicine's name, and NLM does not check labels |
 | WHO prequalification, vaccine pages | The manufacturer. The country is its address or, failing that, its regulator's | Indirect: drug product |
 
 A record shows that a company is **named** as a maker for a product. It does not show that a plant is running now, how much it makes, or who owns the company. WHO's finished-product sites can include firms that only pack or test. Those we recognised are left out, as are sites WHO marks as suspended, intermediate only or diluent only.
 
 Names do not feed tiers or the Overview bands. The same records already do, so counting names would count them twice.
+
+## US labels
+
+A label gives each establishment's name, DUNS number and task, but no country. FDA's registrations file (DECRS) gives the country for the same number. `us_labels.py` joins the two on the number alone. An establishment that is not in the file is left out, never guessed. In December 2026, 2,326 of 2,349 were found, and the names in the two files shared a word for 2,303 of them. The other 23 are mostly renamed or sold.
+
+- Only labels revised in the last 24 months, and only medicines with an NDA, ANDA or BLA. Compounders, homeopathy and medical gases are left out.
+- "API manufacture" is read as drug substance and "manufacture" as drug product. Many labels do not name the API maker, so an absence means nothing.
+- Labels from known repackers (`REPACKERS`) are not opened.
+- DECRS adds only the country. It never confirms a modality.
+- DUNS numbers, addresses and contacts are never published. The label cache and the FDA file stay outside the repository.
 
 ## Joining names
 
@@ -28,4 +39,4 @@ Not built yet. A figure may be shown only where the company has published it its
 
 ## Refresh
 
-`who_makers.py` runs monthly. It opens pages for new products and the 60 pages read longest ago. `ema_sites.py` is run by hand each quarter.
+`who_makers.py` runs monthly. It opens pages for new products and the 60 pages read longest ago. `ema_sites.py` and `us_labels.py` are run by hand each quarter.

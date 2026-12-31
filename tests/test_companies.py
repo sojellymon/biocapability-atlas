@@ -7,6 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipelines"))
 import common  # noqa: E402
 import companies  # noqa: E402
 import ema_sites  # noqa: E402
+import us_labels  # noqa: E402
 import who_makers  # noqa: E402
 
 LOOKUP = common.country_lookup()
@@ -24,6 +25,11 @@ class CompanyNames(unittest.TestCase):
     def test_one_firm_many_spellings(self):
         for name in ("LONZA AG", "Lonza Biologics Tuas Pte. Ltd.", "Lonza Biologics plc"):
             self.assertEqual(NAMES.company(name), "Lonza")
+
+    def test_places_after_the_legal_form_are_dropped(self):
+        for printed, want in (("CIPLA LIMITED GOA", "CIPLA"), ("Gland Pharma Limited-Dundigal", "Gland Pharma"), ("Orient Pharma Co., Ltd. Yunlin Plant", "Orient Pharma"),
+                              ("Excella GmbH & Co. KG Nürnberger Str. 12 90537 Feucht Germany", "Excella"), ("N-Molecular Inc. dba SOFIE", "N-Molecular")):
+            self.assertEqual(companies.tidy(printed), want, printed)
 
     def test_unrelated_firms_stay_apart(self):
         self.assertNotEqual(NAMES.company("Merck Healthcare KGaA"), NAMES.company("Merck Sharp & Dohme LLC"))
@@ -51,9 +57,11 @@ class ByCountry(unittest.TestCase):
             self.assertEqual({iso3 for _, iso3 in m["makers"]}, set(m["countries"]), slug)
 
     def test_no_addresses_or_contacts(self):
-        for name in ("ema_sites", "who_makers"):
+        for name in ("ema_sites", "who_makers", "us_labels"):
             snap = json.loads((common.REFRESHED / f"{name}.json").read_text(encoding="utf-8"))
-            printed = {x[-2] for p in (snap.get("medicines") or snap["products"]).values() for x in p.get("makers", p.get("sites", ()))}
+            printed = {x[-2] for p in (snap.get("medicines") or snap.get("products") or {}).values() for x in p.get("makers", p.get("sites", ()))}
+            if name == "us_labels":
+                printed = {firm for firms in snap["countries"].values() for firm in firms}
             for maker in printed:
                 self.assertNotRegex(companies.tidy(maker), r"@|\d{4,}|\b(Street|Road|Avenue|Lane)\b", maker)
 
@@ -96,6 +104,44 @@ class WhoMakers(unittest.TestCase):
 
     def test_a_site_without_a_country_does_not_borrow_one(self):
         self.assertEqual(who_makers.sites(self.page("FPP Manufacturing Site(s)", ("A", ""), ("C", "Spain")), LOOKUP), [["commercial_dp", "C", "ESP"]])
+
+
+NDC = 'codeSystem="2.16.840.1.113883.6.69"'
+
+
+class UsLabels(unittest.TestCase):
+    def label(self, approval="NDA", firms=(("1", "A Ltd", "MANUFACTURE"),)):
+        listed = "".join(
+            f'<assignedEntity><assignedOrganization><id extension="{duns}"/><name>{name}</name></assignedOrganization><performance><actDefinition>'
+            f'<code displayName="{step}"/><product><manufacturedProduct><manufacturedMaterialKind><code code="9-9" {NDC}/></manufacturedMaterialKind></manufacturedProduct></product>'
+            f"</actDefinition></performance></assignedEntity>" for duns, name, step in firms)
+        return us_labels.read(f"""<document xmlns="urn:hl7-org:v3"><author><assignedEntity><representedOrganization>{listed}</representedOrganization></assignedEntity></author>
+            <subject><manufacturedProduct><manufacturedProduct><code code="9-9" {NDC}/><name>Brand</name><asEntityWithGeneric><genericMedicine><name>Testinib</name></genericMedicine></asEntityWithGeneric></manufacturedProduct>
+            <subjectOf><approval><code displayName="{approval}"/></approval></subjectOf>
+            <consumedIn><substanceAdministration><routeCode displayName="ORAL"/></substanceAdministration></consumedIn></manufacturedProduct></subject></document>""".encode())
+
+    def test_only_making_steps_count(self):
+        got = self.label(firms=(("1", "A Ltd", "MANUFACTURE"), ("2", "B Ltd", "API MANUFACTURE"), ("3", "C Ltd", "PACK"), ("4", "D Ltd", "REPACK"), ("5", "E Ltd", "ANALYSIS")))
+        self.assertEqual(got["makers"], [("1", "A Ltd", "commercial_dp", "testinib"), ("2", "B Ltd", "commercial_ds", "testinib")])
+
+    def test_unapproved_medicines_are_left_out(self):
+        self.assertEqual(self.label(approval="unapproved drug other")["makers"], [])
+
+    def test_unregistered_makers_are_left_out_not_guessed(self):
+        label = self.label(firms=(("1", "Alfa Ltd", "MANUFACTURE"), ("2", "Beta Ltd", "MANUFACTURE"))) | {"id": "x", "kind": ""}
+        got, matched = us_labels.tally({"x": label}, {"000000001": "IND"}, {"IND"})
+        self.assertEqual(got, {"IND": {"Alfa": {"sm_dp/commercial_dp": {"testinib": "x"}}}})
+        self.assertEqual(matched, {"matched": 1, "unmatched": 1})
+
+    def test_a_number_in_two_countries_is_dropped(self):
+        lines = ["DUNS_NUMBER\tADDRESS", "1\tX, India (IND)", "1\tY, China (CHN)", "2\tZ, Spain (ESP)"]
+        self.assertEqual(us_labels.registered(lines), {"000000002": "ESP"})
+
+    def test_modality_from_the_name(self):
+        for name, step, kind, injected, want in (
+                ("pembrolizumab", "commercial_ds", "", True, ["mab_mamm"]), ("fludeoxyglucose f-18", "commercial_dp", "", True, ["radio"]), ("vitamin b12", "commercial_dp", "", False, ["sm_dp"]),
+                ("zoledronic acid", "commercial_dp", "", True, ["fillfinish"]), ("reconstituted air", "commercial_dp", "", False, []), ("hepatitis b vaccine", "commercial_dp", "vaccine", True, ["vaccine", "fillfinish"])):
+            self.assertEqual(us_labels.items(name, step, kind, injected), want, name)
 
 
 if __name__ == "__main__":
