@@ -10,6 +10,7 @@ The atlas names companies that official records list as makers in a country. Cou
 | WHO prequalification, medicine and API pages | Sites making the finished product and its active ingredient | Official: drug product and drug substance |
 | US medicine labels on DailyMed, placed by FDA registration | Establishments the label lists for manufacture or API manufacture | Indirect: the modality is read from the medicine's name, and NLM does not check labels |
 | GMP certificates from Anvisa, Brazil's regulator | Plants, in Brazil and abroad, with a certificate still in date | Official: chemical active ingredients and finished medicines |
+| Licence lists from the regulators of Ghana and Rwanda | Companies licensed to make medicines there | Official: finished medicines |
 | WHO prequalification, vaccine pages | The manufacturer. The country is its address or, failing that, its regulator's | Indirect: drug product |
 
 A record shows that a company is **named** as a maker for a product. It does not show that a plant is running now, how much it makes, or who owns the company. WHO's finished-product sites can include firms that only pack or test. Those we recognised are left out, as are sites WHO marks as suspended, intermediate only or diluent only.
@@ -36,6 +37,15 @@ Anvisa certifies plants in Brazil and plants abroad that supply Brazil. `anvisa_
 - Five firms listed under China have a Taiwan address on the certificate, and are placed in Taiwan (`IN_TAIWAN`).
 - Each certificate is shown by its process number and last valid day. The link opens the folder of files, because Anvisa gives no page per certificate that we could link to.
 - Addresses and tax numbers are never stored.
+
+## National licence lists
+
+`data/curated/licensed_makers.csv` is copied by hand from the lists Ghana and Rwanda publish as PDFs. Neither states reuse terms. The owner agreed on 31 December 2026 to show company names with credit and a link, and they stay out of the download.
+
+- Each entry prints the licence's last valid day. A licence may have run out since the list came out, and may have been renewed.
+- A list is dropped 12 months after its date. Look for a newer one each quarter.
+- Ghana's September 2026 PDF does not read cleanly. Rows whose name could not be matched to its products were left out, including Letap, Atlantic Lifesciences, Entrance, Pokupharma and Dannex Ayrton Starwin.
+- Rwanda's list also covers devices, sanitisers, tobacco and an unfinished intermediate. Only the finished medicine is used.
 
 ## Joining names
 

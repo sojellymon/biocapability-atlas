@@ -4,7 +4,7 @@ import { day, esc } from './text.js';
 const KIND = { official: 'Official record', proxy: 'Indirect evidence', announcement: 'Announcement' };
 const FEW = 12; // more than this folds away
 
-const NOTE = 'Being named does not show that a plant is running now, how much it makes, or who owns the company. The sources are EMA documents (biological active substances only), WHO’s prequalification lists, US medicine labels and Brazil’s GMP certificates. US labels rarely name who makes the active ingredient. Some firms listed may only pack. Makers that sell only at home are mostly missing.';
+const NOTE = 'Being named does not show that a plant is running now, how much it makes, or who owns the company. The sources are EMA documents (biological active substances only), WHO’s prequalification lists, US medicine labels, Brazil’s GMP certificates, and the licence lists of Ghana and Rwanda. US labels rarely name who makes the active ingredient. Some firms listed may only pack. Makers that sell only at home are mostly missing.';
 
 // Figures are the company's own words. They are never compared, added up or ranked.
 function capacity(tax, c, item, axes) {

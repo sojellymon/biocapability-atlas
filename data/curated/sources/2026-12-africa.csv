@@ -1,5 +1,5 @@
 source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
-fda_ghana,"Food and Drugs Authority, Ghana: licensed local manufacturers",https://fdaghana.gov.gh/,continuous,quarterly manual,live,No reuse terms found. Facts in our own words with a link; no company names or addresses copied,
+fda_ghana,"Food and Drugs Authority, Ghana: licensed local manufacturers",https://fdaghana.gov.gh/,continuous,quarterly manual,live,No reuse terms found. Facts in our own words with a link; no addresses copied. Company names shown with credit (agreed by the owner on 2026-12-31) and kept out of the data download,
 who_pir,WHO public inspection reports,https://extranet.who.int/prequal/,continuous,quarterly manual,live,"Same site as WHO prequalification lists, whose terms do not clearly cover reuse. Single facts in our own words with a link, credited to WHO",
 who_bulletin,Bulletin of the World Health Organization,https://www.who.int/publications/journals/bulletin,continuous,quarterly manual,live,"Paper used is CC BY (check IGO terms on each paper); facts in our own words, credited to its authors",
 annals_of_blood,Annals of Blood,https://aob.amegroups.org/,continuous,quarterly manual,live,Paper used is CC BY-NC-ND; facts in our own words; confirm the licence on each paper and credit its authors,
