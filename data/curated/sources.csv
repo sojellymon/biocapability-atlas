@@ -9,7 +9,7 @@ cgtc_gmp,CGT Catapult GMP Manufacturing Report 2024 (news release),https://ct.ca
 mhra_gmdp,MHRA-GMDP,https://cms.mhra.gov.uk/,continuous,quarterly manual,next,Public search with XLSX export; confirm reuse terms,
 eudragmdp,EudraGMDP,https://eudragmdp.ema.europa.eu/inspections/displayWelcome.do,continuous,quarterly manual,next,"No official bulk or API; look up, do not crawl",
 fact,FACT accredited organisations,https://accredited.factglobal.org/,continuous,quarterly manual,next,Confirm reuse terms,
-jacie,JACIE accredited centres (EBMT),,continuous,quarterly manual,next,Find official list URL; confirm reuse terms,
+jacie,JACIE accredited centres (EBMT),https://www.ebmt.org/jacie-certified-centres,continuous,quarterly manual,live,"EBMT terms authorise reproduction if the source is acknowledged. Full list is an embedded viewer; use the yearly activity reports",
 fda_decrs,FDA drug establishments registration (DECRS),https://www.fda.gov/drugs/drug-approvals-and-databases/drug-establishments-current-registration-site-decrs,business days,monthly automated,next,Site counts only; carries no modality,
 fda_cgt,FDA approved cellular and gene therapy products,https://fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products,ad hoc,quarterly manual,next,Public,
 who_ictrp,WHO ICTRP,https://www.who.int/tools/clinical-trials-registry-platform,weekly to monthly,quarterly manual,next,Portal export; full export needs a data-use agreement,
