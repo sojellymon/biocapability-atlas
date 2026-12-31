@@ -1,6 +1,6 @@
 import { day } from './text.js';
 
-// Each layer maps a country to a colour, a legend and a plain-words value.
+// Each layer maps a country to a colour, a legend, a plain-words value and a sort key for the table (`order`).
 // The lightest means most. Every step has at least 3:1 contrast with NONE.
 const RAMP = ['#4a8ae0', '#8abcf5', '#dcebfd'];
 const NONE = '#2b3b44';
@@ -23,8 +23,8 @@ function numeric(atlas, id, label, get, unit, note, empty, asOf) {
   const f = (n) => n.toLocaleString('en-GB');
   return {
     id, label, asOf, ready: !!t,
-    bin: (c) => (t ? t.bin(get(c)) : -1),
-    text: (c) => (get(c) == null ? empty : `${f(get(c))} ${unit}`),
+    bin: (c) => (t ? t.bin(get(c)) : -1), order: (c) => get(c) ?? 0,
+    text: (c) => (get(c) == null ? empty : `${f(get(c))} ${get(c) === 1 ? unit.replace(/s$/, '') : unit}`),
     legend: t && [[2, `${f(t.cuts[1])} to ${f(t.max)}`], [1, `${f(t.cuts[0])} to ${f(t.cuts[1] - 1)}`], [0, `Under ${f(t.cuts[0])}`], [-1, empty]],
     note,
   };
@@ -40,7 +40,7 @@ function research(atlas) {
       return {
         id: `research/${dim}/${item}`, theme: 'trials', item: `${dim}/${item}`, itemLabel: label, group, label: `${label}: open trials`,
         asOf: day(atlas.sources.ctgov?.data_as_of), ready: Object.values(atlas.countries).some(get),
-        bin: (c) => get(c)?.band ?? -1,
+        bin: (c) => get(c)?.band ?? -1, order: (c) => get(c)?.trials ?? 0,
         text: (c) => (get(c) ? `${bands[get(c).band].label}: ${get(c).trials.toLocaleString('en-GB')} open trial${get(c).trials === 1 ? '' : 's'}` : 'None listed'),
         legend: [...[2, 1, 0].map((b) => [b, `${bands[b].label}: ${range(b)} open trials`]), [-1, 'None listed']],
         note: 'Drug and biologic trials with a site in the country, tagged by keyword. An indicative picture of clinical research, not of manufacturing or access to treatment. ClinicalTrials.gov only, which leans towards the US.',
@@ -70,7 +70,7 @@ function evidence(atlas) {
           id: `evidence/${dim}/${item}/${axis}`, theme, item: `${dim}/${item}`, itemLabel: items[item].label, axis, axisLabel,
           label: `${items[item].label}, ${axisLabel.toLowerCase().replace(/\b(ds|dp)\b/g, (x) => x.toUpperCase())}: evidence`,
           asOf: recordDates(countries, mine), ready: true,
-          bin: (c) => bins[tier(c)],
+          bin: (c) => bins[tier(c)], order: (c) => ['NA', 'T0', 'T3', 'T2', 'T1'].indexOf(tier(c)),
           text: (c) => `${tiers[tier(c)].label}${axis === 'any' && best(c).length ? ` (${best(c).map((k) => axes[k.split('/')[2]]).join(', ')})` : ''}${c.cells?.[mine[0]]?.shared ? ', EU-wide approval' : ''}`,
           legend: Object.keys(bins).map((t) => [bins[t], tiers[t].label]),
           note: `${axis === 'any' ? 'Shows the highest tier across the clinical and commercial stages. ' : ''}Tiers come from the type, age and number of records. Open a country to read them.${shared ? ' The 30 EU and EEA countries share one approval system, so they show the same result. Other regulators are mostly not covered yet.' : ''}`,
@@ -100,7 +100,7 @@ export function makeLayers(atlas) {
     {
       id: 'regulatory', theme: 'regulatory', label: 'Regulatory standing', ready: true, overview: true,
       asOf: `${asOf('who_wla')} (WHO-Listed Authorities), ${asOf('who_ml')} (maturity levels)`,
-      bin: regulatory, text: (c) => words[regulatory(c)],
+      bin: regulatory, order: regulatory, text: (c) => words[regulatory(c)],
       legend: [2, 1, 0, -1].map((b) => [b, words[b]]),
       note: 'Shows the first match, top to bottom. The two lists use separate frameworks, and absence from both is not a finding of weakness.',
     },
@@ -113,7 +113,7 @@ export function makeLayers(atlas) {
     ...evidence(atlas),
     {
       id: 'coverage', theme: 'coverage', label: 'Evidence coverage', ready: true, overview: true, asOf: day(atlas.built_at.slice(0, 10)),
-      bin: (c) => [-1, 0, 1, 1, 2][known(c).length],
+      bin: (c) => [-1, 0, 1, 1, 2][known(c).length], order: (c) => known(c).length,
       text: (c) => (known(c).length ? `${known(c).length} of 4 themes: ${known(c).join(', ')}` : 'No theme has enough data'),
       legend: [[2, 'All 4 themes have data'], [1, '2 or 3 themes'], [0, '1 theme'], [-1, 'No theme has enough data']],
       note: 'Shows how much this site knows, not how capable a country is. The themes are regulator, research, manufacturing and treatment.',
