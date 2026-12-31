@@ -10,6 +10,7 @@ import json
 import re
 import sys
 from collections.abc import Callable
+from datetime import datetime, timezone
 from urllib.parse import urlencode
 
 import atc
@@ -60,9 +61,22 @@ def singapore() -> Tally:
     return changed[1], atc.tally(((r["ATCCode"] or "").replace(" ", ""), singapore_name(r["Activeingredients"])) for r in records.values())
 
 
+COLOMBIA = "https://www.datos.gov.co/"
+
+
+def colombia() -> Tally:
+    query = urlencode({"$select": "atc,descripcionatc,count(distinct expediente) as products", "$group": "atc,descripcionatc", "$order": "atc,descripcionatc",
+                       "$where": "estadoregistro='Vigente' and estadocum='Activo' and muestramedica='No'", "$limit": 50000})
+    groups = get_json(f"{COLOMBIA}resource/i7cb-raxc.json?{query}")
+    changed = get_json(f"{COLOMBIA}api/views/i7cb-raxc.json")["rowsUpdatedAt"]
+    return (datetime.fromtimestamp(changed, timezone.utc).date().isoformat(),
+            atc.tally((g.get("atc", ""), g.get("descripcionatc", "")) for g in groups for _ in range(int(g["products"]))))
+
+
 # iso3: reader, source id, regulator, page a reader can open, language of the medicine names, what the area is read from
 COUNTRIES: dict[str, tuple[Callable[[], Tally], str, str, str, str, str]] = {
     "CAN": (canada, "health_canada_dpd", "Health Canada", "https://health-products.canada.ca/dpd-bdpp/", "", "ATC code"),
+    "COL": (colombia, "invima_cum", "INVIMA", f"{COLOMBIA}d/i7cb-raxc", "Spanish", "ATC code"),
     "SGP": (singapore, "hsa_products", "Singapore's Health Sciences Authority", SINGAPORE_PAGE, "", "ATC code"),
 }
 

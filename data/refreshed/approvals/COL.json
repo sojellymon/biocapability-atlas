@@ -1,0 +1,103 @@
+{
+ "basis": "ATC code",
+ "countries": {
+  "COL": {
+   "area": {
+    "cardio": 110,
+    "gastro": 92,
+    "haem_onc": 35,
+    "immuno": 50,
+    "infect": 234,
+    "maternal": 6,
+    "mental": 46,
+    "metabolic": 70,
+    "neuro": 60,
+    "ophth": 72,
+    "rare": 56,
+    "renal": 9,
+    "resp": 41,
+    "solid_onc": 75
+   },
+   "examples": {
+    "cardio": [
+     "rivaroxaban",
+     "losartan",
+     "amlodipino"
+    ],
+    "gastro": [
+     "esomeprazol",
+     "omeprazol",
+     "trimebutina"
+    ],
+    "haem_onc": [
+     "lenalidomida",
+     "dasatinib",
+     "bortezomib"
+    ],
+    "immuno": [
+     "desloratadina",
+     "cetirizina",
+     "fexofenadina"
+    ],
+    "infect": [
+     "amoxicilina",
+     "nitazoxanida",
+     "azitromicina"
+    ],
+    "maternal": [
+     "fosfolipidos naturales",
+     "oxitocina",
+     "misoprostol"
+    ],
+    "mental": [
+     "escitalopram",
+     "sertralina",
+     "quetiapina"
+    ],
+    "metabolic": [
+     "rosuvastatina",
+     "levotiroxina de sodio",
+     "atorvastatin"
+    ],
+    "neuro": [
+     "pregabalina",
+     "lacosamida",
+     "levetiracetam"
+    ],
+    "ophth": [
+     "dexametasona y antiinfecciosos",
+     "olopatadina",
+     "nafazolina"
+    ],
+    "rare": [
+     "coagulacion factores viii",
+     "deferasirox",
+     "coagulacion factor ix"
+    ],
+    "renal": [
+     "eritropoyetina",
+     "cinacalcet",
+     "solucion isotonica para dialisis peritoneal"
+    ],
+    "resp": [
+     "montelukast",
+     "salmeterol y fluticasona",
+     "salbutamol"
+    ],
+    "solid_onc": [
+     "abiraterona",
+     "pemetrexed",
+     "paclitaxel"
+    ]
+   },
+   "placed": 945,
+   "total": 1604
+  }
+ },
+ "data_as_of": "2026-12-16",
+ "language": "Spanish",
+ "page": "https://www.datos.gov.co/d/i7cb-raxc",
+ "regulator": "INVIMA",
+ "retrieved_at": "2026-12-31T22:29:18Z",
+ "source_id": "invima_cum"
+}

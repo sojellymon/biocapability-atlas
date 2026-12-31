@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+invima_cum,"Current medicine codes (CUM), INVIMA, Colombia (CC BY-SA 4.0)",https://www.datos.gov.co/d/i7cb-raxc,monthly,monthly automated,live,"CC BY-SA 4.0: any use, with credit. Share-alike: figures taken from it stay under CC BY-SA 4.0, not the atlas's own licence",
