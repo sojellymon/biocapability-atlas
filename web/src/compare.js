@@ -59,10 +59,10 @@ export function renderCompare(el, atlas, picked, { find, onChange, onBack }) {
     })]));
   };
 
-  el.innerHTML = `<div class="wide"><button id="back">Back</button><h2>${esc(new Intl.ListFormat('en-GB').format(all.map((c) => c.name)))}</h2>
-    <form id="add">${picked.length < MOST ? '<label>Compare with <input id="other" list="names" placeholder="Type a name" autocomplete="off"></label> <button>Add</button>' : `<span class="muted">Up to ${MOST} countries.</span>`}
+  el.innerHTML = `<div class="wide"><button id="back">Back</button><h2>${esc(new Intl.ListFormat('en-GB').format(all.map((c) => c.name)) || 'Compare countries')}</h2>
+    <form id="add">${picked.length < MOST ? `<label>${picked.length ? 'Compare with' : 'First country'} <input id="other" list="names" placeholder="Type a name" autocomplete="off"></label> <button>Add</button>` : `<span class="muted">Up to ${MOST} countries.</span>`}
       ${picked.length > 1 ? picked.map((k, i) => `<button type="button" data-drop="${i}">Remove ${esc(all[i].name)}</button>`).join(' ') : ''}<span id="nomatch" role="status"></span></form>
-    ${picked.length < 2 ? '<p>Choose a second country to see both side by side.</p>' : `
+    ${picked.length < 2 ? `<p>Choose ${picked.length ? 'a second country to see both' : `two or ${MOST} countries to see them`} side by side.</p>` : `
     <p class="muted">The same facts for each country, in the order you chose them. More evidence can mean more searching, not more capability, so read a gap as a gap in this site.</p>
     <h3>At a glance</h3>${questions || '<p>Profiles arrive with the next data build.</p>'}
     <h3>Clinical research</h3>${trials}

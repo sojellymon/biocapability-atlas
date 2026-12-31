@@ -28,9 +28,11 @@ const layers = makeLayers(atlas);
 const list = Object.entries(atlas.countries).sort((a, b) => a[1].name.localeCompare(b[1].name));
 const find = makeSearch(atlas.countries);
 // Links look like #country=EGY&layer=trials&view=table. The older #EGY still works.
-const hash = location.hash.slice(1);
-const asked = new URLSearchParams(hash.includes('=') ? hash : { country: hash });
-let layer = layers.find((l) => l.ready && l.id === asked.get('layer')) ?? layers[0];
+const read = () => {
+  const hash = location.hash.slice(1);
+  return new URLSearchParams(hash.includes('=') ? hash : { country: hash });
+};
+let layer = layers[0];
 let map = null;
 let selected = null;
 let page = ''; // the reading page on show: profile, compare, modality, methods or none
@@ -82,23 +84,67 @@ function bounds(iso3) {
   return best.b;
 }
 
-function share() {
+// The address always describes what is on show, so any view can be linked to and the browser's Back button works.
+function address() {
   const p = new URLSearchParams();
+  const table = !$('table').hidden;
   if (selected) p.set('country', selected);
   if (layer !== layers[0]) p.set('layer', layer.id);
-  if (page) p.set('view', page);
+  if (page || (table && map)) p.set('view', page || 'table');
   if (page === 'modality') p.set('modality', modality);
-  if (page === 'compare' && others.length) p.set('with', others.join());
-  else if (!$('table').hidden && map) p.set('view', 'table');
-  if (!$('table').hidden) {
+  if (page === 'compare' && selected && others.length) p.set('with', others.join());
+  if (table) {
     if ($('region').value) p.set('region', $('region').value);
     if ($('known').checked) p.set('known', '1');
     if (sort.by !== 'name' || sort.down) p.set('sort', `${sort.down ? '-' : ''}${sort.by}`);
   }
-  history.replaceState(null, '', `${location.pathname}${location.search}${p.size ? `#${p}` : ''}`);
+  return `${location.pathname}${location.search}${p.size ? `#${p}` : ''}`;
+}
+
+const NAMES = { table: 'Table', compare: 'Compare countries', modality: 'Modalities', methods: 'Methods and sources' };
+const view = () => page || ($('table').hidden ? '' : 'table');
+let shown = null; // the country and view last written to the address
+function write() {
+  const now = `${selected ?? ''}|${view()}`;
+  const depth = history.state?.depth ?? 0;
+  // A new country or view is a step to go back from. Menus, filters and sorting only update the address.
+  if (shown !== null && now !== shown) history.pushState({ depth: depth + 1 }, '', address());
+  else history.replaceState({ depth }, '', address());
+  shown = now;
+  const about = [view() === 'modality' ? atlas.taxonomy.modalities[modality].label : null, selected && ['', 'profile', 'table'].includes(view()) ? atlas.countries[selected].name : null, NAMES[view()]].filter(Boolean);
+  document.title = [...about, 'BioCapability Atlas'].join(' · ');
+  for (const x of document.querySelectorAll('nav [data-view]')) {
+    if (x.dataset.view === view()) x.setAttribute('aria-current', 'page');
+    else x.removeAttribute('aria-current');
+  }
+  document.body.classList.toggle('reading', Boolean(page));
+}
+// One action can change several things, so the address is written once, when it has finished.
+let queued = false;
+function share() {
+  if (queued) return;
+  queued = true;
+  queueMicrotask(() => { queued = false; write(); });
+}
+
+// Where the keyboard was before a card or page opened, so closing it returns there.
+const from = { panel: null, page: null };
+function mark() {
+  const e = document.activeElement;
+  if (e?.id && e !== $('panel') && e !== $('page')) return `#${e.id}`;
+  if (e?.dataset?.iso) return `[data-iso="${e.dataset.iso}"]`;
+  return e?.closest('#map') ? '.maplibregl-canvas' : null;
+}
+function refocus(where) {
+  const visible = (e) => e?.getClientRects().length;
+  let e = where && document.querySelector(where);
+  if (e?.id === 'search' && matchMedia('(pointer: coarse)').matches) e = null; // would open the phone's keyboard
+  if (!visible(e)) e = $('panel').hidden ? document.querySelector('nav [aria-current]') ?? $('to-table') : $('panel');
+  e.focus({ preventScroll: true });
 }
 
 function select(iso3) {
+  if (!selected) from.panel = mark();
   selected = iso3;
   $('miss').textContent = '';
   renderPanel($('panel'), atlas, iso3, close, () => showPage('profile'), () => showPage('compare'));
@@ -128,12 +174,14 @@ function turnTo(iso3) {
 
 // Reading pages (a country's profile, or the methods) cover the globe or table; going back shows them as they were.
 function showPage(kind) {
+  if (kind && !page) from.page = mark();
+  const closing = page && !kind;
   page = kind;
-  const back = () => showPage('');
+  const back = leave;
   if (kind === 'profile') renderProfile($('page'), atlas, selected, back);
   if (kind === 'compare') {
     others = others.filter((k) => k !== selected);
-    renderCompare($('page'), atlas, [selected, ...others], { find, onBack: back, onChange: ([first, ...rest]) => { others = rest; if (first !== selected) select(first); else showPage('compare'); } });
+    renderCompare($('page'), atlas, selected ? [selected, ...others] : [], { find, onBack: back, onChange: ([first, ...rest]) => { others = rest; if (first !== selected) select(first); else showPage('compare'); } });
   }
   if (kind === 'modality') {
     renderModality($('page'), atlas, modality, {
@@ -145,8 +193,12 @@ function showPage(kind) {
   if (kind === 'methods') renderMethods($('page'), atlas, back);
   $('page').hidden = !kind;
   if (kind) { $('page').scrollTop = 0; $('page').focus({ preventScroll: true }); } else map?.resize();
+  if (closing) refocus(from.page);
   share();
 }
+
+// Back to the view before this page. A page opened from a link has none, so it just closes.
+const leave = () => (history.state?.depth ? history.back() : showPage(''));
 
 function close() {
   $('panel').hidden = true;
@@ -154,6 +206,7 @@ function close() {
   document.body.classList.remove('open');
   map?.resize();
   $('search').value = '';
+  if (!page) refocus(from.panel);
   share();
   if (!drawn) return;
   map.setFilter('selected', ['==', ['get', 'iso3'], '-']);
@@ -214,40 +267,63 @@ function draw() {
 }
 
 function showTable(on) {
-  if (page) showPage('');
   $('table').hidden = !on;
   $('map').hidden = $('legend').hidden = on;
-  $('view').textContent = on ? 'Globe' : 'Table';
-  $('view').setAttribute('aria-pressed', on);
   if (on) fillTable();
   else map?.resize();
   share();
+}
+
+function go(to) {
+  if (['compare', 'modality', 'methods'].includes(to)) return showPage(to);
+  if (page) showPage('');
+  if (map) showTable(to === 'table');
+  $(to ? 'to-table' : 'to-globe').focus();
 }
 
 $('theme').onchange = (e) => choose(e.target.value, layer.item, layer.axis);
 $('item').onchange = (e) => choose(layer.theme, e.target.value, layer.axis);
 $('axis').onchange = (e) => choose(layer.theme, layer.item, e.target.value);
 $('search').onchange = (e) => { const typed = e.target.value.trim(), k = find(typed); if (k) select(k); else $('miss').textContent = typed ? `No country matches “${typed}”. Try the full name.` : ''; };
-$('view').onclick = () => showTable($('table').hidden);
+for (const x of document.querySelectorAll('nav [data-view]')) x.onclick = () => go(x.dataset.view);
 $('rows').onclick = (e) => {
   const b = e.target.closest('button');
   if (b?.dataset.iso) select(b.dataset.iso);
   if (b?.dataset.sort) sortBy(b.dataset.sort);
 };
 $('region').onchange = $('known').onchange = () => { fillTable(); share(); };
-addEventListener('keydown', (e) => e.key === 'Escape' && (page ? showPage('') : selected && close()));
-$('about').onclick = () => showPage('methods');
-if (regions.includes(asked.get('region'))) $('region').value = asked.get('region');
-$('known').checked = asked.get('known') === '1';
-if (asked.get('sort')) sort = { by: asked.get('sort').replace(/^-/, ''), down: asked.get('sort').startsWith('-') };
-menus();
-draw();
+addEventListener('keydown', (e) => e.key === 'Escape' && (page ? leave() : selected && close()));
 
-const start = (asked.get('country') ?? '').toUpperCase();
+// Everything in the address except the country and view, which need the globe to be ready.
+function settings(asked) {
+  layer = layers.find((l) => l.ready && l.id === asked.get('layer')) ?? layers[0];
+  $('region').value = regions.includes(asked.get('region')) ? asked.get('region') : '';
+  $('known').checked = asked.get('known') === '1';
+  sort = { by: (asked.get('sort') ?? 'name').replace(/^-/, ''), down: (asked.get('sort') ?? '').startsWith('-') };
+  if (atlas.taxonomy.modalities[asked.get('modality')]) modality = asked.get('modality');
+  others = [...new Set((asked.get('with') ?? '').toUpperCase().split(','))].filter((k) => atlas.countries[k]).slice(0, MOST - 1);
+  menus();
+  draw();
+}
 
-others = [...new Set((asked.get('with') ?? '').toUpperCase().split(','))].filter((k) => atlas.countries[k]).slice(0, MOST - 1);
-const wanted = asked.get('view'); // read now, because choosing a country rewrites the address
-const open = (iso3) => { select(iso3); if (['profile', 'compare'].includes(wanted)) showPage(wanted); };
+function restore(asked) {
+  const country = (asked.get('country') ?? '').toUpperCase(), to = asked.get('view') ?? '';
+  const known = atlas.countries[country];
+  const next = ['modality', 'methods', 'compare'].includes(to) || (to === 'profile' && known) ? to : '';
+  if (map && !next) showTable(to === 'table'); // a page leaves whatever is underneath it alone
+  if (!next && page) showPage('');
+  if (known && country !== selected) select(country);
+  else if (!known && selected) close();
+  if (next) showPage(next);
+}
+settings(read());
+addEventListener('popstate', () => {
+  const asked = read();
+  settings(asked);
+  shown = null; // this view is already a step, so it is not added again
+  restore(asked);
+  share();
+});
 
 // Diagonal stripes, so "searched, nothing found" does not rest on colour alone.
 function stripes() {
@@ -272,16 +348,15 @@ try {
       ],
     },
     center: [30, 28], zoom: innerWidth > 720 ? 2.3 : 0.9, minZoom: 0.3, maxZoom: 6, attributionControl: false,
+    locale: { 'Map.Title': 'Globe. To open a country without a mouse, use the Country box or the table.' },
   });
   map.addControl(new NavigationControl({ showCompass: false }), 'top-left');
   map.on('styleimagemissing', (e) => e.id === 'stripes' && !map.hasImage('stripes') && map.addImage('stripes', stripes()));
-  if (asked.get('view') === 'table') showTable(true);
   map.on('load', () => {
     drawn = true;
     draw(); // the layer may have changed while loading
     if (selected) turnTo(selected);
   });
-  if (atlas.countries[start]) open(start);
   map.on('mousemove', 'land', (e) => {
     const p = e.features[0].properties, c = atlas.countries[p.iso3], tip = $('tip');
     map.getCanvas().style.cursor = c ? 'pointer' : '';
@@ -296,8 +371,7 @@ try {
   // No WebGL2: the table carries the same data.
   map = null;
   showTable(true);
-  $('view').hidden = true;
-  if (atlas.countries[start]) open(start);
+  $('to-globe').hidden = true;
 }
-if (atlas.taxonomy.modalities[asked.get('modality')]) modality = asked.get('modality');
-if (['methods', 'modality'].includes(wanted)) showPage(wanted);
+restore(read());
+write();
