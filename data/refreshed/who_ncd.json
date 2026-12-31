@@ -1,0 +1,11425 @@
+{
+ "countries": {
+  "AFG": {
+   "cardio/available": {
+    "no": [
+     "thiazide diuretics"
+    ],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin",
+     "sulphonylureas"
+    ],
+    "yes": [
+     "metformin"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "AGO": {
+   "cardio/available": {
+    "no": [
+     "beta blockers"
+    ],
+    "yes": [
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "ALB": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin",
+     "sulphonylureas"
+    ],
+    "yes": [
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "AND": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "ARE": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "ARG": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   }
+  },
+  "ARM": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "ATG": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "AUS": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "AUT": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "AZE": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "BDI": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ],
+    "yes": []
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "sulphonylureas"
+    ],
+    "yes": [
+     "insulin",
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "BEL": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "BEN": {
+   "cardio/available": {
+    "no": [
+     "statins"
+    ],
+    "yes": [
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin",
+     "sulphonylureas"
+    ],
+    "yes": [
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "BFA": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "beta blockers"
+    ],
+    "yes": [
+     "ACE inhibitors",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin",
+     "sulphonylureas"
+    ],
+    "yes": [
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "BGD": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin"
+    ],
+    "yes": [
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "BGR": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "BHR": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "BHS": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "BIH": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "BLR": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "BLZ": {
+   "cardio/available": {
+    "no": [
+     "beta blockers"
+    ],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "steroid inhalers"
+    ],
+    "yes": [
+     "bronchodilators"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "BOL": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "BRA": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   }
+  },
+  "BRB": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "BRN": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "BTN": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "BWA": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "CAF": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "sulphonylureas"
+    ],
+    "yes": [
+     "insulin",
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "CAN": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "CHE": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "CHL": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "CHN": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin"
+    ],
+    "yes": [
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "CIV": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers"
+    ],
+    "yes": [
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin",
+     "sulphonylureas"
+    ],
+    "yes": [
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "CMR": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "thiazide diuretics"
+    ],
+    "yes": [
+     "beta blockers",
+     "calcium channel blockers"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "sulphonylureas"
+    ],
+    "yes": [
+     "insulin",
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "COD": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "COG": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ],
+    "yes": []
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ],
+    "yes": []
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "COK": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting"
+    ],
+    "yes": [
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "COL": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "COM": {
+   "cardio/available": {
+    "no": [
+     "beta blockers"
+    ],
+    "yes": [
+     "ACE inhibitors",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "CPV": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "CRI": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "CUB": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "CYP": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ],
+    "yes": []
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ],
+    "yes": []
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "CZE": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "DEU": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "DJI": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ],
+    "yes": [
+     "beta blockers"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin"
+    ],
+    "yes": [
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "DMA": {
+   "cardio/available": {
+    "no": [
+     "statins"
+    ],
+    "yes": [
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "DNK": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "DOM": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "DZA": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "steroid inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "ECU": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "thiazide diuretics"
+    ],
+    "yes": [
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "ERI": {
+   "cardio/available": {
+    "no": [
+     "calcium channel blockers"
+    ],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "ESP": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "EST": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "ETH": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "FIN": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "FJI": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "FRA": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "FSM": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "GAB": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ],
+    "yes": []
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ],
+    "yes": []
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "GBR": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "GEO": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "GHA": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin"
+    ],
+    "yes": [
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "GIN": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ],
+    "yes": []
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ],
+    "yes": []
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "GMB": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "GNQ": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting"
+    ],
+    "yes": [
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "GRC": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "GRD": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "GTM": {
+   "cardio/available": {
+    "no": [
+     "ACE inhibitors",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ],
+    "yes": [
+     "statins",
+     "beta blockers"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "thrombolytic therapy"
+    ],
+    "yes": [
+     "coronary bypass or stenting"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin"
+    ],
+    "yes": [
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "GUY": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "HND": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "calcium channel blockers"
+    ],
+    "yes": [
+     "beta blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "HRV": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "HTI": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ],
+    "yes": []
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin",
+     "sulphonylureas"
+    ],
+    "yes": [
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "HUN": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "IDN": {
+   "cardio/available": {
+    "no": [
+     "beta blockers",
+     "calcium channel blockers"
+    ],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin"
+    ],
+    "yes": [
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "IND": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "steroid inhalers"
+    ],
+    "yes": [
+     "bronchodilators"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "IRL": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "IRN": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "IRQ": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "ISL": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "ISR": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "ITA": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "JAM": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "JOR": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "JPN": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "KAZ": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "KEN": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "sulphonylureas"
+    ],
+    "yes": [
+     "insulin",
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "KGZ": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ],
+    "yes": []
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators"
+    ],
+    "yes": [
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "KHM": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ],
+    "yes": []
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ],
+    "yes": []
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "KIR": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin"
+    ],
+    "yes": [
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "KNA": {
+   "cardio/available": {
+    "no": [
+     "statins"
+    ],
+    "yes": [
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "steroid inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "KOR": {
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "KWT": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "LAO": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "metformin",
+     "sulphonylureas"
+    ],
+    "yes": [
+     "insulin"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "LBN": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "LBR": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "LBY": {
+   "cardio/available": {
+    "no": [
+     "thiazide diuretics"
+    ],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "LCA": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting"
+    ],
+    "yes": [
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "LKA": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin"
+    ],
+    "yes": [
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "LTU": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "LUX": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "LVA": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "MAR": {
+   "cardio/available": {
+    "no": [
+     "beta blockers"
+    ],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "MCO": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "MDA": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "thrombolytic therapy"
+    ],
+    "yes": [
+     "coronary bypass or stenting"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "MDG": {
+   "cardio/available": {
+    "no": [
+     "beta blockers",
+     "calcium channel blockers"
+    ],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting"
+    ],
+    "yes": [
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ],
+    "yes": []
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "MDV": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "MEX": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "MHL": {
+   "cardio/available": {
+    "no": [
+     "beta blockers",
+     "calcium channel blockers"
+    ],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "sulphonylureas"
+    ],
+    "yes": [
+     "insulin",
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "MKD": {
+   "cardio/available": {
+    "no": [
+     "statins"
+    ],
+    "yes": [
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin"
+    ],
+    "yes": [
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "MLI": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers"
+    ],
+    "yes": [
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "sulphonylureas"
+    ],
+    "yes": [
+     "insulin",
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "MLT": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "MMR": {
+   "cardio/available": {
+    "no": [
+     "thiazide diuretics"
+    ],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin"
+    ],
+    "yes": [
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "MNE": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "MNG": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "MOZ": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "beta blockers"
+    ],
+    "yes": [
+     "ACE inhibitors",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "sulphonylureas"
+    ],
+    "yes": [
+     "insulin",
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "MRT": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "sulphonylureas"
+    ],
+    "yes": [
+     "insulin",
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery"
+    ],
+    "yes": [
+     "radiotherapy"
+    ]
+   }
+  },
+  "MUS": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "MWI": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin"
+    ],
+    "yes": [
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "MYS": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "NAM": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "thrombolytic therapy"
+    ],
+    "yes": [
+     "coronary bypass or stenting"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "NER": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ],
+    "yes": []
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ],
+    "yes": []
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "NGA": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "NIC": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "NIU": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "NLD": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "NOR": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "NPL": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin",
+     "sulphonylureas"
+    ],
+    "yes": [
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "NRU": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "NZL": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "OMN": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "PAK": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ],
+    "yes": []
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting"
+    ],
+    "yes": [
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ],
+    "yes": []
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "PAN": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "PER": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin"
+    ],
+    "yes": [
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "PHL": {
+   "cardio/available": {
+    "no": [
+     "ACE inhibitors",
+     "beta blockers",
+     "thiazide diuretics"
+    ],
+    "yes": [
+     "statins",
+     "calcium channel blockers"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "PLW": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting"
+    ],
+    "yes": [
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "PNG": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "POL": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "PRK": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "PRT": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "PRY": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting"
+    ],
+    "yes": [
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "QAT": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "ROU": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "RUS": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "RWA": {
+   "cardio/available": {
+    "no": [
+     "statins"
+    ],
+    "yes": [
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "SAU": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "SDN": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "SEN": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "beta blockers"
+    ],
+    "yes": [
+     "ACE inhibitors",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "SGP": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "SLB": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ],
+    "yes": []
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "sulphonylureas"
+    ],
+    "yes": [
+     "insulin",
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "SLE": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting"
+    ],
+    "yes": [
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "SLV": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "SMR": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "SOM": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "thiazide diuretics"
+    ],
+    "yes": [
+     "calcium channel blockers"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin",
+     "sulphonylureas"
+    ],
+    "yes": [
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "SRB": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "SSD": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers"
+    ],
+    "yes": [
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ],
+    "yes": []
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "STP": {
+   "cardio/available": {
+    "no": [
+     "ACE inhibitors"
+    ],
+    "yes": [
+     "statins",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "SUR": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "SVN": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "SWE": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "SWZ": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers"
+    ],
+    "yes": [
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "SYC": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting"
+    ],
+    "yes": [
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "SYR": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "TCD": {
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "TGO": {
+   "cardio/available": {
+    "no": [
+     "calcium channel blockers"
+    ],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin"
+    ],
+    "yes": [
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "THA": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "TJK": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ],
+    "yes": []
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ],
+    "yes": []
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "TKM": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "TLS": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting"
+    ],
+    "yes": [
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "sulphonylureas"
+    ],
+    "yes": [
+     "insulin",
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "TON": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting"
+    ],
+    "yes": [
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "TTO": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis"
+    ],
+    "yes": [
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "TUN": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [
+     "sulphonylureas"
+    ],
+    "yes": [
+     "insulin",
+     "metformin"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "TUR": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "TUV": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "TZA": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "UGA": {
+   "cardio/available": {
+    "no": [
+     "calcium channel blockers"
+    ],
+    "yes": [
+     "ACE inhibitors",
+     "beta blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [
+     "sulphonylureas"
+    ],
+    "yes": [
+     "insulin",
+     "metformin"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "steroid inhalers"
+    ],
+    "yes": [
+     "bronchodilators"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "UKR": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "URY": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "USA": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "UZB": {
+   "cardio/available": {
+    "no": [
+     "statins"
+    ],
+    "yes": [
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "steroid inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "VCT": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting"
+    ],
+    "yes": [
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "VEN": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "VNM": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "beta blockers",
+     "thiazide diuretics"
+    ],
+    "yes": [
+     "ACE inhibitors",
+     "calcium channel blockers"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "metabolic/available": {
+    "no": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ],
+    "yes": []
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "VUT": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting"
+    ],
+    "yes": [
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "cancer surgery",
+     "radiotherapy"
+    ],
+    "yes": []
+   }
+  },
+  "WSM": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting"
+    ],
+    "yes": [
+     "thrombolytic therapy"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [
+     "radiotherapy"
+    ],
+    "yes": [
+     "cancer surgery"
+    ]
+   }
+  },
+  "YEM": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ],
+    "yes": []
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ],
+    "yes": []
+   },
+   "haem_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "bone marrow transplantation"
+    ]
+   },
+   "metabolic/available": {
+    "no": [
+     "sulphonylureas"
+    ],
+    "yes": []
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "dialysis",
+     "kidney transplantation"
+    ],
+    "yes": []
+   },
+   "resp/available": {
+    "no": [
+     "bronchodilators",
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": []
+   }
+  },
+  "ZAF": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "statins",
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [],
+    "yes": [
+     "coronary bypass or stenting",
+     "thrombolytic therapy"
+    ]
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators",
+     "steroid inhalers"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "ZMB": {
+   "cardio/available": {
+    "no": [],
+    "yes": [
+     "ACE inhibitors",
+     "beta blockers",
+     "calcium channel blockers",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "thrombolytic therapy"
+    ],
+    "yes": [
+     "coronary bypass or stenting"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [],
+    "yes": [
+     "retinal photocoagulation"
+    ]
+   },
+   "renal/deliverable": {
+    "no": [],
+    "yes": [
+     "dialysis",
+     "kidney transplantation"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  },
+  "ZWE": {
+   "cardio/available": {
+    "no": [
+     "statins",
+     "beta blockers",
+     "calcium channel blockers"
+    ],
+    "yes": [
+     "ACE inhibitors",
+     "thiazide diuretics"
+    ]
+   },
+   "cardio/deliverable": {
+    "no": [
+     "coronary bypass or stenting"
+    ],
+    "yes": [
+     "thrombolytic therapy"
+    ]
+   },
+   "haem_onc/deliverable": {
+    "no": [
+     "bone marrow transplantation"
+    ],
+    "yes": []
+   },
+   "metabolic/available": {
+    "no": [],
+    "yes": [
+     "insulin",
+     "metformin",
+     "sulphonylureas"
+    ]
+   },
+   "ophth/deliverable": {
+    "no": [
+     "retinal photocoagulation"
+    ],
+    "yes": []
+   },
+   "renal/deliverable": {
+    "no": [
+     "kidney transplantation"
+    ],
+    "yes": [
+     "dialysis"
+    ]
+   },
+   "resp/available": {
+    "no": [
+     "steroid inhalers",
+     "budesonide-formoterol inhalers"
+    ],
+    "yes": [
+     "bronchodilators"
+    ]
+   },
+   "solid_onc/deliverable": {
+    "no": [],
+    "yes": [
+     "cancer surgery",
+     "radiotherapy"
+    ]
+   }
+  }
+ },
+ "data_as_of": "2021",
+ "retrieved_at": "2026-12-31T17:19:38Z",
+ "source_id": "who_ncd"
+}
