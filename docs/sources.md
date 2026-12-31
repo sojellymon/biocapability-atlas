@@ -45,6 +45,7 @@
 | Development bank, CHAI and South Centre reports | That a country has local medicine or vaccine makers, as reported | Products, stage or scale unless the summary says so |
 | Transplant activity survey (LABMT, 12 countries) | Blood stem cell transplants done in 2022 | Use for blood cancers alone, or access since |
 | Government news and agencies (Brazil, Argentina, Chile, Peru) | What the body says it opened, made or delivered | Independent confirmation |
+| National medicine registers and market reports (Kosovo, Bosnia and Herzegovina, Moldova) | That a regulator names or counts domestic makers | Scale, dosage form unless stated, or current output |
 | BACI trade data (CEPII) | Value and weight of pharma goods crossing borders, by partner and year, reconciled by CEPII from UN Comtrade reports | Manufacturing, availability or doses. Exports can include goods made elsewhere and passed through, and national figures can differ widely |
 | World Bank population | People per country, to scale trial counts | Anything about capability |
 | WHO service coverage index | General health-system context | Specialist or biotech capability |
