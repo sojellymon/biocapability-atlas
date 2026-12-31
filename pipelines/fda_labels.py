@@ -29,6 +29,7 @@ PLASMA = 'openfda.product_type.exact:"PLASMA DERIVATIVE"'
 INJECTED = ("openfda.route.exact:(INTRAVENOUS OR SUBCUTANEOUS OR INTRAMUSCULAR OR INTRAVITREAL OR INTRATHECAL OR EPIDURAL OR INTRADERMAL "
             'OR "INTRA-ARTICULAR" OR INFILTRATION OR PERINEURAL)')
 PHRASES = {"commercial_dp": ("made in", "manufactured in"), "commercial_ds": ("product of",)}
+PACKAGING = ("bags made in", "bag made in", "containers made in")  # says where the bag was made, not the medicine
 SKIP = {"GEO", "JEY"}  # Georgia is also a US state, Jersey is also New Jersey
 SPELLINGS = {
     "GBR": ["united kingdom", "uk", "u.k.", "great britain", "england", "scotland", "wales", "northern ireland"],
@@ -71,7 +72,13 @@ def spellings(iso3: str) -> list[str]:
 
 def search(places: list[str], phrases: Iterable[str], start: str, extra: str = "") -> str:
     said = " OR ".join(f'"{p} {s}"' for p in phrases for s in places)
-    return f"{KINDS} AND ({said}) AND effective_time:[{start} TO 30000101]" + (f" AND {extra}" if extra else "")
+    packaging = " OR ".join(f'"{p}"' for p in PACKAGING)
+    return f"{KINDS} AND ({said}) AND NOT ({packaging}) AND effective_time:[{start} TO 30000101]" + (f" AND {extra}" if extra else "")
+
+
+def naming(medicines: Iterable[str]) -> str:
+    """Limits a search to labels for these medicines, so a record's link shows the ones it names."""
+    return "openfda.generic_name:(" + " OR ".join('"' + plain(m).replace('"', "") + '"' for m in medicines) + ")"
 
 
 def ask(query: str, **more: str | int) -> dict:

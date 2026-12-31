@@ -7,10 +7,12 @@ from collections import defaultdict
 from datetime import date
 from urllib.parse import urlencode
 
+import ema_sites
+import fda_labels
 import insight
 import overview
 from common import REFRESHED, ROOT, now, rows, taxonomy
-from fda_labels import PHRASES, URL, search, spellings
+from fda_labels import PHRASES, URL, naming, search, spellings
 
 OUT = ROOT / "web" / "public" / "data" / "atlas.json"
 ISO_DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
@@ -43,12 +45,33 @@ def coverage(c: dict, min_trials: int) -> list[str]:
     """Themes with enough data to describe. Measures how much is known, never how capable a country is."""
     recorded = {key.split("/")[0] for key, cell in c.get("cells", {}).items() if cell["evidence"]}
     has = {
-        "regulator": bool(c["regulatory"]),
+        "regulator": bool(c["regulatory"] or c.get("transitional")),
         "research": c.get("trials", {}).get("total", 0) >= min_trials,
         "manufacturing": "modality" in recorded or bool(c.get("decrs", {}).get("sites")),
         "treatment": "treatment" in recorded,
     }
     return [t for t in THEMES if has[t]]
+
+
+TRANSITIONAL_UNTIL = date(2027, 3, 31)  # WHO's own end date for its transitional list; the build stops using it then
+
+
+def transitional(table: list[dict], today: date) -> dict[str, dict]:
+    """Regulators on WHO's transitional list. A label only: it feeds no band."""
+    return {} if today > TRANSITIONAL_UNTIL else {r["iso3"]: {k: r[k] for k in ("authority", "source_id")} for r in table}
+
+
+# Which entries the automatic scans can fill. A missing record there means a scan found nothing, not that nothing looked.
+def scans() -> dict[str, list[str]]:
+    out: dict[str, list[str]] = defaultdict(list)
+    special = [*fda_labels.NAMES, "plasma"]
+    for item, axis in [(i, a) for a in PHRASES for i in special] + [("sm_api", "commercial_ds"), ("sm_dp", "commercial_dp"), ("fillfinish", "commercial_dp")]:
+        out[f"modality/{item}/{axis}"].append("openfda_labels")
+    for item in [i for i, *_ in ema_sites.RULES] + [i for also in ema_sites.ALSO.values() for i in also]:
+        out[f"modality/{item}/commercial_ds"].append("ema_sites")
+    for key in ("vaccine/commercial_dp", "sm_api/commercial_ds", "peptide/commercial_ds", "peptide/commercial_dp", "sm_dp/commercial_dp", "fillfinish/commercial_dp"):
+        out[f"modality/{key}"].append("who_pq")
+    return dict(sorted(out.items()))
 
 
 EMA_PAGE = "https://www.ema.europa.eu/en/medicines/download-medicine-data"
@@ -128,7 +151,7 @@ def fda_label_evidence(snap: dict) -> list[dict]:
         for key, found in cells.items():
             item, axis = key.split("/")
             n = found["medicines"]
-            query = urlencode({"search": search(spellings(iso3), PHRASES[axis], snap["from"]), "limit": 5})
+            query = urlencode({"search": search(spellings(iso3), PHRASES[axis], snap["from"], naming(found["examples"])), "limit": 5})
             out.append({
                 "iso3": iso3, "dimension": "modality", "item": item, "axis": axis, "evidence_class": "proxy",
                 "source_id": snap["source_id"], "record_url": f"{URL}?{query}", "record_date": snap["data_as_of"], "reviewed_on": "",
@@ -228,6 +251,8 @@ def build(today: date) -> dict:
     region = {r["iso3"]: r["region"] for r in places}
     sources = by_source_id(rows("sources.csv"))
     evidence, searched, regulatory = rows("evidence.csv"), rows("searched.csv"), rows("regulatory.csv")
+    listed_interim = rows("transitional.csv")
+    interim = transitional(listed_interim, today)
 
     refreshed = {}
     for key in ("trials", "trends", "population", "uhc", "decrs", "openalex"):
@@ -241,6 +266,9 @@ def build(today: date) -> dict:
             snapshots[name] = json.loads(path.read_text(encoding="utf-8"))
             evidence = evidence + to_evidence(snapshots[name])
     validate(evidence, searched, regulatory, tax, set(countries), sources)
+    for r in listed_interim:
+        if r["iso3"] not in countries or sources.get(r["source_id"], {}).get("status") != "live":
+            raise SystemExit(f"{row_label('transitional', r)}: unknown country or source not live")
     for name, snap in snapshots.items():
         if snap and sources.get(snap["source_id"], {}).get("status") != "live":
             raise SystemExit(f"{name}.json: source {snap['source_id']!r} is not live")
@@ -273,6 +301,8 @@ def build(today: date) -> dict:
                 if (iso3, key) in looked:
                     cell["searched_on"] = looked[iso3, key]
                 c["cells"][key] = cell
+        if iso3 in interim:
+            c["transitional"] = interim[iso3]
         c["coverage"] = coverage(c, tax["coverage_min_trials"])
         out[iso3] = c
 
@@ -287,6 +317,7 @@ def build(today: date) -> dict:
         c["profile"] = insight.profile(c, avg, tax, ema.get(iso3), years, typ)
 
     as_of = {r["source_id"]: r["data_as_of"] for r in regulatory}
+    as_of |= {r["source_id"]: r["data_as_of"] for r in listed_interim if interim}
     as_of |= {s["source_id"]: s["data_as_of"] for s in snapshots.values() if s}
     for e in evidence:
         as_of[e["source_id"]] = max(as_of.get(e["source_id"], ""), e["record_date"]) or "undated"
@@ -296,6 +327,7 @@ def build(today: date) -> dict:
         "changes": rows("changes.csv"),
         "sources": {k: {"name": v["name"], "url": v["url"], "cadence": v["cadence"], "data_as_of": as_of.get(k, "")}
                     for k, v in sources.items() if v["status"] == "live"},
+        "scans": {"sources": scans(), "not_covered": {"openfda_labels": sorted(fda_labels.SKIP)}},
         "average": avg,
         "typical": typ,
         "trend_years": years,

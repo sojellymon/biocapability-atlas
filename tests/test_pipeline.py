@@ -188,6 +188,27 @@ class Profile(unittest.TestCase):
         self.assertEqual(insight.certainty(c, self.TAX)["status"], "none")
         self.assertIn("EU-wide", insight.treatment(c, self.TAX, {"total": 5})["lines"][0][0])
 
+    def test_older_treatment_records_are_counted_apart(self):
+        old = ev("proxy", "who_ncd", "2021-12-31") | {"lapsed": True}
+        cells = {"treatment/cardio/available": {"tier": "T3", "evidence": [old]}}
+        got = insight.treatment(country(cells=cells), self.TAX, None)
+        self.assertEqual((got["status"], got["headline"], got["current"], got["older"]), ("thin", "Older evidence only", 0, 1))
+        self.assertIn("2021 survey", got["note"])
+        self.assertEqual(insight.treatment(country(cells=cells), self.TAX, {"total": 5})["headline"], "EU-wide approvals; older local evidence")
+        cells["treatment/infect/available"] = {"tier": "T3", "evidence": [ev("proxy") | {"lapsed": False}]}
+        cells["treatment/renal/available"] = {"tier": "T3", "evidence": [ev("proxy", when="") | {"lapsed": False}]}
+        got = insight.treatment(country(cells=cells), self.TAX, None)
+        self.assertEqual((got["current"], got["older"]), (1, 2), "an undated record is not current")
+        self.assertIn("Current evidence for 1 of", got["headline"])
+
+    def test_the_transitional_list_is_a_label_of_its_own(self):
+        c = {"name": "Z", "regulatory": [], "transitional": {"authority": "Agency", "source_id": "who_twla"}}
+        self.assertEqual(insight.regulator(c)["headline"], "On WHO's transitional list")
+        self.assertEqual(insight.regulator({"name": "Z", "regulatory": []})["headline"], "Not on a WHO list")
+        table = [{"iso3": "BRA", "authority": "ANVISA", "source_id": "who_twla", "data_as_of": "2025-12"}]
+        self.assertEqual(list(build.transitional(table, date(2027, 3, 31))), ["BRA"])
+        self.assertEqual(build.transitional(table, date(2027, 4, 1)), {}, "WHO's list ends on 31 March 2027")
+
     def test_trials_and_empty_searches_are_not_manufacturing(self):
         c = country(500, 1, cells={"modality/vaccine/commercial_dp": {"tier": "T0", "evidence": []}})
         answer = insight.manufacturing(c, self.TAX)
@@ -517,6 +538,8 @@ class FdaLabels(unittest.TestCase):
     def test_search_terms(self):
         self.assertEqual(fda_labels.since(date(2026, 12, 31)), "20241201")
         self.assertEqual(fda_labels.plain("Türkiye"), "turkiye")
+        self.assertIn('NOT ("bags made in"', fda_labels.search(["x"], ["made in"], "20241201"))
+        self.assertEqual(fda_labels.naming(["Avelumab"]), 'openfda.generic_name:("avelumab")')
         self.assertIn('"product of ireland"', fda_labels.search(fda_labels.spellings("IRL"), ["product of"], "20241201"))
 
     def test_labels_are_proxies_and_never_touch_treatment(self):
@@ -553,6 +576,12 @@ class Uhc(unittest.TestCase):
 class Build(unittest.TestCase):
     def test_repository_data_builds(self):
         atlas = build.build(TODAY)
+        brazil = atlas["countries"]["BRA"]
+        self.assertEqual((brazil["regulatory"], brazil["transitional"]["authority"], "regulator" in brazil["overview"]["themes"]), ([], "ANVISA", False))
+        self.assertEqual(atlas["scans"]["sources"]["modality/mab_mamm/commercial_ds"], ["openfda_labels", "ema_sites"])
+        self.assertNotIn("modality/radio/commercial_dp", atlas["scans"]["sources"])
+        items = atlas["taxonomy"]["modalities"]
+        self.assertTrue(all(k.split("/")[1] in items for k in atlas["scans"]["sources"]))
         self.assertIn("MHRA", [r["authority"] for r in atlas["countries"]["GBR"]["regulatory"]])
         self.assertNotIn("ihme_gbd", atlas["sources"])
         self.assertTrue(all(c["region"] for c in atlas["countries"].values()))

@@ -27,7 +27,7 @@ Nobody has to review a record. `reviewed_on` is an optional note that the owner 
 | T2 | Likely | An official record past its shelf life, or two in-date records from different sources |
 | T3 | Signal | Any other evidence: a single proxy or announcement, or undated or lapsed records |
 | T0 | No public evidence | Logged in `searched.csv`, nothing found |
-| NA | Not assessed | Nobody has looked |
+| NA | Not assessed | No record, and no search by hand logged. Where an automatic scan covers the entry, the sidebar says it found nothing (`scans` in `build.py`) |
 
 Confidence is high for a T1 record up to 12 months old, medium for an older T1 and for T2, and low for T3.
 
@@ -41,7 +41,7 @@ The globe's evidence coverage layer counts how many of four themes have data for
 
 | Theme | Has data when |
 |---|---|
-| Regulator | The country is on a WHO list |
+| Regulator | The country is on a WHO list, the transitional one included |
 | Research | At least 20 open drug and biologic trials (`coverage_min_trials` in `taxonomy.json`) |
 | Manufacturing | At least one manufacturing record, or one US-registered site |
 | Treatment | At least one treatment record; for EU and EEA countries this includes the shared EMA approvals |
@@ -49,6 +49,8 @@ The globe's evidence coverage layer counts how many of four themes have data for
 ## The five globe layers
 
 Regulatory standing, drug and biologic trials, manufacturing evidence, treatment evidence, and evidence coverage. The manufacturing layer shows one modality at a time. Its "Any stage" view takes the highest tier across the four stages of that modality. Treatment has no such view, because approved, available and deliverable are separate questions. Other figures, such as US-registered sites and health service coverage, are in the country panel.
+
+Regulatory standing has five steps: WHO-Listed Authority, maturity level 4, maturity level 3, transitional list only, and none. WHO's transitional list (`transitional.csv`) holds regulators recognised under its earlier schemes and not yet evaluated. It is shown as a label and never feeds a band. WHO says the list is valid until 31 March 2027, and the build ignores it after that date.
 
 ## Research activity
 
@@ -79,7 +81,7 @@ The Overview map groups countries into five broad bands: Leading, Strong, Establ
 |---|---|---|
 | R&D | 35 | The mean of two steps: open drug and biologic trials (20, 100, 500, 2,000) and OpenAlex articles on the tracked modalities (20, 100, 400, 1,500) |
 | Manufacturing | 35 | The higher of two steps: modalities with the country's own records (0.5, 1.5, 3, 5) and US-registered sites (1, 10, 50, 150). A modality resting only on signals counts half |
-| Regulator | 15 | WHO-Listed Authority or maturity level 4: 4. Maturity level 3: 3 |
+| Regulator | 15 | WHO-Listed Authority or maturity level 4: 4. Maturity level 3: 3. The transitional list gives no step |
 | Health service coverage | 15 | WHO's service coverage index: 1 below 40, then 2, 3 and 4 from 40, 60 and 80 |
 
 The weighted mean of the steps is cut at 1.5, 2.0, 2.8 and 3.4.
@@ -104,7 +106,7 @@ Every country gets the same seven questions in the same order. The country sideb
 | What stands out? | 20 trials in all, then at least 10 trials in the area or modality and 1.5 times its average share |
 | Which way is research moving? | 20 trials started in the first three of the ten years |
 | What is made here? | One manufacturing record or US-registered site |
-| What can patients get? | One treatment record, or EU-wide approvals |
+| What can patients get? | One treatment record in date, or EU-wide approvals. Areas resting only on undated or lapsed records, such as WHO's 2021 survey, are counted apart as older evidence |
 | How sure are we? | Always answered |
 
 Rates (industry share, phases, trials per million, trend) are compared with the typical country: the median of the countries in the same region that have enough trials for that rate. Each country counts once, so China or the United States cannot set the mark. A region needs 5 such countries (`region_countries`); North America and South Asia have fewer, so they use the median worldwide. The comparison page always uses the worldwide median. Shares by area and modality are still set against every country's listings pooled, where a trial in ten countries counts ten times. "Stands out" is about the mix of a country's trials, not their number. The minimum is `coverage_min_trials`; the other thresholds are in `profile_rules` in `taxonomy.json`.

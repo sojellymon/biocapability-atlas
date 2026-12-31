@@ -13,6 +13,7 @@
 | Source | Proves | Does not prove |
 |---|---|---|
 | WHO-Listed Authorities; ML3 and ML4 lists | Regulator standing, by product scope | Any manufacturing or treatment capability |
+| WHO transitional list | That WHO recognised a regulator under an earlier scheme | That it is a WHO-Listed Authority, or has passed the newer evaluation |
 | MHRA-GMDP, EudraGMDP | Licensed manufacturing activity | Capacity, utilisation, often the exact modality |
 | Egyptian Drug Authority reports | Licensed or inspected manufacturing activity in Egypt | Capacity; often the exact modality, or whether supply is clinical or commercial |
 | FDA DECRS | How many sites in a country are registered with FDA to make drugs or APIs for the US | Modality, scale, FDA approval, or sites that do not supply the US |

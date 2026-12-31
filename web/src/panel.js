@@ -31,7 +31,7 @@ function band(atlas, c) {
   const credit = (t, x) => (x.raised && c.population ? `. Raised for size: ${raised[t](x)} per million people` : '');
   const without = o.without_searches;
   const searched = without === undefined ? '' : `<p class="muted">This band relies on records found by extra searching, which some countries have had more of. Without them ${without === null ? 'there would not be enough evidence for a band' : `it would be ${esc(rules.bands[without])}`}.</p>`;
-  const lines = Object.entries(rules.labels).map(([t, label]) => `<div><dt>${esc(label)}</dt><dd>${o.themes[t] ? `<strong>${level(o.themes[t].step)}</strong>: ${why[t](o.themes[t])}${credit(t, o.themes[t])}` : `<span class="muted">${t === 'regulator' ? 'Not on a WHO list, so left out' : 'Not enough evidence'}</span>`}</dd></div>`).join('');
+  const lines = Object.entries(rules.labels).map(([t, label]) => `<div><dt>${esc(label)}</dt><dd>${o.themes[t] ? `<strong>${level(o.themes[t].step)}</strong>: ${why[t](o.themes[t])}${credit(t, o.themes[t])}` : `<span class="muted">${t === 'regulator' ? (c.transitional ? 'On WHO’s transitional list only, so left out' : 'Not on a WHO list, so left out') : 'Not enough evidence'}</span>`}</dd></div>`).join('');
   return `<section class="band"><p class="headline${o.band == null ? ' quiet' : ''}">${esc(rules.bands[o.band] ?? 'Not enough evidence')}</p>
     <p class="muted">${o.band == null ? `${esc(o.why)} This is a gap in the evidence, not a finding of weakness.` : `One of five broad bands, from ${esc(rules.bands[4])} to ${esc(rules.bands[0])}. What put it there:`}</p><dl>${lines}</dl>${searched}
     <p class="cite">Data as of ${esc(asOf(atlas, OVERVIEW))}. The Methods page gives the rules.</p></section>`;
@@ -62,7 +62,15 @@ function research(atlas, c, layer) {
 }
 
 // Records on one modality or area, at the stage or for the question chosen.
-function evidence(atlas, c, layer) {
+const SCANS = { openfda_labels: 'US drug labels', ema_sites: 'EMA product documents', who_pq: 'WHO’s prequalification lists' };
+// The automatic scans that would have filled these entries, had they found a maker.
+function scanned(atlas, iso3, item, stages) {
+  const { sources, not_covered: skip } = atlas.scans ?? { sources: {}, not_covered: {} };
+  const ids = new Set(stages.flatMap((a) => sources[`${item}/${a}`] ?? []));
+  return Object.keys(SCANS).filter((id) => ids.has(id) && !skip[id]?.includes(iso3)).map((id) => SCANS[id]);
+}
+
+function evidence(atlas, c, layer, iso3) {
   const { taxonomy: tax } = atlas;
   const [dim, item] = layer.item.split('/');
   const made = dim === 'modality';
@@ -74,8 +82,9 @@ function evidence(atlas, c, layer) {
   const dates = held.flatMap((a) => cell(a).evidence.map((e) => e.record_date)).filter(Boolean).sort();
   const known = Object.keys(items).filter((i) => i !== item && Object.keys(axes).some((a) => cell(a, i)?.evidence.length));
   const active = c.activity?.[layer.item];
+  const scans = scanned(atlas, iso3, layer.item, none);
   return `${held.map((a) => `<section><h3>${esc(axes[a])}</h3><p>${chip(tax, cell(a).tier, null, cell(a).shared)}</p><p class="muted">${esc(tax.tiers[cell(a).tier].meaning)}.</p>${recordList(tax, cell(a))}</section>`).join('')}
-    ${none.length ? `<${held.length ? 'p' : 'p class="headline"'}>${held.length ? `Not assessed: ${esc(names(none))}.` : 'Not assessed yet'}</p>${held.length ? '' : `<p>Nobody has looked for records on this here${layer.axis === 'any' ? '' : `, for ${esc(names(none))}`}. This is a gap in this site, not a finding about the country.</p>`}` : ''}
+    ${none.length ? `<${held.length ? 'p' : 'p class="headline"'}>${held.length ? `Not assessed: ${esc(names(none))}.` : 'Not assessed yet'}</p>${held.length ? '' : `<p>${scans.length ? `The automatic scan of ${esc(new Intl.ListFormat('en-GB').format(scans))} names no maker here. That is weak evidence, because many makers do not appear in those sources. ` : ''}No search by hand is logged${layer.axis === 'any' ? '' : ` for ${esc(names(none))}`}. This is a gap in this site, not a finding about the country.</p>`}` : ''}
     ${rest.some((a) => cell(a)) ? `<h3>${made ? 'Other stages' : 'Other questions'}</h3><ul class="picks">${rest.filter((a) => cell(a)).map((a) => `<li><button class="link" data-axis="${esc(a)}">${esc(axes[a])}</button> ${chip(tax, cell(a).tier, null, cell(a).shared)}</li>`).join('')}</ul>` : ''}
     ${dates.length ? `<p class="cite">Data as of ${esc(day(dates[0]))}${dates[0] === dates.at(-1) ? '' : ` to ${esc(day(dates.at(-1)))}`}, by record.</p>` : `<p class="cite">Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}.</p>`}
     <h3>Alongside</h3>
@@ -93,14 +102,14 @@ function coverage(atlas, c) {
     ${c.profile ? `<h3>How sure are we?</h3>${answer(atlas, c, 'certainty')}` : ''}`;
 }
 
-function detail(atlas, c, layer) {
-  if (layer.theme === 'manufacturing' || layer.theme === 'treatment') return evidence(atlas, c, layer);
+function detail(atlas, c, layer, iso3) {
+  if (layer.theme === 'manufacturing' || layer.theme === 'treatment') return evidence(atlas, c, layer, iso3);
   if (layer.theme === 'trials' && layer.item !== 'all') return research(atlas, c, layer);
   if (layer.theme === 'coverage') return coverage(atlas, c);
   if (!c.profile) return '<p>The country summary arrives with the next data build.</p>';
   if (layer.theme === 'regulatory') {
     const near = Object.values(atlas.countries).filter((x) => c.region && x.region === c.region);
-    return `${answer(atlas, c, 'regulator')}${near.length ? `<h3>In this region</h3><p>${near.filter((x) => x.regulatory.length).length} of ${near.length} countries and territories have a regulator on a WHO list.<span class="cite">${esc(c.region)}. WHO lists, data as of ${esc(asOf(atlas, ['who_wla', 'who_ml']))}</span></p>` : ''}`;
+    return `${answer(atlas, c, 'regulator')}${near.length ? `<h3>In this region</h3><p>${near.filter((x) => x.regulatory.length).length} of ${near.length} countries and territories have a WHO-Listed Authority or a regulator at maturity level 3 or 4.<span class="cite">${esc(c.region)}. WHO lists, data as of ${esc(asOf(atlas, ['who_wla', 'who_ml']))}</span></p>` : ''}`;
   }
   if (layer.theme === 'trials') return `${answer(atlas, c, 'research')}<h3>What stands out?</h3>${answer(atlas, c, 'focus')}<h3>Which way is research moving?</h3>${answer(atlas, c, 'trend')}`;
   return summary(atlas, c);
@@ -111,7 +120,7 @@ export function renderPanel(el, atlas, iso3, layer, { onClose, onProfile, onComp
   const stage = layer.axis && layer.axis !== 'any' ? `, ${layer.theme === 'treatment' ? layer.axisLabel.toLowerCase() : layer.axisLabel}` : '';
   const title = { regulatory: 'Regulatory standing', coverage: 'Evidence coverage', trials: layer.item === 'all' ? 'Drug and biologic trials' : `Trials: ${layer.itemLabel}`, manufacturing: `Manufacturing: ${layer.itemLabel}${stage}`, treatment: `Treatment: ${layer.itemLabel}${stage}` }[layer.theme];
   el.innerHTML = `<header><h2>${esc(c.name)}</h2><button id="close">Close</button></header>
-    ${title ? `<p class="subject">${esc(title)}</p>` : ''}${detail(atlas, c, layer)}
+    ${title ? `<p class="subject">${esc(title)}</p>` : ''}${detail(atlas, c, layer, iso3)}
     <p class="actions"><button id="full">Full profile and records</button> <button id="versus">Compare</button></p>`;
   el.hidden = false;
   el.scrollTop = 0;
