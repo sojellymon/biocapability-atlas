@@ -12,7 +12,8 @@
   <header>
     <h1>BioCapability Atlas</h1>
     <label>Colour by <select id="layer"></select></label>
-    <label>Country <input id="search" list="names" placeholder="Type a name" autocomplete="off"></label>
+    <label>Country <input id="search" list="names" placeholder="Type a name" autocomplete="off" aria-describedby="miss"></label>
+    <span id="miss" role="status"></span>
     <datalist id="names"></datalist>
     <button id="view" aria-pressed="false">Table</button>
   </header>

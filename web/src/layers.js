@@ -1,8 +1,10 @@
+import { day } from './panel.js';
+
 // Each layer maps a country to a colour, a legend and a plain-words value.
-// Ramp steps are validated for the dark surface; the lightest means most.
-const RAMP = ['#1757ac', '#338ced', '#9dc8f7'];
-const NONE = '#33454f';
-const EMPTY = '#6b7d86'; // searched, nothing found
+// The lightest means most. Every step has at least 3:1 contrast with NONE.
+const RAMP = ['#4a8ae0', '#8abcf5', '#dcebfd'];
+const NONE = '#2b3b44';
+export const HATCH = '#8fa3ad'; // stripes over NONE: searched, nothing found
 
 function regulatory(c) {
   const has = (s) => c.regulatory.some((r) => r.status === s);
@@ -16,11 +18,11 @@ function byThirds(atlas, get) {
   return { cuts, bin: (x) => (x == null ? -1 : x < cuts[0] ? 0 : x < cuts[1] ? 1 : 2), max: v.at(-1) };
 }
 
-function numeric(atlas, id, label, get, unit, note, empty) {
+function numeric(atlas, id, label, get, unit, note, empty, asOf) {
   const t = byThirds(atlas, get);
   const f = (n) => n.toLocaleString('en-GB');
   return {
-    id, label, ready: !!t,
+    id, label, asOf, ready: !!t,
     bin: (c) => (t ? t.bin(get(c)) : -1),
     text: (c) => (get(c) == null ? empty : `${f(get(c))} ${unit}`),
     legend: t && [[2, `${f(t.cuts[1])} to ${f(t.max)}`], [1, `${f(t.cuts[0])} to ${f(t.cuts[1] - 1)}`], [0, `Under ${f(t.cuts[0])}`], [-1, empty]],
@@ -37,7 +39,7 @@ function research(atlas) {
       const get = (c) => c.activity?.[`${dim}/${item}`];
       return {
         id: `research/${dim}/${item}`, label: `${label}: research activity`, option: label, group,
-        ready: Object.values(atlas.countries).some(get),
+        asOf: day(atlas.sources.ctgov?.data_as_of), ready: Object.values(atlas.countries).some(get),
         bin: (c) => get(c)?.band ?? -1,
         text: (c) => (get(c) ? `${bands[get(c).band].label}: ${get(c).trials.toLocaleString('en-GB')} open trial${get(c).trials === 1 ? '' : 's'}` : 'None listed'),
         legend: [...[2, 1, 0].map((b) => [b, `${bands[b].label}: ${range(b)} open trials`]), [-1, 'None listed']],
@@ -57,7 +59,7 @@ function evidence(atlas) {
     const shared = Object.values(atlas.countries).some((c) => c.cells?.[key]?.shared);
     const tier = (c) => c.cells?.[key]?.tier ?? 'NA';
     return {
-      id: `evidence/${key}`, label: `${name}: evidence`, option: name, group: dim === 'modality' ? 'Manufacturing evidence' : 'Treatment evidence', ready: true,
+      id: `evidence/${key}`, label: `${name}: evidence`, option: name, group: dim === 'modality' ? 'Manufacturing evidence' : 'Treatment evidence', asOf: recordDates(atlas, key), ready: true,
       bin: (c) => bins[tier(c)], text: (c) => `${tiers[tier(c)].label}${c.cells?.[key]?.shared ? ', EU-wide approval' : ''}`,
       legend: Object.keys(bins).map((t) => [bins[t], tiers[t].label]),
       note: `Tiers come from the type, age and number of records. Open a country to read them.${shared ? ' The 30 EU and EEA countries share one approval system, so they show the same result. Other regulators are mostly not covered yet.' : ''}`,
@@ -65,24 +67,32 @@ function evidence(atlas) {
   });
 }
 
+// Dates of the records behind one evidence layer.
+function recordDates(atlas, key) {
+  const d = Object.values(atlas.countries).flatMap((c) => c.cells?.[key]?.evidence ?? []).map((e) => e.record_date).filter(Boolean).sort();
+  return !d.length ? 'no dated records' : d[0] === d.at(-1) ? day(d[0]) : `${day(d[0])} to ${day(d.at(-1))}, by record`;
+}
+
 export function makeLayers(atlas) {
+  const asOf = (id) => day(atlas.sources[id]?.data_as_of) || 'not loaded';
   const words = { 2: 'WHO-Listed Authority', 1: 'WHO maturity level 4', 0: 'WHO maturity level 3', '-1': 'On neither WHO list' };
   return [
     {
       id: 'regulatory', label: 'Regulatory standing', ready: true,
+      asOf: `${asOf('who_wla')} (WHO-Listed Authorities), ${asOf('who_ml')} (maturity levels)`,
       bin: regulatory, text: (c) => words[regulatory(c)],
       legend: [2, 1, 0, -1].map((b) => [b, words[b]]),
       note: 'Shows the first match, top to bottom. The two lists use separate frameworks, and absence from both is not a finding of weakness.',
     },
     numeric(atlas, 'trials', 'Open drug and biologic trials', (c) => c.trials?.total || null, 'open trials',
-      'Trials testing a drug, biologic, gene therapy or combination product. Countries split into three equal groups. ClinicalTrials.gov only, which leans towards the US.', 'None listed'),
+      'Trials testing a drug, biologic, gene therapy or combination product. Countries split into three equal groups. ClinicalTrials.gov only, which leans towards the US.', 'None listed', asOf('ctgov')),
     numeric(atlas, 'uhc', 'Health service coverage', (c) => c.uhc?.value ?? null, 'out of 100',
-      'WHO index of essential services. Context, not biotech capability.', 'No figure'),
+      'WHO index of essential services. Context, not biotech capability.', 'No figure', asOf('who_uhc')),
     numeric(atlas, 'decrs', 'US-registered manufacturing sites', (c) => c.decrs?.sites ?? null, 'registered site(s)',
-      'Sites registered with FDA to supply the US. Shows no modality and is not FDA approval. Sites serving only other markets are not counted.', 'None listed'),
+      'Sites registered with FDA to supply the US. Shows no modality and is not FDA approval. Sites serving only other markets are not counted.', 'None listed', asOf('fda_decrs')),
     ...evidence(atlas),
     ...research(atlas),
   ];
 }
 
-export const colour = (bin) => (bin === -2 ? EMPTY : bin < 0 ? NONE : RAMP[bin]);
+export const colour = (bin) => (bin < 0 ? NONE : RAMP[bin]);
