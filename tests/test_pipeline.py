@@ -17,6 +17,7 @@ import decrs  # noqa: E402
 import download  # noqa: E402
 import ema  # noqa: E402
 import ema_sites  # noqa: E402
+import eurostat  # noqa: E402
 import fda_approvals  # noqa: E402
 import fda_biologics  # noqa: E402
 import fda_labels  # noqa: E402
@@ -670,6 +671,31 @@ class WhoStats(unittest.TestCase):
         self.assertIn("94.4%", found[0]["summary"])  # never rounded up to a full 100%
         self.assertIn("1,200", found[2]["summary"])
         self.assertEqual(build.score(found, False, TODAY, taxonomy()["shelf_life_months"])["tier"], "T3")
+
+
+class Eurostat(unittest.TestCase):
+    @staticmethod
+    def cube(geos, years, values, units=("NR",)):
+        dims = {"unit": units, "geo": geos, "time": years}
+        return {"id": list(dims), "size": [len(v) for v in dims.values()], "value": values,
+                "dimension": {k: {"category": {"index": {c: n for n, c in enumerate(v)}}} for k, v in dims.items()}}
+
+    def test_reads_the_flat_list_and_keeps_the_latest_figure(self):
+        cube = self.cube(["DE", "EL", "EU27_2020", "ZZ"], ["2023", "2024"], {"0": 5, "1": 6, "2": 7, "4": 99, "5": 99, "7": 1})
+        got, strange = eurostat.tally({"hlth_co_ces": cube}, {"DEU", "GRC"})
+        self.assertEqual(got, {"DEU": {"hlth_co_ces": {"value": 6, "year": 2024}}, "GRC": {"hlth_co_ces": {"value": 7, "year": 2023}}})
+        self.assertEqual(strange, {"ZZ"})
+
+    def test_refuses_an_answer_that_mixes_units(self):
+        with self.assertRaises(SystemExit):
+            list(eurostat.cells(self.cube(["DE"], ["2024"], {"0": 1}, units=("NR", "P_HTHAB"))))
+
+    def test_records_are_proxies_for_delivery(self):
+        found = build.eurostat_evidence({"source_id": "eurostat", "countries": {"GRC": {"hlth_co_proc3/CM131-138": {"value": 1234, "year": 2024}, "hlth_co_ces": {"value": 9, "year": 2024}}}})
+        self.assertEqual([(r["item"], r["axis"], r["evidence_class"], r["record_date"]) for r in found],
+                         [("ophth", "deliverable", "proxy", "2024-12-31"), ("maternal", "deliverable", "proxy", "2024-12-31")])
+        self.assertIn("1,234", found[0]["summary"])
+        self.assertIn("geo=EL", found[0]["record_url"])
 
 
 class Uhc(unittest.TestCase):

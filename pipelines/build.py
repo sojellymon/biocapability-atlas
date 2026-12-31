@@ -17,6 +17,7 @@ from urllib.parse import urlencode
 import companies
 import download
 import ema_sites
+import eurostat
 import fda_biologics
 import fda_labels
 import insight
@@ -195,6 +196,23 @@ def who_stats_evidence(snap: dict) -> list[dict]:
                 "iso3": iso3, "dimension": "treatment", "item": item, "axis": axis, "evidence_class": "proxy",
                 "source_id": snap["source_id"], "record_url": f"{who_stats.URL}{code}?{query}", "record_date": f"{x['year']}-12-31", "reviewed_on": "",
                 "summary": words.format(n=f"{round(x['value'], 1):,g}" if x["value"] < 1000 else f"{x['value']:,.0f}", year=x["year"]),
+            })
+    return out
+
+
+def eurostat_evidence(snap: dict) -> list[dict]:
+    """Treatment records from Eurostat's counts of operations. Proxies: the area is inferred from the operation."""
+    out = []
+    code_of = {iso3: code for code, iso3 in eurostat.PLACES.items()}
+    for iso3, figures in snap["countries"].items():
+        for key, x in figures.items():
+            dataset, _, code = key.partition("/")
+            area, *words = eurostat.OPERATIONS[dataset, code or None]
+            out.append({
+                "iso3": iso3, "dimension": "treatment", "item": area, "axis": "deliverable", "evidence_class": "proxy",
+                "source_id": snap["source_id"], "record_url": eurostat.query(dataset, code, geo=code_of[iso3], time=str(x["year"])),
+                "record_date": f"{x['year']}-12-31", "reviewed_on": "",
+                "summary": f"{words[0][0].upper()}{words[0][1:]} in {x['year']}, in national figures reported to Eurostat: {x['value']:,.0f}.{words[1]}",
             })
     return out
 
@@ -389,7 +407,7 @@ def build(today: date) -> dict:
         refreshed[key] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
     snapshots = dict(refreshed)
-    for name, to_evidence in (("ema", ema_evidence), ("who_pq", who_pq_evidence), ("who_ncd", who_ncd_evidence), ("who_stats", who_stats_evidence), ("fda_labels", fda_label_evidence), ("ema_sites", ema_site_evidence)):
+    for name, to_evidence in (("ema", ema_evidence), ("who_pq", who_pq_evidence), ("who_ncd", who_ncd_evidence), ("who_stats", who_stats_evidence), ("eurostat", eurostat_evidence), ("fda_labels", fda_label_evidence), ("ema_sites", ema_site_evidence)):
         path = REFRESHED / f"{name}.json"
         if path.exists():
             snapshots[name] = json.loads(path.read_text(encoding="utf-8"))
