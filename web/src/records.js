@@ -1,5 +1,5 @@
 // The records and counts behind a country's profile. They sit folded away on its full page.
-import { day, esc } from './text.js';
+import { day, esc, reportLink } from './text.js';
 
 export const PHASES = { EARLY_PHASE1: 'Early phase 1', PHASE1: 'Phase 1', PHASE2: 'Phase 2', PHASE3: 'Phase 3', PHASE4: 'Phase 4', NA: 'No phase given' };
 
@@ -47,8 +47,8 @@ export function bars(counts, label, total, order) {
 }
 
 // The records behind one entry, or what the lack of them means.
-export const recordList = (tax, x) => (x.evidence.length ? `<ul>${x.evidence.map((e) => `<li>${esc(e.summary)} <a href="${esc(e.record_url)}" target="_blank" rel="noopener">Record</a>
-          <div class="muted">${e.record_date ? `Dated ${esc(day(e.record_date))}${e.lapsed ? ', past its shelf life' : ''}` : 'Undated'}. ${{ official: 'Official record', proxy: 'Indirect evidence', announcement: 'Announcement' }[e.evidence_class]}.${e.reviewed_on ? ` Checked by a person ${esc(day(e.reviewed_on))}.` : ''}</div></li>`).join('')}</ul>` : `<p>Searched ${esc(day(x.searched_on))}; nothing found. This is not proof of absence.</p>`);
+export const recordList = (tax, x, where) => (x.evidence.length ? `<ul>${x.evidence.map((e) => `<li>${esc(e.summary)} <a href="${esc(e.record_url)}" target="_blank" rel="noopener">Record</a>
+          <div class="muted">${e.record_date ? `Dated ${esc(day(e.record_date))}${e.lapsed ? ', past its shelf life' : ''}` : 'Undated'}. ${{ official: 'Official record', proxy: 'Indirect evidence', announcement: 'Announcement' }[e.evidence_class]}.${e.reviewed_on ? ` Checked by a person ${esc(day(e.reviewed_on))}.` : ''} ${reportLink(where, [`Record: ${e.record_url}`, `Says: ${e.summary}`])}</div></li>`).join('')}</ul>` : `<p>Searched ${esc(day(x.searched_on))}; nothing found. This is not proof of absence.</p>`);
 
 // A tier opens its records in the row below.
 export function openRecords(el, atlas, c) {
@@ -68,7 +68,7 @@ export function openRecords(el, atlas, c) {
       detail.className = 'evidence';
       detail.innerHTML = `<td colspan="${row.cells.length}"><strong>${esc(items[item].label)}, ${esc(axes[axis])}: ${esc(tax.tiers[x.tier].label)}</strong>
         <div class="muted">${esc(tax.tiers[x.tier].meaning)}.${x.confidence ? ` Confidence: ${x.confidence.toLowerCase()}.` : ''}</div>
-        ${recordList(tax, x)}</td>`;
+        ${recordList(tax, x, `${c.name}, ${items[item].label}, ${axes[axis]}`)}</td>`;
       row.after(detail);
       b.setAttribute('aria-expanded', 'true');
       detail.scrollIntoView({ block: 'nearest' });

@@ -136,7 +136,7 @@ The manufacturing and treatment maps open on the entry where the most countries 
 
 ## Table
 
-The table has the country card's seven headings and shows each headline. On Overview the band is the first column. The chosen map joins as a first column unless a heading already shows it. Sorting uses the number in the headline. "Research focus" has no number, so it sorts by name.
+The table has the country card's seven headings and shows each headline. On Overview the band is the first column. The chosen map joins as a first column unless a heading already shows it. Filters combine: a country must meet every one chosen, and filtering by a modality adds its evidence as a column. A missing country may only lack evidence here, and the table says so. Sorting uses the number in the headline. "Research focus" has no number, so it sorts by name.
 
 ## Methods page
 

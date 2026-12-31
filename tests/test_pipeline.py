@@ -641,6 +641,7 @@ class Build(unittest.TestCase):
                 self.assertNotIn("lines", a)
                 self.assertEqual(a["headline"], c["profile"][q]["headline"])
         self.assertNotIn("indexes", out["atlas.json"])
+        self.assertIn("treatment/solid_onc", atlas["indexes"]["topics"])
 
     def test_blocked_source_is_rejected(self):
         bad = {"iso3": "GBR", "source_id": "ihme_gbd"}
