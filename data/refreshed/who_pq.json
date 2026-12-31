@@ -1,0 +1,979 @@
+{
+ "countries": {
+  "AUS": {
+   "fpp/sm_dp/commercial_dp": 1
+  },
+  "AUT": {
+   "fpp/sm_dp/commercial_dp": 1
+  },
+  "BEL": {
+   "fpp/fillfinish/commercial_dp": 3,
+   "fpp/sm_dp/commercial_dp": 1,
+   "vaccine/vaccine/commercial_dp": 2
+  },
+  "BGD": {
+   "fpp/fillfinish/commercial_dp": 1,
+   "fpp/sm_dp/commercial_dp": 4
+  },
+  "BGR": {
+   "vaccine/vaccine/commercial_dp": 1
+  },
+  "BRA": {
+   "fpp/sm_dp/commercial_dp": 1,
+   "vaccine/vaccine/commercial_dp": 2
+  },
+  "CAN": {
+   "fpp/sm_dp/commercial_dp": 1,
+   "vaccine/vaccine/commercial_dp": 1
+  },
+  "CHE": {
+   "fpp/fillfinish/commercial_dp": 1,
+   "fpp/sm_dp/commercial_dp": 1
+  },
+  "CHN": {
+   "api/sm_api/commercial_ds": 31,
+   "fpp/fillfinish/commercial_dp": 4,
+   "fpp/peptide/commercial_dp": 1,
+   "fpp/sm_dp/commercial_dp": 12,
+   "vaccine/vaccine/commercial_dp": 7
+  },
+  "CRI": {
+   "fpp/sm_dp/commercial_dp": 1
+  },
+  "CUB": {
+   "vaccine/vaccine/commercial_dp": 1
+  },
+  "DEU": {
+   "fpp/fillfinish/commercial_dp": 1,
+   "fpp/sm_dp/commercial_dp": 5,
+   "vaccine/vaccine/commercial_dp": 2
+  },
+  "DNK": {
+   "fpp/fillfinish/commercial_dp": 1,
+   "vaccine/vaccine/commercial_dp": 2
+  },
+  "EGY": {
+   "fpp/fillfinish/commercial_dp": 1,
+   "fpp/sm_dp/commercial_dp": 1
+  },
+  "ESP": {
+   "fpp/fillfinish/commercial_dp": 1,
+   "fpp/sm_dp/commercial_dp": 6,
+   "vaccine/vaccine/commercial_dp": 1
+  },
+  "FIN": {
+   "fpp/sm_dp/commercial_dp": 2
+  },
+  "FRA": {
+   "fpp/fillfinish/commercial_dp": 1,
+   "fpp/peptide/commercial_dp": 1,
+   "fpp/sm_dp/commercial_dp": 3,
+   "vaccine/vaccine/commercial_dp": 1
+  },
+  "GBR": {
+   "api/sm_api/commercial_ds": 1,
+   "fpp/fillfinish/commercial_dp": 4,
+   "fpp/sm_dp/commercial_dp": 3
+  },
+  "GRC": {
+   "fpp/fillfinish/commercial_dp": 1
+  },
+  "IDN": {
+   "fpp/fillfinish/commercial_dp": 1,
+   "fpp/peptide/commercial_dp": 1,
+   "fpp/sm_dp/commercial_dp": 2,
+   "vaccine/vaccine/commercial_dp": 1
+  },
+  "IND": {
+   "api/peptide/commercial_ds": 1,
+   "api/sm_api/commercial_ds": 29,
+   "fpp/fillfinish/commercial_dp": 4,
+   "fpp/peptide/commercial_dp": 2,
+   "fpp/sm_dp/commercial_dp": 40,
+   "vaccine/vaccine/commercial_dp": 9
+  },
+  "IRL": {
+   "fpp/fillfinish/commercial_dp": 1,
+   "fpp/sm_dp/commercial_dp": 2
+  },
+  "ITA": {
+   "api/sm_api/commercial_ds": 2,
+   "fpp/fillfinish/commercial_dp": 2,
+   "fpp/sm_dp/commercial_dp": 5
+  },
+  "JPN": {
+   "fpp/fillfinish/commercial_dp": 1,
+   "vaccine/vaccine/commercial_dp": 1
+  },
+  "KEN": {
+   "fpp/sm_dp/commercial_dp": 2
+  },
+  "KOR": {
+   "api/sm_api/commercial_ds": 2,
+   "fpp/sm_dp/commercial_dp": 3,
+   "vaccine/vaccine/commercial_dp": 5
+  },
+  "LTU": {
+   "fpp/peptide/commercial_dp": 1
+  },
+  "LVA": {
+   "fpp/sm_dp/commercial_dp": 1
+  },
+  "MAR": {
+   "fpp/sm_dp/commercial_dp": 1
+  },
+  "MEX": {
+   "fpp/fillfinish/commercial_dp": 2,
+   "fpp/sm_dp/commercial_dp": 1
+  },
+  "NGA": {
+   "fpp/sm_dp/commercial_dp": 2
+  },
+  "NLD": {
+   "fpp/sm_dp/commercial_dp": 1,
+   "vaccine/vaccine/commercial_dp": 2
+  },
+  "PAK": {
+   "fpp/sm_dp/commercial_dp": 3
+  },
+  "POL": {
+   "fpp/sm_dp/commercial_dp": 2
+  },
+  "PRT": {
+   "fpp/fillfinish/commercial_dp": 1
+  },
+  "ROU": {
+   "fpp/sm_dp/commercial_dp": 2
+  },
+  "RUS": {
+   "vaccine/vaccine/commercial_dp": 2
+  },
+  "SEN": {
+   "vaccine/vaccine/commercial_dp": 1
+  },
+  "SVK": {
+   "fpp/fillfinish/commercial_dp": 1,
+   "fpp/peptide/commercial_dp": 1
+  },
+  "SWE": {
+   "fpp/sm_dp/commercial_dp": 2,
+   "vaccine/vaccine/commercial_dp": 1
+  },
+  "THA": {
+   "vaccine/vaccine/commercial_dp": 1
+  },
+  "TUR": {
+   "fpp/fillfinish/commercial_dp": 1,
+   "fpp/sm_dp/commercial_dp": 2
+  },
+  "UGA": {
+   "fpp/sm_dp/commercial_dp": 1
+  },
+  "UKR": {
+   "fpp/fillfinish/commercial_dp": 2,
+   "fpp/sm_dp/commercial_dp": 1
+  },
+  "USA": {
+   "fpp/fillfinish/commercial_dp": 1,
+   "fpp/sm_dp/commercial_dp": 6,
+   "vaccine/vaccine/commercial_dp": 4
+  },
+  "ZAF": {
+   "fpp/sm_dp/commercial_dp": 1
+  }
+ },
+ "data_as_of": "2026-12-31",
+ "makers": {
+  "api/peptide/Piramal Pharma Limited": [
+   "IND"
+  ],
+  "api/sm_api/Alivira Animal Health Limited": [
+   "IND"
+  ],
+  "api/sm_api/Ami Lifesciences Private Limited": [
+   "IND"
+  ],
+  "api/sm_api/Amsal Chem Pvt Ltd": [
+   "IND"
+  ],
+  "api/sm_api/Anuh Pharma Ltd.": [
+   "IND"
+  ],
+  "api/sm_api/Arene Life Sciences Private Limited": [
+   "IND"
+  ],
+  "api/sm_api/Aurobindo Pharma Ltd": [
+   "IND"
+  ],
+  "api/sm_api/Aurore Life Sciences Private Limited": [
+   "IND"
+  ],
+  "api/sm_api/CR San Jiu (You Yang) Pharmaceutical Co., Ltd": [
+   "CHN"
+  ],
+  "api/sm_api/Calyx Chemicals & Pharmaceuticals Ltd": [
+   "IND"
+  ],
+  "api/sm_api/Canton Laboratories Pvt Ltd": [
+   "IND"
+  ],
+  "api/sm_api/Changzhou Yabang-QH Pharmachem Co Ltd": [
+   "CHN"
+  ],
+  "api/sm_api/Chongqing Kangle Pharmaceutical Co. Ltd.": [
+   "CHN"
+  ],
+  "api/sm_api/Dong-A ST Co., Ltd.": [
+   "KOR"
+  ],
+  "api/sm_api/DongBang Future Tech & Life Co., Ltd.": [
+   "KOR"
+  ],
+  "api/sm_api/Emcure Pharmaceuticals Ltd": [
+   "IND"
+  ],
+  "api/sm_api/Farmabios S.p.A": [
+   "ITA"
+  ],
+  "api/sm_api/Guilin Pharmaceutical Co Ltd": [
+   "CHN"
+  ],
+  "api/sm_api/Guilin Pharmaceutical Co., Ltd.": [
+   "CHN"
+  ],
+  "api/sm_api/Hebei Xingang Pharmaceutical Co Ltd": [
+   "CHN"
+  ],
+  "api/sm_api/Hunan KYF Pharmaceutical Co. Ltd.": [
+   "CHN"
+  ],
+  "api/sm_api/Ipca Laboratories Ltd": [
+   "IND"
+  ],
+  "api/sm_api/Jiangsu Chengxin Pharmaceutical Co Ltd": [
+   "CHN"
+  ],
+  "api/sm_api/Jiangsu Grand Xianle Pharmaceutical Co Ltd": [
+   "CHN"
+  ],
+  "api/sm_api/Jiangsu Lianhuan Pharmaceutical Co., Ltd.": [
+   "CHN"
+  ],
+  "api/sm_api/Jiangsu Weiqida Pharmaceutical Co Ltd": [
+   "CHN"
+  ],
+  "api/sm_api/Jiangxi Desano Pharmaceutical Co. Ltd.": [
+   "CHN"
+  ],
+  "api/sm_api/KPC Pharmaceuticals Inc": [
+   "CHN"
+  ],
+  "api/sm_api/Laurus Labs Limited": [
+   "IND"
+  ],
+  "api/sm_api/Laurus Labs Ltd": [
+   "IND"
+  ],
+  "api/sm_api/Liaoyuan Silver Eagle Pharmaceutical Co Ltd": [
+   "CHN"
+  ],
+  "api/sm_api/Luohe Chief Pharmaceutical Co., Ltd.": [
+   "CHN"
+  ],
+  "api/sm_api/Lupin Ltd": [
+   "IND"
+  ],
+  "api/sm_api/M/s. Apitoria Pharma Private Limited": [
+   "IND"
+  ],
+  "api/sm_api/Mangalam Drugs and Organics Ltd": [
+   "IND"
+  ],
+  "api/sm_api/Matrix Pharmacorp Private Limited": [
+   "IND"
+  ],
+  "api/sm_api/Micro Labs Limited": [
+   "IND"
+  ],
+  "api/sm_api/Olon S.p.A.": [
+   "ITA"
+  ],
+  "api/sm_api/Optimus Drugs Private Limited": [
+   "IND"
+  ],
+  "api/sm_api/Optimus Drugs Pvt Ltd": [],
+  "api/sm_api/Pen Tsao Chemical Industry Ltd": [
+   "CHN"
+  ],
+  "api/sm_api/Piramal Healthcare UK Ltd": [
+   "GBR"
+  ],
+  "api/sm_api/Porton Pharma Solutions Ltd": [
+   "CHN"
+  ],
+  "api/sm_api/Qidong Dongyue Pharmaceutical Co., Ltd.": [
+   "CHN"
+  ],
+  "api/sm_api/Qinhuangdao Zizhu Pharmaceutical Co Ltd": [
+   "CHN"
+  ],
+  "api/sm_api/Rakshit Drugs Private Limited": [
+   "IND"
+  ],
+  "api/sm_api/Resonance Specialities Limited": [
+   "IND"
+  ],
+  "api/sm_api/SMS Pharmaceuticals Limited": [
+   "IND"
+  ],
+  "api/sm_api/Shanghai Desano Chemical Pharmaceutical Co Ltd": [
+   "CHN"
+  ],
+  "api/sm_api/Shanghai Desano Chemical Pharmaceutical Co., Ltd.": [
+   "CHN"
+  ],
+  "api/sm_api/Shanghai Neo-Leading Pharma Tech Co., Ltd.": [
+   "CHN"
+  ],
+  "api/sm_api/Shaoxing Jingxin Pharmaceutical Co Ltd": [
+   "CHN"
+  ],
+  "api/sm_api/Shenyang Hongqi Pharmaceutical Co., Ltd.": [
+   "CHN"
+  ],
+  "api/sm_api/Shijiazhuang Lonzeal Pharmaceuticals Co., Ltd.": [
+   "CHN"
+  ],
+  "api/sm_api/Solara Active Pharma Sciences Limited": [
+   "IND"
+  ],
+  "api/sm_api/Styrax Life Sciences Pvt Ltd": [
+   "IND"
+  ],
+  "api/sm_api/Styrax Pharma Pvt Ltd": [
+   "IND"
+  ],
+  "api/sm_api/Sun Pharmaceutical Industries Limited": [
+   "IND"
+  ],
+  "api/sm_api/Symed Labs Ltd": [
+   "IND"
+  ],
+  "api/sm_api/Viyash Scientific Limited": [
+   "IND"
+  ],
+  "api/sm_api/Zhejiang East-Asia Pharmaceutical Co Ltd": [
+   "CHN"
+  ],
+  "api/sm_api/Zhejiang Haizhou Pharmaceutical Co., Ltd.": [
+   "CHN"
+  ],
+  "api/sm_api/Zhejiang Jiuzhou Pharmaceutical Co, Ltd": [
+   "CHN"
+  ],
+  "api/sm_api/Zhejiang Langhua Pharmaceutical Co Ltd": [
+   "CHN"
+  ],
+  "api/sm_api/Zhejiang Xianju Pharmaceutical Co., Ltd.": [
+   "CHN"
+  ],
+  "api/sm_api/Zhuhai Rundu Pharmaceutical Co Ltd": [
+   "CHN"
+  ],
+  "api/sm_api/Zydus Lifesciences Limited": [
+   "IND"
+  ],
+  "fpp/fillfinish/AS KALCEKS": [
+   "SVK",
+   "TUR"
+  ],
+  "fpp/fillfinish/Aurum Pharmaceuticals Ltd": [
+   "GBR"
+  ],
+  "fpp/fillfinish/Bayer AG": [
+   "MEX"
+  ],
+  "fpp/fillfinish/Bayer S.A.": [
+   "MEX"
+  ],
+  "fpp/fillfinish/Bayer plc": [
+   "DEU"
+  ],
+  "fpp/fillfinish/Chiesi Farmaceutici S.p.A.": [
+   "ITA"
+  ],
+  "fpp/fillfinish/Demo SA": [
+   "GRC"
+  ],
+  "fpp/fillfinish/Egyptian International Pharmaceutical Industries": [
+   "EGY"
+  ],
+  "fpp/fillfinish/Farmak JSC": [
+   "UKR"
+  ],
+  "fpp/fillfinish/Gilead Sciences Ireland UC": [
+   "IRL",
+   "ITA",
+   "USA"
+  ],
+  "fpp/fillfinish/Guilin Pharmaceutical Co., Ltd.": [
+   "CHN"
+  ],
+  "fpp/fillfinish/Hainan Poly Pharma Co Ltd": [
+   "CHN"
+  ],
+  "fpp/fillfinish/Hetero Labs Ltd": [
+   "IND"
+  ],
+  "fpp/fillfinish/Incepta Pharmaceuticals Ltd.": [
+   "BGD"
+  ],
+  "fpp/fillfinish/Inresa Arzneimittel GmbH": [
+   "FRA"
+  ],
+  "fpp/fillfinish/Ipca Laboratories Ltd": [
+   "IND"
+  ],
+  "fpp/fillfinish/Joint-Stock Company Halychpharm": [
+   "UKR"
+  ],
+  "fpp/fillfinish/Labesfal, Laboratorios Almiro SA": [
+   "PRT"
+  ],
+  "fpp/fillfinish/Laboratorio Reig Jofre, S.A.": [
+   "ESP"
+  ],
+  "fpp/fillfinish/Macarthys Laboratories Limited": [
+   "BEL",
+   "GBR"
+  ],
+  "fpp/fillfinish/Macleods Pharmaceuticals Ltd": [
+   "IND"
+  ],
+  "fpp/fillfinish/Novo Nordisk AS": [
+   "DNK"
+  ],
+  "fpp/fillfinish/Pfizer AB": [
+   "BEL"
+  ],
+  "fpp/fillfinish/Pfizer Limited": [
+   "BEL"
+  ],
+  "fpp/fillfinish/Qilu Pharmaceutical Co.,Ltd": [
+   "CHN"
+  ],
+  "fpp/fillfinish/Roche Products Limited": [
+   "CHE"
+  ],
+  "fpp/fillfinish/Senador Laboratories Private Limited": [
+   "IND"
+  ],
+  "fpp/fillfinish/Shionogi B.V.": [
+   "JPN"
+  ],
+  "fpp/fillfinish/Sinopharm Zhijun (Shenzhen) Pharm Co. Ltd": [
+   "CHN"
+  ],
+  "fpp/fillfinish/Tunggal Idaman Abdi (PT)": [
+   "IDN"
+  ],
+  "fpp/fillfinish/ViiV Healthcare Pty Ltd": [
+   "GBR"
+  ],
+  "fpp/fillfinish/ViiV Healthcare UK Limited": [
+   "GBR"
+  ],
+  "fpp/peptide/Ferring International Center SA": [
+   "CHN",
+   "FRA",
+   "IND"
+  ],
+  "fpp/peptide/JSC Grindeks": [
+   "LTU",
+   "SVK"
+  ],
+  "fpp/peptide/PT Sanbe Farma": [
+   "IDN"
+  ],
+  "fpp/peptide/Steril-Gene Life Sciences (P) Ltd": [
+   "IND"
+  ],
+  "fpp/sm_dp/ACI HealthCare Limited": [
+   "BGD"
+  ],
+  "fpp/sm_dp/AbbVie Deutschland GmbH and Co. KG": [
+   "DEU"
+  ],
+  "fpp/sm_dp/Acme Formulation Pvt. Limited": [
+   "IND"
+  ],
+  "fpp/sm_dp/Ajanta Pharma Ltd": [
+   "IND"
+  ],
+  "fpp/sm_dp/Alfasigma S.p.A.": [
+   "ITA"
+  ],
+  "fpp/sm_dp/Antibiotice SA": [
+   "ROU"
+  ],
+  "fpp/sm_dp/Apotex Pharmachem Inc": [
+   "CAN"
+  ],
+  "fpp/sm_dp/Aspen SA Operations (Pty) Ltd": [
+   "ZAF"
+  ],
+  "fpp/sm_dp/Aurobindo Pharma Ltd": [
+   "IND"
+  ],
+  "fpp/sm_dp/BIAL-Portela & Ca. SA": [
+   "ESP"
+  ],
+  "fpp/sm_dp/Bayer AG": [
+   "FIN"
+  ],
+  "fpp/sm_dp/Bayer Oy": [
+   "CRI",
+   "FIN"
+  ],
+  "fpp/sm_dp/Bayer Vital GmbH": [
+   "DEU"
+  ],
+  "fpp/sm_dp/Beijing Holley-Cotec Pharmaceuticals Co Ltd": [
+   "CHN"
+  ],
+  "fpp/sm_dp/Beximco Pharmaceuticals Ltd": [
+   "BGD"
+  ],
+  "fpp/sm_dp/BrightGene Bio-Medical Technology Co., Ltd": [
+   "CHN"
+  ],
+  "fpp/sm_dp/Cadila Pharmaceuticals Ltd": [
+   "IND"
+  ],
+  "fpp/sm_dp/Celltrion Inc.": [
+   "IND",
+   "KOR"
+  ],
+  "fpp/sm_dp/China Resources Zizhu Pharmaceutical Co Ltd": [
+   "CHN"
+  ],
+  "fpp/sm_dp/Cipla Ltd": [
+   "IND"
+  ],
+  "fpp/sm_dp/Desano Pharmaceuticals Private Limited": [
+   "CHN",
+   "IND"
+  ],
+  "fpp/sm_dp/Dong-A ST Co., Ltd.": [
+   "KOR"
+  ],
+  "fpp/sm_dp/Dr Reddy's Laboratories Ltd": [
+   "IND"
+  ],
+  "fpp/sm_dp/Edenbridge Pharmaceuticals LLC": [
+   "USA"
+  ],
+  "fpp/sm_dp/Eisai Co Ltd": [
+   "IND"
+  ],
+  "fpp/sm_dp/Emcure Pharmaceuticals Ltd": [
+   "IND"
+  ],
+  "fpp/sm_dp/Emzor Pharmaceutical Industries Limited": [
+   "NGA"
+  ],
+  "fpp/sm_dp/Esteve Pharmaceuticals GmbH": [
+   "DEU"
+  ],
+  "fpp/sm_dp/Eumedica Pharmaceuticals AG": [
+   "FRA"
+  ],
+  "fpp/sm_dp/European Egyptian Pharmaceuticals Industries Co": [
+   "EGY"
+  ],
+  "fpp/sm_dp/Everest Life Sciences LLC": [
+   "USA"
+  ],
+  "fpp/sm_dp/GL Pharma GmbH": [
+   "AUT"
+  ],
+  "fpp/sm_dp/Getz Pharma (Pvt) Limited": [
+   "PAK"
+  ],
+  "fpp/sm_dp/Gilead Sciences Ireland UC": [
+   "DEU",
+   "ESP",
+   "IRL"
+  ],
+  "fpp/sm_dp/GlaxoSmithKline AB": [
+   "AUS",
+   "FRA",
+   "IRL",
+   "USA"
+  ],
+  "fpp/sm_dp/GlaxoSmithKline Australia Pty Ltd": [
+   "IND"
+  ],
+  "fpp/sm_dp/Guilin Pharmaceutical Co Ltd": [
+   "CHN"
+  ],
+  "fpp/sm_dp/HLL Lifecare Limited": [
+   "IND"
+  ],
+  "fpp/sm_dp/Hetero Labs Ltd": [
+   "IND"
+  ],
+  "fpp/sm_dp/Indoco Remedies Limited": [
+   "IND"
+  ],
+  "fpp/sm_dp/International Partnership for Microbicides Belgium (IPM Belgium) AISBL": [
+   "SWE"
+  ],
+  "fpp/sm_dp/Ipca Laboratories Ltd": [
+   "IND"
+  ],
+  "fpp/sm_dp/Janssen Research & Development LLC": [
+   "ITA",
+   "USA"
+  ],
+  "fpp/sm_dp/Janssen-Cilag International NV": [
+   "BEL",
+   "ITA"
+  ],
+  "fpp/sm_dp/LEKHIM Joint Stock Company": [
+   "UKR"
+  ],
+  "fpp/sm_dp/Laboratorios Basi - Industria Farmaceutica SA": [
+   "IND"
+  ],
+  "fpp/sm_dp/Laboratorios León Farma SA": [
+   "ESP"
+  ],
+  "fpp/sm_dp/Laboratorios Liconsa S.A.": [
+   "ESP"
+  ],
+  "fpp/sm_dp/Laboratorios Liconsa SA": [
+   "ESP"
+  ],
+  "fpp/sm_dp/Laurus Labs Limited": [
+   "IND"
+  ],
+  "fpp/sm_dp/Linepharma International Ltd": [
+   "ESP",
+   "FRA"
+  ],
+  "fpp/sm_dp/Lupin Ltd": [
+   "IND"
+  ],
+  "fpp/sm_dp/MSN Laboratories Private Limited": [
+   "IND"
+  ],
+  "fpp/sm_dp/Macarthys Laboratories Limited": [
+   "GBR"
+  ],
+  "fpp/sm_dp/Macleods Pharmaceuticals Ltd": [
+   "IND"
+  ],
+  "fpp/sm_dp/McNeil Sweden AB": [
+   "SWE"
+  ],
+  "fpp/sm_dp/Medopharm Private Limited": [
+   "IND"
+  ],
+  "fpp/sm_dp/Mepro Pharmaceuticals Pvt. Ltd.": [
+   "IND"
+  ],
+  "fpp/sm_dp/Merck Europe B.V.": [
+   "BRA"
+  ],
+  "fpp/sm_dp/Merck Healthcare KGaA": [
+   "MEX"
+  ],
+  "fpp/sm_dp/Micro Labs Limited": [
+   "IND"
+  ],
+  "fpp/sm_dp/Milan Laboratories (India) Pvt Ltd": [
+   "IND"
+  ],
+  "fpp/sm_dp/Mylan Laboratories Ltd.": [
+   "IND"
+  ],
+  "fpp/sm_dp/NV Organon": [
+   "NLD"
+  ],
+  "fpp/sm_dp/Naari BV": [
+   "IND"
+  ],
+  "fpp/sm_dp/Novartis AG": [
+   "TUR"
+  ],
+  "fpp/sm_dp/Novartis Pharma AG": [
+   "CHN",
+   "TUR",
+   "USA"
+  ],
+  "fpp/sm_dp/Olpha AS": [
+   "LVA"
+  ],
+  "fpp/sm_dp/PT Sanbe Farma": [
+   "IDN"
+  ],
+  "fpp/sm_dp/PT. Dankos Farma": [
+   "IDN"
+  ],
+  "fpp/sm_dp/Pfizer Limited": [
+   "DEU",
+   "IND",
+   "ITA"
+  ],
+  "fpp/sm_dp/PharmEvo (Pvt) Ltd.": [
+   "PAK"
+  ],
+  "fpp/sm_dp/Quality Chemical Industries Limited": [
+   "UGA"
+  ],
+  "fpp/sm_dp/RV Lifesciences Limited": [
+   "IND"
+  ],
+  "fpp/sm_dp/Remington Pharmaceutical Industries (Pvt) Ltd": [
+   "PAK"
+  ],
+  "fpp/sm_dp/Renata PLC": [
+   "BGD"
+  ],
+  "fpp/sm_dp/Reyoung Pharmaceutical Co., Ltd.": [
+   "CHN"
+  ],
+  "fpp/sm_dp/Roche Registration GmbH": [
+   "CHE",
+   "ITA"
+  ],
+  "fpp/sm_dp/Rusan Pharma Ltd.": [
+   "IND"
+  ],
+  "fpp/sm_dp/S Kant Healthcare Ltd.": [
+   "IND"
+  ],
+  "fpp/sm_dp/Sandoz Pvt Ltd": [
+   "IND"
+  ],
+  "fpp/sm_dp/Sanofi": [
+   "MAR"
+  ],
+  "fpp/sm_dp/Sanofi-aventis groupe": [
+   "USA"
+  ],
+  "fpp/sm_dp/Senador Laboratories Private Limited": [
+   "IND"
+  ],
+  "fpp/sm_dp/Shanghai Dahua Pharmaceutical Co Ltd": [
+   "CHN"
+  ],
+  "fpp/sm_dp/Shanghai Desano Bio-Pharmaceutical Co., Ltd.": [
+   "CHN"
+  ],
+  "fpp/sm_dp/Shijiazhuang Lonzeal Pharmaceuticals Co., Ltd.": [
+   "CHN"
+  ],
+  "fpp/sm_dp/Shin Poong Pharmaceutical Co Ltd": [
+   "KOR"
+  ],
+  "fpp/sm_dp/Shouguang Fukang Pharmaceutical Co., Ltd.": [
+   "CHN"
+  ],
+  "fpp/sm_dp/Strides Pharma Global PTE Limited": [
+   "IND",
+   "KEN"
+  ],
+  "fpp/sm_dp/Strides Pharma Science Limited": [
+   "IND"
+  ],
+  "fpp/sm_dp/Sun Pharmaceutical Industries Limited": [
+   "IND"
+  ],
+  "fpp/sm_dp/Svizera Europe BV": [
+   "IND"
+  ],
+  "fpp/sm_dp/Svizera Labs Pvt. Ltd.": [
+   "IND"
+  ],
+  "fpp/sm_dp/Swiss Pharma Nigeria Ltd": [
+   "NGA"
+  ],
+  "fpp/sm_dp/The ACME Laboratories Ltd": [
+   "BGD"
+  ],
+  "fpp/sm_dp/Unique Pharmaceutical Laboratories (Mumbai)": [
+   "IND"
+  ],
+  "fpp/sm_dp/Universal Corporation Ltd": [
+   "KEN"
+  ],
+  "fpp/sm_dp/Velvet Med-Healthcare Solutions S.A": [
+   "IND"
+  ],
+  "fpp/sm_dp/ViiV Healthcare BV": [
+   "GBR",
+   "POL"
+  ],
+  "fpp/sm_dp/ViiV Healthcare Pty Ltd": [
+   "GBR"
+  ],
+  "fpp/sm_dp/ViiV Healthcare UK Limited": [
+   "POL",
+   "ROU"
+  ],
+  "fpp/sm_dp/Zhejiang Huahai Pharmaceutical Co. Ltd.": [
+   "CHN"
+  ],
+  "fpp/sm_dp/Zydus Lifesciences Limited": [
+   "IND"
+  ],
+  "vaccine/vaccine/AJ Vaccines A/S": [
+   "DNK"
+  ],
+  "vaccine/vaccine/Abbott Biologicals BV": [
+   "NLD"
+  ],
+  "vaccine/vaccine/AstraZeneca Pharmaceuticals LP.": [],
+  "vaccine/vaccine/BB- NCIPD EAD (Bul Bio-National Center of Infectious and Parasitic Diseases EAD)": [
+   "BGR"
+  ],
+  "vaccine/vaccine/Bavarian Nordic A/S": [
+   "DNK"
+  ],
+  "vaccine/vaccine/Beijing Institute of Biological Products Co., Ltd.": [
+   "CHN"
+  ],
+  "vaccine/vaccine/Bharat Biotech International Limited": [
+   "IND"
+  ],
+  "vaccine/vaccine/Bilthoven Biologicals B.V.": [
+   "NLD"
+  ],
+  "vaccine/vaccine/Bio-Manguinhos/Fiocruz": [
+   "BRA"
+  ],
+  "vaccine/vaccine/Biological E. Limited": [
+   "IND"
+  ],
+  "vaccine/vaccine/Centro de Ingenieria Genetica y Biotecnologia": [
+   "CUB"
+  ],
+  "vaccine/vaccine/Changchun Institute of Biological Products Co., Ltd": [
+   "CHN"
+  ],
+  "vaccine/vaccine/Chengdu Institute of Biological Products Co.,Ltd": [
+   "CHN"
+  ],
+  "vaccine/vaccine/EuBiologics Co., Ltd.": [
+   "KOR"
+  ],
+  "vaccine/vaccine/Federal State Autonomous Scientific Institution «Chumakov Federal Scientific Center for Research & Development of Immune-And Biological Products», Russian Academy of Sciences": [
+   "RUS"
+  ],
+  "vaccine/vaccine/GC Biopharma Corp.": [
+   "KOR"
+  ],
+  "vaccine/vaccine/GlaxoSmithKline Biologicals SA": [
+   "BEL"
+  ],
+  "vaccine/vaccine/GlaxoSmithKline Vaccines S.r.l.": [],
+  "vaccine/vaccine/Global Biotech Products Co., Ltd": [
+   "THA"
+  ],
+  "vaccine/vaccine/GreenSignal Bio Pharma Pvt Limited": [
+   "IND"
+  ],
+  "vaccine/vaccine/HIPRA HUMAN HEALTH, S.L.U": [
+   "ESP"
+  ],
+  "vaccine/vaccine/Haffkine Bio Pharmaceutical Corporation Ltd": [
+   "IND"
+  ],
+  "vaccine/vaccine/IL-YANG PHARMACEUTICAL CO., LTD.": [
+   "KOR"
+  ],
+  "vaccine/vaccine/Institut Pasteur de Dakar": [
+   "SEN"
+  ],
+  "vaccine/vaccine/Instituto Butantan": [
+   "BRA"
+  ],
+  "vaccine/vaccine/Japan BCG Laboratory": [
+   "JPN"
+  ],
+  "vaccine/vaccine/LG Chem Ltd": [
+   "KOR"
+  ],
+  "vaccine/vaccine/MedImmune": [
+   "USA"
+  ],
+  "vaccine/vaccine/Merck Sharp & Dohme LLC": [
+   "USA"
+  ],
+  "vaccine/vaccine/PT Bio Farma (Persero)": [
+   "IDN"
+  ],
+  "vaccine/vaccine/Panacea Biotec Ltd.": [
+   "IND"
+  ],
+  "vaccine/vaccine/Pfizer Europe MA EEIG": [
+   "BEL"
+  ],
+  "vaccine/vaccine/SK Bioscience Co., Ltd.": [
+   "KOR"
+  ],
+  "vaccine/vaccine/Saint Petersburg Scientific Research Institute of Vaccines and Serums of the FMBA of Russia": [
+   "RUS"
+  ],
+  "vaccine/vaccine/Sanofi Healthcare India Private Limited": [
+   "IND"
+  ],
+  "vaccine/vaccine/Sanofi Vaccines Canada Ltd.": [
+   "CAN"
+  ],
+  "vaccine/vaccine/Sanofi Vaccines US Inc.": [
+   "USA"
+  ],
+  "vaccine/vaccine/Sanofi Winthrop Industrie": [
+   "FRA"
+  ],
+  "vaccine/vaccine/Seqirus GmbH": [
+   "DEU"
+  ],
+  "vaccine/vaccine/Seqirus Limited": [
+   "USA"
+  ],
+  "vaccine/vaccine/Seqirus Vaccines Limited": [],
+  "vaccine/vaccine/Serum Institute of India Pvt. Ltd.": [
+   "IND"
+  ],
+  "vaccine/vaccine/Shantha Biologics Private Limited": [
+   "IND"
+  ],
+  "vaccine/vaccine/Sinovac (Dalian) Vaccine Technology Co., Ltd.": [
+   "CHN"
+  ],
+  "vaccine/vaccine/Sinovac Biotech Co. Ltd": [
+   "CHN"
+  ],
+  "vaccine/vaccine/Takeda Pharmaceuticals International AG Ireland Branch": [
+   "DEU"
+  ],
+  "vaccine/vaccine/Valneva Sweden AB": [
+   "SWE"
+  ],
+  "vaccine/vaccine/Xiamen Innovax Biotech Co. Ltd.": [
+   "CHN"
+  ],
+  "vaccine/vaccine/Yuxi Zerun Biotechnology Co., Ltd": [
+   "CHN"
+  ],
+  "vaccine/vaccine/Zydus Lifesciences Limited": [
+   "IND"
+  ]
+ },
+ "retrieved_at": "2026-12-31T17:03:52Z",
+ "source_id": "who_pq"
+}

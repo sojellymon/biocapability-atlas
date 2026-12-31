@@ -30,16 +30,50 @@ def taxonomy() -> dict:
     return json.loads((CURATED / "taxonomy.json").read_text(encoding="utf-8"))
 
 
+# Registry spellings that differ from ours. A refresh prints any it cannot place.
+ALIASES = {
+    "korea, republic of": "KOR", "republic of korea": "KOR",
+    "korea, democratic people's republic of": "PRK",
+    "russian federation": "RUS", "iran, islamic republic of": "IRN", "syrian arab republic": "SYR",
+    "turkey": "TUR", "türkiye": "TUR",
+    "people's republic of china": "CHN", "united kingdom of great britain and northern ireland": "GBR",
+    "netherlands (kingdom of the)": "NLD", "kingdom of the netherlands": "NLD", "the netherlands": "NLD",
+    "taiwan, china": "TWN", "china, province of taiwan": "TWN", "czechia": "CZE", "united states of america": "USA", "turkey (türkiye)": "TUR", "viet nam": "VNM", "czech republic": "CZE",
+    "moldova, republic of": "MDA", "macedonia, the former yugoslav republic of": "MKD",
+    "former yugoslav republic of macedonia": "MKD", "swaziland": "SWZ",
+    "côte d'ivoire": "CIV", "cote d'ivoire": "CIV", "ivory coast": "CIV",
+    "côte d’ivoire": "CIV", "the bahamas": "BHS",
+    "congo, the democratic republic of the": "COD", "congo": "COG", "the democratic republic of the congo": "COD",
+    "democratic republic of the congo": "COD", "lao people's democratic republic": "LAO",
+    "libyan arab jamahiriya": "LBY", "palestinian territories, occupied": "PSE", "palestinian territory, occupied": "PSE",
+    "palestinian territories": "PSE", "the gambia": "GMB", "macau": "MAC", "burma": "MMR",
+    "tanzania, united republic of": "TZA", "bolivia, plurinational state of": "BOL",
+    "venezuela, bolivarian republic of": "VEN", "brunei darussalam": "BRN", "réunion": "REU", "reunion": "REU",
+}
+
+
+def country_lookup() -> dict[str, str]:
+    return {r["name"].lower(): r["iso3"] for r in rows("countries.csv")} | ALIASES
+
+
 def matcher(group: dict) -> dict[str, re.Pattern[str]]:
     return {k: re.compile(v["match"], re.I) for k, v in group.items() if v.get("match")}
 
 
-def get_json(url: str, tries: int = 4) -> dict:
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
+def get_json(url: str) -> dict:
+    return json.loads(fetch(url, "application/json"))
+
+
+def get_text(url: str) -> str:
+    return fetch(url, "text/html").decode("utf-8", "replace")
+
+
+def fetch(url: str, accept: str, tries: int = 4) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": accept})
     for attempt in range(tries):
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
-                return json.load(r)
+                return r.read()
         except urllib.error.HTTPError as e:
             if e.code not in (429, 500, 502, 503, 504) or attempt == tries - 1:
                 raise
