@@ -1,0 +1,2344 @@
+{
+ "countries": {
+  "ABW": {
+   "modality": {
+    "gene": 1,
+    "peptide": 1,
+    "plasma": 1
+   },
+   "total": 0
+  },
+  "AFG": {
+   "modality": {
+    "adc": 1,
+    "gene": 7,
+    "mrna": 4,
+    "oligo": 2,
+    "peptide": 2,
+    "plasma": 2,
+    "radio": 1,
+    "vaccine": 1
+   },
+   "total": 6654
+  },
+  "AGO": {
+   "modality": {},
+   "total": 2120
+  },
+  "ALB": {
+   "modality": {
+    "mab_mamm": 2,
+    "peptide": 4,
+    "plasma": 2,
+    "radio": 4
+   },
+   "total": 5580
+  },
+  "AND": {
+   "modality": {},
+   "total": 167
+  },
+  "ARE": {
+   "modality": {
+    "adc": 6,
+    "cell_auto": 12,
+    "gene": 28,
+    "mab_mamm": 1,
+    "mrna": 5,
+    "oligo": 7,
+    "peptide": 39,
+    "plasma": 34,
+    "radio": 2,
+    "vaccine": 13,
+    "vector": 7
+   },
+   "total": 40028
+  },
+  "ARG": {
+   "modality": {
+    "adc": 13,
+    "cell_allo": 1,
+    "cell_auto": 18,
+    "gene": 16,
+    "mab_mamm": 11,
+    "mrna": 12,
+    "oligo": 9,
+    "peptide": 34,
+    "plasma": 24,
+    "radio": 11,
+    "vaccine": 35,
+    "vector": 10
+   },
+   "total": 57520
+  },
+  "ARM": {
+   "modality": {
+    "adc": 2,
+    "cell_auto": 5,
+    "gene": 6,
+    "peptide": 1,
+    "plasma": 2,
+    "radio": 2,
+    "vaccine": 1,
+    "vector": 3
+   },
+   "total": 8841
+  },
+  "ATG": {
+   "modality": {
+    "peptide": 1,
+    "plasma": 3
+   },
+   "total": 193
+  },
+  "AUS": {
+   "modality": {
+    "adc": 74,
+    "cell_allo": 13,
+    "cell_auto": 179,
+    "gene": 140,
+    "mab_mamm": 81,
+    "mrna": 90,
+    "oligo": 38,
+    "peptide": 113,
+    "plasma": 83,
+    "radio": 87,
+    "vaccine": 109,
+    "vector": 95
+   },
+   "total": 206195
+  },
+  "AUT": {
+   "modality": {
+    "adc": 63,
+    "cell_allo": 2,
+    "cell_auto": 79,
+    "gene": 62,
+    "mab_mamm": 52,
+    "mrna": 27,
+    "oligo": 10,
+    "peptide": 47,
+    "plasma": 41,
+    "radio": 57,
+    "vaccine": 25,
+    "vector": 33
+   },
+   "total": 62337
+  },
+  "AZE": {
+   "modality": {
+    "adc": 1,
+    "cell_auto": 2,
+    "gene": 5,
+    "mrna": 1,
+    "radio": 2,
+    "vector": 1
+   },
+   "total": 26417
+  },
+  "BDI": {
+   "modality": {
+    "vaccine": 1
+   },
+   "total": 822
+  },
+  "BEL": {
+   "modality": {
+    "adc": 58,
+    "cell_allo": 5,
+    "cell_auto": 103,
+    "gene": 95,
+    "mab_mamm": 92,
+    "mrna": 42,
+    "oligo": 21,
+    "peptide": 32,
+    "plasma": 41,
+    "radio": 78,
+    "vaccine": 50,
+    "vector": 42
+   },
+   "total": 75733
+  },
+  "BEN": {
+   "modality": {
+    "mrna": 2,
+    "peptide": 1
+   },
+   "total": 4116
+  },
+  "BES": {
+   "modality": {
+    "plasma": 1
+   },
+   "total": 0
+  },
+  "BFA": {
+   "modality": {
+    "plasma": 2,
+    "vaccine": 7
+   },
+   "total": 5470
+  },
+  "BGD": {
+   "modality": {
+    "adc": 6,
+    "cell_auto": 11,
+    "gene": 23,
+    "mab_mamm": 2,
+    "mrna": 21,
+    "oligo": 3,
+    "peptide": 26,
+    "plasma": 23,
+    "radio": 16,
+    "vaccine": 36,
+    "vector": 6
+   },
+   "total": 55917
+  },
+  "BGR": {
+   "modality": {
+    "adc": 3,
+    "cell_auto": 4,
+    "gene": 7,
+    "mab_mamm": 4,
+    "mrna": 3,
+    "oligo": 7,
+    "peptide": 13,
+    "plasma": 9,
+    "radio": 2,
+    "vaccine": 3,
+    "vector": 1
+   },
+   "total": 20328
+  },
+  "BHR": {
+   "modality": {
+    "adc": 2,
+    "cell_auto": 1,
+    "gene": 3,
+    "oligo": 1,
+    "peptide": 5,
+    "plasma": 8,
+    "radio": 1,
+    "vaccine": 2,
+    "vector": 1
+   },
+   "total": 3972
+  },
+  "BHS": {
+   "modality": {
+    "cell_auto": 1,
+    "mab_mamm": 1
+   },
+   "total": 255
+  },
+  "BIH": {
+   "modality": {
+    "mrna": 2,
+    "oligo": 1,
+    "peptide": 9,
+    "plasma": 1,
+    "radio": 1
+   },
+   "total": 6900
+  },
+  "BLR": {
+   "modality": {
+    "adc": 1,
+    "cell_auto": 12,
+    "gene": 6,
+    "mab_mamm": 3,
+    "oligo": 1,
+    "peptide": 2,
+    "plasma": 8,
+    "radio": 3,
+    "vaccine": 2,
+    "vector": 2
+   },
+   "total": 12250
+  },
+  "BLZ": {
+   "modality": {
+    "plasma": 1
+   },
+   "total": 216
+  },
+  "BOL": {
+   "modality": {
+    "adc": 1,
+    "cell_allo": 1,
+    "cell_auto": 2,
+    "gene": 1,
+    "mab_mamm": 1,
+    "mrna": 1,
+    "peptide": 5,
+    "plasma": 3
+   },
+   "total": 4726
+  },
+  "BRA": {
+   "modality": {
+    "adc": 47,
+    "cell_allo": 21,
+    "cell_auto": 203,
+    "gene": 98,
+    "mab_mamm": 39,
+    "mrna": 33,
+    "oligo": 26,
+    "peptide": 163,
+    "plasma": 73,
+    "radio": 59,
+    "vaccine": 77,
+    "vector": 32
+   },
+   "total": 446612
+  },
+  "BRB": {
+   "modality": {
+    "peptide": 5,
+    "plasma": 2
+   },
+   "total": 712
+  },
+  "BRN": {
+   "modality": {
+    "cell_auto": 2,
+    "peptide": 1,
+    "plasma": 2
+   },
+   "total": 2769
+  },
+  "BTN": {
+   "modality": {
+    "plasma": 1
+   },
+   "total": 842
+  },
+  "BWA": {
+   "modality": {
+    "cell_auto": 1,
+    "mrna": 1,
+    "peptide": 1
+   },
+   "total": 2486
+  },
+  "CAF": {
+   "modality": {},
+   "total": 362
+  },
+  "CAN": {
+   "modality": {
+    "adc": 132,
+    "cell_allo": 21,
+    "cell_auto": 231,
+    "gene": 236,
+    "mab_mamm": 113,
+    "mrna": 126,
+    "oligo": 81,
+    "peptide": 148,
+    "plasma": 109,
+    "radio": 139,
+    "vaccine": 113,
+    "vector": 126
+   },
+   "total": 227737
+  },
+  "CHE": {
+   "modality": {
+    "adc": 86,
+    "cell_allo": 5,
+    "cell_auto": 192,
+    "gene": 156,
+    "mab_mamm": 130,
+    "mrna": 45,
+    "oligo": 57,
+    "peptide": 72,
+    "plasma": 60,
+    "radio": 109,
+    "vaccine": 72,
+    "vector": 96
+   },
+   "total": 104000
+  },
+  "CHL": {
+   "modality": {
+    "adc": 5,
+    "cell_allo": 2,
+    "cell_auto": 11,
+    "gene": 6,
+    "mab_mamm": 6,
+    "mrna": 2,
+    "oligo": 2,
+    "peptide": 19,
+    "plasma": 9,
+    "radio": 6,
+    "vaccine": 15,
+    "vector": 8
+   },
+   "total": 53256
+  },
+  "CHN": {
+   "modality": {
+    "adc": 894,
+    "cell_allo": 151,
+    "cell_auto": 1729,
+    "gene": 1227,
+    "mab_mamm": 755,
+    "mrna": 717,
+    "oligo": 420,
+    "peptide": 699,
+    "plasma": 1040,
+    "radio": 354,
+    "vaccine": 1036,
+    "vector": 2414
+   },
+   "total": 2259115
+  },
+  "CIV": {
+   "modality": {
+    "vaccine": 3
+   },
+   "total": 6764
+  },
+  "CMR": {
+   "modality": {
+    "adc": 1,
+    "cell_auto": 1,
+    "gene": 2,
+    "mrna": 3,
+    "peptide": 1,
+    "plasma": 1,
+    "radio": 3,
+    "vaccine": 2
+   },
+   "total": 13351
+  },
+  "COD": {
+   "modality": {
+    "adc": 1,
+    "cell_auto": 2,
+    "gene": 1,
+    "mab_mamm": 2,
+    "mrna": 2,
+    "peptide": 1,
+    "plasma": 1,
+    "radio": 1,
+    "vaccine": 3
+   },
+   "total": 7348
+  },
+  "COG": {
+   "modality": {
+    "gene": 1,
+    "mrna": 1,
+    "vaccine": 9
+   },
+   "total": 1713
+  },
+  "COL": {
+   "modality": {
+    "adc": 9,
+    "cell_allo": 1,
+    "cell_auto": 18,
+    "gene": 16,
+    "mab_mamm": 5,
+    "mrna": 4,
+    "oligo": 4,
+    "peptide": 17,
+    "plasma": 25,
+    "radio": 5,
+    "vaccine": 18,
+    "vector": 4
+   },
+   "total": 59567
+  },
+  "COM": {
+   "modality": {},
+   "total": 280
+  },
+  "CPV": {
+   "modality": {},
+   "total": 246
+  },
+  "CRI": {
+   "modality": {
+    "cell_auto": 2,
+    "gene": 2,
+    "mab_mamm": 1,
+    "mrna": 3,
+    "peptide": 3,
+    "plasma": 2,
+    "radio": 1,
+    "vaccine": 6
+   },
+   "total": 7661
+  },
+  "CUB": {
+   "modality": {
+    "adc": 1,
+    "cell_auto": 4,
+    "gene": 5,
+    "mab_mamm": 2,
+    "mrna": 1,
+    "peptide": 5,
+    "plasma": 1,
+    "radio": 2,
+    "vaccine": 15,
+    "vector": 1
+   },
+   "total": 10060
+  },
+  "CUW": {
+   "modality": {
+    "peptide": 2
+   },
+   "total": 273
+  },
+  "CYP": {
+   "modality": {
+    "adc": 2,
+    "cell_allo": 1,
+    "cell_auto": 5,
+    "gene": 8,
+    "mab_mamm": 6,
+    "mrna": 1,
+    "peptide": 8,
+    "plasma": 1,
+    "radio": 5,
+    "vaccine": 1
+   },
+   "total": 14619
+  },
+  "CZE": {
+   "modality": {
+    "adc": 32,
+    "cell_auto": 30,
+    "gene": 19,
+    "mab_mamm": 24,
+    "mrna": 6,
+    "oligo": 12,
+    "peptide": 14,
+    "plasma": 15,
+    "radio": 26,
+    "vaccine": 6,
+    "vector": 9
+   },
+   "total": 49118
+  },
+  "DEU": {
+   "modality": {
+    "adc": 240,
+    "cell_allo": 49,
+    "cell_auto": 718,
+    "gene": 395,
+    "mab_mamm": 291,
+    "mrna": 143,
+    "oligo": 102,
+    "peptide": 151,
+    "plasma": 151,
+    "radio": 350,
+    "vaccine": 96,
+    "vector": 284
+   },
+   "total": 352502
+  },
+  "DJI": {
+   "modality": {},
+   "total": 191
+  },
+  "DMA": {
+   "modality": {
+    "peptide": 1
+   },
+   "total": 0
+  },
+  "DNK": {
+   "modality": {
+    "adc": 32,
+    "cell_allo": 6,
+    "cell_auto": 51,
+    "gene": 51,
+    "mab_mamm": 71,
+    "mrna": 21,
+    "oligo": 28,
+    "peptide": 108,
+    "plasma": 34,
+    "radio": 32,
+    "vaccine": 36,
+    "vector": 35
+   },
+   "total": 63236
+  },
+  "DOM": {
+   "modality": {
+    "gene": 2,
+    "peptide": 2,
+    "radio": 3,
+    "vaccine": 1
+   },
+   "total": 2700
+  },
+  "DZA": {
+   "modality": {
+    "adc": 2,
+    "cell_auto": 3,
+    "gene": 2,
+    "mab_mamm": 1,
+    "peptide": 2,
+    "plasma": 4,
+    "radio": 3,
+    "vaccine": 1
+   },
+   "total": 35772
+  },
+  "ECU": {
+   "modality": {
+    "cell_auto": 11,
+    "gene": 11,
+    "mab_mamm": 2,
+    "mrna": 3,
+    "peptide": 20,
+    "plasma": 16,
+    "vaccine": 4,
+    "vector": 1
+   },
+   "total": 65529
+  },
+  "EGY": {
+   "modality": {
+    "adc": 10,
+    "cell_allo": 4,
+    "cell_auto": 23,
+    "gene": 45,
+    "mab_mamm": 12,
+    "mrna": 16,
+    "oligo": 7,
+    "peptide": 58,
+    "plasma": 43,
+    "radio": 32,
+    "vaccine": 60,
+    "vector": 12
+   },
+   "total": 120018
+  },
+  "ERI": {
+   "modality": {
+    "plasma": 1
+   },
+   "total": 244
+  },
+  "ESP": {
+   "modality": {
+    "adc": 173,
+    "cell_allo": 6,
+    "cell_auto": 327,
+    "gene": 164,
+    "mab_mamm": 176,
+    "mrna": 55,
+    "oligo": 42,
+    "peptide": 100,
+    "plasma": 113,
+    "radio": 67,
+    "vaccine": 107,
+    "vector": 101
+   },
+   "total": 257517
+  },
+  "EST": {
+   "modality": {
+    "gene": 2,
+    "mab_mamm": 2,
+    "mrna": 2,
+    "oligo": 1,
+    "peptide": 4,
+    "plasma": 1,
+    "vaccine": 2,
+    "vector": 2
+   },
+   "total": 7957
+  },
+  "ETH": {
+   "modality": {
+    "adc": 1,
+    "gene": 2,
+    "mrna": 6,
+    "peptide": 4,
+    "plasma": 8,
+    "radio": 3,
+    "vaccine": 21,
+    "vector": 1
+   },
+   "total": 31005
+  },
+  "FIN": {
+   "modality": {
+    "adc": 16,
+    "cell_allo": 3,
+    "cell_auto": 16,
+    "gene": 30,
+    "mab_mamm": 10,
+    "mrna": 5,
+    "oligo": 6,
+    "peptide": 22,
+    "plasma": 14,
+    "radio": 16,
+    "vaccine": 19,
+    "vector": 23
+   },
+   "total": 49308
+  },
+  "FJI": {
+   "modality": {
+    "adc": 1,
+    "mab_mamm": 1,
+    "vaccine": 2
+   },
+   "total": 1073
+  },
+  "FRA": {
+   "modality": {
+    "adc": 204,
+    "cell_allo": 17,
+    "cell_auto": 308,
+    "gene": 269,
+    "mab_mamm": 193,
+    "mrna": 75,
+    "oligo": 76,
+    "peptide": 87,
+    "plasma": 108,
+    "radio": 152,
+    "vaccine": 126,
+    "vector": 132
+   },
+   "total": 246073
+  },
+  "FRO": {
+   "modality": {
+    "vaccine": 1
+   },
+   "total": 281
+  },
+  "GAB": {
+   "modality": {
+    "gene": 1,
+    "mrna": 1,
+    "plasma": 1
+   },
+   "total": 1094
+  },
+  "GBR": {
+   "modality": {
+    "adc": 218,
+    "cell_allo": 24,
+    "cell_auto": 386,
+    "gene": 515,
+    "mab_mamm": 233,
+    "mrna": 157,
+    "oligo": 146,
+    "peptide": 295,
+    "plasma": 218,
+    "radio": 98,
+    "vaccine": 249,
+    "vector": 246
+   },
+   "total": 424980
+  },
+  "GEO": {
+   "modality": {
+    "adc": 3,
+    "cell_auto": 7,
+    "gene": 16,
+    "mrna": 1,
+    "peptide": 7,
+    "plasma": 6,
+    "vaccine": 4,
+    "vector": 4
+   },
+   "total": 9930
+  },
+  "GHA": {
+   "modality": {
+    "cell_auto": 3,
+    "gene": 4,
+    "mab_mamm": 1,
+    "mrna": 6,
+    "peptide": 8,
+    "plasma": 3,
+    "radio": 3,
+    "vaccine": 16,
+    "vector": 4
+   },
+   "total": 24362
+  },
+  "GIB": {
+   "modality": {},
+   "total": 195
+  },
+  "GIN": {
+   "modality": {
+    "mrna": 1,
+    "plasma": 1,
+    "vaccine": 3
+   },
+   "total": 1583
+  },
+  "GLP": {
+   "modality": {},
+   "total": 1272
+  },
+  "GMB": {
+   "modality": {
+    "cell_auto": 1,
+    "mab_mamm": 1,
+    "peptide": 5,
+    "plasma": 1,
+    "vaccine": 10,
+    "vector": 1
+   },
+   "total": 1843
+  },
+  "GNB": {
+   "modality": {
+    "mrna": 1,
+    "vaccine": 1
+   },
+   "total": 131
+  },
+  "GRC": {
+   "modality": {
+    "adc": 29,
+    "cell_auto": 43,
+    "gene": 19,
+    "mab_mamm": 25,
+    "mrna": 9,
+    "oligo": 9,
+    "peptide": 44,
+    "plasma": 33,
+    "radio": 10,
+    "vaccine": 23,
+    "vector": 11
+   },
+   "total": 48979
+  },
+  "GRD": {
+   "modality": {
+    "mab_mamm": 1,
+    "peptide": 1,
+    "plasma": 3
+   },
+   "total": 849
+  },
+  "GRL": {
+   "modality": {},
+   "total": 352
+  },
+  "GTM": {
+   "modality": {
+    "adc": 1,
+    "cell_auto": 1,
+    "mab_mamm": 1,
+    "mrna": 1,
+    "peptide": 2,
+    "plasma": 2
+   },
+   "total": 2668
+  },
+  "GUF": {
+   "modality": {},
+   "total": 604
+  },
+  "GUM": {
+   "modality": {},
+   "total": 197
+  },
+  "GUY": {
+   "modality": {
+    "adc": 1,
+    "peptide": 2
+   },
+   "total": 1177
+  },
+  "HKG": {
+   "modality": {
+    "adc": 19,
+    "cell_allo": 2,
+    "cell_auto": 54,
+    "gene": 38,
+    "mab_mamm": 20,
+    "mrna": 29,
+    "oligo": 23,
+    "peptide": 35,
+    "plasma": 17,
+    "radio": 5,
+    "vaccine": 27,
+    "vector": 43
+   },
+   "total": 81354
+  },
+  "HND": {
+   "modality": {
+    "mrna": 1,
+    "peptide": 2,
+    "vaccine": 2
+   },
+   "total": 1980
+  },
+  "HRV": {
+   "modality": {
+    "adc": 1,
+    "cell_auto": 13,
+    "gene": 10,
+    "mab_mamm": 3,
+    "mrna": 2,
+    "oligo": 3,
+    "peptide": 16,
+    "plasma": 19,
+    "radio": 4,
+    "vaccine": 3,
+    "vector": 4
+   },
+   "total": 22721
+  },
+  "HTI": {
+   "modality": {},
+   "total": 399
+  },
+  "HUN": {
+   "modality": {
+    "adc": 21,
+    "cell_allo": 3,
+    "cell_auto": 26,
+    "gene": 22,
+    "mab_mamm": 13,
+    "mrna": 15,
+    "oligo": 5,
+    "peptide": 13,
+    "plasma": 21,
+    "radio": 23,
+    "vaccine": 11,
+    "vector": 10
+   },
+   "total": 41704
+  },
+  "IDN": {
+   "modality": {
+    "adc": 9,
+    "cell_allo": 1,
+    "cell_auto": 28,
+    "gene": 64,
+    "mab_mamm": 7,
+    "mrna": 23,
+    "oligo": 7,
+    "peptide": 24,
+    "plasma": 50,
+    "radio": 55,
+    "vaccine": 72,
+    "vector": 6
+   },
+   "total": 1469542
+  },
+  "IMN": {
+   "modality": {
+    "vaccine": 1
+   },
+   "total": 0
+  },
+  "IND": {
+   "modality": {
+    "adc": 132,
+    "cell_allo": 19,
+    "cell_auto": 230,
+    "gene": 549,
+    "mab_mamm": 110,
+    "mrna": 146,
+    "oligo": 80,
+    "peptide": 329,
+    "plasma": 433,
+    "radio": 103,
+    "vaccine": 229,
+    "vector": 60
+   },
+   "total": 846852
+  },
+  "IRL": {
+   "modality": {
+    "adc": 15,
+    "cell_allo": 3,
+    "cell_auto": 30,
+    "gene": 35,
+    "mab_mamm": 25,
+    "mrna": 16,
+    "oligo": 7,
+    "peptide": 30,
+    "plasma": 24,
+    "radio": 8,
+    "vaccine": 7,
+    "vector": 23
+   },
+   "total": 37974
+  },
+  "IRN": {
+   "modality": {
+    "adc": 8,
+    "cell_allo": 8,
+    "cell_auto": 52,
+    "gene": 85,
+    "mab_mamm": 14,
+    "mrna": 40,
+    "oligo": 17,
+    "peptide": 32,
+    "plasma": 81,
+    "radio": 94,
+    "vaccine": 50,
+    "vector": 30
+   },
+   "total": 200590
+  },
+  "IRQ": {
+   "modality": {
+    "adc": 12,
+    "cell_allo": 1,
+    "cell_auto": 17,
+    "gene": 27,
+    "mab_mamm": 6,
+    "mrna": 19,
+    "oligo": 7,
+    "peptide": 23,
+    "plasma": 10,
+    "radio": 16,
+    "vaccine": 33,
+    "vector": 9
+   },
+   "total": 110063
+  },
+  "ISL": {
+   "modality": {
+    "cell_auto": 1,
+    "gene": 1,
+    "mrna": 1,
+    "oligo": 2,
+    "peptide": 2,
+    "plasma": 4,
+    "vaccine": 6
+   },
+   "total": 4168
+  },
+  "ISR": {
+   "modality": {
+    "adc": 48,
+    "cell_allo": 2,
+    "cell_auto": 122,
+    "gene": 48,
+    "mab_mamm": 41,
+    "mrna": 19,
+    "oligo": 24,
+    "peptide": 58,
+    "plasma": 30,
+    "radio": 8,
+    "vaccine": 25,
+    "vector": 11
+   },
+   "total": 46887
+  },
+  "ITA": {
+   "modality": {
+    "adc": 217,
+    "cell_allo": 11,
+    "cell_auto": 330,
+    "gene": 309,
+    "mab_mamm": 159,
+    "mrna": 83,
+    "oligo": 89,
+    "peptide": 201,
+    "plasma": 153,
+    "radio": 162,
+    "vaccine": 84,
+    "vector": 112
+   },
+   "total": 273533
+  },
+  "JAM": {
+   "modality": {
+    "gene": 1,
+    "plasma": 1,
+    "radio": 1,
+    "vector": 1
+   },
+   "total": 1027
+  },
+  "JOR": {
+   "modality": {
+    "adc": 9,
+    "cell_allo": 1,
+    "cell_auto": 15,
+    "gene": 13,
+    "mab_mamm": 1,
+    "mrna": 5,
+    "oligo": 5,
+    "peptide": 19,
+    "plasma": 11,
+    "radio": 15,
+    "vaccine": 8,
+    "vector": 1
+   },
+   "total": 32262
+  },
+  "JPN": {
+   "modality": {
+    "adc": 293,
+    "cell_allo": 26,
+    "cell_auto": 326,
+    "gene": 211,
+    "mab_mamm": 260,
+    "mrna": 151,
+    "oligo": 135,
+    "peptide": 142,
+    "plasma": 343,
+    "radio": 155,
+    "vaccine": 95,
+    "vector": 227
+   },
+   "total": 305088
+  },
+  "KAZ": {
+   "modality": {
+    "adc": 2,
+    "cell_allo": 1,
+    "cell_auto": 10,
+    "gene": 10,
+    "mab_mamm": 2,
+    "mrna": 2,
+    "oligo": 3,
+    "peptide": 5,
+    "plasma": 5,
+    "radio": 14,
+    "vaccine": 21,
+    "vector": 8
+   },
+   "total": 45597
+  },
+  "KEN": {
+   "modality": {
+    "cell_auto": 2,
+    "gene": 5,
+    "mab_mamm": 1,
+    "mrna": 4,
+    "peptide": 3,
+    "plasma": 6,
+    "radio": 3,
+    "vaccine": 29,
+    "vector": 2
+   },
+   "total": 29780
+  },
+  "KGZ": {
+   "modality": {
+    "adc": 1,
+    "cell_auto": 2,
+    "gene": 7,
+    "mrna": 1,
+    "oligo": 2,
+    "peptide": 3,
+    "plasma": 4,
+    "radio": 1,
+    "vaccine": 9
+   },
+   "total": 8599
+  },
+  "KHM": {
+   "modality": {
+    "peptide": 1,
+    "vaccine": 3
+   },
+   "total": 2748
+  },
+  "KNA": {
+   "modality": {
+    "cell_auto": 1,
+    "gene": 1,
+    "peptide": 3,
+    "plasma": 1
+   },
+   "total": 416
+  },
+  "KOR": {
+   "modality": {
+    "adc": 152,
+    "cell_allo": 35,
+    "cell_auto": 143,
+    "gene": 128,
+    "mab_mamm": 134,
+    "mrna": 136,
+    "oligo": 51,
+    "peptide": 115,
+    "plasma": 119,
+    "radio": 74,
+    "vaccine": 128,
+    "vector": 118
+   },
+   "total": 312760
+  },
+  "KWT": {
+   "modality": {
+    "adc": 1,
+    "cell_allo": 1,
+    "cell_auto": 4,
+    "gene": 5,
+    "mab_mamm": 1,
+    "peptide": 12,
+    "plasma": 11,
+    "radio": 8,
+    "vaccine": 1,
+    "vector": 1
+   },
+   "total": 9756
+  },
+  "LAO": {
+   "modality": {
+    "mrna": 1,
+    "vaccine": 5
+   },
+   "total": 1884
+  },
+  "LBN": {
+   "modality": {
+    "adc": 1,
+    "cell_allo": 1,
+    "cell_auto": 16,
+    "gene": 8,
+    "mab_mamm": 4,
+    "mrna": 3,
+    "oligo": 3,
+    "peptide": 3,
+    "plasma": 11,
+    "radio": 1,
+    "vaccine": 3
+   },
+   "total": 11250
+  },
+  "LBR": {
+   "modality": {
+    "mrna": 1,
+    "vaccine": 1
+   },
+   "total": 595
+  },
+  "LBY": {
+   "modality": {
+    "adc": 2,
+    "gene": 3,
+    "mrna": 1,
+    "peptide": 8,
+    "plasma": 3,
+    "radio": 1,
+    "vaccine": 6
+   },
+   "total": 19762
+  },
+  "LCA": {
+   "modality": {
+    "plasma": 1
+   },
+   "total": 0
+  },
+  "LIE": {
+   "modality": {
+    "gene": 1,
+    "peptide": 3
+   },
+   "total": 305
+  },
+  "LKA": {
+   "modality": {
+    "cell_auto": 2,
+    "gene": 5,
+    "mab_mamm": 1,
+    "mrna": 2,
+    "oligo": 1,
+    "peptide": 6,
+    "plasma": 10,
+    "radio": 2,
+    "vaccine": 7
+   },
+   "total": 12961
+  },
+  "LSO": {
+   "modality": {},
+   "total": 464
+  },
+  "LTU": {
+   "modality": {
+    "cell_auto": 9,
+    "gene": 6,
+    "mab_mamm": 2,
+    "mrna": 3,
+    "oligo": 2,
+    "peptide": 4,
+    "plasma": 6,
+    "radio": 1,
+    "vaccine": 2,
+    "vector": 3
+   },
+   "total": 14140
+  },
+  "LUX": {
+   "modality": {
+    "cell_auto": 7,
+    "mab_mamm": 1,
+    "peptide": 2,
+    "plasma": 2,
+    "vector": 1
+   },
+   "total": 5664
+  },
+  "LVA": {
+   "modality": {
+    "cell_auto": 2,
+    "mab_mamm": 1,
+    "peptide": 2,
+    "radio": 4,
+    "vaccine": 5,
+    "vector": 1
+   },
+   "total": 6516
+  },
+  "MAC": {
+   "modality": {
+    "adc": 10,
+    "cell_allo": 2,
+    "cell_auto": 15,
+    "gene": 11,
+    "mab_mamm": 4,
+    "mrna": 15,
+    "oligo": 4,
+    "peptide": 20,
+    "plasma": 3,
+    "radio": 3,
+    "vaccine": 5,
+    "vector": 14
+   },
+   "total": 19953
+  },
+  "MAR": {
+   "modality": {
+    "adc": 4,
+    "cell_auto": 4,
+    "gene": 8,
+    "mab_mamm": 2,
+    "mrna": 1,
+    "oligo": 1,
+    "peptide": 4,
+    "plasma": 61,
+    "radio": 10,
+    "vaccine": 8,
+    "vector": 3
+   },
+   "total": 47347
+  },
+  "MCO": {
+   "modality": {
+    "oligo": 4,
+    "peptide": 1,
+    "radio": 1,
+    "vaccine": 1
+   },
+   "total": 417
+  },
+  "MDA": {
+   "modality": {
+    "adc": 1,
+    "cell_auto": 2,
+    "gene": 3,
+    "mab_mamm": 2,
+    "mrna": 1,
+    "oligo": 1,
+    "peptide": 1,
+    "plasma": 1,
+    "vaccine": 2
+   },
+   "total": 4893
+  },
+  "MDG": {
+   "modality": {
+    "plasma": 1,
+    "vaccine": 3,
+    "vector": 1
+   },
+   "total": 2087
+  },
+  "MDV": {
+   "modality": {
+    "peptide": 1
+   },
+   "total": 756
+  },
+  "MEX": {
+   "modality": {
+    "adc": 8,
+    "cell_allo": 1,
+    "cell_auto": 17,
+    "gene": 31,
+    "mab_mamm": 15,
+    "mrna": 5,
+    "oligo": 5,
+    "peptide": 41,
+    "plasma": 43,
+    "radio": 16,
+    "vaccine": 23,
+    "vector": 7
+   },
+   "total": 117403
+  },
+  "MKD": {
+   "modality": {
+    "adc": 1,
+    "cell_auto": 1,
+    "gene": 1,
+    "mab_mamm": 1,
+    "mrna": 1,
+    "oligo": 1,
+    "peptide": 2,
+    "plasma": 2,
+    "radio": 3,
+    "vaccine": 1,
+    "vector": 1
+   },
+   "total": 5121
+  },
+  "MLI": {
+   "modality": {
+    "mab_mamm": 2,
+    "mrna": 1,
+    "plasma": 1,
+    "vaccine": 7
+   },
+   "total": 2024
+  },
+  "MLT": {
+   "modality": {
+    "gene": 1,
+    "mab_mamm": 3,
+    "mrna": 1,
+    "peptide": 2,
+    "plasma": 3,
+    "radio": 1,
+    "vaccine": 1,
+    "vector": 1
+   },
+   "total": 2720
+  },
+  "MMR": {
+   "modality": {
+    "plasma": 1,
+    "vaccine": 1
+   },
+   "total": 1415
+  },
+  "MNE": {
+   "modality": {
+    "adc": 1,
+    "vaccine": 1
+   },
+   "total": 1798
+  },
+  "MNG": {
+   "modality": {
+    "adc": 1,
+    "cell_auto": 1,
+    "gene": 2,
+    "mab_mamm": 1,
+    "vaccine": 7,
+    "vector": 1
+   },
+   "total": 4719
+  },
+  "MOZ": {
+   "modality": {
+    "peptide": 2,
+    "vaccine": 4,
+    "vector": 1
+   },
+   "total": 3392
+  },
+  "MRT": {
+   "modality": {
+    "peptide": 1
+   },
+   "total": 532
+  },
+  "MTQ": {
+   "modality": {
+    "plasma": 1,
+    "vaccine": 1
+   },
+   "total": 439
+  },
+  "MUS": {
+   "modality": {
+    "peptide": 1,
+    "radio": 1
+   },
+   "total": 865
+  },
+  "MWI": {
+   "modality": {
+    "mrna": 1,
+    "vaccine": 15,
+    "vector": 1
+   },
+   "total": 3098
+  },
+  "MYS": {
+   "modality": {
+    "adc": 7,
+    "cell_allo": 1,
+    "cell_auto": 13,
+    "gene": 29,
+    "mab_mamm": 15,
+    "mrna": 12,
+    "oligo": 2,
+    "peptide": 26,
+    "plasma": 24,
+    "radio": 18,
+    "vaccine": 18,
+    "vector": 8
+   },
+   "total": 136411
+  },
+  "NAM": {
+   "modality": {
+    "vaccine": 1
+   },
+   "total": 1946
+  },
+  "NCL": {
+   "modality": {
+    "gene": 1,
+    "peptide": 1,
+    "plasma": 1
+   },
+   "total": 655
+  },
+  "NER": {
+   "modality": {
+    "vaccine": 8
+   },
+   "total": 1735
+  },
+  "NGA": {
+   "modality": {
+    "adc": 4,
+    "cell_auto": 14,
+    "gene": 40,
+    "mab_mamm": 4,
+    "mrna": 19,
+    "oligo": 3,
+    "peptide": 17,
+    "plasma": 7,
+    "radio": 9,
+    "vaccine": 34,
+    "vector": 2
+   },
+   "total": 166179
+  },
+  "NIC": {
+   "modality": {
+    "oligo": 1,
+    "peptide": 1
+   },
+   "total": 1650
+  },
+  "NIU": {
+   "modality": {},
+   "total": 143
+  },
+  "NLD": {
+   "modality": {
+    "adc": 62,
+    "cell_allo": 7,
+    "cell_auto": 154,
+    "gene": 162,
+    "mab_mamm": 132,
+    "mrna": 42,
+    "oligo": 76,
+    "peptide": 39,
+    "plasma": 69,
+    "radio": 73,
+    "vaccine": 83,
+    "vector": 80
+   },
+   "total": 129402
+  },
+  "NOR": {
+   "modality": {
+    "adc": 15,
+    "cell_allo": 2,
+    "cell_auto": 32,
+    "gene": 13,
+    "mab_mamm": 19,
+    "mrna": 11,
+    "oligo": 9,
+    "peptide": 10,
+    "plasma": 15,
+    "radio": 21,
+    "vaccine": 15,
+    "vector": 14
+   },
+   "total": 52464
+  },
+  "NPL": {
+   "modality": {
+    "cell_auto": 4,
+    "gene": 4,
+    "mab_mamm": 1,
+    "mrna": 1,
+    "peptide": 8,
+    "plasma": 15,
+    "vaccine": 15
+   },
+   "total": 23555
+  },
+  "NZL": {
+   "modality": {
+    "adc": 10,
+    "cell_allo": 1,
+    "cell_auto": 20,
+    "gene": 23,
+    "mab_mamm": 4,
+    "mrna": 5,
+    "oligo": 8,
+    "peptide": 11,
+    "plasma": 6,
+    "radio": 4,
+    "vaccine": 17,
+    "vector": 14
+   },
+   "total": 31422
+  },
+  "OMN": {
+   "modality": {
+    "adc": 2,
+    "cell_auto": 4,
+    "gene": 5,
+    "mab_mamm": 1,
+    "mrna": 4,
+    "oligo": 2,
+    "peptide": 3,
+    "plasma": 8,
+    "radio": 8,
+    "vaccine": 3
+   },
+   "total": 14018
+  },
+  "PAK": {
+   "modality": {
+    "adc": 19,
+    "cell_allo": 5,
+    "cell_auto": 41,
+    "gene": 71,
+    "mab_mamm": 7,
+    "mrna": 51,
+    "oligo": 10,
+    "peptide": 83,
+    "plasma": 47,
+    "radio": 30,
+    "vaccine": 83,
+    "vector": 7
+   },
+   "total": 157968
+  },
+  "PAN": {
+   "modality": {
+    "peptide": 1,
+    "vaccine": 3
+   },
+   "total": 6886
+  },
+  "PER": {
+   "modality": {
+    "adc": 2,
+    "cell_auto": 5,
+    "gene": 1,
+    "mab_mamm": 1,
+    "mrna": 2,
+    "peptide": 7,
+    "plasma": 12,
+    "radio": 2,
+    "vaccine": 5
+   },
+   "total": 37118
+  },
+  "PHL": {
+   "modality": {
+    "adc": 2,
+    "cell_auto": 2,
+    "gene": 4,
+    "mrna": 6,
+    "oligo": 2,
+    "peptide": 4,
+    "plasma": 8,
+    "radio": 4,
+    "vaccine": 22,
+    "vector": 1
+   },
+   "total": 64613
+  },
+  "PNG": {
+   "modality": {
+    "vaccine": 4
+   },
+   "total": 659
+  },
+  "POL": {
+   "modality": {
+    "adc": 51,
+    "cell_allo": 3,
+    "cell_auto": 100,
+    "gene": 93,
+    "mab_mamm": 49,
+    "mrna": 21,
+    "oligo": 43,
+    "peptide": 188,
+    "plasma": 65,
+    "radio": 58,
+    "vaccine": 26,
+    "vector": 18
+   },
+   "total": 148893
+  },
+  "PRI": {
+   "modality": {
+    "adc": 2,
+    "gene": 1,
+    "mab_mamm": 3,
+    "peptide": 3,
+    "plasma": 4
+   },
+   "total": 4439
+  },
+  "PRK": {
+   "modality": {},
+   "total": 1009
+  },
+  "PRT": {
+   "modality": {
+    "adc": 24,
+    "cell_allo": 2,
+    "cell_auto": 23,
+    "gene": 50,
+    "mab_mamm": 16,
+    "mrna": 9,
+    "oligo": 13,
+    "peptide": 31,
+    "plasma": 44,
+    "radio": 23,
+    "vaccine": 17,
+    "vector": 32
+   },
+   "total": 72113
+  },
+  "PRY": {
+   "modality": {
+    "adc": 2,
+    "cell_auto": 4,
+    "gene": 1,
+    "mab_mamm": 2,
+    "peptide": 4,
+    "plasma": 2,
+    "vaccine": 1
+   },
+   "total": 6786
+  },
+  "PSE": {
+   "modality": {
+    "cell_auto": 5,
+    "gene": 4,
+    "mab_mamm": 1,
+    "mrna": 1,
+    "oligo": 1,
+    "peptide": 5,
+    "plasma": 23
+   },
+   "total": 7938
+  },
+  "PYF": {
+   "modality": {
+    "radio": 2
+   },
+   "total": 532
+  },
+  "QAT": {
+   "modality": {
+    "adc": 1,
+    "cell_auto": 6,
+    "gene": 10,
+    "mab_mamm": 2,
+    "mrna": 8,
+    "peptide": 14,
+    "plasma": 16,
+    "vaccine": 9,
+    "vector": 4
+   },
+   "total": 14193
+  },
+  "REU": {
+   "modality": {
+    "gene": 1,
+    "mab_mamm": 1,
+    "oligo": 1,
+    "plasma": 1,
+    "radio": 2,
+    "vaccine": 1
+   },
+   "total": 1749
+  },
+  "ROU": {
+   "modality": {
+    "adc": 8,
+    "cell_auto": 13,
+    "gene": 17,
+    "mab_mamm": 5,
+    "mrna": 3,
+    "oligo": 8,
+    "peptide": 29,
+    "plasma": 17,
+    "radio": 7,
+    "vaccine": 7,
+    "vector": 2
+   },
+   "total": 50101
+  },
+  "RUS": {
+   "modality": {
+    "adc": 41,
+    "cell_allo": 12,
+    "cell_auto": 111,
+    "gene": 208,
+    "mab_mamm": 40,
+    "mrna": 45,
+    "oligo": 41,
+    "peptide": 92,
+    "plasma": 62,
+    "radio": 197,
+    "vaccine": 90,
+    "vector": 83
+   },
+   "total": 356361
+  },
+  "RWA": {
+   "modality": {
+    "adc": 1,
+    "gene": 3,
+    "mab_mamm": 2,
+    "peptide": 1,
+    "plasma": 2,
+    "radio": 1,
+    "vaccine": 1
+   },
+   "total": 5009
+  },
+  "SAU": {
+   "modality": {
+    "adc": 20,
+    "cell_allo": 3,
+    "cell_auto": 55,
+    "gene": 71,
+    "mab_mamm": 12,
+    "mrna": 31,
+    "oligo": 6,
+    "peptide": 105,
+    "plasma": 74,
+    "radio": 29,
+    "vaccine": 47,
+    "vector": 14
+   },
+   "total": 162570
+  },
+  "SDN": {
+   "modality": {
+    "adc": 1,
+    "cell_auto": 4,
+    "gene": 3,
+    "mab_mamm": 3,
+    "mrna": 1,
+    "peptide": 8,
+    "plasma": 10,
+    "radio": 1,
+    "vaccine": 5
+   },
+   "total": 7483
+  },
+  "SEN": {
+   "modality": {
+    "mab_mamm": 1,
+    "mrna": 1,
+    "vaccine": 1,
+    "vector": 1
+   },
+   "total": 5748
+  },
+  "SGP": {
+   "modality": {
+    "adc": 34,
+    "cell_auto": 58,
+    "gene": 51,
+    "mab_mamm": 30,
+    "mrna": 44,
+    "oligo": 22,
+    "peptide": 35,
+    "plasma": 21,
+    "radio": 29,
+    "vaccine": 26,
+    "vector": 11
+   },
+   "total": 54132
+  },
+  "SJM": {
+   "modality": {},
+   "total": 258
+  },
+  "SLE": {
+   "modality": {
+    "cell_auto": 2,
+    "peptide": 1
+   },
+   "total": 1755
+  },
+  "SLV": {
+   "modality": {
+    "vaccine": 1
+   },
+   "total": 1897
+  },
+  "SOM": {
+   "modality": {
+    "cell_auto": 1,
+    "peptide": 2,
+    "plasma": 1
+   },
+   "total": 3034
+  },
+  "SRB": {
+   "modality": {
+    "adc": 6,
+    "cell_auto": 4,
+    "gene": 4,
+    "mab_mamm": 6,
+    "mrna": 3,
+    "oligo": 1,
+    "peptide": 13,
+    "plasma": 12,
+    "radio": 12,
+    "vaccine": 7
+   },
+   "total": 27314
+  },
+  "SSD": {
+   "modality": {},
+   "total": 847
+  },
+  "SUR": {
+   "modality": {
+    "vaccine": 1
+   },
+   "total": 174
+  },
+  "SVK": {
+   "modality": {
+    "adc": 5,
+    "cell_auto": 4,
+    "gene": 4,
+    "mab_mamm": 1,
+    "mrna": 3,
+    "oligo": 5,
+    "peptide": 9,
+    "plasma": 9,
+    "radio": 3,
+    "vaccine": 3,
+    "vector": 2
+   },
+   "total": 19433
+  },
+  "SVN": {
+   "modality": {
+    "adc": 8,
+    "cell_allo": 1,
+    "cell_auto": 12,
+    "gene": 23,
+    "mab_mamm": 5,
+    "mrna": 5,
+    "oligo": 3,
+    "peptide": 9,
+    "plasma": 5,
+    "radio": 5,
+    "vaccine": 4,
+    "vector": 15
+   },
+   "total": 17266
+  },
+  "SWE": {
+   "modality": {
+    "adc": 22,
+    "cell_allo": 7,
+    "cell_auto": 68,
+    "gene": 75,
+    "mab_mamm": 60,
+    "mrna": 27,
+    "oligo": 55,
+    "peptide": 70,
+    "plasma": 33,
+    "radio": 56,
+    "vaccine": 23,
+    "vector": 39
+   },
+   "total": 89484
+  },
+  "SWZ": {
+   "modality": {},
+   "total": 481
+  },
+  "SXM": {
+   "modality": {
+    "peptide": 2,
+    "plasma": 1
+   },
+   "total": 277
+  },
+  "SYC": {
+   "modality": {
+    "peptide": 1
+   },
+   "total": 204
+  },
+  "SYR": {
+   "modality": {
+    "adc": 2,
+    "cell_auto": 1,
+    "gene": 2,
+    "mrna": 1,
+    "peptide": 5,
+    "plasma": 11,
+    "radio": 1,
+    "vector": 1
+   },
+   "total": 5246
+  },
+  "TCA": {
+   "modality": {
+    "peptide": 2
+   },
+   "total": 158
+  },
+  "TCD": {
+   "modality": {},
+   "total": 1015
+  },
+  "TGO": {
+   "modality": {
+    "vaccine": 2
+   },
+   "total": 1932
+  },
+  "THA": {
+   "modality": {
+    "adc": 11,
+    "cell_allo": 4,
+    "cell_auto": 67,
+    "gene": 27,
+    "mab_mamm": 21,
+    "mrna": 40,
+    "oligo": 8,
+    "peptide": 22,
+    "plasma": 28,
+    "radio": 11,
+    "vaccine": 61,
+    "vector": 15
+   },
+   "total": 128316
+  },
+  "TJK": {
+   "modality": {
+    "gene": 1,
+    "oligo": 1,
+    "vaccine": 2
+   },
+   "total": 2168
+  },
+  "TKM": {
+   "modality": {},
+   "total": 731
+  },
+  "TLS": {
+   "modality": {
+    "peptide": 1
+   },
+   "total": 1515
+  },
+  "TON": {
+   "modality": {
+    "vaccine": 2
+   },
+   "total": 0
+  },
+  "TTO": {
+   "modality": {
+    "peptide": 2,
+    "plasma": 1
+   },
+   "total": 1412
+  },
+  "TUN": {
+   "modality": {
+    "cell_auto": 1,
+    "gene": 5,
+    "mab_mamm": 1,
+    "mrna": 3,
+    "oligo": 1,
+    "peptide": 3,
+    "plasma": 15,
+    "vaccine": 8
+   },
+   "total": 21934
+  },
+  "TUR": {
+   "modality": {
+    "adc": 55,
+    "cell_allo": 5,
+    "cell_auto": 47,
+    "gene": 78,
+    "mab_mamm": 46,
+    "mrna": 49,
+    "oligo": 19,
+    "peptide": 67,
+    "plasma": 234,
+    "radio": 94,
+    "vaccine": 62,
+    "vector": 31
+   },
+   "total": 329875
+  },
+  "TUV": {
+   "modality": {
+    "vaccine": 1
+   },
+   "total": 0
+  },
+  "TWN": {
+   "modality": {
+    "adc": 41,
+    "cell_allo": 1,
+    "cell_auto": 42,
+    "gene": 57,
+    "mab_mamm": 40,
+    "mrna": 31,
+    "oligo": 17,
+    "peptide": 153,
+    "plasma": 41,
+    "radio": 18,
+    "vaccine": 33,
+    "vector": 26
+   },
+   "total": 81198
+  },
+  "TZA": {
+   "modality": {
+    "cell_auto": 1,
+    "gene": 6,
+    "mab_mamm": 1,
+    "peptide": 3,
+    "plasma": 3,
+    "radio": 1,
+    "vaccine": 5
+   },
+   "total": 16966
+  },
+  "UGA": {
+   "modality": {
+    "adc": 1,
+    "cell_auto": 2,
+    "gene": 19,
+    "mab_mamm": 1,
+    "mrna": 11,
+    "oligo": 1,
+    "peptide": 10,
+    "plasma": 1,
+    "vaccine": 12,
+    "vector": 5
+   },
+   "total": 17158
+  },
+  "UKR": {
+   "modality": {
+    "adc": 9,
+    "cell_auto": 11,
+    "gene": 20,
+    "mab_mamm": 4,
+    "mrna": 3,
+    "oligo": 9,
+    "peptide": 14,
+    "plasma": 22,
+    "radio": 18,
+    "vaccine": 10,
+    "vector": 2
+   },
+   "total": 194976
+  },
+  "URY": {
+   "modality": {
+    "adc": 1,
+    "cell_auto": 6,
+    "gene": 1,
+    "mab_mamm": 4,
+    "mrna": 2,
+    "oligo": 2,
+    "peptide": 3,
+    "plasma": 1,
+    "radio": 9,
+    "vaccine": 12
+   },
+   "total": 8013
+  },
+  "USA": {
+   "modality": {
+    "adc": 1101,
+    "cell_allo": 158,
+    "cell_auto": 2519,
+    "gene": 2139,
+    "mab_mamm": 993,
+    "mrna": 726,
+    "oligo": 573,
+    "peptide": 1490,
+    "plasma": 918,
+    "radio": 595,
+    "vaccine": 684,
+    "vector": 1346
+   },
+   "total": 1288662
+  },
+  "UZB": {
+   "modality": {
+    "adc": 5,
+    "cell_allo": 1,
+    "cell_auto": 20,
+    "gene": 29,
+    "mab_mamm": 3,
+    "mrna": 4,
+    "oligo": 3,
+    "peptide": 27,
+    "plasma": 9,
+    "radio": 11,
+    "vaccine": 8,
+    "vector": 1
+   },
+   "total": 184716
+  },
+  "VCT": {
+   "modality": {
+    "mrna": 1,
+    "peptide": 1,
+    "plasma": 2,
+    "vaccine": 1
+   },
+   "total": 135
+  },
+  "VEN": {
+   "modality": {
+    "adc": 1,
+    "cell_auto": 1,
+    "gene": 1,
+    "mab_mamm": 1,
+    "mrna": 2,
+    "peptide": 3,
+    "plasma": 2,
+    "vaccine": 2
+   },
+   "total": 10413
+  },
+  "VNM": {
+   "modality": {
+    "adc": 2,
+    "cell_allo": 2,
+    "cell_auto": 15,
+    "gene": 12,
+    "mrna": 8,
+    "oligo": 10,
+    "peptide": 10,
+    "plasma": 17,
+    "radio": 1,
+    "vaccine": 38,
+    "vector": 2
+   },
+   "total": 81333
+  },
+  "WSM": {
+   "modality": {
+    "vaccine": 3
+   },
+   "total": 142
+  },
+  "XKX": {
+   "modality": {
+    "gene": 1,
+    "peptide": 1,
+    "plasma": 2,
+    "radio": 2,
+    "vector": 1
+   },
+   "total": 3747
+  },
+  "YEM": {
+   "modality": {
+    "cell_auto": 1,
+    "gene": 4,
+    "mab_mamm": 2,
+    "peptide": 1,
+    "plasma": 1
+   },
+   "total": 8144
+  },
+  "ZAF": {
+   "modality": {
+    "adc": 6,
+    "cell_auto": 5,
+    "gene": 33,
+    "mab_mamm": 6,
+    "mrna": 25,
+    "oligo": 2,
+    "peptide": 17,
+    "plasma": 16,
+    "radio": 28,
+    "vaccine": 39,
+    "vector": 7
+   },
+   "total": 77643
+  },
+  "ZMB": {
+   "modality": {
+    "gene": 2,
+    "mrna": 2,
+    "peptide": 1,
+    "plasma": 1,
+    "radio": 2,
+    "vaccine": 2,
+    "vector": 2
+   },
+   "total": 6474
+  },
+  "ZWE": {
+   "modality": {
+    "cell_auto": 1,
+    "gene": 1,
+    "mrna": 1,
+    "plasma": 1,
+    "radio": 1,
+    "vaccine": 2,
+    "vector": 1
+   },
+   "total": 5544
+  }
+ },
+ "data_as_of": "2026-11-30",
+ "from": "2024-12-01",
+ "retrieved_at": "2026-12-31T17:06:59Z",
+ "source_id": "openalex"
+}

@@ -127,7 +127,7 @@ def build(today: date) -> dict:
     evidence, searched, regulatory = rows("evidence.csv"), rows("searched.csv"), rows("regulatory.csv")
 
     refreshed = {}
-    for key in ("trials", "uhc", "decrs"):
+    for key in ("trials", "uhc", "decrs", "openalex"):
         path = REFRESHED / f"{key}.json"
         refreshed[key] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
@@ -188,6 +188,7 @@ if __name__ == "__main__":
     for group in ("modalities", "areas"):
         for v in atlas["taxonomy"][group].values():
             v["tracked"] = bool(v.pop("match", None))
+            v.pop("papers", None)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(atlas, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"atlas.json: {len(atlas['countries'])} countries, {OUT.stat().st_size // 1024} KB")

@@ -14,6 +14,7 @@ import common  # noqa: E402
 import ctgov  # noqa: E402
 import decrs  # noqa: E402
 import ema  # noqa: E402
+import openalex  # noqa: E402
 import who_pq  # noqa: E402
 import who_uhc  # noqa: E402
 from common import rows, taxonomy  # noqa: E402
@@ -157,6 +158,21 @@ class Decrs(unittest.TestCase):
         for c in atlas["countries"].values():
             for cell in c.get("cells", {}).values():
                 self.assertNotIn("fda_decrs", [e["source_id"] for e in cell["evidence"]])
+
+
+class OpenAlex(unittest.TestCase):
+    def test_window_is_whole_months(self):
+        self.assertEqual(openalex.window(date(2026, 12, 31)), ("2024-12-01", "2026-11-30"))
+        self.assertEqual(openalex.window(date(2027, 1, 3)), ("2025-01-01", "2026-12-31"))
+
+    def test_counts_by_country(self):
+        groups = [{"key_display_name": n, "count": c} for n, c in (("Egypt", 3), ("Unknown", 9))]
+        self.assertEqual(openalex.counts(groups, {"egypt": "EGY"}), {"EGY": 3})
+
+    def test_articles_never_touch_a_cell(self):
+        for c in build.build(TODAY)["countries"].values():
+            for cell in c.get("cells", {}).values():
+                self.assertNotIn("openalex", [e["source_id"] for e in cell["evidence"]])
 
 
 class WhoPrequalification(unittest.TestCase):
