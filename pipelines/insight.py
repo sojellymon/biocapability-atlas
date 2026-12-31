@@ -277,6 +277,9 @@ def treatment(c: dict, tax: dict, ema: dict | None) -> dict:
     if ema:
         lines.append((f"Approved, EU-wide: EMA lists {ema['total']:,} centrally authorised medicines, valid in all 30 EU and EEA countries. This says nothing about local availability.", ["ema_medicines"]))
         note = f"{note} EU-wide approvals too.".strip() if items else "Shared by 30 countries; nothing local yet."
+    if us := c.get("fda_approvals"):
+        lines.append((f"Approved in the US: FDA lists {us['total']:,} prescription medicines, counting each active ingredient or combination once. {us['placed']:,} have a label that mentions one of these disease areas. "
+                      "Vaccines are missing from this source, and other products of FDA's biologics centre are only partly covered. This says nothing about availability.", ["openfda_approvals"]))
     if not lines or not (items or ema):
         lines.append(("No treatment record here yet. Anything not listed as searched has not been assessed.", []))
     if c.get("uhc"):

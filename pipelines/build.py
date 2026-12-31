@@ -95,6 +95,24 @@ def ema_evidence(snap: dict) -> list[dict]:
     } for iso3, c in snap["countries"].items() for area, n in c["area"].items()]
 
 
+def fda_approval_evidence(snap: dict) -> list[dict]:
+    """One official record per area for the approved axis in the US. The link opens the labels of the medicines named."""
+    out = []
+    for iso3, c in snap["countries"].items():
+        for area, n in c["area"].items():
+            named = c["examples"].get(area, [])
+            query = urlencode({"search": f"openfda.application_number:({' OR '.join(e['application'] for e in named)})", "limit": 5}) if named else "limit=1"
+            eg = f", such as {insight.join([e['name'] for e in named])}" if named else ""
+            out.append({
+                "iso3": iso3, "dimension": "treatment", "item": area, "axis": "approved", "evidence_class": "official",
+                "source_id": snap["source_id"], "record_url": f"{URL}?{query}", "record_date": snap["data_as_of"], "reviewed_on": "",
+                "summary": f"{n} prescription medicine{'s' * (n != 1)} approved by FDA {'have' if n != 1 else 'has'} a label that mentions a disease in this area{eg}. "
+                           "Each active ingredient or combination counts once. Vaccines are missing from the source, and medicines sold only as generics are left out. "
+                           "Approval does not show availability.",
+            })
+    return out
+
+
 PQ_PAGE = "https://extranet.who.int/prequal/"
 PQ_WORDS = {
     "vaccine": ("proxy", PQ_PAGE + "vaccines/prequalified-vaccines",
@@ -304,7 +322,7 @@ def build(today: date) -> dict:
     interim = transitional(listed_interim, today)
 
     refreshed = {}
-    for key in ("trials", "trends", "population", "uhc", "decrs", "openalex"):
+    for key in ("trials", "trends", "population", "uhc", "decrs", "openalex", "fda_approvals"):
         path = REFRESHED / f"{key}.json"
         refreshed[key] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
@@ -314,6 +332,8 @@ def build(today: date) -> dict:
         if path.exists():
             snapshots[name] = json.loads(path.read_text(encoding="utf-8"))
             evidence = evidence + to_evidence(snapshots[name])
+    if refreshed["fda_approvals"]:
+        evidence = evidence + fda_approval_evidence(refreshed["fda_approvals"])
     validate(evidence, searched, regulatory, tax, set(countries), sources)
     for r in listed_interim:
         if r["iso3"] not in countries or sources.get(r["source_id"], {}).get("status") != "live":
