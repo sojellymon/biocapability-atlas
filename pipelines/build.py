@@ -30,6 +30,7 @@ def activity(trials: dict, bands: list[dict]) -> dict[str, dict]:
     return out
 
 
+SHARED = {"ema_medicines"}  # one authorisation covers all 30 EU and EEA countries
 EMA_PAGE = "https://www.ema.europa.eu/en/medicines/download-medicine-data"
 
 
@@ -38,8 +39,9 @@ def ema_evidence(snap: dict) -> list[dict]:
     return [{
         "iso3": iso3, "dimension": "treatment", "item": area, "axis": "approved", "evidence_class": "official",
         "source_id": snap["source_id"], "record_url": EMA_PAGE, "record_date": snap["data_as_of"], "reviewed_on": "",
-        "summary": f"{n} medicine{'s' * (n != 1)} authorised centrally by the European Commission, listed by EMA, match this area by keyword. "
-                   "The authorisation applies across the EU and EEA. It does not show local availability.",
+        "summary": f"{n} medicine{'s' * (n != 1)} authorised centrally by the European Commission and listed by EMA {'have' if n != 1 else 'has'} a "
+                   f"disease term in this area. Generics or biosimilars among them: {c['copies'].get(area, 0)}. "
+                   "The authorisation is shared by all 30 EU and EEA countries. It does not show local availability.",
     } for iso3, c in snap["countries"].items() for area, n in c["area"].items()]
 
 
@@ -165,6 +167,8 @@ def build(today: date) -> dict:
                 cell = score(items, (iso3, key) in looked, today, tax["shelf_life_months"])
                 cell["evidence"] = [{k: e[k] for k in ("summary", "source_id", "record_url", "record_date", "evidence_class", "reviewed_on")}
                                     | {"lapsed": lapsed(e, today, tax["shelf_life_months"])} for e in items]
+                if items and all(e["source_id"] in SHARED for e in items):
+                    cell["shared"] = True  # says nothing particular to this country, so the table does not count it
                 if (iso3, key) in looked:
                     cell["searched_on"] = looked[iso3, key]
                 c["cells"][key] = cell

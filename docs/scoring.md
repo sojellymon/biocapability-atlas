@@ -31,7 +31,7 @@ Confidence is high for a T1 record up to 12 months old, medium for an older T1 a
 
 Tiers are recalculated at each build, so evidence ages without anyone editing it. The panel marks records past their shelf life.
 
-Some official records are written by a connector, not by hand. EMA's list of centrally authorised medicines fills the approved axis for the 30 EU and EEA countries, with areas matched by keyword. WHO's prequalification lists fill manufacturing cells: medicines and APIs as `official`, because the pages state the manufacturing sites, and vaccines as `proxy`, because they state only the maker's country or, failing that, its regulator's.
+Some official records are written by a connector, not by hand. EMA's list of centrally authorised medicines fills the approved axis for the 30 EU and EEA countries, with areas grouped by keyword from the disease terms EMA itself assigns. They stay `official` because the record names the disease. They are marked EU-wide and left out of the table's entry counts, because one shared authorisation says nothing particular to a country. The summary states how many are generics or biosimilars. WHO's prequalification lists fill manufacturing cells: medicines and APIs as `official`, because the pages state the manufacturing sites, and vaccines as `proxy`, because they state only the maker's country or, failing that, its regulator's.
 
 ## Research activity
 
