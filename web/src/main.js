@@ -12,7 +12,7 @@ import { renderMethods } from './methods.js';
 import { renderModality } from './modality.js';
 import { renderPanel } from './panel.js';
 import { asOf, renderProfile } from './profile.js';
-import { makeSearch, makeTopics } from './search.js';
+import { makeCompanies, makeSearch, makeTopics } from './search.js';
 import { day, DOWNLOAD, esc } from './text.js';
 import { lines, partnerTable, tip as tradeTip } from './trade.js';
 import { renderWelcome } from './welcome.js';
@@ -47,6 +47,7 @@ const layers = makeLayers(atlas);
 const list = Object.entries(atlas.countries).sort((a, b) => a[1].name.localeCompare(b[1].name));
 const find = makeSearch(atlas.countries);
 const findTopic = makeTopics(atlas.taxonomy, () => load('index/topics.json'));
+const findCompany = makeCompanies(() => load('index/companies.json'));
 // Links look like #country=EGY&layer=trials&view=table. The older #EGY still works.
 const read = () => {
   const hash = location.hash.slice(1);
@@ -95,16 +96,23 @@ $('names').innerHTML = list.map(([, c]) => `<option value="${esc(c.name)}">`).jo
 $('topics').innerHTML = $('names').innerHTML + ['modalities', 'areas'].flatMap((g) => Object.values(atlas.taxonomy[g])).map((x) => `<option value="${esc(x.label)}">`).join('');
 
 // A country opens its card. A product or disease shows its map, with the manufacturing or treatment evidence for it.
+// A company is not a place, so its name lists the countries where records name it as a maker.
+function sayCompanies(firms) {
+  const shown = firms.slice(0, 5);
+  $('miss').innerHTML = `${shown.map(([name, places]) => `<strong>${esc(name)}</strong> is named as a maker in ${places.map((k) => `<button class="link" data-goto="${k}">${esc(atlas.countries[k].name)}</button>`).join(', ')}.`).join(' ')}${firms.length > 5 ? ` ${firms.length - 5} more match: type more of the name.` : ''}`;
+  for (const b of $('miss').querySelectorAll('[data-goto]')) b.onclick = () => select(b.dataset.goto);
+}
 let asked = 0;
 async function lookup(typed) {
   const mine = ++asked, say = (t) => { $('miss').textContent = t; };
   const k = find(typed);
   say('');
   if (k || !typed) return k && select(k);
-  let item = null;
-  try { item = await findTopic(typed); } catch { if (mine === asked) say('The search did not load. Check your connection and try again.'); return; }
+  let item = null, firms = [];
+  try { item = await findTopic(typed); if (!item) firms = await findCompany(typed); } catch { if (mine === asked) say('The search did not load. Check your connection and try again.'); return; }
   if (mine !== asked) return;
-  if (!item) return say(`Nothing matches “${typed}”. Try a country, a type of product such as mAbs, or a disease.`);
+  if (firms.length) return sayCompanies(firms);
+  if (!item) return say(`Nothing matches “${typed}”. Try a country, a type of product such as mAbs, a disease or a company.`);
   if (page) showPage('');
   const [dim, key] = item.split('/'), made = dim === 'modality';
   const ways = layers.filter((l) => l.item === item && l.ready && l.theme !== 'trials');

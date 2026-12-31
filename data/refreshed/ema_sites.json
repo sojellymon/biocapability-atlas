@@ -187,6 +187,16 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Eli Lilly and Company",
+     "USA"
+    ],
+    [
+     "Lilly del Caribe, Inc.",
+     "PRI"
+    ]
+   ],
    "revision": "14"
   },
   "abecma": {
@@ -195,6 +205,12 @@
    ],
    "items": [
     "cell_auto"
+   ],
+   "makers": [
+    [
+     "Celgene Corporation",
+     "USA"
+    ]
    ],
    "revision": "14"
   },
@@ -205,6 +221,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Biocon Biologics Limited",
+     "IND"
+    ]
+   ],
    "revision": "14"
   },
   "ablymico": {
@@ -212,6 +234,7 @@
    "items": [
     "peptide"
    ],
+   "makers": [],
    "revision": "1"
   },
   "abrysvo": {
@@ -220,6 +243,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "Wyeth Pharmaceuticals LLC",
+     "USA"
+    ]
    ],
    "revision": "17"
   },
@@ -230,6 +259,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Novartis Pharmaceutical Manufacturing LLC",
+     "SVN"
+    ]
+   ],
    "revision": "26"
   },
   "accofil": {
@@ -238,6 +273,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Intas Pharmaceuticals Ltd.",
+     "IND"
+    ]
    ],
    "revision": "19"
   },
@@ -248,6 +289,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
+   ],
    "revision": "20"
   },
   "actrapid": {
@@ -257,6 +304,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
+   ],
    "revision": "17"
   },
   "acvybra": {
@@ -265,6 +318,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Alvotech hf",
+     "ISL"
+    ]
    ],
    "revision": "1"
   },
@@ -277,6 +336,20 @@
    "items": [
     "adc"
    ],
+   "makers": [
+    [
+     "BSP Pharmaceuticals S.p.A.",
+     "ITA"
+    ],
+    [
+     "Lonza AG",
+     "CHE"
+    ],
+    [
+     "Piramal Healthcare UK Ltd.",
+     "GBR"
+    ]
+   ],
    "revision": "38"
   },
   "adjupanrix": {
@@ -285,6 +358,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "GlaxoSmithKline Biologicals",
+     "DEU"
+    ]
    ],
    "revision": "12"
   },
@@ -296,6 +375,12 @@
     "vector",
     "gene"
    ],
+   "makers": [
+    [
+     "FinVector Oy",
+     "FIN"
+    ]
+   ],
    "revision": ""
   },
   "adtralza": {
@@ -305,6 +390,16 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "AstraZeneca Pharmaceuticals LP Frederick Manufacturing Center (FMC)",
+     "USA"
+    ],
+    [
+     "Samsung Biologics Co. Ltd",
+     "KOR"
+    ]
    ],
    "revision": "10"
   },
@@ -316,6 +411,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Baxalta Manufacturing Sàrl",
+     "CHE"
+    ],
+    [
+     "Takeda Manufacturing Singapore Pte. Ltd.",
+     "SGP"
+    ]
+   ],
    "revision": "35"
   },
   "adynovi": {
@@ -324,6 +429,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Baxalta US Inc",
+     "USA"
+    ]
    ],
    "revision": "16"
   },
@@ -334,6 +445,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Alvotech hf",
+     "ISL"
+    ]
+   ],
    "revision": "2"
   },
   "aflunov": {
@@ -342,6 +459,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "Seqirus Vaccines Ltd",
+     "GBR"
+    ]
    ],
    "revision": "16"
   },
@@ -353,6 +476,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Boehringer Ingelheim Fremont Inc.",
+     "USA"
+    ],
+    [
+     "Novartis Pharmaceutical Manufacturing LLC,",
+     "SVN"
+    ]
+   ],
    "revision": "7"
   },
   "afstyla": {
@@ -362,6 +495,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "CSL Behring GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "13"
   },
   "ahzantive": {
@@ -370,6 +509,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "AGC Biologics, Inc.",
+     "USA"
+    ]
    ],
    "revision": "7"
   },
@@ -381,6 +526,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Amgen Singapore Manufacturing Pte. Ltd.",
+     "SGP"
+    ],
+    [
+     "Amgen, Inc.",
+     "USA"
+    ]
+   ],
    "revision": "15"
   },
   "ajovy": {
@@ -391,6 +546,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "CELLTRION Inc.",
+     "KOR"
+    ],
+    [
+     "Lonza Biologics, Inc.",
+     "USA"
+    ]
+   ],
    "revision": "14"
   },
   "aldurazyme": {
@@ -399,6 +564,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "BioMarin Pharmaceutical Inc",
+     "USA"
+    ]
    ],
    "revision": "28"
   },
@@ -409,6 +580,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Patheon Biologics LLC",
+     "USA"
+    ]
+   ],
    "revision": "1"
   },
   "alprolix": {
@@ -417,6 +594,16 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Biogen MA Inc.",
+     "USA"
+    ],
+    [
+     "Lonza Biologics Inc.",
+     "USA"
+    ]
    ],
    "revision": "12"
   },
@@ -428,6 +615,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Biogen MA Inc.",
+     "USA"
+    ],
+    [
+     "Genzyme Flanders",
+     "BEL"
+    ]
+   ],
    "revision": "5"
   },
   "alymsys": {
@@ -438,6 +635,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "GH GENHELIX S.A.",
+     "ESP"
+    ],
+    [
+     "mAbxience S.A.U.",
+     "ARG"
+    ]
+   ],
    "revision": "12"
   },
   "ambirix": {
@@ -446,6 +653,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "GlaxoSmithKline Biologicals s.a.",
+     "BEL"
+    ]
    ],
    "revision": "19"
   },
@@ -456,6 +669,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Amgen Inc",
+     "USA"
+    ],
+    [
+     "Immunex Rhode Island Corporation",
+     "USA"
+    ]
+   ],
    "revision": "16"
   },
   "amsparity": {
@@ -464,6 +687,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Wyeth BioPharma",
+     "USA"
+    ]
    ],
    "revision": "10"
   },
@@ -474,6 +703,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "CSL Behring (Australia) Pty Ltd",
+     "AUS"
+    ]
+   ],
    "revision": "3"
   },
   "anktiva": {
@@ -482,6 +717,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "AGC Biologics, Inc.",
+     "USA"
+    ]
    ],
    "revision": "1"
   },
@@ -492,6 +733,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Sanofi-Aventis Deutschland GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "35"
   },
   "aranesp": {
@@ -500,6 +747,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Amgen Manufacturing Limited LLC",
+     "PRI"
+    ]
    ],
    "revision": "47"
   },
@@ -510,6 +763,12 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "GlaxoSmithKline Biologicals SA",
+     "BEL"
+    ]
+   ],
    "revision": "12"
   },
   "aucatzyl": {
@@ -519,6 +778,12 @@
    "items": [
     "cell_auto"
    ],
+   "makers": [
+    [
+     "Autolus Limited",
+     "GBR"
+    ]
+   ],
    "revision": ""
   },
   "aujemflu": {
@@ -527,6 +792,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "Seqirus Inc.",
+     "USA"
+    ]
    ],
    "revision": ""
   },
@@ -538,6 +809,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "F. Hoffmann-La Roche AG",
+     "CHE"
+    ],
+    [
+     "Genentech, Inc.",
+     "USA"
+    ]
+   ],
    "revision": "68"
   },
   "avonex": {
@@ -546,6 +827,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Biogen MA Inc.",
+     "USA"
+    ]
    ],
    "revision": "41"
   },
@@ -556,6 +843,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Binex Co., Ltd.,",
+     "KOR"
+    ],
+    [
+     "CELLTRION, Inc. (Plant III),",
+     "KOR"
+    ]
+   ],
    "revision": "8"
   },
   "avzivi": {
@@ -564,6 +861,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Bio-Thera Solutions, Ltd.",
+     "CHN"
+    ]
    ],
    "revision": "2"
   },
@@ -574,6 +877,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
+   ],
    "revision": "2"
   },
   "aybintio": {
@@ -582,6 +891,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "FUJIFILM Diosynth Biotechnologies Denmark ApS",
+     "DNK"
+    ]
    ],
    "revision": "13"
   },
@@ -592,6 +907,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "AGC Biologics, Inc.",
+     "USA"
+    ]
+   ],
    "revision": "6"
   },
   "baqsimi": {
@@ -599,6 +920,7 @@
    "items": [
     "peptide"
    ],
+   "makers": [],
    "revision": "6"
   },
   "bavencio": {
@@ -607,6 +929,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Merck Serono SA",
+     "CHE"
+    ]
    ],
    "revision": "25"
   },
@@ -617,6 +945,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Amgen Singapore Manufacturing",
+     "SGP"
+    ]
+   ],
    "revision": "8"
   },
   "bemfola": {
@@ -626,6 +960,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Polymun Scientific Immunbiologische Forschung GmbH",
+     "AUT"
+    ]
+   ],
    "revision": "13"
   },
   "benefix": {
@@ -634,6 +974,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Wyeth BioPharma",
+     "USA"
+    ]
    ],
    "revision": "43"
   },
@@ -645,6 +991,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "FUJIFILM Diosynth Biotechnologies Denmark ApS",
+     "DNK"
+    ],
+    [
+     "Samsung BioLogics Co., Ltd.",
+     "KOR"
+    ]
+   ],
    "revision": "28"
   },
   "benlysta": {
@@ -654,6 +1010,16 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Human Genome Sciences, Inc.",
+     "USA"
+    ],
+    [
+     "Samsung Biologics Co. Ltd",
+     "KOR"
+    ]
    ],
    "revision": "42"
   },
@@ -665,6 +1031,16 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Lonza AG",
+     "CHE"
+    ],
+    [
+     "Novartis Pharmaceutical Manufacturing GmbH",
+     "AUT"
+    ]
+   ],
    "revision": "18"
   },
   "besponsa": {
@@ -673,6 +1049,12 @@
    ],
    "items": [
     "adc"
+   ],
+   "makers": [
+    [
+     "Wyeth Pharmaceutical Division of Wyeth Holdings LLC,",
+     "USA"
+    ]
    ],
    "revision": "12"
   },
@@ -683,6 +1065,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "PharmaEssentia Corp.",
+     "TWN"
+    ]
+   ],
    "revision": "11"
   },
   "betaferon": {
@@ -691,6 +1079,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Boehringer Ingelheim RCV GmbH & Co KG",
+     "AUT"
+    ]
    ],
    "revision": "36"
   },
@@ -702,6 +1096,16 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "GSK Vaccines S.r.l.",
+     "ITA"
+    ],
+    [
+     "Novartis Pharmaceutical Manufacturing GmbH",
+     "AUT"
+    ]
+   ],
    "revision": "38"
   },
   "beyfortus": {
@@ -712,6 +1116,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "AstraZeneca Pharmaceuticals LP Frederick Manufacturing Center (FMC)",
+     "USA"
+    ],
+    [
+     "Samsung Biologics Co. Ltd",
+     "KOR"
+    ]
+   ],
    "revision": "15"
   },
   "bildyos": {
@@ -720,6 +1134,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Shanghai Henlius Biologics Co., Ltd.",
+     "CHN"
+    ]
    ],
    "revision": "6"
   },
@@ -730,6 +1150,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Shanghai Henlius Biologics Co., Ltd.",
+     "CHN"
+    ]
+   ],
    "revision": "6"
   },
   "bimervax": {
@@ -738,6 +1164,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "Laboratorios Hipra, S.A.",
+     "ESP"
+    ]
    ],
    "revision": "17"
   },
@@ -749,6 +1181,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Rentschler Biopharma SE",
+     "DEU"
+    ],
+    [
+     "Samsung Biologics Co., Ltd.",
+     "KOR"
+    ]
+   ],
    "revision": "14"
   },
   "binocrit": {
@@ -757,6 +1199,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Novartis Pharmaceutical Manufacturing LLC",
+     "SVN"
+    ]
    ],
    "revision": "25"
   },
@@ -767,6 +1215,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Teva Biotech GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "15"
   },
   "blenrep": {
@@ -775,6 +1229,12 @@
    ],
    "items": [
     "adc"
+   ],
+   "makers": [
+    [
+     "GlaxoSmithKline Manufacturing SpA",
+     "ITA"
+    ]
    ],
    "revision": "3"
   },
@@ -786,6 +1246,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Amgen Inc",
+     "USA"
+    ],
+    [
+     "Lonza Biologics plc",
+     "GBR"
+    ]
+   ],
    "revision": "26"
   },
   "blitzima": {
@@ -794,6 +1264,16 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "CELLTRION Inc. (Plant I, CLT1),",
+     "KOR"
+    ],
+    [
+     "CELLTRION Inc. (Plant II, CLT2),",
+     "KOR"
+    ]
    ],
    "revision": "24"
   },
@@ -804,6 +1284,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "WuXi Biologics Co., Ltd",
+     "CHN"
+    ]
+   ],
    "revision": "2"
   },
   "breyanzi": {
@@ -812,6 +1298,16 @@
    ],
    "items": [
     "cell_auto"
+   ],
+   "makers": [
+    [
+     "Celgene Corporation",
+     "USA"
+    ],
+    [
+     "Juno Therapeutics Inc.",
+     "USA"
+    ]
    ],
    "revision": "12"
   },
@@ -823,6 +1319,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "BioMarin International Limited",
+     "IRL"
+    ],
+    [
+     "BioMarin Pharmaceutical Inc.",
+     "USA"
+    ]
+   ],
    "revision": "8"
   },
   "briumvi": {
@@ -831,6 +1337,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Samsung Biologics Co., Ltd.",
+     "KOR"
+    ]
    ],
    "revision": "7"
   },
@@ -841,6 +1353,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Wacker Biotech GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "14"
   },
   "bysumlog": {
@@ -849,6 +1367,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Gan & Lee Pharmaceuticals",
+     "CHN"
+    ]
    ],
    "revision": "2"
   },
@@ -859,6 +1383,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Richter BioLogics GmbH (RB)",
+     "DEU"
+    ]
+   ],
    "revision": "12"
   },
   "capvaxive": {
@@ -867,6 +1397,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "MSD International GmbH",
+     "IRL"
+    ]
    ],
    "revision": "5"
   },
@@ -877,6 +1413,16 @@
    ],
    "items": [
     "cell_auto"
+   ],
+   "makers": [
+    [
+     "Janssen Pharmaceutica NV",
+     "BEL"
+    ],
+    [
+     "Legend Biotech USA, Inc.",
+     "USA"
+    ]
    ],
    "revision": "19"
   },
@@ -889,6 +1435,20 @@
    "items": [
     "cell_auto"
    ],
+   "makers": [
+    [
+     "Lonza Houston Inc.",
+     "USA"
+    ],
+    [
+     "Lonza Netherlands B.V.",
+     "NLD"
+    ],
+    [
+     "Roslin Cell Therapies Limited",
+     "GBR"
+    ]
+   ],
    "revision": "8"
   },
   "cavoley": {
@@ -897,6 +1457,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "CuraTeQ Biologics Private Limited,",
+     "IND"
+    ]
    ],
    "revision": "1"
   },
@@ -907,6 +1473,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "3P BIOPHARMACEUTICALS SL",
+     "ESP"
+    ]
+   ],
    "revision": "10"
   },
   "cejemly": {
@@ -915,6 +1487,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "WuXi Biologics Co., Ltd.",
+     "CHN"
+    ]
    ],
    "revision": "9"
   },
@@ -925,6 +1503,12 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "Seqirus Inc.",
+     "USA"
+    ]
+   ],
    "revision": "1"
   },
   "ceprotin": {
@@ -933,6 +1517,12 @@
    ],
    "items": [
     "plasma"
+   ],
+   "makers": [
+    [
+     "Takeda Manufacturing Austria AG",
+     "AUT"
+    ]
    ],
    "revision": "21"
   },
@@ -943,6 +1533,20 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Genzyme Corporation",
+     "USA"
+    ],
+    [
+     "Lonza Biologics Inc.",
+     "USA"
+    ],
+    [
+     "Resilience US",
+     "USA"
+    ]
+   ],
    "revision": "35"
   },
   "cervarix": {
@@ -951,6 +1555,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "GlaxoSmithKline Biologicals SA",
+     "BEL"
+    ]
    ],
    "revision": "43"
   },
@@ -961,6 +1571,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "LFB Biomanufacturing",
+     "FRA"
+    ]
+   ],
    "revision": ""
   },
   "cimzia": {
@@ -970,6 +1586,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "UCB Farchim SA",
+     "CHE"
+    ]
+   ],
    "revision": "41"
   },
   "cinqaero": {
@@ -978,6 +1600,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Lonza Biologics Inc.",
+     "USA"
+    ]
    ],
    "revision": "12"
   },
@@ -989,6 +1617,16 @@
    "items": [
     "plasma"
    ],
+   "makers": [
+    [
+     "Baxalta US Inc.",
+     "USA"
+    ],
+    [
+     "Prothya Biosolutions Netherlands B.V.",
+     "NLD"
+    ]
+   ],
    "revision": "25"
   },
   "coagadex": {
@@ -998,6 +1636,12 @@
    "items": [
     "plasma"
    ],
+   "makers": [
+    [
+     "Bio Products Laboratory Limited",
+     "GBR"
+    ]
+   ],
    "revision": "12"
   },
   "columvi": {
@@ -1006,6 +1650,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Roche Diagnostics GmbH",
+     "DEU"
+    ]
    ],
    "revision": "6"
   },
@@ -1018,6 +1668,20 @@
    "items": [
     "mrna"
    ],
+   "makers": [
+    [
+     "BioNTech Manufacturing Marburg GmbH",
+     "DEU"
+    ],
+    [
+     "Pfizer Ireland Pharmaceuticals Unlimited Company",
+     "IRL"
+    ],
+    [
+     "Wyeth Pharmaceuticals LLC",
+     "USA"
+    ]
+   ],
    "revision": "64"
   },
   "conexxence": {
@@ -1026,6 +1690,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "WuXi Biologics Co., Ltd",
+     "CHN"
+    ]
    ],
    "revision": "2"
   },
@@ -1038,6 +1708,20 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Novartis Pharma S.A.S.",
+     "FRA"
+    ],
+    [
+     "Novartis Pharmaceutical Manufacturing GmbH",
+     "AUT"
+    ],
+    [
+     "Samsung Biologics Co.Ltd.",
+     "KOR"
+    ]
+   ],
    "revision": "45"
   },
   "crysvita": {
@@ -1046,6 +1730,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Kyowa Kirin Co., Ltd.",
+     "JPN"
+    ]
    ],
    "revision": "18"
   },
@@ -1056,6 +1746,16 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Eli Lilly Kinsale Limited",
+     "IRL"
+    ],
+    [
+     "ImClone Systems LLC",
+     "USA"
+    ]
    ],
    "revision": "22"
   },
@@ -1069,6 +1769,24 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Biogen Inc.",
+     "USA"
+    ],
+    [
+     "FUJIFILM Diosynth Biotechnologies Denmark ApS",
+     "DNK"
+    ],
+    [
+     "Janssen Sciences Ireland UC",
+     "IRL"
+    ],
+    [
+     "Samsung Biologics Co, Ltd.",
+     "KOR"
+    ]
+   ],
    "revision": "30"
   },
   "datroway": {
@@ -1079,6 +1797,16 @@
    "items": [
     "adc"
    ],
+   "makers": [
+    [
+     "Daiichi Sankyo Co. Ltd.",
+     "JPN"
+    ],
+    [
+     "Lonza AG",
+     "CHE"
+    ]
+   ],
    "revision": "5"
   },
   "dazparda": {
@@ -1087,6 +1815,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Gan & Lee Pharmaceuticals",
+     "CHN"
+    ]
    ],
    "revision": "1"
   },
@@ -1097,6 +1831,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "CuraTeQ Biologics Private Limited,",
+     "IND"
+    ]
+   ],
    "revision": "2"
   },
   "degevma": {
@@ -1105,6 +1845,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Teva Biotech GmbH",
+     "DEU"
+    ]
    ],
    "revision": "2"
   },
@@ -1115,6 +1861,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "GH GENHELIX S.A.",
+     "ESP"
+    ]
+   ],
    "revision": "4"
   },
   "denosumab-ascend": {
@@ -1123,6 +1875,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Enzene Biosciences Limited, Plot No A/22 A/1/2 MIDC Chakan Industrial Area Phase-II, Khalumbre",
+     "IND"
+    ]
    ],
    "revision": ""
   },
@@ -1133,6 +1891,12 @@
    "items": [
     "plasma"
    ],
+   "makers": [
+    [
+     "Baxalta Belgium Manufacturing SA",
+     "BEL"
+    ]
+   ],
    "revision": ""
   },
   "dukoral": {
@@ -1141,6 +1905,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "Valneva Sweden AB",
+     "SWE"
+    ]
    ],
    "revision": "14"
   },
@@ -1154,6 +1924,24 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "BioAtrium AG",
+     "CHE"
+    ],
+    [
+     "Genzyme Flanders",
+     "BEL"
+    ],
+    [
+     "REGENERON PHARMACEUTICALS INC.",
+     "USA"
+    ],
+    [
+     "Regeneron Ireland Designated Activity Company (DAC)",
+     "IRL"
+    ]
+   ],
    "revision": "49"
   },
   "dyrupeg": {
@@ -1162,6 +1950,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "CuraTeQ Biologics Private Limited",
+     "IND"
+    ]
    ],
    "revision": "5"
   },
@@ -1172,6 +1966,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Samsung Biologics",
+     "KOR"
+    ]
+   ],
    "revision": "7"
   },
   "ebvallo": {
@@ -1180,6 +1980,16 @@
    ],
    "items": [
     "cell_allo"
+   ],
+   "makers": [
+    [
+     "Fujifilm Diosynth Biotechnologies California",
+     "USA"
+    ],
+    [
+     "Rose Biosolutions Memphis LLC",
+     "USA"
+    ]
    ],
    "revision": "10"
   },
@@ -1190,6 +2000,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Mycenax Biotech Inc.",
+     "TWN"
+    ]
+   ],
    "revision": "1"
   },
   "elahere": {
@@ -1198,6 +2014,12 @@
    ],
    "items": [
     "adc"
+   ],
+   "makers": [
+    [
+     "Bsp Pharmaceuticals S.p.A",
+     "ITA"
+    ]
    ],
    "revision": "3"
   },
@@ -1208,6 +2030,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Shire",
+     "USA"
+    ],
+    [
+     "Shire (TK3)",
+     "USA"
+    ]
+   ],
    "revision": "29"
   },
   "elfabrio": {
@@ -1216,6 +2048,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Protalix Ltd.",
+     "ISR"
+    ]
    ],
    "revision": "4"
   },
@@ -1226,6 +2064,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Biogen Inc",
+     "USA"
+    ],
+    [
+     "Biogen MA Inc.",
+     "USA"
+    ]
+   ],
    "revision": "16"
   },
   "elonva": {
@@ -1234,6 +2082,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "N.V. Organon",
+     "NLD"
+    ]
    ],
    "revision": "25"
   },
@@ -1244,6 +2098,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Wyeth BioPharma",
+     "USA"
+    ]
+   ],
    "revision": "5"
   },
   "emgality": {
@@ -1252,6 +2112,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Celltrion Branchburg, LLC",
+     "USA"
+    ]
    ],
    "revision": "15"
   },
@@ -1262,6 +2128,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Bristol-Myers Squibb Company",
+     "USA"
+    ],
+    [
+     "Lotte Biologics USA, LLC",
+     "USA"
+    ]
+   ],
    "revision": "13"
   },
   "enbrel": {
@@ -1270,6 +2146,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Pfizer Ireland Pharmaceuticals Unlimited Company",
+     "IRL"
+    ]
    ],
    "revision": "76"
   },
@@ -1280,6 +2162,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Lonza Biologics Inc.",
+     "USA"
+    ]
+   ],
    "revision": "1"
   },
   "enhertu": {
@@ -1288,6 +2176,12 @@
    ],
    "items": [
     "adc"
+   ],
+   "makers": [
+    [
+     "Lonza AG",
+     "CHE"
+    ]
    ],
    "revision": "24"
   },
@@ -1298,6 +2192,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Biogen Inc.",
+     "USA"
+    ]
+   ],
    "revision": "8"
   },
   "enrylaze": {
@@ -1306,6 +2206,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "AGC Biologics, Inc. (legal name CMC Biologics, Inc.)",
+     "DNK"
+    ]
    ],
    "revision": "1"
   },
@@ -1317,6 +2223,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Chugai Pharma Manufacturing Co., Ltd.",
+     "JPN"
+    ],
+    [
+     "WuXi Biologics Co., Ltd.",
+     "CHN"
+    ]
+   ],
    "revision": "9"
   },
   "entyvio": {
@@ -1325,6 +2241,16 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "AbbVie Bioresearch Center",
+     "USA"
+    ],
+    [
+     "Takeda Pharmaceuticals U.S.A. Inc.",
+     "USA"
+    ]
    ],
    "revision": "35"
   },
@@ -1335,6 +2261,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "GH GENHELIX S.A.",
+     "ESP"
+    ]
+   ],
    "revision": "3"
   },
   "epoetin-alfa-hexal": {
@@ -1343,6 +2275,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Novartis Pharmaceutical Manufacturing LLC",
+     "SVN"
+    ]
    ],
    "revision": "27"
   },
@@ -1353,6 +2291,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Teva Biotech GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "13"
   },
   "epruvy": {
@@ -1362,6 +2306,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Polpharma Biologics S.A.",
+     "POL"
+    ]
+   ],
    "revision": "6"
   },
   "epysqli": {
@@ -1370,6 +2320,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Patheon Biologics Australia Pty Ltd",
+     "AUS"
+    ]
    ],
    "revision": "6"
   },
@@ -1381,6 +2337,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Merck Healthcare KGaA",
+     "DEU"
+    ],
+    [
+     "Merck Serono SA",
+     "CHE"
+    ]
+   ],
    "revision": "36"
   },
   "erelzi": {
@@ -1389,6 +2355,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Novartis Pharmaceutical Manufacturing GmbH",
+     "AUT"
+    ]
    ],
    "revision": "19"
   },
@@ -1399,6 +2371,12 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "Burgwedel Biotech GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "14"
   },
   "esperoct": {
@@ -1407,6 +2385,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Novo Nordisk US Bio Production Inc.",
+     "USA"
+    ]
    ],
    "revision": "8"
   },
@@ -1417,6 +2401,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Immunex Rhode Island Corporation",
+     "USA"
+    ]
+   ],
    "revision": "9"
   },
   "evfraxy": {
@@ -1425,6 +2415,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Biocon Biologics Limited",
+     "IND"
+    ]
    ],
    "revision": "2"
   },
@@ -1435,6 +2431,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Regeneron Pharmaceuticals, Inc.",
+     "USA"
+    ]
+   ],
    "revision": "12"
   },
   "exdensur": {
@@ -1444,6 +2446,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "GlaxoSmithKline LLC",
+     "USA"
+    ]
+   ],
    "revision": "2"
   },
   "eydenzelt": {
@@ -1452,6 +2460,16 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "CELLTRION INC.",
+     "KOR"
+    ],
+    [
+     "CELLTRION INC. (Plant III),",
+     "KOR"
+    ]
    ],
    "revision": "6"
   },
@@ -1463,6 +2481,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Regeneron Ireland Designated Activity Company",
+     "IRL"
+    ],
+    [
+     "Regeneron Pharmaceuticals, Inc.",
+     "USA"
+    ]
+   ],
    "revision": "41"
   },
   "eyluxvi": {
@@ -1471,6 +2499,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "STgen Bio Co. Ltd.",
+     "KOR"
+    ]
    ],
    "revision": "1"
   },
@@ -1481,6 +2515,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Genzyme Corporation",
+     "USA"
+    ]
+   ],
    "revision": "37"
   },
   "fasenra": {
@@ -1489,6 +2529,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "AstraZeneca Pharmaceuticals LP Frederick Manufacturing Center (FMC)",
+     "USA"
+    ]
    ],
    "revision": "17"
   },
@@ -1499,6 +2545,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Sanofi Winthrop Industrie",
+     "FRA"
+    ]
+   ],
    "revision": "31"
   },
   "fendrix": {
@@ -1507,6 +2559,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "GlaxoSmithKline Biologicals S.A.",
+     "BEL"
+    ]
    ],
    "revision": "13"
   },
@@ -1517,6 +2575,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
+   ],
    "revision": "8"
   },
   "filgrastim-hexal": {
@@ -1526,6 +2590,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Novartis Pharmaceutical Manufacturing GmbH",
+     "AUT"
+    ]
+   ],
    "revision": "27"
   },
   "flebogamma-dif": {
@@ -1534,6 +2604,12 @@
    ],
    "items": [
     "plasma"
+   ],
+   "makers": [
+    [
+     "Instituto Grifols, S.A.",
+     "ESP"
+    ]
    ],
    "revision": "19"
   },
@@ -1545,6 +2621,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "FUJIFILM Diosynth Biotechnologies Denmark ApS",
+     "DNK"
+    ],
+    [
+     "Samsung BioLogics Co., Ltd.",
+     "KOR"
+    ]
+   ],
    "revision": "31"
   },
   "fluad": {
@@ -1553,6 +2639,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "Seqirus Vaccines Limited",
+     "GBR"
+    ]
    ],
    "revision": "2"
   },
@@ -1564,6 +2656,16 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "Seqirus Inc.",
+     "USA"
+    ],
+    [
+     "Seqirus Pty. Ltd. (Tullamarine)",
+     "AUS"
+    ]
+   ],
    "revision": "5"
   },
   "fluenz": {
@@ -1572,6 +2674,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "MedImmune, UK Limited",
+     "GBR"
+    ]
    ],
    "revision": "8"
   },
@@ -1582,6 +2690,12 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "Seqirus Vaccines Ltd",
+     "GBR"
+    ]
+   ],
    "revision": "14"
   },
   "forsteo": {
@@ -1590,6 +2704,12 @@
    ],
    "items": [
     "peptide"
+   ],
+   "makers": [
+    [
+     "Boehringer-Ingelheim RCV GmbH & Co KG",
+     "AUT"
+    ]
    ],
    "revision": "25"
   },
@@ -1600,6 +2720,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Intas Pharmaceuticals Limited",
+     "IND"
+    ]
+   ],
    "revision": ""
   },
   "frehemgo": {
@@ -1608,6 +2734,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
    ],
    "revision": ""
   },
@@ -1618,6 +2750,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Lupin Limited (Biotech Division)",
+     "IND"
+    ]
+   ],
    "revision": "1"
   },
   "fulphila": {
@@ -1627,6 +2765,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Biocon Biologics Limited",
+     "IND"
+    ]
+   ],
    "revision": "15"
   },
   "fymskina": {
@@ -1635,6 +2779,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Rentschler Biopharma SE",
+     "DEU"
+    ]
    ],
    "revision": "8"
   },
@@ -1646,6 +2796,16 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "Boehringer Ingelheim RCV GmbH & Co KG",
+     "AUT"
+    ],
+    [
+     "Merck Sharp & Dohme LLC",
+     "USA"
+    ]
+   ],
    "revision": "52"
   },
   "gardasil-9": {
@@ -1655,6 +2815,16 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "Boehringer Ingelheim RCV GmbH & Co KG",
+     "AUT"
+    ],
+    [
+     "Merck Sharp & Dohme LLC",
+     "USA"
+    ]
    ],
    "revision": "30"
   },
@@ -1666,6 +2836,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Fujifilm Diosynth Biotechnologies Denmark ApS",
+     "DNK"
+    ],
+    [
+     "Roche Diagnostics GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "21"
   },
   "gobivaz": {
@@ -1675,6 +2855,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Alvotech Hf",
+     "ISL"
+    ]
+   ],
    "revision": "1"
   },
   "gohibic": {
@@ -1683,6 +2869,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "WuXi Biologics Co., Ltd.,",
+     "CHN"
+    ]
    ],
    "revision": "3"
   },
@@ -1694,6 +2886,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Merck S.L.",
+     "ESP"
+    ],
+    [
+     "Merck Serono S.A.",
+     "CHE"
+    ]
+   ],
    "revision": "28"
   },
   "gotenfia": {
@@ -1702,6 +2904,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Bio-Thera Solutions, Ltd.",
+     "CHN"
+    ]
    ],
    "revision": "1"
   },
@@ -1712,6 +2920,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "USV Private Limited",
+     "IND"
+    ]
+   ],
    "revision": "9"
   },
   "hbvaxpro": {
@@ -1720,6 +2934,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "Merck Sharp & Dohme LLC",
+     "USA"
+    ]
    ],
    "revision": "35"
   },
@@ -1731,6 +2951,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Novartis Pharmaceutical Manufacturing GmbH",
+     "AUT"
+    ],
+    [
+     "Novartis Pharmaceutical Manufacturing LLC",
+     "SVN"
+    ]
+   ],
    "revision": "19"
   },
   "hemgenix": {
@@ -1740,6 +2970,12 @@
    "items": [
     "vector",
     "gene"
+   ],
+   "makers": [
+    [
+     "Genezen MA, Inc.",
+     "USA"
+    ]
    ],
    "revision": "10"
   },
@@ -1751,6 +2987,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Chugai Pharma Manufacturing Co., Ltd.",
+     "JPN"
+    ],
+    [
+     "F. Hoffmann-La Roche Ltd.",
+     "CHE"
+    ]
+   ],
    "revision": "21"
   },
   "heplisav-b": {
@@ -1759,6 +3005,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "Dynavax GmbH",
+     "DEU"
+    ]
    ],
    "revision": "8"
   },
@@ -1771,6 +3023,24 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Lonza Biologics Tuas Pte Ltd",
+     "SGP"
+    ],
+    [
+     "Lonza Portsmouth",
+     "USA"
+    ],
+    [
+     "Roche Diagnostics GmbH",
+     "DEU"
+    ],
+    [
+     "Roche Singapore Technical Operations Pte. Ltd.",
+     "SGP"
+    ]
+   ],
    "revision": "48"
   },
   "herwenda": {
@@ -1779,6 +3049,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "EirGenix, Inc.",
+     "TWN"
+    ]
    ],
    "revision": "4"
   },
@@ -1789,6 +3065,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "CELLTRION INC.",
+     "KOR"
+    ]
+   ],
    "revision": "26"
   },
   "hetronifly": {
@@ -1797,6 +3079,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Shanghai Henlius Biopharmaceutical Co., Ltd.",
+     "CHN"
+    ]
    ],
    "revision": "7"
   },
@@ -1808,6 +3096,16 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "Sanofi Health Argentina S.A",
+     "ARG"
+    ],
+    [
+     "Sanofi Winthrop Industrie",
+     "FRA"
+    ]
+   ],
    "revision": "37"
   },
   "hexyon": {
@@ -1817,6 +3115,16 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "Sanofi Health Argentina S.A",
+     "ARG"
+    ],
+    [
+     "Sanofi Winthrop Industrie",
+     "FRA"
+    ]
    ],
    "revision": "38"
   },
@@ -1828,6 +3136,16 @@
    "items": [
     "plasma"
    ],
+   "makers": [
+    [
+     "CSL Behring (Australia) Pty Ltd",
+     "AUS"
+    ],
+    [
+     "CSL Behring AG",
+     "CHE"
+    ]
+   ],
    "revision": "28"
   },
   "holoclar": {
@@ -1836,6 +3154,12 @@
    ],
    "items": [
     "cell_auto"
+   ],
+   "makers": [
+    [
+     "Holostem s.r.l.",
+     "ITA"
+    ]
    ],
    "revision": "13"
   },
@@ -1846,6 +3170,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Alvotech Hf",
+     "ISL"
+    ]
+   ],
    "revision": "12"
   },
   "hulio": {
@@ -1854,6 +3184,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Kyowa Kirin Co., Ltd.",
+     "JPN"
+    ]
    ],
    "revision": "21"
   },
@@ -1864,6 +3200,16 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Eli Lilly and Company",
+     "USA"
+    ],
+    [
+     "Lilly del Caribe, Inc., Puerto Rico Industrial Park, 12.3 KM (PR05), 65th Infantry Road, Carolina,",
+     "PRI"
+    ]
    ],
    "revision": "37"
   },
@@ -1876,6 +3222,24 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "AbbVie Bioresearch Center",
+     "USA"
+    ],
+    [
+     "AbbVie Biotechnology Ltd.",
+     "PRI"
+    ],
+    [
+     "AbbVie Operations Singapore PTE Ltd",
+     "SGP"
+    ],
+    [
+     "Lonza Biologics Tuas PTE Ltd",
+     "SGP"
+    ]
+   ],
    "revision": "99"
   },
   "hympavzi": {
@@ -1885,6 +3249,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Wyeth BioPharma",
+     "USA"
+    ]
+   ],
    "revision": "4"
   },
   "hyqvia": {
@@ -1893,6 +3263,12 @@
    ],
    "items": [
     "plasma"
+   ],
+   "makers": [
+    [
+     "Baxalta Belgium Manufacturing SA",
+     "BEL"
+    ]
    ],
    "revision": "28"
   },
@@ -1904,6 +3280,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Novartis Pharmaceutical Manufacturing GmbH",
+     "AUT"
+    ],
+    [
+     "Novartis Pharmaceutical Manufacturing LLC",
+     "SVN"
+    ]
+   ],
    "revision": "18"
   },
   "idacio": {
@@ -1914,6 +3300,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Gh Genhelix S.A.",
+     "ESP"
+    ],
+    [
+     "Merck Serono S.A.",
+     "CHE"
+    ]
+   ],
    "revision": "17"
   },
   "idefirix": {
@@ -1922,6 +3318,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Biotechnologines farmacijos centras Biotechpharma UAB",
+     "LTU"
+    ]
    ],
    "revision": "11"
   },
@@ -1932,6 +3334,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "CSL Behring GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "14"
   },
   "ilaris": {
@@ -1941,6 +3349,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Novartis Pharma S.A.S.",
+     "FRA"
+    ]
+   ],
    "revision": "35"
   },
   "ilumetri": {
@@ -1949,6 +3363,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Samsung BioLogics Co., Ltd.",
+     "KOR"
+    ]
    ],
    "revision": "17"
   },
@@ -1960,6 +3380,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Janssen Sciences Ireland UC (JSI)",
+     "IRL"
+    ],
+    [
+     "WuXi Biologics Co., Ltd.",
+     "CHN"
+    ]
+   ],
    "revision": "2"
   },
   "imdylltra": {
@@ -1968,6 +3398,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Immunex Rhode Island Corporation",
+     "USA"
+    ]
    ],
    "revision": ""
   },
@@ -1980,6 +3416,20 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "AstraZeneca Pharmaceuticals LP",
+     "USA"
+    ],
+    [
+     "Boehringer Ingelheim Pharma GmbH & Co. KG",
+     "DEU"
+    ],
+    [
+     "Samsung Biologics Co. Ltd",
+     "KOR"
+    ]
+   ],
    "revision": "29"
   },
   "imjudo": {
@@ -1988,6 +3438,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Boehringer Ingelheim Pharma GmBH & Co. KG",
+     "DEU"
+    ]
    ],
    "revision": "9"
   },
@@ -2000,6 +3456,16 @@
     "vector",
     "gene"
    ],
+   "makers": [
+    [
+     "BioVex LLC - Subsidiary of Amgen, Inc.",
+     "USA"
+    ],
+    [
+     "IDT Biologika GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "17"
   },
   "imraldi": {
@@ -2010,6 +3476,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "FUJIFILM Diosynth Biotechnologies Denmark ApS",
+     "DNK"
+    ],
+    [
+     "Samsung Biologics Co. Ltd",
+     "KOR"
+    ]
+   ],
    "revision": "26"
   },
   "imuldosa": {
@@ -2018,6 +3494,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "STgen Bio Co., Ltd.",
+     "KOR"
+    ]
    ],
    "revision": "7"
   },
@@ -2028,6 +3510,12 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "Bavarian Nordic A/S",
+     "DNK"
+    ]
+   ],
    "revision": "33"
   },
   "incellipan": {
@@ -2037,6 +3525,12 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "Seqirus Inc.",
+     "USA"
+    ]
+   ],
    "revision": "2"
   },
   "inductos": {
@@ -2045,6 +3539,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Wyeth BioPharma Division of Wyeth Pharmaceuticals LLC",
+     "USA"
+    ]
    ],
    "revision": "23"
   },
@@ -2057,6 +3557,20 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "GlaxoSmithKline Biologicals Kft",
+     "HUN"
+    ],
+    [
+     "GlaxoSmithKline Biologicals s.a.",
+     "BEL"
+    ],
+    [
+     "GlaxoSmithKline Biologicals s.a.",
+     "SGP"
+    ]
+   ],
    "revision": "51"
   },
   "insulatard": {
@@ -2065,6 +3579,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
    ],
    "revision": "20"
   },
@@ -2075,6 +3595,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Sanofi-Aventis Deutschland GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "7"
   },
   "insulin-lispro-sanofi": {
@@ -2083,6 +3609,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Sanofi-Aventis Deutschland GmbH",
+     "DEU"
+    ]
    ],
    "revision": "11"
   },
@@ -2093,6 +3625,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Sanofi-Aventis Deutschland GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "36"
   },
   "ituxredi": {
@@ -2101,6 +3639,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Dr. Reddy’s Laboratories Ltd.,",
+     "IND"
+    ]
    ],
    "revision": "1"
   },
@@ -2112,6 +3656,12 @@
     "vector",
     "gene"
    ],
+   "makers": [
+    [
+     "Novartis Innovative Technologies Inc.",
+     "USA"
+    ]
+   ],
    "revision": "2"
   },
   "ixchiq": {
@@ -2120,6 +3670,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "Valneva Scotland Limited",
+     "GBR"
+    ]
    ],
    "revision": "8"
   },
@@ -2130,6 +3686,16 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "Valneva Scotland Limited",
+     "GBR"
+    ],
+    [
+     "Valneva Scotland Ltd.",
+     "GBR"
+    ]
+   ],
    "revision": "18"
   },
   "izamby": {
@@ -2138,6 +3704,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "GH GENHELIX S.A.",
+     "ESP"
+    ]
    ],
    "revision": "4"
   },
@@ -2150,6 +3722,20 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "GlaxoSmithKline LLC",
+     "USA"
+    ],
+    [
+     "Samsung Biologics Co., Ltd.",
+     "KOR"
+    ],
+    [
+     "WuXi Biologics Co., Ltd.,",
+     "CHN"
+    ]
+   ],
    "revision": "18"
   },
   "jivi": {
@@ -2158,6 +3744,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Bayer HealthCare LLC",
+     "USA"
+    ]
    ],
    "revision": "10"
   },
@@ -2168,6 +3760,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Novartis Pharmaceutical Manufacturing LLC",
+     "SVN"
+    ]
+   ],
    "revision": "3"
   },
   "jubereq": {
@@ -2176,6 +3774,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Intas Pharmaceuticals Limited",
+     "IND"
+    ]
    ],
    "revision": "2"
   },
@@ -2186,6 +3790,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Chemical Works of Gedeon Richter Plc.",
+     "HUN"
+    ]
+   ],
    "revision": "2"
   },
   "kadcyla": {
@@ -2194,6 +3804,16 @@
    ],
    "items": [
     "adc"
+   ],
+   "makers": [
+    [
+     "F. Hoffmann La Roche AG",
+     "CHE"
+    ],
+    [
+     "Lonza Ltd.",
+     "CHE"
+    ]
    ],
    "revision": "18"
   },
@@ -2204,6 +3824,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Immunex Rhode Island Corporation",
+     "USA"
+    ]
+   ],
    "revision": "13"
   },
   "kauliv": {
@@ -2212,6 +3838,12 @@
    ],
    "items": [
     "peptide"
+   ],
+   "makers": [
+    [
+     "Onesource Specialty Pharma Limited",
+     "IND"
+    ]
    ],
    "revision": "4"
   },
@@ -2222,6 +3854,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Wuxi Biologics Co. Ltd.",
+     "CHN"
+    ]
+   ],
    "revision": "5"
   },
   "kayshild": {
@@ -2230,6 +3868,12 @@
    ],
    "items": [
     "peptide"
+   ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
    ],
    "revision": ""
   },
@@ -2240,6 +3884,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Alvotech hf",
+     "ISL"
+    ]
+   ],
    "revision": "4"
   },
   "kesimpta": {
@@ -2248,6 +3898,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Lonza Biologics, Inc.",
+     "USA"
+    ]
    ],
    "revision": "17"
   },
@@ -2258,6 +3914,16 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Regeneron Pharmaceuticals Inc.",
+     "USA"
+    ],
+    [
+     "Sanofi Winthrop Industrie",
+     "FRA"
+    ]
    ],
    "revision": "17"
   },
@@ -2272,6 +3938,32 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "AstraZeneca Pharmaceuticals LP",
+     "USA"
+    ],
+    [
+     "Boehringer Ingelheim (BIB)",
+     "DEU"
+    ],
+    [
+     "Boehringer Ingelheim Fremont, Inc. (BIF)",
+     "USA"
+    ],
+    [
+     "MSD Biotech B.V.",
+     "NLD"
+    ],
+    [
+     "MSD International GmbH (DUB)",
+     "IRL"
+    ],
+    [
+     "Samsung Biologics Co., Ltd (SBL)",
+     "KOR"
+    ]
+   ],
    "revision": "73"
   },
   "kineret": {
@@ -2282,6 +3974,16 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Boehringer Ingelheim RCV GmbH & Co KG",
+     "AUT"
+    ],
+    [
+     "Pfizer Health AB",
+     "SWE"
+    ]
+   ],
    "revision": "39"
   },
   "kiovig": {
@@ -2291,6 +3993,12 @@
    "items": [
     "plasma"
    ],
+   "makers": [
+    [
+     "Baxalta Belgium Manufacturing SA",
+     "BEL"
+    ]
+   ],
    "revision": "26"
   },
   "kirsty": {
@@ -2299,6 +4007,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Biocon Sdn. Bhd.",
+     "MYS"
+    ]
    ],
    "revision": "6"
   },
@@ -2310,6 +4024,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Eli Lilly Kinsale Limited",
+     "IRL"
+    ],
+    [
+     "Samsung Biologics Co. Ltd.",
+     "KOR"
+    ]
+   ],
    "revision": "4"
   },
   "klygefa": {
@@ -2318,6 +4042,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "FUJIFILM Diosynth Biotechnologies Denmark ApS",
+     "DNK"
+    ]
    ],
    "revision": ""
   },
@@ -2328,6 +4058,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Celonic Deutschland GmbH & Co. KG",
+     "DEU"
+    ]
+   ],
    "revision": "5"
   },
   "kostaive": {
@@ -2336,6 +4072,12 @@
    ],
    "items": [
     "mrna"
+   ],
+   "makers": [
+    [
+     "Catalent Pharma Solutions, LLC",
+     "USA"
+    ]
    ],
    "revision": "6"
   },
@@ -2346,6 +4088,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Bayer HealthCare LLC",
+     "USA"
+    ]
+   ],
    "revision": "15"
   },
   "kyinsu": {
@@ -2354,6 +4102,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
    ],
    "revision": "2"
   },
@@ -2366,6 +4120,20 @@
    "items": [
     "cell_auto"
    ],
+   "makers": [
+    [
+     "CELLFORCURE",
+     "FRA"
+    ],
+    [
+     "Novartis Pharma Stein AG",
+     "CHE"
+    ],
+    [
+     "Novartis Pharmaceutical Corporation",
+     "USA"
+    ]
+   ],
    "revision": "24"
   },
   "kyntheum": {
@@ -2374,6 +4142,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Immunex Rhode Island Corporation",
+     "USA"
+    ]
    ],
    "revision": "7"
   },
@@ -2384,6 +4158,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Rentschler Biopharma SE",
+     "DEU"
+    ]
+   ],
    "revision": "8"
   },
   "lantus": {
@@ -2392,6 +4172,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Sanofi-Aventis Deutschland GmbH",
+     "DEU"
+    ]
    ],
    "revision": "43"
   },
@@ -2402,6 +4188,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Boehringer Ingelheim Pharma GmbH & Co. KG",
+     "DEU"
+    ]
+   ],
    "revision": "28"
   },
   "leqembi": {
@@ -2410,6 +4202,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Biogen International GmbH",
+     "CHE"
+    ]
    ],
    "revision": "5"
   },
@@ -2420,6 +4218,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
+   ],
    "revision": "29"
   },
   "libmeldy": {
@@ -2429,6 +4233,12 @@
    "items": [
     "cell_auto"
    ],
+   "makers": [
+    [
+     "AGC Biologics S.p.A.",
+     "ITA"
+    ]
+   ],
    "revision": "10"
   },
   "libmyris": {
@@ -2437,6 +4247,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Alvotech Hf",
+     "ISL"
+    ]
    ],
    "revision": "10"
   },
@@ -2448,6 +4264,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Regeneron Ireland DAC",
+     "IRL"
+    ],
+    [
+     "Regeneron Pharmaceuticals, Inc.",
+     "USA"
+    ]
+   ],
    "revision": "23"
   },
   "liprolog": {
@@ -2458,6 +4284,16 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Eli Lilly and Company",
+     "USA"
+    ],
+    [
+     "Lilly del Caribe, Inc., Puerto Rico Industrial Park, 12.3 KM (PR05), 65th Infantry Road, Carolina,",
+     "PRI"
+    ]
+   ],
    "revision": "31"
   },
   "liraglutide-stada": {
@@ -2465,6 +4301,7 @@
    "items": [
     "peptide"
    ],
+   "makers": [],
    "revision": "1"
   },
   "livogiva": {
@@ -2473,6 +4310,12 @@
    ],
    "items": [
     "peptide"
+   ],
+   "makers": [
+    [
+     "Cytovance Biologics Inc.",
+     "USA"
+    ]
    ],
    "revision": "2"
   },
@@ -2483,6 +4326,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Fujifilm Diosynth Biotechnologies U.S.A. Inc.",
+     "USA"
+    ]
+   ],
    "revision": "6"
   },
   "lonquex": {
@@ -2491,6 +4340,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "UAB Teva Baltics",
+     "LTU"
+    ]
    ],
    "revision": "29"
   },
@@ -2501,6 +4356,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Suzhou Union Biopharm Co., Ltd.",
+     "CHN"
+    ]
+   ],
    "revision": "5"
   },
   "lucentis": {
@@ -2509,6 +4370,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Roche Singapore Technical Operations Pte. Ltd.",
+     "SGP"
+    ]
    ],
    "revision": "50"
   },
@@ -2520,6 +4387,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "F. Hoffmann-La Roche AG",
+     "CHE"
+    ],
+    [
+     "Genentech, Inc.",
+     "USA"
+    ]
+   ],
    "revision": "9"
   },
   "luveris": {
@@ -2528,6 +4405,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Merck Serono S.A.",
+     "CHE"
+    ]
    ],
    "revision": "22"
   },
@@ -2539,6 +4422,12 @@
     "vector",
     "gene"
    ],
+   "makers": [
+    [
+     "Spark Therapeutics Inc.",
+     "USA"
+    ]
+   ],
    "revision": "12"
   },
   "lynozyfic": {
@@ -2548,6 +4437,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Regeneron Pharmaceuticals Inc.",
+     "USA"
+    ]
+   ],
    "revision": "2"
   },
   "lytenava": {
@@ -2556,6 +4451,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "FUJIFILM Diosynth Biotechnologies Texas, LLC",
+     "USA"
+    ]
    ],
    "revision": "6"
   },
@@ -2567,6 +4468,16 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Eli Lilly and Company",
+     "USA"
+    ],
+    [
+     "Lilly del Caribe, Inc.",
+     "PRI"
+    ]
+   ],
    "revision": "9"
   },
   "m-m-rvaxpro": {
@@ -2575,6 +4486,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "Merck Sharp & Dohme LLC",
+     "USA"
+    ]
    ],
    "revision": "36"
   },
@@ -2586,6 +4503,20 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Genentech, Inc.",
+     "USA"
+    ],
+    [
+     "Lonza Manufacturing LLC",
+     "USA"
+    ],
+    [
+     "Samsung BioLogics",
+     "KOR"
+    ]
+   ],
    "revision": "65"
   },
   "mcombriax": {
@@ -2594,6 +4525,12 @@
    ],
    "items": [
     "mrna"
+   ],
+   "makers": [
+    [
+     "ModernaTX, Inc.",
+     "USA"
+    ]
    ],
    "revision": "2"
   },
@@ -2604,6 +4541,12 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "Sanofi Vaccines US Inc.",
+     "USA"
+    ]
+   ],
    "revision": "27"
   },
   "menveo": {
@@ -2612,6 +4555,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "GSK Vaccines S.r.l.",
+     "ITA"
+    ]
    ],
    "revision": "41"
   },
@@ -2622,6 +4571,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Rentschler Biopharma SE",
+     "DEU"
+    ]
+   ],
    "revision": "9"
   },
   "metalyse": {
@@ -2630,6 +4585,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Boehringer Ingelheim Pharma GmbH & Co. KG",
+     "DEU"
+    ]
    ],
    "revision": "25"
   },
@@ -2642,6 +4603,20 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Boehringer Ingelheim Pharma GmbH & Co KG",
+     "DEU"
+    ],
+    [
+     "Incyte Biosciences Technical Operations S.a.r.l.",
+     "CHE"
+    ],
+    [
+     "Lonza Biologics Inc.",
+     "USA"
+    ]
+   ],
    "revision": "12"
   },
   "mircera": {
@@ -2650,6 +4625,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Roche Diagnostics GmbH",
+     "DEU"
+    ]
    ],
    "revision": "32"
   },
@@ -2660,6 +4641,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
+   ],
    "revision": "20"
   },
   "mnexspike": {
@@ -2669,6 +4656,12 @@
    "items": [
     "mrna"
    ],
+   "makers": [
+    [
+     "ModernaTX, Inc.",
+     "USA"
+    ]
+   ],
    "revision": "2"
   },
   "mounjaro": {
@@ -2676,6 +4669,7 @@
    "items": [
     "peptide"
    ],
+   "makers": [],
    "revision": "23"
   },
   "movymia": {
@@ -2684,6 +4678,12 @@
    ],
    "items": [
     "peptide"
+   ],
+   "makers": [
+    [
+     "Richter BioLogics GmbH",
+     "DEU"
+    ]
    ],
    "revision": "13"
   },
@@ -2694,6 +4694,12 @@
    "items": [
     "mrna"
    ],
+   "makers": [
+    [
+     "ModernaTX, Inc.",
+     "USA"
+    ]
+   ],
    "revision": "13"
   },
   "mvasi": {
@@ -2702,6 +4708,16 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Amgen Inc",
+     "USA"
+    ],
+    [
+     "Immunex Rhode Island Corporation",
+     "USA"
+    ]
    ],
    "revision": "19"
   },
@@ -2712,6 +4728,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Novartis Pharmaceutical Manufacturing GmbH",
+     "AUT"
+    ]
+   ],
    "revision": "17"
   },
   "mylotarg": {
@@ -2721,6 +4743,12 @@
    "items": [
     "adc"
    ],
+   "makers": [
+    [
+     "Wyeth Pharmaceutical Division of Wyeth Holdings LLC",
+     "USA"
+    ]
+   ],
    "revision": "14"
   },
   "mynzepli": {
@@ -2729,6 +4757,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Alvotech hf",
+     "ISL"
+    ]
    ],
    "revision": "3"
   },
@@ -2740,6 +4774,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Genzyme Corporation 45, 51, 76, 74 and 80 New York Avenue, Framingham, MA 01701, United",
+     "USA"
+    ],
+    [
+     "Genzyme Flanders",
+     "BEL"
+    ]
+   ],
    "revision": "31"
   },
   "naglazyme": {
@@ -2748,6 +4792,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "BioMarin Pharmaceutical Inc.",
+     "USA"
+    ]
    ],
    "revision": "20"
   },
@@ -2758,6 +4808,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Chugai Pharma Manufacturing Co. Ltd.",
+     "JPN"
+    ]
+   ],
    "revision": "8"
   },
   "neorecormon": {
@@ -2767,6 +4823,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Roche Diagnostics GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "36"
   },
   "nepexto": {
@@ -2775,6 +4837,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Lupin Limited (Biotech Division)",
+     "IND"
+    ]
    ],
    "revision": "17"
   },
@@ -2786,6 +4854,16 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Amgen Inc.",
+     "USA"
+    ],
+    [
+     "Amgen Manufacturing Limited LLC",
+     "PRI"
+    ]
+   ],
    "revision": "41"
   },
   "nexviadyme": {
@@ -2794,6 +4872,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Genzyme Corporation",
+     "USA"
+    ]
    ],
    "revision": "7"
   },
@@ -2804,6 +4888,12 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "Pfizer Ireland Pharmaceuticals Unlimited Company",
+     "IRL"
+    ]
+   ],
    "revision": "41"
   },
   "nivestim": {
@@ -2812,6 +4902,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Hospira Zagreb d.o.o.",
+     "HRV"
+    ]
    ],
    "revision": "33"
   },
@@ -2823,6 +4919,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "BioReliance Ltd",
+     "GBR"
+    ],
+    [
+     "Novo Nordisk US Bio Production Inc.",
+     "USA"
+    ]
+   ],
    "revision": "13"
   },
   "novomix": {
@@ -2831,6 +4937,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
    ],
    "revision": "29"
   },
@@ -2841,6 +4953,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
+   ],
    "revision": "34"
   },
   "novoseven": {
@@ -2849,6 +4967,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
    ],
    "revision": "38"
   },
@@ -2860,6 +4984,16 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Amgen Inc",
+     "USA"
+    ],
+    [
+     "Amgen Manufacturing Limited LLC",
+     "PRI"
+    ]
+   ],
    "revision": "30"
   },
   "nucala": {
@@ -2868,6 +5002,20 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "GlaxoSmithKline LLC",
+     "USA"
+    ],
+    [
+     "Human Genome Sciences, Inc.",
+     "USA"
+    ],
+    [
+     "Lonza Biologics",
+     "USA"
+    ]
    ],
    "revision": "29"
   },
@@ -2879,6 +5027,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Lotte Biologics USA, LLC",
+     "USA"
+    ],
+    [
+     "Samsung Biologics Co. Ltd.",
+     "KOR"
+    ]
+   ],
    "revision": "23"
   },
   "nutropinaq": {
@@ -2887,6 +5045,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Genentech Inc.",
+     "USA"
+    ]
    ],
    "revision": "20"
   },
@@ -2897,6 +5061,12 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "Serum Institute of India Pvt. Ltd.",
+     "IND"
+    ]
+   ],
    "revision": "23"
   },
   "nuwiq": {
@@ -2905,6 +5075,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Octapharma AB",
+     "SWE"
+    ]
    ],
    "revision": "14"
   },
@@ -2915,6 +5091,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Qilu Pharmaceutical Co., Ltd.",
+     "CHN"
+    ]
+   ],
    "revision": ""
   },
   "nyvepria": {
@@ -2923,6 +5105,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Hospira Zagreb d.o.o.",
+     "HRV"
+    ]
    ],
    "revision": "9"
   },
@@ -2933,6 +5121,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Rentschler Biopharma Inc.",
+     "USA"
+    ]
+   ],
    "revision": "13"
   },
   "obodence": {
@@ -2941,6 +5135,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Samsung Biologics Co. Ltd",
+     "KOR"
+    ]
    ],
    "revision": "5"
   },
@@ -2951,6 +5151,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Lonza Manufacturing LLC",
+     "USA"
+    ]
+   ],
    "revision": "29"
   },
   "ogivri": {
@@ -2960,6 +5166,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Biocon Biologics Limited",
+     "IND"
+    ]
+   ],
    "revision": "13"
   },
   "ogluo": {
@@ -2967,6 +5179,7 @@
    "items": [
     "peptide"
    ],
+   "makers": [],
    "revision": "8"
   },
   "omlyclo": {
@@ -2975,6 +5188,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "CELLTRION INC.",
+     "KOR"
+    ]
    ],
    "revision": "5"
   },
@@ -2985,6 +5204,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Novartis Pharmaceutical Manufacturing GmbH",
+     "AUT"
+    ]
+   ],
    "revision": "23"
   },
   "omvoh": {
@@ -2994,6 +5219,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Eli Lilly Kinsale Limited",
+     "IRL"
+    ]
+   ],
    "revision": "9"
   },
   "ondibta": {
@@ -3002,6 +5233,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Gan & Lee Pharmaceuticals",
+     "CHN"
+    ]
    ],
    "revision": "3"
   },
@@ -3013,6 +5250,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "FUJIFILM Diosynth Biotechnologies Denmark ApS",
+     "DNK"
+    ],
+    [
+     "Samsung Biologics Co. Ltd",
+     "KOR"
+    ]
+   ],
    "revision": "17"
   },
   "opdivo": {
@@ -3023,6 +5270,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Samsung Biologics Co. Ltd.",
+     "KOR"
+    ],
+    [
+     "Swords Laboratories Unlimited Company t/a Bristol-Myers Squibb Cruiserath Biologics",
+     "IRL"
+    ]
+   ],
    "revision": "77"
   },
   "opdualag": {
@@ -3031,6 +5288,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Bristol-Myers Squibb Co.",
+     "USA"
+    ]
    ],
    "revision": "10"
   },
@@ -3041,6 +5304,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Samsung Biologics Co., Ltd.",
+     "KOR"
+    ]
+   ],
    "revision": "7"
   },
   "ordspono": {
@@ -3049,6 +5318,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Regeneron Pharmaceuticals, Inc.",
+     "USA"
+    ]
    ],
    "revision": "2"
   },
@@ -3059,6 +5334,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Bristol-Myers Squibb Co.",
+     "USA"
+    ]
+   ],
    "revision": "45"
   },
   "osenvelt": {
@@ -3067,6 +5348,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "CELLTRION, Inc.",
+     "KOR"
+    ]
    ],
    "revision": "7"
   },
@@ -3077,6 +5364,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Enzene Biosciences Ltd.",
+     "IND"
+    ]
+   ],
    "revision": ""
   },
   "osvyrti": {
@@ -3085,6 +5378,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Intas Pharmaceuticals Limited",
+     "IND"
+    ]
    ],
    "revision": "3"
   },
@@ -3095,6 +5394,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Rentschler Biopharma SE",
+     "DEU"
+    ]
+   ],
    "revision": "8"
   },
   "ovaleap": {
@@ -3104,6 +5409,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Teva Biotech GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "14"
   },
   "ovitrelle": {
@@ -3112,6 +5423,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Merck Serono S.A.",
+     "CHE"
+    ]
    ],
    "revision": "23"
   },
@@ -3123,6 +5440,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "GH GENHELIX S.A.",
+     "ESP"
+    ],
+    [
+     "mAbxience S.A.U.",
+     "ARG"
+    ]
+   ],
    "revision": "9"
   },
   "ozempic": {
@@ -3131,6 +5458,12 @@
    ],
    "items": [
     "peptide"
+   ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
    ],
    "revision": "22"
   },
@@ -3142,6 +5475,16 @@
    "items": [
     "adc"
    ],
+   "makers": [
+    [
+     "BSP Pharmaceuticals S.p.A",
+     "ITA"
+    ],
+    [
+     "Lonza AG",
+     "CHE"
+    ]
+   ],
    "revision": "12"
   },
   "palynziq": {
@@ -3152,6 +5495,16 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "BioMarin Pharmaceutical Inc.",
+     "USA"
+    ],
+    [
+     "Boehringer Ingelheim RCV GmbH & Co KG",
+     "AUT"
+    ]
+   ],
    "revision": "9"
   },
   "pandemic-influenza-vaccine-h5n1-astrazeneca": {
@@ -3160,6 +5513,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "MedImmune UK Limited",
+     "GBR"
+    ]
    ],
    "revision": "13"
   },
@@ -3170,6 +5529,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Amgen Singapore Manufacturing",
+     "SGP"
+    ]
+   ],
    "revision": "3"
   },
   "pebrilzo": {
@@ -3178,6 +5543,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Biocon Biologics Limited",
+     "IND"
+    ]
    ],
    "revision": ""
   },
@@ -3188,6 +5559,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Roche Diagnostics GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "49"
   },
   "pelgraz": {
@@ -3197,6 +5574,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Intas Pharmaceuticals Limited",
+     "IND"
+    ]
+   ],
    "revision": "14"
   },
   "pelmeg": {
@@ -3205,6 +5588,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "3P BIOPHARMACEUTICALS SL",
+     "ESP"
+    ]
    ],
    "revision": "12"
   },
@@ -3216,6 +5605,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Merck S.L.",
+     "ESP"
+    ],
+    [
+     "Merck Serono S.A.",
+     "CHE"
+    ]
+   ],
    "revision": "17"
   },
   "perjeta": {
@@ -3224,6 +5623,16 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Genentech, Inc.",
+     "USA"
+    ],
+    [
+     "Lonza Manufacturing LLC",
+     "USA"
+    ]
    ],
    "revision": "27"
   },
@@ -3236,6 +5645,24 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Genentech, Inc.",
+     "USA"
+    ],
+    [
+     "Lonza Biologics Tuas Pte. Ltd.",
+     "SGP"
+    ],
+    [
+     "Roche Diagnostics GmbH",
+     "DEU"
+    ],
+    [
+     "Roche Singapore Technical Operations Pte. Ltd.",
+     "SGP"
+    ]
+   ],
    "revision": "8"
   },
   "piasky": {
@@ -3244,6 +5671,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Roche Diagnostics GmbH",
+     "DEU"
+    ]
    ],
    "revision": "4"
   },
@@ -3254,6 +5687,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Biogen MA Inc.",
+     "USA"
+    ]
+   ],
    "revision": "31"
   },
   "poherdy": {
@@ -3262,6 +5701,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Shanghai Henlius Biologics Co., Ltd.",
+     "CHN"
+    ]
    ],
    "revision": "2"
   },
@@ -3272,6 +5717,16 @@
    "items": [
     "adc"
    ],
+   "makers": [
+    [
+     "F. Hoffmann-La Roche AG",
+     "CHE"
+    ],
+    [
+     "Lonza Ltd.",
+     "CHE"
+    ]
+   ],
    "revision": "9"
   },
   "pombiliti": {
@@ -3280,6 +5735,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "WuXi Biologics Co., Ltd.",
+     "CHN"
+    ]
    ],
    "revision": "1"
   },
@@ -3290,6 +5751,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Teva Biotech GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "1"
   },
   "poteligeo": {
@@ -3299,6 +5766,16 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Kyowa Kirin Co., Ltd.",
+     "JPN"
+    ],
+    [
+     "Lonza AG",
+     "CHE"
+    ]
    ],
    "revision": "11"
   },
@@ -3311,6 +5788,20 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Regeneron Ireland DAC",
+     "IRL"
+    ],
+    [
+     "Regeneron Pharmaceuticals, Inc.",
+     "USA"
+    ],
+    [
+     "Sanofi Winthrop Industrie",
+     "FRA"
+    ]
+   ],
    "revision": "26"
   },
   "praxbind": {
@@ -3319,6 +5810,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Boehringer Ingelheim Pharma GmbH & Co. KG",
+     "DEU"
+    ]
    ],
    "revision": "14"
   },
@@ -3330,6 +5827,20 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "Pfizer Ireland Pharmaceuticals Unlimited Company",
+     "IRL"
+    ],
+    [
+     "Wyeth Holdings LLC",
+     "USA"
+    ],
+    [
+     "Wyeth Pharmaceuticals LLC",
+     "USA"
+    ]
+   ],
    "revision": "51"
   },
   "prevenar-20": {
@@ -3339,6 +5850,20 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "Pfizer Ireland Pharmaceuticals Unlimited Company",
+     "IRL"
+    ],
+    [
+     "Wyeth Holdings LLC",
+     "USA"
+    ],
+    [
+     "Wyeth Pharmaceuticals LLC",
+     "USA"
+    ]
    ],
    "revision": "14"
   },
@@ -3350,6 +5875,16 @@
    "items": [
     "plasma"
    ],
+   "makers": [
+    [
+     "CSL Behring (Australia) Pty Ltd",
+     "AUS"
+    ],
+    [
+     "CSL Behring AG",
+     "CHE"
+    ]
+   ],
    "revision": "34"
   },
   "prolia": {
@@ -3360,6 +5895,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Amgen Singapore Manufacturing",
+     "SGP"
+    ],
+    [
+     "Immunex Rhode Island Corporation",
+     "USA"
+    ]
+   ],
    "revision": "36"
   },
   "proquad": {
@@ -3368,6 +5913,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "Merck Sharp & Dohme LLC",
+     "USA"
+    ]
    ],
    "revision": "36"
   },
@@ -3378,6 +5929,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
+   ],
    "revision": "18"
   },
   "puregon": {
@@ -3386,6 +5943,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "N.V. Organon",
+     "NLD"
+    ]
    ],
    "revision": "38"
   },
@@ -3396,6 +5959,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "AGC Biologics A/S",
+     "DNK"
+    ]
+   ],
    "revision": "16"
   },
   "qarziba": {
@@ -3404,6 +5973,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Rentschler Biopharma SE",
+     "DEU"
+    ]
    ],
    "revision": "19"
   },
@@ -3414,6 +5989,12 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "IDT Biologika GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "9"
   },
   "ranivisio": {
@@ -3422,6 +6003,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Polpharma Biologics S.A.",
+     "POL"
+    ]
    ],
    "revision": "9"
   },
@@ -3432,6 +6019,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Lupin Limited (Biotech Division)",
+     "IND"
+    ]
+   ],
    "revision": "3"
   },
   "ratiograstim": {
@@ -3441,6 +6034,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "UAB Teva Baltics",
+     "LTU"
+    ]
+   ],
    "revision": "18"
   },
   "rebif": {
@@ -3449,6 +6048,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Merck Serono S.A. – Corsier-sur-Vevey",
+     "CHE"
+    ]
    ],
    "revision": "43"
   },
@@ -3461,6 +6066,20 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Biogen MA Inc.",
+     "USA"
+    ],
+    [
+     "Lonza Biologics Tuas Pte Ltd.",
+     "SGP"
+    ],
+    [
+     "Swords Laboratories Unlimited Company",
+     "IRL"
+    ]
+   ],
    "revision": "10"
   },
   "refacto-af": {
@@ -3469,6 +6088,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Pfizer Ireland Pharmaceuticals Unlimited Company",
+     "IRL"
+    ]
    ],
    "revision": "42"
   },
@@ -3479,6 +6104,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
+   ],
    "revision": "8"
   },
   "rekovelle": {
@@ -3487,6 +6118,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Bio-Technology General (Israel) Ltd.",
+     "ISR"
+    ]
    ],
    "revision": "7"
   },
@@ -3498,6 +6135,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Janssen Biologics B.V.",
+     "NLD"
+    ],
+    [
+     "Janssen Biotech Inc., 200 Great Valley Parkway Malvern, Pennsylvania 19355-1307, United States of",
+     "USA"
+    ]
+   ],
    "revision": "71"
   },
   "remsima": {
@@ -3507,6 +6154,20 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "CELLTRION, Inc.",
+     "KOR"
+    ],
+    [
+     "CELLTRION, Inc. (Plant III, CLT3)",
+     "KOR"
+    ],
+    [
+     "Lonza Biologics Tuas Pte Ltd",
+     "SGP"
+    ]
    ],
    "revision": "48"
   },
@@ -3518,6 +6179,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Amgen Manufacturing Limited LLC",
+     "PRI"
+    ],
+    [
+     "Immunex Rhode Island Corporation",
+     "USA"
+    ]
+   ],
    "revision": "29"
   },
   "replagal": {
@@ -3526,6 +6197,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Shire Human Genetic Therapies Inc.,",
+     "USA"
+    ]
    ],
    "revision": "30"
   },
@@ -3536,6 +6213,12 @@
    "items": [
     "plasma"
    ],
+   "makers": [
+    [
+     "CSL Behring LLC",
+     "USA"
+    ]
+   ],
    "revision": "15"
   },
   "retacrit": {
@@ -3544,6 +6227,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Norbitec GmbH",
+     "DEU"
+    ]
    ],
    "revision": "35"
   },
@@ -3554,6 +6243,12 @@
    "items": [
     "peptide"
    ],
+   "makers": [
+    [
+     "Boehringer Ingelheim RCV GmbH & Co KG",
+     "AUT"
+    ]
+   ],
    "revision": "27"
   },
   "rexatilux": {
@@ -3562,6 +6257,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Intas Pharmaceuticals Limited",
+     "IND"
+    ]
    ],
    "revision": "1"
   },
@@ -3572,6 +6273,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Qilu Pharmaceutical Co., Ltd.",
+     "CHN"
+    ]
+   ],
    "revision": "7"
   },
   "rixathon": {
@@ -3580,6 +6287,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Novartis Pharmaceutical Manufacturing GmbH",
+     "AUT"
+    ]
    ],
    "revision": "17"
   },
@@ -3590,6 +6303,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Novartis Pharmaceutical Manufacturing GmbH",
+     "AUT"
+    ]
+   ],
    "revision": "19"
   },
   "rixubis": {
@@ -3599,6 +6318,16 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Takeda Manufacturing Austria AG",
+     "AUT"
+    ],
+    [
+     "Takeda Manufacturing Singapore Pte. Ltd.",
+     "SGP"
+    ]
    ],
    "revision": "13"
   },
@@ -3612,6 +6341,28 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Chugai Pharma Manufacturing Co., Ltd.",
+     "JPN"
+    ],
+    [
+     "Genentech Inc.",
+     "USA"
+    ],
+    [
+     "Lonza Manufacturing LLC",
+     "USA"
+    ],
+    [
+     "Novartis Singapore Pharmaceutical Manufacturing Pte. Ltd.",
+     "SGP"
+    ],
+    [
+     "Samsung Biologics Co Ltd",
+     "KOR"
+    ]
+   ],
    "revision": "51"
   },
   "roctavian": {
@@ -3622,6 +6373,12 @@
     "vector",
     "gene"
    ],
+   "makers": [
+    [
+     "BioMarin Pharmaceutical Inc.",
+     "USA"
+    ]
+   ],
    "revision": "10"
   },
   "rolcya": {
@@ -3630,6 +6387,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Novartis Pharmaceutical Manufacturing LLC",
+     "SVN"
+    ]
    ],
    "revision": "2"
   },
@@ -3640,6 +6403,12 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "GlaxoSmithKline Biologicals SA",
+     "BEL"
+    ]
+   ],
    "revision": "48"
   },
   "rotateq": {
@@ -3648,6 +6417,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "Merck Sharp & Dohme LLC",
+     "USA"
+    ]
    ],
    "revision": "39"
   },
@@ -3660,6 +6435,20 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Boehringer Ingelheim Pharma GmbH & Co KG",
+     "DEU"
+    ],
+    [
+     "Pfizer Ireland Pharmaceuticals Unlimited Company",
+     "IRL"
+    ],
+    [
+     "Samsung Biologics Co. Ltd.",
+     "KOR"
+    ]
+   ],
    "revision": "14"
   },
   "rybelsus": {
@@ -3671,6 +6460,20 @@
    "items": [
     "peptide"
    ],
+   "makers": [
+    [
+     "Hovione FarmaCiencia S.A.",
+     "PRT"
+    ],
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ],
+    [
+     "Novo Nordisk Pharmaceutical Industries Inc.",
+     "USA"
+    ]
+   ],
    "revision": "17"
   },
   "rybrevant": {
@@ -3681,6 +6484,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Janssen Sciences Ireland UC",
+     "IRL"
+    ],
+    [
+     "Samsung Biologics Co, Ltd.",
+     "KOR"
+    ]
+   ],
    "revision": "11"
   },
   "rystiggo": {
@@ -3689,6 +6502,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Samsung BioLogics Co. Ltd",
+     "KOR"
+    ]
    ],
    "revision": "10"
   },
@@ -3699,6 +6518,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Evive Biopharmaceutical Beijing, Ltd",
+     "CHN"
+    ]
+   ],
    "revision": "6"
   },
   "ryzodeg": {
@@ -3707,6 +6532,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
    ],
    "revision": "15"
   },
@@ -3718,6 +6549,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "AstraZeneca Pharmaceuticals LP Frederick Manufacturing Center (FMC)",
+     "USA"
+    ],
+    [
+     "Samsung Biologics Co. Ltd",
+     "KOR"
+    ]
+   ],
    "revision": "13"
   },
   "sarclisa": {
@@ -3728,6 +6569,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Lonza Biologics, Inc.",
+     "USA"
+    ],
+    [
+     "Sanofi Winthrop Industrie (SWI),",
+     "FRA"
+    ]
+   ],
    "revision": "15"
   },
   "saxenda": {
@@ -3736,6 +6587,12 @@
    ],
    "items": [
     "peptide"
+   ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
    ],
    "revision": "19"
   },
@@ -3746,6 +6603,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "CELONIC DEUTSCHLAND GmbH & Co. KG",
+     "DEU"
+    ]
+   ],
    "revision": "9"
   },
   "semglee": {
@@ -3754,6 +6617,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Biocon Sdn. Bhd.",
+     "MYS"
+    ]
    ],
    "revision": "13"
   },
@@ -3765,6 +6634,16 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "GSK Vaccines GmbH",
+     "DEU"
+    ],
+    [
+     "GlaxoSmithKline Biologicals SA",
+     "BEL"
+    ]
+   ],
    "revision": "17"
   },
   "silapo": {
@@ -3773,6 +6652,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Norbitec GmbH",
+     "DEU"
+    ]
    ],
    "revision": "19"
   },
@@ -3784,6 +6669,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Janssen Biologics B.V.",
+     "NLD"
+    ],
+    [
+     "Janssen Sciences Ireland UC",
+     "IRL"
+    ]
+   ],
    "revision": "54"
   },
   "simulect": {
@@ -3792,6 +6687,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Novartis Pharma S.A.S.",
+     "FRA"
+    ]
    ],
    "revision": "30"
   },
@@ -3805,6 +6706,24 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "AbbVie Bioresearch Center Inc.",
+     "USA"
+    ],
+    [
+     "AbbVie Biotechnology Ltd.",
+     "PRI"
+    ],
+    [
+     "AbbVie Operations Singapore PTE Ltd",
+     "SGP"
+    ],
+    [
+     "Boehringer Ingelheim Pharma GmbH & Co. KG",
+     "DEU"
+    ]
+   ],
    "revision": "33"
   },
   "skytrofa": {
@@ -3814,6 +6733,16 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "FUJIFILM Diosynth Biotechnologies UK Limited",
+     "GBR"
+    ],
+    [
+     "LONZA AG",
+     "CHE"
+    ]
    ],
    "revision": "7"
   },
@@ -3826,6 +6755,20 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Alexion Pharma International Operations Limited",
+     "IRL"
+    ],
+    [
+     "Lonza Biologics Porriño, S.L.",
+     "ESP"
+    ],
+    [
+     "Lonza Biologics Tuas Pte Ltd.",
+     "SGP"
+    ]
+   ],
    "revision": "42"
   },
   "sondelbay": {
@@ -3834,6 +6777,12 @@
    ],
    "items": [
     "peptide"
+   ],
+   "makers": [
+    [
+     "Intas Pharmaceuticals Ltd.",
+     "IND"
+    ]
    ],
    "revision": "5"
   },
@@ -3844,6 +6793,16 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Nordmark Pharma GmbH",
+     "DEU"
+    ],
+    [
+     "Wacker Biotech GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "7"
   },
   "spevigo": {
@@ -3852,6 +6811,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Boehringer Ingelheim Pharma GmbH & Co. KG",
+     "DEU"
+    ]
    ],
    "revision": "7"
   },
@@ -3862,6 +6827,12 @@
    "items": [
     "cell_auto"
    ],
+   "makers": [
+    [
+     "CO.DON GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "9"
   },
   "spikevax": {
@@ -3870,6 +6841,12 @@
    ],
    "items": [
     "mrna"
+   ],
+   "makers": [
+    [
+     "ModernaTX, Inc.",
+     "USA"
+    ]
    ],
    "revision": "65"
   },
@@ -3881,6 +6858,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Janssen Biologics B.V.",
+     "NLD"
+    ],
+    [
+     "Janssen Sciences Ireland UC",
+     "IRL"
+    ]
+   ],
    "revision": "55"
   },
   "steqeyma": {
@@ -3889,6 +6876,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "CELLTRION INC.",
+     "KOR"
+    ]
    ],
    "revision": "12"
   },
@@ -3899,6 +6892,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "FUJIFILM Diosynth Biotechnologies UK Ltd",
+     "GBR"
+    ]
+   ],
    "revision": "2"
   },
   "stoboclo": {
@@ -3907,6 +6906,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "CELLTRION, Inc.",
+     "KOR"
+    ]
    ],
    "revision": "5"
   },
@@ -3918,6 +6923,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Alexion Pharma International Operations Limited",
+     "IRL"
+    ],
+    [
+     "Lonza Biologics",
+     "USA"
+    ]
+   ],
    "revision": "18"
   },
   "strimvelis": {
@@ -3926,6 +6941,12 @@
    ],
    "items": [
     "cell_auto"
+   ],
+   "makers": [
+    [
+     "AGC Biologics S.p.A.",
+     "ITA"
+    ]
    ],
    "revision": "14"
   },
@@ -3936,6 +6957,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Sanofi-Aventis Deutschland GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "16"
   },
   "supemtek": {
@@ -3944,6 +6971,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "Unigen Inc.",
+     "JPN"
+    ]
    ],
    "revision": "1"
   },
@@ -3954,6 +6987,12 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "Unigen Inc.",
+     "JPN"
+    ]
+   ],
    "revision": "10"
   },
   "susvimo": {
@@ -3962,6 +7001,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Roche Singapore Technical Operations Ltd.",
+     "SGP"
+    ]
    ],
    "revision": ""
   },
@@ -3974,6 +7019,24 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Janssen Biologics B.V.",
+     "NLD"
+    ],
+    [
+     "Janssen Biotech Inc.",
+     "USA"
+    ],
+    [
+     "Janssen Sciences Ireland UC",
+     "IRL"
+    ],
+    [
+     "Patheon Biologics LLC",
+     "USA"
+    ]
+   ],
    "revision": "16"
   },
   "synagis": {
@@ -3983,6 +7046,16 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "AstraZeneca Pharmaceuticals Limited Partnership (AZPLP)",
+     "USA"
+    ],
+    [
+     "Boehringer Ingelheim Pharma GmbH & Co. KG",
+     "DEU"
+    ]
    ],
    "revision": "47"
   },
@@ -3994,6 +7067,16 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "GlaxoSmithKline Biologicals",
+     "SGP"
+    ],
+    [
+     "GlaxoSmithKline Biologicals Kft.",
+     "HUN"
+    ]
+   ],
    "revision": "37"
   },
   "tachosil": {
@@ -4002,6 +7085,12 @@
    ],
    "items": [
     "plasma"
+   ],
+   "makers": [
+    [
+     "CSL Behring GmbH",
+     "DEU"
+    ]
    ],
    "revision": "27"
   },
@@ -4013,6 +7102,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Rentschler Biopharma SE",
+     "DEU"
+    ],
+    [
+     "Shire Human Genetic Therapies Inc.",
+     "USA"
+    ]
+   ],
    "revision": "27"
   },
   "taltz": {
@@ -4022,6 +7121,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Eli Lilly Kinsale Limited",
+     "IRL"
+    ]
+   ],
    "revision": "22"
   },
   "talvey": {
@@ -4030,6 +7135,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Janssen Sciences Ireland UC",
+     "IRL"
+    ]
    ],
    "revision": "8"
   },
@@ -4041,6 +7152,16 @@
    "items": [
     "cell_auto"
    ],
+   "makers": [
+    [
+     "Kite Pharma EU B.V.",
+     "NLD"
+    ],
+    [
+     "Kite Pharma, Inc.",
+     "USA"
+    ]
+   ],
    "revision": "18"
   },
   "tecentriq": {
@@ -4051,6 +7172,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "F. Hoffmann-La Roche AG",
+     "CHE"
+    ],
+    [
+     "Roche Diagnostics GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "40"
   },
   "tecvayli": {
@@ -4060,6 +7191,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Janssen Sciences Ireland UC",
+     "IRL"
+    ]
+   ],
    "revision": "11"
   },
   "teduglutide-viatris": {
@@ -4067,6 +7204,7 @@
    "items": [
     "peptide"
    ],
+   "makers": [],
    "revision": "3"
   },
   "teizeild": {
@@ -4075,6 +7213,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "AGC Biologics",
+     "USA"
+    ]
    ],
    "revision": "2"
   },
@@ -4085,6 +7229,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "AGC Biologics A/S",
+     "DNK"
+    ]
+   ],
    "revision": "1"
   },
   "tepkinly": {
@@ -4094,6 +7244,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Rentschler Biopharma Inc.",
+     "USA"
+    ]
+   ],
    "revision": "8"
   },
   "teriparatide-sun": {
@@ -4101,6 +7257,7 @@
    "items": [
     "peptide"
    ],
+   "makers": [],
    "revision": "4"
   },
   "terrosa": {
@@ -4110,6 +7267,12 @@
    "items": [
     "peptide"
    ],
+   "makers": [
+    [
+     "Richter BioLogics GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "8"
   },
   "tevagrastim": {
@@ -4118,6 +7281,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "UAB Teva Baltics",
+     "LTU"
+    ]
    ],
    "revision": "20"
   },
@@ -4129,6 +7298,20 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "BeOne Guangzhou Biologics Manufacturing Co. Ltd.",
+     "CHN"
+    ],
+    [
+     "Boehringer Ingelheim Biopharmaceuticals (China) Ltd.",
+     "CHN"
+    ],
+    [
+     "Novartis Pharmaceutical Manufacturing LLC.",
+     "SVN"
+    ]
+   ],
    "revision": "18"
   },
   "tezspire": {
@@ -4137,6 +7320,16 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Amgen Inc. (Amgen Thousand Oaks or ATO)",
+     "USA"
+    ],
+    [
+     "Immunex Rhode Island Corporation (referred to as Amgen Rhode Island or ARI)",
+     "USA"
+    ]
    ],
    "revision": "15"
   },
@@ -4147,6 +7340,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Genzyme Corporation.",
+     "USA"
+    ]
+   ],
    "revision": "33"
   },
   "tivdak": {
@@ -4155,6 +7354,12 @@
    ],
    "items": [
     "adc"
+   ],
+   "makers": [
+    [
+     "Lonza AG",
+     "CHE"
+    ]
    ],
    "revision": "4"
   },
@@ -4165,6 +7370,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Bio-Thera Solutions, Ltd.",
+     "CHN"
+    ]
+   ],
    "revision": "5"
   },
   "toujeo": {
@@ -4173,6 +7384,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Sanofi-Aventis Deutschland GmbH",
+     "DEU"
+    ]
    ],
    "revision": "38"
   },
@@ -4185,6 +7402,20 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Boehringer Ingelheim Pharma GmbH & Co KG",
+     "DEU"
+    ],
+    [
+     "Pfizer Ireland Pharmaceuticals Unlimited Company",
+     "IRL"
+    ],
+    [
+     "Samsung Biologics Co. Ltd.",
+     "KOR"
+    ]
+   ],
    "revision": "17"
   },
   "tremfya": {
@@ -4195,6 +7426,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Biogen Inc. (BIIB)",
+     "USA"
+    ],
+    [
+     "Janssen Sciences Ireland UC",
+     "IRL"
+    ]
+   ],
    "revision": "17"
   },
   "tresiba": {
@@ -4204,6 +7445,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
+   ],
    "revision": "19"
   },
   "trodelvy": {
@@ -4212,6 +7459,12 @@
    ],
    "items": [
     "adc"
+   ],
+   "makers": [
+    [
+     "BSP Pharmaceuticals S.p.A.",
+     "ITA"
+    ]
    ],
    "revision": "9"
   },
@@ -4223,6 +7476,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Eli Lilly Kinsale Limited",
+     "IRL"
+    ],
+    [
+     "ImClone Systems, LLC",
+     "USA"
+    ]
+   ],
    "revision": "21"
   },
   "trumenba": {
@@ -4231,6 +7494,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "Pfizer Health AB",
+     "SWE"
+    ]
    ],
    "revision": "23"
   },
@@ -4241,6 +7510,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "CELLTRION Inc. (Plant I, CLT1),",
+     "KOR"
+    ],
+    [
+     "CELLTRION Inc. (Plant II, CLT2),",
+     "KOR"
+    ]
+   ],
    "revision": "26"
   },
   "tuyory": {
@@ -4249,6 +7528,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Gedeon Richter Plc. (Chemical Works of Gedeon Richter Plc.)",
+     "HUN"
+    ]
    ],
    "revision": "2"
   },
@@ -4259,6 +7544,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Prestige Biologics Co., Ltd.",
+     "KOR"
+    ]
+   ],
    "revision": "5"
   },
   "twinrix-adult": {
@@ -4268,6 +7559,12 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "GlaxoSmithKline Biologicals s.a.",
+     "BEL"
+    ]
+   ],
    "revision": "25"
   },
   "twinrix-paediatric": {
@@ -4276,6 +7573,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "GlaxoSmithKline Biologicals s.a.",
+     "BEL"
+    ]
    ],
    "revision": "25"
   },
@@ -4287,6 +7590,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Merck Serono S.A.",
+     "CHE"
+    ],
+    [
+     "mAbxience S.A.U.",
+     "ARG"
+    ]
+   ],
    "revision": "6"
   },
   "tyruko": {
@@ -4295,6 +7608,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Polpharma Biologics S.A.",
+     "POL"
+    ]
    ],
    "revision": "4"
   },
@@ -4307,6 +7626,20 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Biogen International GmbH",
+     "CHE"
+    ],
+    [
+     "Biogen MA Inc.",
+     "USA"
+    ],
+    [
+     "FUJIFILM Diosynth Biotechnologies Denmark ApS",
+     "DNK"
+    ]
+   ],
    "revision": "53"
   },
   "ultomiris": {
@@ -4317,6 +7650,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Alexion Pharma International Operations Limited",
+     "IRL"
+    ],
+    [
+     "Lonza Biologics Porriño, S.L.",
+     "ESP"
+    ]
+   ],
    "revision": "21"
   },
   "uplizna": {
@@ -4325,6 +7668,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "AstraZeneca Pharmaceuticals LP",
+     "USA"
+    ]
    ],
    "revision": "10"
   },
@@ -4336,6 +7685,12 @@
     "vector",
     "gene"
    ],
+   "makers": [
+    [
+     "MassBiologics South Coast",
+     "USA"
+    ]
+   ],
    "revision": "10"
   },
   "usgena": {
@@ -4344,6 +7699,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Alvotech Hf,",
+     "ISL"
+    ]
    ],
    "revision": "2"
   },
@@ -4354,6 +7715,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Biocon Biologics Limited.",
+     "IND"
+    ]
+   ],
    "revision": "3"
   },
   "usymro": {
@@ -4363,6 +7730,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Bio-Thera Solutions, Ltd.",
+     "CHN"
+    ]
+   ],
    "revision": "4"
   },
   "uzpruvo": {
@@ -4371,6 +7744,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Alvotech Hf,",
+     "ISL"
+    ]
    ],
    "revision": "12"
   },
@@ -4382,6 +7761,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "F. Hoffmann-La Roche AG",
+     "CHE"
+    ],
+    [
+     "Roche Diagnostics GmbH",
+     "DEU"
+    ]
+   ],
    "revision": "12"
   },
   "vacpertagen": {
@@ -4391,6 +7780,12 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "BioNet-Asia Co., Ltd.",
+     "THA"
+    ]
+   ],
    "revision": "1"
   },
   "vaxchora": {
@@ -4399,6 +7794,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "Bavarian Nordic Berna GmbH",
+     "CHE"
+    ]
    ],
    "revision": "11"
   },
@@ -4411,6 +7812,20 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "Merck Sharp & Dohme LLC",
+     "USA"
+    ],
+    [
+     "Sanofi Vaccines Canada Ltd.",
+     "CAN"
+    ],
+    [
+     "Sanofi Winthrop Industrie",
+     "FRA"
+    ]
+   ],
    "revision": "19"
   },
   "vaxneuvance": {
@@ -4419,6 +7834,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "MSD International GmbH",
+     "IRL"
+    ]
    ],
    "revision": "10"
   },
@@ -4429,6 +7850,12 @@
    "items": [
     "vaccine"
    ],
+   "makers": [
+    [
+     "Sanofi Winthrop Industrie",
+     "FRA"
+    ]
+   ],
    "revision": ""
   },
   "vectibix": {
@@ -4437,6 +7864,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Immunex Rhode Island Corporation (ARI)",
+     "USA"
+    ]
    ],
    "revision": "35"
   },
@@ -4447,6 +7880,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "CELLTRION INC.",
+     "KOR"
+    ]
+   ],
    "revision": "14"
   },
   "veraseal": {
@@ -4455,6 +7894,12 @@
    ],
    "items": [
     "plasma"
+   ],
+   "makers": [
+    [
+     "Instituto Grifols, S.A.",
+     "ESP"
+    ]
    ],
    "revision": "10"
   },
@@ -4465,6 +7910,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Biocon Biologics Limited",
+     "IND"
+    ]
+   ],
    "revision": "5"
   },
   "veyvondi": {
@@ -4473,6 +7924,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Baxalta Manufacturing Sàrl",
+     "CHE"
+    ]
    ],
    "revision": "15"
   },
@@ -4483,6 +7940,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Mycenax Biotech Inc.",
+     "TWN"
+    ]
+   ],
    "revision": "1"
   },
   "victoza": {
@@ -4492,6 +7955,12 @@
    "items": [
     "peptide"
    ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
+   ],
    "revision": "26"
   },
   "vihuma": {
@@ -4500,6 +7969,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Octapharma AB",
+     "SWE"
+    ]
    ],
    "revision": "8"
   },
@@ -4511,6 +7986,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "BioMarin International Limited",
+     "IRL"
+    ],
+    [
+     "BioMarin Pharmaceutical, Inc.",
+     "USA"
+    ]
+   ],
    "revision": "13"
   },
   "vimkunya": {
@@ -4519,6 +8004,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "Bavarian Nordic Berna GmbH",
+     "CHE"
+    ]
    ],
    "revision": "1"
   },
@@ -4529,6 +8020,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Lupin Limited (Biotech Division)",
+     "IND"
+    ]
+   ],
    "revision": "2"
   },
   "vivlipeg": {
@@ -4537,6 +8034,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "Biocon Biologics Limited",
+     "IND"
+    ]
    ],
    "revision": "1"
   },
@@ -4548,6 +8051,16 @@
    "items": [
     "plasma"
    ],
+   "makers": [
+    [
+     "CSL Behring (Australia) Pty Ltd",
+     "AUS"
+    ],
+    [
+     "CSL Behring AG",
+     "CHE"
+    ]
+   ],
    "revision": "16"
   },
   "voraxaze": {
@@ -4557,6 +8070,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Kaneka Eurogentec S.A",
+     "BEL"
+    ]
+   ],
    "revision": "3"
   },
   "vpriv": {
@@ -4565,6 +8084,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Shire Human Genetic Therapies, Inc",
+     "USA"
+    ]
    ],
    "revision": "22"
   },
@@ -4576,6 +8101,12 @@
     "vector",
     "gene"
    ],
+   "makers": [
+    [
+     "Krystal Biotech, Inc.",
+     "USA"
+    ]
+   ],
    "revision": "2"
   },
   "vyloy": {
@@ -4585,6 +8116,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Patheon Biologics LLC",
+     "USA"
+    ]
+   ],
    "revision": "5"
   },
   "vysribli": {
@@ -4593,6 +8130,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Intas Pharmaceuticals Limited",
+     "IND"
+    ]
    ],
    "revision": "1"
   },
@@ -4604,6 +8147,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Fujifilm Diosynth Biotechnologies",
+     "DNK"
+    ],
+    [
+     "Lonza Biologics Inc.",
+     "USA"
+    ]
+   ],
    "revision": "12"
   },
   "waskyra": {
@@ -4612,6 +8165,12 @@
    ],
    "items": [
     "cell_auto"
+   ],
+   "makers": [
+    [
+     "AGC Biologics S.p.A.",
+     "ITA"
+    ]
    ],
    "revision": ""
   },
@@ -4624,6 +8183,20 @@
    "items": [
     "peptide"
    ],
+   "makers": [
+    [
+     "Hovione FarmaCiencia S.A.",
+     "PRT"
+    ],
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ],
+    [
+     "Novo Nordisk Pharmaceutical Industries Inc.",
+     "USA"
+    ]
+   ],
    "revision": "20"
   },
   "wezenla": {
@@ -4632,6 +8205,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Immunex Rhode Island Corporation",
+     "USA"
+    ]
    ],
    "revision": "10"
   },
@@ -4643,6 +8222,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Abbvie Bioresearch Center",
+     "USA"
+    ],
+    [
+     "Samsung Biologics Co. Ltd",
+     "KOR"
+    ]
+   ],
    "revision": "5"
   },
   "wyost": {
@@ -4651,6 +8240,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Novartis Pharmaceutical Manufacturing LLC",
+     "SVN"
+    ]
    ],
    "revision": "5"
   },
@@ -4661,6 +8256,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Alvotech hf",
+     "ISL"
+    ]
+   ],
    "revision": "4"
   },
   "xbryk": {
@@ -4670,6 +8271,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Samsung Biologics Co. Ltd",
+     "KOR"
+    ]
+   ],
    "revision": "3"
   },
   "xenpozyme": {
@@ -4678,6 +8285,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Patheon Biologics",
+     "USA"
+    ]
    ],
    "revision": "8"
   },
@@ -4689,6 +8302,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Amgen Singapore Manufacturing",
+     "SGP"
+    ],
+    [
+     "Immunex Rhode Island Corporation",
+     "USA"
+    ]
+   ],
    "revision": "29"
   },
   "ximluci": {
@@ -4697,6 +8320,12 @@
    ],
    "items": [
     "protein_micro"
+   ],
+   "makers": [
+    [
+     "UAB Biotechnologinės farmacijos centras Biotechpharma",
+     "LTU"
+    ]
    ],
    "revision": "3"
   },
@@ -4708,6 +8337,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Novartis Pharma S.A.S.",
+     "FRA"
+    ],
+    [
+     "Novartis Singapore Pharmaceutical Manufacturing Pte. Ltd.",
+     "SGP"
+    ]
+   ],
    "revision": "53"
   },
   "xultophy": {
@@ -4717,6 +8356,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Novo Nordisk A/S",
+     "DNK"
+    ]
+   ],
    "revision": "19"
   },
   "yaxwer": {
@@ -4725,6 +8370,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Chemical Works of Gedeon Richter Plc.",
+     "HUN"
+    ]
    ],
    "revision": "3"
   },
@@ -4736,6 +8387,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Lotte Biologics USA, LLC",
+     "USA"
+    ],
+    [
+     "Samsung Biologics Co. Ltd",
+     "KOR"
+    ]
+   ],
    "revision": "60"
   },
   "yesafili": {
@@ -4744,6 +8405,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "WuXi Biologics Co. Ltd.",
+     "CHN"
+    ]
    ],
    "revision": "9"
   },
@@ -4755,6 +8422,16 @@
    "items": [
     "cell_auto"
    ],
+   "makers": [
+    [
+     "Kite Pharma EU B.V.",
+     "NLD"
+    ],
+    [
+     "Kite Pharma, Inc.",
+     "USA"
+    ]
+   ],
    "revision": "24"
   },
   "yesintek": {
@@ -4764,6 +8441,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Biocon Biologics Limited.",
+     "IND"
+    ]
+   ],
    "revision": "6"
   },
   "yorvipath": {
@@ -4771,6 +8454,7 @@
    "items": [
     "peptide"
    ],
+   "makers": [],
    "revision": "7"
   },
   "yuflyma": {
@@ -4780,6 +8464,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "CELLTRION INC.",
+     "KOR"
+    ]
+   ],
    "revision": "22"
   },
   "zadenvi": {
@@ -4788,6 +8478,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "GH GENHELIX S.A.",
+     "ESP"
+    ]
    ],
    "revision": "3"
   },
@@ -4799,6 +8495,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Regeneron Ireland Designated Activity Company",
+     "IRL"
+    ],
+    [
+     "Regeneron Pharmaceuticals, Inc.",
+     "USA"
+    ]
+   ],
    "revision": "15"
   },
   "zandoriah": {
@@ -4807,6 +8513,12 @@
    ],
    "items": [
     "peptide"
+   ],
+   "makers": [
+    [
+     "CinnaGen Research and Production Company (CinnaGen Co.), 3rd Sq., Simin Dasht Industrial Area,",
+     "IRN"
+    ]
    ],
    "revision": "1"
   },
@@ -4817,6 +8529,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Novartis Pharmaceutical Manufacturing GmbH",
+     "AUT"
+    ]
+   ],
    "revision": "29"
   },
   "zefylti": {
@@ -4826,6 +8544,12 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "CuraTeQ Biologics Private Limited,",
+     "IND"
+    ]
+   ],
    "revision": "3"
   },
   "zegalogue": {
@@ -4833,6 +8557,7 @@
    "items": [
     "peptide"
    ],
+   "makers": [],
    "revision": "3"
   },
   "zemcelpro": {
@@ -4841,6 +8566,12 @@
    ],
    "items": [
     "cell_allo"
+   ],
+   "makers": [
+    [
+     "Centre C3i Inc.",
+     "CAN"
+    ]
    ],
    "revision": "3"
   },
@@ -4852,6 +8583,20 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Intas Pharmaceuticals Limited",
+     "IND"
+    ],
+    [
+     "Shanghai Henlius Biologics Co., Ltd. (Songjiang 1 site)",
+     "CHN"
+    ],
+    [
+     "Shanghai Henlius Biopharmaceutical Co., Ltd.",
+     "CHN"
+    ]
+   ],
    "revision": "16"
   },
   "zessly": {
@@ -4861,6 +8606,12 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Boehringer Ingelheim Pharma GmbH & Co. KG",
+     "DEU"
+    ]
+   ],
    "revision": "16"
   },
   "zeydovio": {
@@ -4868,6 +8619,7 @@
    "items": [
     "peptide"
    ],
+   "makers": [],
    "revision": ""
   },
   "ziextenzo": {
@@ -4878,6 +8630,16 @@
    "items": [
     "protein_micro"
    ],
+   "makers": [
+    [
+     "Novartis Pharmaceuticals Manufacturing GmbH",
+     "AUT"
+    ],
+    [
+     "Novartis Pharmaceuticals Manufacturing LLC",
+     "SVN"
+    ]
+   ],
    "revision": "11"
   },
   "ziihera": {
@@ -4886,6 +8648,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "WuXi Biologics Co. Ltd.",
+     "CHN"
+    ]
    ],
    "revision": "2"
   },
@@ -4897,6 +8665,16 @@
    "items": [
     "mab_mamm"
    ],
+   "makers": [
+    [
+     "Samsung Biologics Co. Ltd.",
+     "KOR"
+    ],
+    [
+     "Wyeth BioPharma Division of Wyeth Pharmaceuticals, LLC",
+     "USA"
+    ]
+   ],
    "revision": "19"
   },
   "zolgensma": {
@@ -4907,6 +8685,12 @@
     "vector",
     "gene"
    ],
+   "makers": [
+    [
+     "Novartis Innovative Technologies, Inc.",
+     "USA"
+    ]
+   ],
    "revision": "24"
   },
   "zoonotic-influenza-vaccine-seqirus": {
@@ -4915,6 +8699,12 @@
    ],
    "items": [
     "vaccine"
+   ],
+   "makers": [
+    [
+     "Seqirus Vaccines Ltd",
+     "GBR"
+    ]
    ],
    "revision": "3"
   },
@@ -4925,6 +8715,12 @@
    "items": [
     "plasma"
    ],
+   "makers": [
+    [
+     "Biotest GmbH & Co. KGaA",
+     "DEU"
+    ]
+   ],
    "revision": "20"
   },
   "zvogra": {
@@ -4933,6 +8729,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "Alvotech hf",
+     "ISL"
+    ]
    ],
    "revision": "2"
   },
@@ -4943,6 +8745,12 @@
    "items": [
     "adc"
    ],
+   "makers": [
+    [
+     "BSP Pharmaceuticals S.p.A",
+     "ITA"
+    ]
+   ],
    "revision": "8"
   },
   "zynyz": {
@@ -4951,6 +8759,12 @@
    ],
    "items": [
     "mab_mamm"
+   ],
+   "makers": [
+    [
+     "MacroGenics",
+     "USA"
+    ]
    ],
    "revision": "2"
   }

@@ -1,7 +1,7 @@
 """EMA product information: the countries where the active substances of authorised biologics are made.
 
 Annex II of every biological medicine names each manufacturer of the active substance and
-its address. Only the country is read. Sites that only release batches are ignored.
+its address. Only the company name and country are kept. Sites that only release batches are ignored.
 Medicines without a biological active substance have no such list, so small molecules,
 oligonucleotides and radiopharmaceuticals are not covered.
 
@@ -51,6 +51,8 @@ MAKERS = re.compile(HEADING + r"of\s+the\s+biological(?:ly)?\s+active\s+substanc
 SPELLINGS = {"usa": "USA", "u.s.a": "USA", "us": "USA", "united states of america (usa)": "USA", "uk": "GBR", "great britain": "GBR", "korea": "KOR",
              "south korea": "KOR", "republic of singapore": "SGP", "republic of ireland": "IRL", "p.r. china": "CHN", "pr china": "CHN", "northern ireland": "GBR",
              "korea republic of": "KOR", "taiwan r o c": "TWN", "india ind": "IND"}
+# Lines between addresses: joining words, a manufacturing step, or a country printed twice.
+NOT_A_NAME = re.compile(r"and|or|fermentation|granule recovery|drug substance manufacture|(singapore|usa|puerto rico)[\s\d]*", re.I)
 # A US state, the tail of New Jersey, towns in several US states, and the tail of New Mexico.
 AMBIGUOUS = {"georgia", "jersey", "lebanon", "mexico"}
 
@@ -99,6 +101,35 @@ def countries_in(text: str, lookup: dict[str, str]) -> tuple[set[str], int]:
     return found, unplaced
 
 
+def makers_in(section: str, lookup: dict[str, str]) -> list[list[str]]:
+    """[company, country] for each address in the list of active substance makers: the first line, and the country that ends it."""
+    lines = [" ".join(line.split()) for line in section.splitlines()]
+    lines = [line for line in lines if not line.isdigit()]
+    found, name, last, before = set(), None, None, ""
+    for i, line in enumerate(lines):
+        if len(line) < 2:
+            continue
+        place = country_at_end(line, lookup) or (country_at_end(f"{before} {line}", lookup) if name and before else None)
+        before = line
+        following = lines[i + 1] if i + 1 < len(lines) else ""
+        if place and following[:1].isdigit() and not any(c.isdigit() for c in line):
+            place = None  # a department named after its country, with the street still to come
+        if name is None:
+            alone = not following
+            if place and "," in line and not alone or place and line.count(",") > 1:
+                found.add((line.split(",")[0], place))  # the whole address on one line
+                last = place
+            elif not alone and not line.endswith(":") and not NOT_A_NAME.fullmatch(line):
+                name = line
+        elif place:
+            found.add((name, place))
+            name, last = None, place
+        elif re.fullmatch(r"and|or", line, re.I):
+            name = None
+    # Two columns read as one line.
+    return sorted([re.sub(r"^(.+) \1$", r"\1", n), p] for n, p in found)
+
+
 def read(slug: str) -> str | None:
     time.sleep(PAUSE)
     try:
@@ -117,7 +148,7 @@ def main() -> None:
     path = REFRESHED / "ema_sites.json"
     known = json.loads(path.read_text(encoding="utf-8"))["medicines"] if path.exists() else {}
     lookup = country_lookup() | SPELLINGS
-    report, medicines, missing, unplaced, todo = get_json(URL), {}, [], [], {}
+    report, medicines, missing, unplaced, unnamed, todo = get_json(URL), {}, [], [], [], {}
     for m in report["data"]:
         if m["category"] != "Human" or m["medicine_status"] != "Authorised":
             continue
@@ -138,8 +169,11 @@ def main() -> None:
         places, blank = countries_in(text, lookup)
         if blank or not places:
             unplaced.append(f"{slug} ({blank})")
-        medicines[slug] = m | {"countries": sorted(places)}
-    print(f"ema_sites: {len(medicines)} medicines; no document: {missing}; address without a country: {unplaced}")
+        makers = {tuple(m) for section in MAKERS.findall(text) for m in makers_in(section, lookup)}
+        medicines[slug] = m | {"countries": sorted(places), "makers": sorted(map(list, makers))}
+        if {iso3 for _, iso3 in makers} != places:
+            unnamed.append(slug)
+    print(f"ema_sites: {len(medicines)} medicines; no document: {missing}; address without a country: {unplaced}; country without a named maker: {unnamed}")
     countries: dict[str, dict[str, list[str]]] = defaultdict(lambda: defaultdict(list))
     for slug, m in medicines.items():
         for iso3 in m["countries"]:

@@ -1,5 +1,6 @@
 // The country sidebar. It follows the "Show" menu: Overview gives the summary card, with the same headings for every
 // country. Every other choice gives what is held on that subject, down to the modality or area and stage chosen.
+import { companyList } from './companies.js';
 import { answer, asOf, headlineSources } from './profile.js';
 import { OVERVIEW } from './layers.js';
 import { chip, openRecords, recordList } from './records.js';
@@ -86,6 +87,7 @@ function evidence(atlas, c, layer, iso3) {
   const scans = scanned(atlas, iso3, layer.item, none);
   return `${held.map((a) => `<section><h3>${esc(axes[a])}</h3><p>${chip(tax, cell(a).tier, null, cell(a).shared)}</p><p class="muted">${esc(tax.tiers[cell(a).tier].meaning)}.</p>${recordList(tax, cell(a), `${c.name}, ${items[item].label}, ${axes[a]}`)}</section>`).join('')}
     ${none.length ? `<${held.length ? 'p' : 'p class="headline"'}>${held.length ? `Not assessed: ${esc(names(none))}.` : 'Not assessed yet'}</p>${held.length ? '' : `<p>${scans.length ? `The automatic scan of ${esc(new Intl.ListFormat('en-GB').format(scans))} names no maker here. That is weak evidence, because many makers do not appear in those sources. ` : ''}No search by hand is logged${layer.axis === 'any' ? '' : ` for ${esc(names(none))}`}. This is a gap in this site, not a finding about the country.</p>`}` : ''}
+    ${made ? `<h3>Companies named as makers</h3>${companyList(atlas, c, { item, axes: chosen })}` : ''}
     ${rest.some((a) => cell(a)) ? `<h3>${made ? 'Other stages' : 'Other questions'}</h3><ul class="picks">${rest.filter((a) => cell(a)).map((a) => `<li><button class="link" data-axis="${esc(a)}">${esc(axes[a])}</button> ${chip(tax, cell(a).tier, null, cell(a).shared)}</li>`).join('')}</ul>` : ''}
     ${dates.length ? `<p class="cite">Data as of ${esc(day(dates[0]))}${dates[0] === dates.at(-1) ? '' : ` to ${esc(day(dates.at(-1)))}`}, by record.</p>` : `<p class="cite">Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}.</p>`}
     <h3>Alongside</h3>

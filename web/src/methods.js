@@ -58,7 +58,7 @@ export function renderMethods(el, atlas, onBack) {
       <li>Trade shows goods crossing a border, not where they were made. It never counts as evidence, and it is shown one country at a time so that it does not act as a ranking.</li>
       <li>US-registered sites are counted, but registration names no modality and is not approval.</li>
       <li>EU-wide approvals are shared by 30 countries, so they are labelled and left out of a country’s own evidence.</li>
-      <li>Everything is at country level. No cities, site names or site capacity are shown.</li>
+      <li>Everything is at country level. No cities or site names are shown. Companies are named under a country only where a source names them as makers, and the names never change a grade or band.</li>
     </ul>
 
     <h3>How trials are counted</h3>
