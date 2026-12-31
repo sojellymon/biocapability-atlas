@@ -34,6 +34,8 @@
 | FACT, JACIE, health-service lists | Centres designated or accredited for cell therapy | Patient throughput |
 | National approvals lists (Health Canada, Singapore's HSA) | Medicines approved in that country, by area read from the ATC code | Availability, supply or manufacturing; every use a medicine is approved for |
 | EFPIA W.A.I.T. | Availability of new medicines in Europe | Anything outside Europe |
+| Medicines regulators' review reports (Japan's PMDA) | Where an approved product is made, when the report says so | Scale or current output |
+| Company websites and trade press | That a company says it makes that type of product in the country | Independent confirmation |
 | Regional GMP roadmaps (West African Health Organisation, UNIDO) | That makers were producing medicines when the plan was written | Current output |
 | WHO regional office papers | Which countries make vaccines, as reported by WHO | Products, makers, scale or current output |
 | Regulators' licence and GMP lists (Panama, Rwanda) | That a maker in the country holds a valid licence or certificate for that type of medicine | Scale or current output |
