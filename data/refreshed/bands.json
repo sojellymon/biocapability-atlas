@@ -351,7 +351,7 @@
    "themes": {}
   },
   "BLR": {
-   "band": 1,
+   "band": 2,
    "themes": {
     "health": {
      "step": 4,
@@ -360,7 +360,7 @@
     "manufacturing": {
      "modalities": 4,
      "sites": 0,
-     "step": 2
+     "step": 3
     },
     "research": {
      "articles": 40,
@@ -782,7 +782,7 @@
      "value": 87
     },
     "manufacturing": {
-     "modalities": 15,
+     "modalities": 16,
      "sites": 166,
      "step": 4
     },
@@ -997,7 +997,7 @@
      "value": 86
     },
     "manufacturing": {
-     "modalities": 6,
+     "modalities": 7,
      "sites": 12,
      "step": 4
     },
@@ -1205,16 +1205,16 @@
    }
   },
   "GRC": {
-   "band": 2,
+   "band": 3,
    "themes": {
     "health": {
      "step": 3,
      "value": 77
     },
     "manufacturing": {
-     "modalities": 3,
+     "modalities": 4,
      "sites": 6,
-     "step": 2
+     "step": 3
     },
     "regulator": {
      "step": 4
@@ -1453,7 +1453,7 @@
      "value": 81
     },
     "manufacturing": {
-     "modalities": 6,
+     "modalities": 7,
      "sites": 0,
      "step": 4
     },
@@ -1532,7 +1532,7 @@
      "value": 82
     },
     "manufacturing": {
-     "modalities": 14,
+     "modalities": 15,
      "sites": 157,
      "step": 4
     },
@@ -1608,7 +1608,7 @@
      "value": 83
     },
     "manufacturing": {
-     "modalities": 2,
+     "modalities": 3,
      "sites": 0,
      "step": 2
     },
@@ -3469,6 +3469,26 @@
   }
  },
  "moves": [
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "stronger manufacturing records"
+   ],
+   "from": 1,
+   "iso3": "BLR",
+   "kind": "evidence",
+   "to": 2
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 3 to 4"
+   ],
+   "from": 2,
+   "iso3": "GRC",
+   "kind": "evidence",
+   "to": 3
+  },
   {
    "date": "2027-01-01",
    "figures": [
