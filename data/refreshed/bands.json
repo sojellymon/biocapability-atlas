@@ -693,9 +693,9 @@
      "value": 84
     },
     "manufacturing": {
-     "modalities": 1,
+     "modalities": 2,
      "sites": 3,
-     "step": 1
+     "step": 2
     },
     "research": {
      "articles": 20,
@@ -1703,7 +1703,7 @@
      "value": 88
     },
     "manufacturing": {
-     "modalities": 11,
+     "modalities": 12,
      "sites": 160,
      "step": 4
     },
@@ -2195,16 +2195,16 @@
    }
   },
   "MYS": {
-   "band": 2,
+   "band": 3,
    "themes": {
     "health": {
      "step": 4,
      "value": 80
     },
     "manufacturing": {
-     "modalities": 5,
+     "modalities": 6,
      "sites": 13,
-     "step": 3
+     "step": 4
     },
     "research": {
      "articles": 173,
@@ -2373,7 +2373,7 @@
      "value": 89
     },
     "manufacturing": {
-     "modalities": 1,
+     "modalities": 2,
      "sites": 11,
      "step": 2
     },
@@ -2905,7 +2905,7 @@
      "value": 78
     },
     "manufacturing": {
-     "modalities": 4,
+     "modalities": 5,
      "sites": 5,
      "step": 3
     },
@@ -3469,6 +3469,16 @@
   }
  },
  "moves": [
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 5 to 6"
+   ],
+   "from": 2,
+   "iso3": "MYS",
+   "kind": "evidence",
+   "to": 3
+  },
   {
    "date": "2027-01-01",
    "figures": [
