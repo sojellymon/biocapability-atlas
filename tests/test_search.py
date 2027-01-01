@@ -1,10 +1,12 @@
 import sys
 import unittest
+from collections import Counter
 from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipelines"))
 import check_run  # noqa: E402
+import download  # noqa: E402
 import next_searches  # noqa: E402
 from common import rows, taxonomy  # noqa: E402
 
@@ -94,10 +96,23 @@ class Gate(unittest.TestCase):
 
     def test_what_goes_to_the_owner(self):
         band = lambda *b: {k: {"band": v} for k, v in zip("ABCDEF", b)}  # noqa: E731
-        self.assertEqual(check_run.for_owner(band(1, 1), band(2, 1), [{"source_id": "s", "terms_note": "CC BY 4.0"}]), [])
-        self.assertTrue(check_run.for_owner(band(1), band(3), []))
-        self.assertTrue(check_run.for_owner(band(1, 1, 1, 1), band(2, 2, 2, 2), []))
-        self.assertTrue(check_run.for_owner({}, {}, [{"source_id": "s", "terms_note": "No reuse terms found"}]))
+        self.assertEqual(check_run.for_owner(band(1, 1), band(2, 1), [{"source_id": "s", "terms_note": "CC BY 4.0"}], Counter()), [])
+        self.assertTrue(check_run.for_owner(band(1), band(3), [], Counter()))
+        self.assertTrue(check_run.for_owner(band(1, 1, 1, 1), band(2, 2, 2, 2), [], Counter()))
+        for note in ("Terms unclear", "All rights reserved; no reuse terms found. Single facts in our own words with a link", "Written permission needed",
+                     "No reuse terms found. The whole register"):
+            source = [{"source_id": "s", "terms_note": note}]
+            self.assertTrue(check_run.for_owner({}, {}, source, check_run.no_terms([record()], source)), note)
+
+    def test_single_facts_from_pages_that_state_no_terms(self):
+        for note in check_run.NO_TERMS:
+            source = [{"source_id": "s", "terms_note": note}]
+            silent = check_run.no_terms([record()] * check_run.MOST_FACTS, source)
+            self.assertEqual(silent, {"s": check_run.MOST_FACTS})
+            self.assertEqual(check_run.for_owner({}, {}, source, silent), [])
+            self.assertEqual(download.held_back({"s": note}) - download.HELD_BACK, {"s"}, "kept out of the download")
+            many = check_run.no_terms([record()] * (check_run.MOST_FACTS + 1), source)
+            self.assertTrue(check_run.for_owner({}, {}, [], many), "a source already on the atlas counts too")
 
 
 class Files(unittest.TestCase):
