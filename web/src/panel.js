@@ -20,7 +20,7 @@ function band(atlas, c) {
   if (!rules || !o) return '';
   const count = (k, one) => `${n(k)} ${one}${k === 1 ? '' : 's'}`;
   const why = {
-    research: (t) => `${trials(t.trials)}${t.started ? ` (${n(t.started)} started in the last ten full years)` : ''}, ${count(t.articles, 'article')} on the modalities tracked`,
+    research: (t) => `${trials(t.trials)}${t.started ? ` (${n(t.started)} started in the last ten full years)` : ''}${t.eu_only ? ` and ${n(t.eu_only)} only on the EU’s register` : ''}, ${count(t.articles, 'article')} on the modalities tracked`,
     manufacturing: (t) => `records for ${count(t.modalities, 'modality').replace('modalitys', 'modalities')}, ${count(t.sites, 'US-registered site')}`,
     regulator: () => 'on a WHO list',
     health: (t) => `WHO index ${t.value} of 100 (${t.year})`,

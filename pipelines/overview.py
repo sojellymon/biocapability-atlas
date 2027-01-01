@@ -31,9 +31,17 @@ def credit(plain: float, by_rate: float) -> dict:
     return {"step": raised, "raised": True} if raised > plain else {"step": plain}
 
 
+def seen_open(c: dict) -> int:
+    """Open trials on ClinicalTrials.gov, and the ones only the EU register lists here.
+
+    Only says whether enough research has been seen. Steps rest on ClinicalTrials.gov alone, because other regions have no such second register.
+    """
+    return (c.get("trials") or {"total": 0})["total"] + (c.get("ctis") or {"extra": 0})["extra"]
+
+
 def researched(c: dict, min_open: int, min_started: int) -> bool:
     """Enough trials to describe research: open now, or started over the last ten full years. Few open trials after many starts is a finding, not a gap."""
-    return (c.get("trials") or {"total": 0})["total"] >= min_open or sum((c.get("trends") or {}).get("started", [])) >= min_started
+    return seen_open(c) >= min_open or sum((c.get("trends") or {}).get("started", [])) >= min_started
 
 
 def themes(c: dict, rules: dict, min_trials: int) -> dict[str, dict]:
@@ -49,7 +57,9 @@ def themes(c: dict, rules: dict, min_trials: int) -> dict[str, dict]:
     if researched(c, min_trials, rules["started_trials"]):
         out["research"] = credit((step(trials, floors["trials"]) + step(articles, floors["articles"])) / 2,
                                  (per_million(trials, "trials") + per_million(articles, "articles")) / 2) | {"trials": trials, "articles": articles}
-        if trials < min_trials:
+        if trials < min_trials <= seen_open(c):
+            out["research"]["eu_only"] = c["ctis"]["extra"]
+        elif trials < min_trials:
             out["research"]["started"] = sum(c["trends"]["started"])
     held, sites = modalities(c.get("cells", {})), c.get("decrs", {}).get("sites", 0)
     if held or sites:

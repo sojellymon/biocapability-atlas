@@ -1,0 +1,119 @@
+{
+ "countries": {
+  "AUT": {
+   "extra": 152,
+   "open": 756
+  },
+  "BEL": {
+   "extra": 241,
+   "open": 1529
+  },
+  "BGR": {
+   "extra": 65,
+   "open": 538
+  },
+  "CYP": {
+   "extra": 2,
+   "open": 6
+  },
+  "CZE": {
+   "extra": 122,
+   "open": 989
+  },
+  "DEU": {
+   "extra": 409,
+   "open": 2598
+  },
+  "DNK": {
+   "extra": 199,
+   "open": 1034
+  },
+  "ESP": {
+   "extra": 470,
+   "open": 3295
+  },
+  "EST": {
+   "extra": 10,
+   "open": 107
+  },
+  "FIN": {
+   "extra": 89,
+   "open": 399
+  },
+  "FRA": {
+   "extra": 320,
+   "open": 3202
+  },
+  "GRC": {
+   "extra": 82,
+   "open": 729
+  },
+  "HRV": {
+   "extra": 23,
+   "open": 175
+  },
+  "HUN": {
+   "extra": 92,
+   "open": 777
+  },
+  "IRL": {
+   "extra": 54,
+   "open": 314
+  },
+  "ISL": {
+   "extra": 6,
+   "open": 21
+  },
+  "ITA": {
+   "extra": 405,
+   "open": 2644
+  },
+  "LTU": {
+   "extra": 23,
+   "open": 163
+  },
+  "LUX": {
+   "extra": 1,
+   "open": 5
+  },
+  "LVA": {
+   "extra": 26,
+   "open": 120
+  },
+  "NLD": {
+   "extra": 350,
+   "open": 1703
+  },
+  "NOR": {
+   "extra": 109,
+   "open": 506
+  },
+  "POL": {
+   "extra": 238,
+   "open": 1874
+  },
+  "PRT": {
+   "extra": 94,
+   "open": 580
+  },
+  "ROU": {
+   "extra": 76,
+   "open": 580
+  },
+  "SVK": {
+   "extra": 38,
+   "open": 308
+  },
+  "SVN": {
+   "extra": 11,
+   "open": 60
+  },
+  "SWE": {
+   "extra": 170,
+   "open": 783
+  }
+ },
+ "data_as_of": "2027-01-01",
+ "retrieved_at": "2027-01-01T16:06:36Z",
+ "source_id": "ctis"
+}

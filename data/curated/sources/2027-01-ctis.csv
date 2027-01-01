@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+ctis,EU Clinical Trials Information System (CTIS),https://euclinicaltrials.eu/search-for-clinical-trials/,daily,monthly automated,live,"Run by EMA, whose legal notice allows any reuse with credit but not of content supplied by third parties. Sponsors write the records, so only counts per country are used, and they stay out of the data download",

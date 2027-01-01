@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import csv
 import gzip
+import http.client
 import json
 import re
 import time
@@ -106,7 +107,7 @@ def fetch(url: str, accept: str, tries: int = 4, agent: str = USER_AGENT) -> byt
         except urllib.error.HTTPError as e:
             if e.code not in (429, 500, 502, 503, 504) or attempt == tries - 1:
                 raise
-        except (urllib.error.URLError, TimeoutError, ConnectionError):
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.IncompleteRead):
             if attempt == tries - 1:
                 raise
         time.sleep(5 * 2**attempt)

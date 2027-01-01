@@ -614,6 +614,7 @@ def maker_records() -> Iterator[tuple]:
 # Snapshots the build reads by name. One per line, in alphabetical order, so that two new sources rarely touch the same line.
 SNAPSHOTS = (
     "anvisa_gmp",
+    "ctis",
     "decrs",
     "fda_approvals",
     "fda_cgt",
