@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "ESP": {
+   "band": [
+    4,
+    4
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 13,
+      "sites": 110,
+      "step": 4
+     },
+     {
+      "modalities": 14,
+      "sites": 110,
+      "step": 4
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
