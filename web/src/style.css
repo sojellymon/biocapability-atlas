@@ -161,7 +161,10 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
 #page .headline { font-size: 28px; line-height: 1.2; font-weight: 700; margin: 4px 0; }
 .quiet { color: var(--muted); }
 #filters .col { display: none !important; }
-@media (max-width: 720px) {
+#grip, #fold { display: none; }
+@media (max-width: 1200px) { #panel { width: 400px; } }
+/* Phones and upright tablets. The country is a sheet over the lower part of the map; `tall` raises it to read. main.js uses the same width. */
+@media (max-width: 900px) {
   /* 16px inputs, or iPhones zoom in when one is tapped. */
   select, input { font-size: 16px; }
   body > header { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 12px; padding: 8px 12px; }
@@ -179,18 +182,36 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
   .hello #show { display: none; }
   footer { padding: 4px 12px; font-size: 11px; justify-content: center; border-top-width: 2px; }
   footer #asof { display: none; }
-  #panel { width: 100%; border-left: 0; padding: 14px 14px 24px; }
-  .fact { grid-template-columns: 108px 1fr; }
-  #legend { left: 10px; right: 10px; bottom: 10px; width: auto; padding: 8px 12px; }
+  #legend { left: 10px; right: 10px; bottom: 10px; width: auto; max-height: 55%; padding: 8px 12px; }
   #legend ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 10px; }
-  .hello #legend, .maplibregl-ctrl-group { display: none; }
-  #welcome { top: 34%; left: 0; right: 0; bottom: 0; width: auto; max-height: none; border-width: 3px 0 0; padding: 14px 12px; }
+  .hello #legend, .open #legend { display: none; }
   .hello #map { bottom: 66%; }
+  #welcome { top: 34%; left: 0; right: 0; bottom: 0; width: auto; max-height: none; border-width: 3px 0 0; padding: 14px 12px; }
+  /* The 1px corner is deliberate: with square corners Chromium treats the sheet as hiding the map above it and draws nothing there. */
+  #panel { border-radius: 1px; --height: 55%; top: auto; left: 0; width: auto; height: calc(var(--height) + var(--drag, 0px)); max-height: calc(100% - 34px); border-left: 0; padding: 12px 14px 24px; }
+  .tall #panel { --height: calc(100% - 34px); }
+  .open #grip { display: block; position: absolute; z-index: 2; left: 0; right: 0; bottom: min(calc(55% + var(--drag, 0px)), calc(100% - 34px)); height: 34px; padding: 0; border: 0; border-top: 3px solid var(--ink); border-bottom: 1px solid var(--line); border-radius: 0; background: var(--surface); color: var(--muted); font-size: 14px; touch-action: none; }
+  .tall #grip { bottom: calc(100% - 34px + min(var(--drag, 0px), 0px)); }
+  #grip::before { content: ''; position: absolute; top: 4px; left: calc(50% - 20px); width: 40px; height: 3px; border-radius: 2px; background: #8f8478; }
+}
+/* Fingers need more room than a pointer. Padding on a link inside text widens where it can be tapped without moving the text. */
+@media (pointer: coarse) {
+  a, .cite a { padding-block: 6px; }
+  button.link, .picks button, button.chip { padding-block: 6px; margin-block: -3px; }
+  summary { padding-block: 10px; }
+  #rows button { padding-block: 8px; }
+  #known { width: 20px; height: 20px; vertical-align: middle; }
+}
+@media (max-width: 720px) {
+  .fact { grid-template-columns: 108px 1fr; }
   .bar { grid-template-columns: 130px 1fr 48px; }
   #page { padding: 14px 14px 40px; }
   #page h2 { font-size: 34px; }
+  .maplibregl-ctrl-group { display: none; }
+  #filters:not(.unfolded) label:not(.col) { display: none; }
+  #fold { display: inline-block; }
   /* One table column at a time, chosen by heading. */
-  #filters label:has(select) { display: flex; align-items: center; flex: 1 1 100%; min-width: 0; }
+  #filters.unfolded label:has(select), #filters .col { display: flex; align-items: center; flex: 1 1 100%; min-width: 0; }
   #filters select { flex: 1; min-width: 0; }
   #filters .col { display: flex !important; order: -1; }
   #table { padding: 0 12px 24px; }

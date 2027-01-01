@@ -32,6 +32,7 @@
     <div id="table" hidden>
       <div id="filters">
         <label class="col">Heading <select id="col"></select></label>
+        <button id="fold" aria-expanded="false">Filters</button>
         <label>Region <select id="region"></select></label>
         <label>Regulator <select id="reg"></select></label>
         <label>Manufacturing evidence for <select id="makes"></select></label>
@@ -46,6 +47,7 @@
     </div>
     <aside id="legend"></aside>
     <section id="welcome" aria-label="About this site" hidden></section>
+    <button id="grip" aria-controls="panel" aria-expanded="false">Show more</button>
     <section id="panel" aria-live="polite" tabindex="-1" hidden></section>
     <article id="page" tabindex="-1" hidden></article>
     <div id="tip" hidden></div>
