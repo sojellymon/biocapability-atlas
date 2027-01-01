@@ -1,0 +1,3 @@
+iso3,dimension,item,axis,evidence_class,source_id,record_url,record_date,summary,reviewed_on
+BEL,modality,oligo,clinical_ds,announcement,eurogentec,https://www.eurogentec.com/en/,2026-12-08,"Eurogentec's site, with news dated up to 8 December 2026, says the Belgian company is GMP accredited and makes active ingredients for clinical phases, listing therapeutic oligonucleotides. Manufacture in Belgium is inferred.",
+BEL,modality,mrna,clinical_ds,announcement,eurogentec,https://www.eurogentec.com/en/,2026-12-08,"Eurogentec's site, with news dated up to 8 December 2026, says the Belgian company is GMP accredited and makes active ingredients for clinical phases, listing mRNA in batches of up to 50 g. Manufacture in Belgium is inferred.",
