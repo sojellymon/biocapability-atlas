@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+wb_income,World Bank income groups,https://datahelpdesk.worldbank.org/knowledgebase/articles/906519,annual,monthly automated,live,CC BY 4.0 under the World Bank summary terms of use; credit the World Bank,2027-01-01

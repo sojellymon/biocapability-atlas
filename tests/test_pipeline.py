@@ -23,6 +23,7 @@ import oecd  # noqa: E402
 import fda_approvals  # noqa: E402
 import fda_biologics  # noqa: E402
 import fda_labels  # noqa: E402
+import income  # noqa: E402
 import insight  # noqa: E402
 import openalex  # noqa: E402
 import overview  # noqa: E402
@@ -395,6 +396,14 @@ class Trends(unittest.TestCase):
             "Trials run only here fell 67% between 2016 to 2018 and 2023 to 2025, while trials shared with other countries rose 75%.",
             "Pharma imports were 10 times exports by value in 2024. The Netherlands supplied 60% of its imports of human vaccines, though it may pass on goods made elsewhere.",
             "How far to trust this: well supported on clinical research; thin on treatment evidence."])
+
+    def test_income_groups_add_a_second_comparison(self):
+        self.assertEqual([income.in_force(date(2027, 1, 1)), income.in_force(date(2027, 7, 1))], ["2026-07-01", "2027-07-01"])
+        record = lambda k, level: {"id": k, "incomeLevel": {"id": level}}  # noqa: E731
+        self.assertEqual(income.groups([record("KOR", "HIC"), record("EAS", "NA"), record("XXX", "LIC")], {"KOR"}), {"KOR": {"group": "high-income"}})
+        typ = {"high-income": {"per_million": {"value": 62.9, "countries": 40}, "industry": {"value": 0.8, "countries": 40}}}
+        self.assertEqual(insight.income_peers({"income": {"group": "high-income"}}, typ)[0], "Among 40 high-income countries, the typical one has 62.9 open trials per million people, with 80% led by industry.")
+        self.assertIsNone(insight.income_peers({}, typ))
 
     def test_home_and_shared_trials_are_compared_apart(self):
         c = {"trends": {"started": [100] * 7 + [90] * 3, "home": [60] * 7 + [20] * 3}}

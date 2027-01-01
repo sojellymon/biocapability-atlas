@@ -1,0 +1,655 @@
+{
+ "countries": {
+  "ABW": {
+   "group": "high-income"
+  },
+  "AFG": {
+   "group": "low-income"
+  },
+  "AGO": {
+   "group": "lower-middle-income"
+  },
+  "ALB": {
+   "group": "upper-middle-income"
+  },
+  "AND": {
+   "group": "high-income"
+  },
+  "ARE": {
+   "group": "high-income"
+  },
+  "ARG": {
+   "group": "upper-middle-income"
+  },
+  "ARM": {
+   "group": "upper-middle-income"
+  },
+  "ASM": {
+   "group": "high-income"
+  },
+  "ATG": {
+   "group": "high-income"
+  },
+  "AUS": {
+   "group": "high-income"
+  },
+  "AUT": {
+   "group": "high-income"
+  },
+  "AZE": {
+   "group": "upper-middle-income"
+  },
+  "BDI": {
+   "group": "low-income"
+  },
+  "BEL": {
+   "group": "high-income"
+  },
+  "BEN": {
+   "group": "lower-middle-income"
+  },
+  "BFA": {
+   "group": "low-income"
+  },
+  "BGD": {
+   "group": "lower-middle-income"
+  },
+  "BGR": {
+   "group": "high-income"
+  },
+  "BHR": {
+   "group": "high-income"
+  },
+  "BHS": {
+   "group": "high-income"
+  },
+  "BIH": {
+   "group": "upper-middle-income"
+  },
+  "BLR": {
+   "group": "upper-middle-income"
+  },
+  "BLZ": {
+   "group": "upper-middle-income"
+  },
+  "BMU": {
+   "group": "high-income"
+  },
+  "BOL": {
+   "group": "lower-middle-income"
+  },
+  "BRA": {
+   "group": "upper-middle-income"
+  },
+  "BRB": {
+   "group": "high-income"
+  },
+  "BRN": {
+   "group": "high-income"
+  },
+  "BTN": {
+   "group": "lower-middle-income"
+  },
+  "BWA": {
+   "group": "upper-middle-income"
+  },
+  "CAF": {
+   "group": "low-income"
+  },
+  "CAN": {
+   "group": "high-income"
+  },
+  "CHE": {
+   "group": "high-income"
+  },
+  "CHL": {
+   "group": "high-income"
+  },
+  "CHN": {
+   "group": "upper-middle-income"
+  },
+  "CIV": {
+   "group": "lower-middle-income"
+  },
+  "CMR": {
+   "group": "lower-middle-income"
+  },
+  "COD": {
+   "group": "low-income"
+  },
+  "COG": {
+   "group": "lower-middle-income"
+  },
+  "COL": {
+   "group": "upper-middle-income"
+  },
+  "COM": {
+   "group": "lower-middle-income"
+  },
+  "CPV": {
+   "group": "upper-middle-income"
+  },
+  "CRI": {
+   "group": "high-income"
+  },
+  "CUB": {
+   "group": "upper-middle-income"
+  },
+  "CUW": {
+   "group": "high-income"
+  },
+  "CYM": {
+   "group": "high-income"
+  },
+  "CYP": {
+   "group": "high-income"
+  },
+  "CZE": {
+   "group": "high-income"
+  },
+  "DEU": {
+   "group": "high-income"
+  },
+  "DJI": {
+   "group": "lower-middle-income"
+  },
+  "DMA": {
+   "group": "upper-middle-income"
+  },
+  "DNK": {
+   "group": "high-income"
+  },
+  "DOM": {
+   "group": "upper-middle-income"
+  },
+  "DZA": {
+   "group": "upper-middle-income"
+  },
+  "ECU": {
+   "group": "upper-middle-income"
+  },
+  "EGY": {
+   "group": "lower-middle-income"
+  },
+  "ERI": {
+   "group": "low-income"
+  },
+  "ESP": {
+   "group": "high-income"
+  },
+  "EST": {
+   "group": "high-income"
+  },
+  "ETH": {
+   "group": "low-income"
+  },
+  "FIN": {
+   "group": "high-income"
+  },
+  "FJI": {
+   "group": "upper-middle-income"
+  },
+  "FRA": {
+   "group": "high-income"
+  },
+  "FRO": {
+   "group": "high-income"
+  },
+  "FSM": {
+   "group": "upper-middle-income"
+  },
+  "GAB": {
+   "group": "upper-middle-income"
+  },
+  "GBR": {
+   "group": "high-income"
+  },
+  "GEO": {
+   "group": "upper-middle-income"
+  },
+  "GHA": {
+   "group": "lower-middle-income"
+  },
+  "GIB": {
+   "group": "high-income"
+  },
+  "GIN": {
+   "group": "lower-middle-income"
+  },
+  "GMB": {
+   "group": "low-income"
+  },
+  "GNB": {
+   "group": "low-income"
+  },
+  "GNQ": {
+   "group": "upper-middle-income"
+  },
+  "GRC": {
+   "group": "high-income"
+  },
+  "GRD": {
+   "group": "upper-middle-income"
+  },
+  "GRL": {
+   "group": "high-income"
+  },
+  "GTM": {
+   "group": "upper-middle-income"
+  },
+  "GUM": {
+   "group": "high-income"
+  },
+  "GUY": {
+   "group": "high-income"
+  },
+  "HKG": {
+   "group": "high-income"
+  },
+  "HND": {
+   "group": "lower-middle-income"
+  },
+  "HRV": {
+   "group": "high-income"
+  },
+  "HTI": {
+   "group": "lower-middle-income"
+  },
+  "HUN": {
+   "group": "high-income"
+  },
+  "IDN": {
+   "group": "upper-middle-income"
+  },
+  "IMN": {
+   "group": "high-income"
+  },
+  "IND": {
+   "group": "lower-middle-income"
+  },
+  "IRL": {
+   "group": "high-income"
+  },
+  "IRN": {
+   "group": "upper-middle-income"
+  },
+  "IRQ": {
+   "group": "upper-middle-income"
+  },
+  "ISL": {
+   "group": "high-income"
+  },
+  "ISR": {
+   "group": "high-income"
+  },
+  "ITA": {
+   "group": "high-income"
+  },
+  "JAM": {
+   "group": "upper-middle-income"
+  },
+  "JOR": {
+   "group": "upper-middle-income"
+  },
+  "JPN": {
+   "group": "high-income"
+  },
+  "KAZ": {
+   "group": "upper-middle-income"
+  },
+  "KEN": {
+   "group": "lower-middle-income"
+  },
+  "KGZ": {
+   "group": "lower-middle-income"
+  },
+  "KHM": {
+   "group": "lower-middle-income"
+  },
+  "KIR": {
+   "group": "lower-middle-income"
+  },
+  "KNA": {
+   "group": "high-income"
+  },
+  "KOR": {
+   "group": "high-income"
+  },
+  "KWT": {
+   "group": "high-income"
+  },
+  "LAO": {
+   "group": "lower-middle-income"
+  },
+  "LBN": {
+   "group": "lower-middle-income"
+  },
+  "LBR": {
+   "group": "low-income"
+  },
+  "LBY": {
+   "group": "upper-middle-income"
+  },
+  "LCA": {
+   "group": "upper-middle-income"
+  },
+  "LIE": {
+   "group": "high-income"
+  },
+  "LKA": {
+   "group": "upper-middle-income"
+  },
+  "LSO": {
+   "group": "lower-middle-income"
+  },
+  "LTU": {
+   "group": "high-income"
+  },
+  "LUX": {
+   "group": "high-income"
+  },
+  "LVA": {
+   "group": "high-income"
+  },
+  "MAC": {
+   "group": "high-income"
+  },
+  "MAF": {
+   "group": "high-income"
+  },
+  "MAR": {
+   "group": "lower-middle-income"
+  },
+  "MCO": {
+   "group": "high-income"
+  },
+  "MDA": {
+   "group": "upper-middle-income"
+  },
+  "MDG": {
+   "group": "low-income"
+  },
+  "MDV": {
+   "group": "upper-middle-income"
+  },
+  "MEX": {
+   "group": "upper-middle-income"
+  },
+  "MHL": {
+   "group": "upper-middle-income"
+  },
+  "MKD": {
+   "group": "upper-middle-income"
+  },
+  "MLI": {
+   "group": "low-income"
+  },
+  "MLT": {
+   "group": "high-income"
+  },
+  "MMR": {
+   "group": "lower-middle-income"
+  },
+  "MNE": {
+   "group": "upper-middle-income"
+  },
+  "MNG": {
+   "group": "upper-middle-income"
+  },
+  "MNP": {
+   "group": "high-income"
+  },
+  "MOZ": {
+   "group": "low-income"
+  },
+  "MRT": {
+   "group": "lower-middle-income"
+  },
+  "MUS": {
+   "group": "upper-middle-income"
+  },
+  "MWI": {
+   "group": "low-income"
+  },
+  "MYS": {
+   "group": "upper-middle-income"
+  },
+  "NAM": {
+   "group": "lower-middle-income"
+  },
+  "NCL": {
+   "group": "high-income"
+  },
+  "NER": {
+   "group": "low-income"
+  },
+  "NGA": {
+   "group": "lower-middle-income"
+  },
+  "NIC": {
+   "group": "lower-middle-income"
+  },
+  "NLD": {
+   "group": "high-income"
+  },
+  "NOR": {
+   "group": "high-income"
+  },
+  "NPL": {
+   "group": "lower-middle-income"
+  },
+  "NRU": {
+   "group": "high-income"
+  },
+  "NZL": {
+   "group": "high-income"
+  },
+  "OMN": {
+   "group": "high-income"
+  },
+  "PAK": {
+   "group": "lower-middle-income"
+  },
+  "PAN": {
+   "group": "high-income"
+  },
+  "PER": {
+   "group": "upper-middle-income"
+  },
+  "PHL": {
+   "group": "upper-middle-income"
+  },
+  "PLW": {
+   "group": "high-income"
+  },
+  "PNG": {
+   "group": "lower-middle-income"
+  },
+  "POL": {
+   "group": "high-income"
+  },
+  "PRI": {
+   "group": "high-income"
+  },
+  "PRK": {
+   "group": "low-income"
+  },
+  "PRT": {
+   "group": "high-income"
+  },
+  "PRY": {
+   "group": "upper-middle-income"
+  },
+  "PSE": {
+   "group": "lower-middle-income"
+  },
+  "PYF": {
+   "group": "high-income"
+  },
+  "QAT": {
+   "group": "high-income"
+  },
+  "ROU": {
+   "group": "high-income"
+  },
+  "RUS": {
+   "group": "high-income"
+  },
+  "RWA": {
+   "group": "low-income"
+  },
+  "SAU": {
+   "group": "high-income"
+  },
+  "SDN": {
+   "group": "low-income"
+  },
+  "SEN": {
+   "group": "lower-middle-income"
+  },
+  "SGP": {
+   "group": "high-income"
+  },
+  "SLB": {
+   "group": "lower-middle-income"
+  },
+  "SLE": {
+   "group": "low-income"
+  },
+  "SLV": {
+   "group": "upper-middle-income"
+  },
+  "SMR": {
+   "group": "high-income"
+  },
+  "SOM": {
+   "group": "low-income"
+  },
+  "SRB": {
+   "group": "upper-middle-income"
+  },
+  "SSD": {
+   "group": "low-income"
+  },
+  "STP": {
+   "group": "lower-middle-income"
+  },
+  "SUR": {
+   "group": "upper-middle-income"
+  },
+  "SVK": {
+   "group": "high-income"
+  },
+  "SVN": {
+   "group": "high-income"
+  },
+  "SWE": {
+   "group": "high-income"
+  },
+  "SWZ": {
+   "group": "lower-middle-income"
+  },
+  "SXM": {
+   "group": "high-income"
+  },
+  "SYC": {
+   "group": "high-income"
+  },
+  "SYR": {
+   "group": "low-income"
+  },
+  "TCA": {
+   "group": "high-income"
+  },
+  "TCD": {
+   "group": "low-income"
+  },
+  "TGO": {
+   "group": "lower-middle-income"
+  },
+  "THA": {
+   "group": "upper-middle-income"
+  },
+  "TJK": {
+   "group": "lower-middle-income"
+  },
+  "TKM": {
+   "group": "upper-middle-income"
+  },
+  "TLS": {
+   "group": "lower-middle-income"
+  },
+  "TON": {
+   "group": "upper-middle-income"
+  },
+  "TTO": {
+   "group": "high-income"
+  },
+  "TUN": {
+   "group": "lower-middle-income"
+  },
+  "TUR": {
+   "group": "upper-middle-income"
+  },
+  "TUV": {
+   "group": "upper-middle-income"
+  },
+  "TZA": {
+   "group": "lower-middle-income"
+  },
+  "UGA": {
+   "group": "low-income"
+  },
+  "UKR": {
+   "group": "upper-middle-income"
+  },
+  "URY": {
+   "group": "high-income"
+  },
+  "USA": {
+   "group": "high-income"
+  },
+  "UZB": {
+   "group": "lower-middle-income"
+  },
+  "VCT": {
+   "group": "upper-middle-income"
+  },
+  "VEN": {
+   "group": "lower-middle-income"
+  },
+  "VGB": {
+   "group": "high-income"
+  },
+  "VIR": {
+   "group": "high-income"
+  },
+  "VNM": {
+   "group": "upper-middle-income"
+  },
+  "VUT": {
+   "group": "lower-middle-income"
+  },
+  "WSM": {
+   "group": "upper-middle-income"
+  },
+  "XKX": {
+   "group": "upper-middle-income"
+  },
+  "YEM": {
+   "group": "low-income"
+  },
+  "ZAF": {
+   "group": "upper-middle-income"
+  },
+  "ZMB": {
+   "group": "lower-middle-income"
+  },
+  "ZWE": {
+   "group": "lower-middle-income"
+  }
+ },
+ "data_as_of": "2026-07-01",
+ "retrieved_at": "2027-01-01T01:56:12Z",
+ "source_id": "wb_income"
+}
