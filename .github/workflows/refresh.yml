@@ -60,6 +60,9 @@ jobs:
       - id: azerbaijan
         continue-on-error: true
         run: python pipelines/azerbaijan.py
+      - id: colombia_makers
+        continue-on-error: true
+        run: python pipelines/colombia_makers.py
       - id: who_ncd
         continue-on-error: true
         run: python pipelines/who_ncd.py

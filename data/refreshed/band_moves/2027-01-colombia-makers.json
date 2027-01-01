@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "COL": {
+   "band": [
+    2,
+    2
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 2,
+      "sites": 9,
+      "step": 2
+     },
+     {
+      "modalities": 4,
+      "sites": 9,
+      "step": 3
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}

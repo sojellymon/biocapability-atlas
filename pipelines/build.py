@@ -404,6 +404,16 @@ def register_evidence(key: str, snap: dict) -> list[dict]:
     return out
 
 
+def colombia_evidence(snap: dict) -> list[dict]:
+    """Official manufacturing records for Colombia alone: the licence itself is to make the product there."""
+    return [{
+        "iso3": iso3, "dimension": "modality", "item": cell.split("/")[0], "axis": cell.split("/")[1], "evidence_class": "official",
+        "source_id": snap["source_id"], "record_url": f"{national_approvals.COLOMBIA}d/i7cb-raxc", "record_date": snap["data_as_of"], "reviewed_on": "",
+        "summary": f"INVIMA's list shows {(n := x['medicines'])} medicine{'s' * (n != 1)} of this type licensed to be made in Colombia{', such as' if n > len(x['examples']) else ':'} {insight.join(x['examples'])} (Spanish names). "
+                   "It does not show current output.",
+    } for iso3, cells in snap["countries"].items() for cell, x in cells.items()]
+
+
 def who_api_site_evidence(makers: dict, lists: dict) -> list[dict]:
     """Official drug-substance records from WHO's medicine pages, which name the API sites of each finished product.
 
@@ -646,7 +656,7 @@ def build(today: date) -> dict:
         refreshed[key] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
     snapshots = dict(refreshed)
-    for name, to_evidence in (("ema", ema_evidence), ("who_pq", who_pq_evidence), ("who_ncd", who_ncd_evidence), ("who_stats", who_stats_evidence), ("eurostat", eurostat_evidence), ("fda_labels", fda_label_evidence), ("ema_sites", ema_site_evidence), ("ukraine_makers", ukraine_evidence), ("moldova_makers", moldova_evidence),
+    for name, to_evidence in (("ema", ema_evidence), ("who_pq", who_pq_evidence), ("who_ncd", who_ncd_evidence), ("who_stats", who_stats_evidence), ("eurostat", eurostat_evidence), ("fda_labels", fda_label_evidence), ("ema_sites", ema_site_evidence), ("ukraine_makers", ukraine_evidence), ("moldova_makers", moldova_evidence), ("colombia_makers", colombia_evidence),
                               *((key, partial(register_evidence, key)) for key in REGISTERS)):
         path = REFRESHED / f"{name}.json"
         if path.exists():

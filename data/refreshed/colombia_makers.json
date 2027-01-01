@@ -1,0 +1,32 @@
+{
+ "countries": {
+  "COL": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "cafeina",
+     "glicina",
+     "glucosa"
+    ],
+    "medicines": 183
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "oxitocina",
+     "vasopresina"
+    ],
+    "medicines": 2
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "fenol",
+     "litio",
+     "etanol"
+    ],
+    "medicines": 764
+   }
+  }
+ },
+ "data_as_of": "2026-12-16",
+ "retrieved_at": "2027-01-01T15:29:57Z",
+ "source_id": "invima_cum"
+}
