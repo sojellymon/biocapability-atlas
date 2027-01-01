@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+moldova_register,"Moldova: State Nomenclature of Medicines (AMDM, CC BY-SA 4.0)",https://nomenclator.amdm.gov.md/,continuous,monthly automated,live,"AMDM's main site offers its materials under CC BY-SA 4.0. The register is on a linked subdomain that carries no notice of its own. Share-alike: figures taken from it stay under CC BY-SA 4.0, not the atlas's own licence",
