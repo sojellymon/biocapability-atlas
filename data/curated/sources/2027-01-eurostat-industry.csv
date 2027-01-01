@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+eurostat_industry,Eurostat: business statistics for pharmaceutical manufacturing,https://ec.europa.eu/eurostat/databrowser/view/sbs_ovw_act/default/table?lang=en,yearly,monthly automated,live,"Same copyright notice as the other Eurostat data: free to reuse with credit to Eurostat and a note of any change. Figures for countries outside the EU, EFTA and EU candidates are for non-commercial use only",
