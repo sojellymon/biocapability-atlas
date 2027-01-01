@@ -1,0 +1,1302 @@
+{
+ "countries": {
+  "AFG": {
+   "cancer": 0.0555,
+   "cardio": 0.2172,
+   "diabetes": 0.0174,
+   "infect": 0.347,
+   "resp": 0.0294
+  },
+  "AGO": {
+   "cancer": 0.0718,
+   "cardio": 0.1422,
+   "diabetes": 0.0212,
+   "infect": 0.5718,
+   "resp": 0.0177
+  },
+  "ALB": {
+   "cancer": 0.1363,
+   "cardio": 0.6543,
+   "diabetes": 0.0081,
+   "infect": 0.0332,
+   "resp": 0.037
+  },
+  "ARE": {
+   "cancer": 0.1617,
+   "cardio": 0.3348,
+   "diabetes": 0.0483,
+   "infect": 0.0824,
+   "resp": 0.0491
+  },
+  "ARG": {
+   "cancer": 0.2067,
+   "cardio": 0.2989,
+   "diabetes": 0.0222,
+   "infect": 0.1745,
+   "resp": 0.0666
+  },
+  "ARM": {
+   "cancer": 0.2131,
+   "cardio": 0.5332,
+   "diabetes": 0.018,
+   "infect": 0.0734,
+   "resp": 0.0337
+  },
+  "ATG": {
+   "cancer": 0.2053,
+   "cardio": 0.3636,
+   "diabetes": 0.0896,
+   "infect": 0.0961,
+   "resp": 0.0278
+  },
+  "AUS": {
+   "cancer": 0.2928,
+   "cardio": 0.258,
+   "diabetes": 0.0275,
+   "infect": 0.049,
+   "resp": 0.0688
+  },
+  "AUT": {
+   "cancer": 0.2561,
+   "cardio": 0.3895,
+   "diabetes": 0.0247,
+   "infect": 0.036,
+   "resp": 0.0541
+  },
+  "AZE": {
+   "cancer": 0.2078,
+   "cardio": 0.5074,
+   "diabetes": 0.0243,
+   "infect": 0.0626,
+   "resp": 0.0226
+  },
+  "BDI": {
+   "cancer": 0.0797,
+   "cardio": 0.1276,
+   "diabetes": 0.021,
+   "infect": 0.5207,
+   "resp": 0.0239
+  },
+  "BEL": {
+   "cancer": 0.266,
+   "cardio": 0.2637,
+   "diabetes": 0.0112,
+   "infect": 0.0869,
+   "resp": 0.0691
+  },
+  "BEN": {
+   "cancer": 0.058,
+   "cardio": 0.1414,
+   "diabetes": 0.0201,
+   "infect": 0.5471,
+   "resp": 0.0208
+  },
+  "BFA": {
+   "cancer": 0.0702,
+   "cardio": 0.1324,
+   "diabetes": 0.0173,
+   "infect": 0.5233,
+   "resp": 0.015
+  },
+  "BGD": {
+   "cancer": 0.1411,
+   "cardio": 0.344,
+   "diabetes": 0.0364,
+   "infect": 0.2171,
+   "resp": 0.0798
+  },
+  "BGR": {
+   "cancer": 0.1778,
+   "cardio": 0.6492,
+   "diabetes": 0.0132,
+   "infect": 0.0216,
+   "resp": 0.0378
+  },
+  "BHR": {
+   "cancer": 0.1274,
+   "cardio": 0.3324,
+   "diabetes": 0.1481,
+   "infect": 0.0503,
+   "resp": 0.0489
+  },
+  "BHS": {
+   "cancer": 0.1827,
+   "cardio": 0.2953,
+   "diabetes": 0.0485,
+   "infect": 0.0694,
+   "resp": 0.0203
+  },
+  "BIH": {
+   "cancer": 0.2185,
+   "cardio": 0.5366,
+   "diabetes": 0.0556,
+   "infect": 0.0189,
+   "resp": 0.0309
+  },
+  "BLR": {
+   "cancer": 0.21,
+   "cardio": 0.6068,
+   "diabetes": 0.0055,
+   "infect": 0.0153,
+   "resp": 0.0107
+  },
+  "BLZ": {
+   "cancer": 0.1177,
+   "cardio": 0.2075,
+   "diabetes": 0.075,
+   "infect": 0.1668,
+   "resp": 0.0359
+  },
+  "BOL": {
+   "cancer": 0.1286,
+   "cardio": 0.2296,
+   "diabetes": 0.0578,
+   "infect": 0.2198,
+   "resp": 0.046
+  },
+  "BRA": {
+   "cancer": 0.1802,
+   "cardio": 0.2791,
+   "diabetes": 0.0397,
+   "infect": 0.1403,
+   "resp": 0.0586
+  },
+  "BRB": {
+   "cancer": 0.2754,
+   "cardio": 0.2874,
+   "diabetes": 0.0984,
+   "infect": 0.0836,
+   "resp": 0.0193
+  },
+  "BRN": {
+   "cancer": 0.1913,
+   "cardio": 0.3005,
+   "diabetes": 0.0751,
+   "infect": 0.1094,
+   "resp": 0.0461
+  },
+  "BTN": {
+   "cancer": 0.1226,
+   "cardio": 0.2737,
+   "diabetes": 0.0373,
+   "infect": 0.1636,
+   "resp": 0.1207
+  },
+  "BWA": {
+   "cancer": 0.0705,
+   "cardio": 0.1579,
+   "diabetes": 0.0388,
+   "infect": 0.5214,
+   "resp": 0.0337
+  },
+  "CAF": {
+   "cancer": 0.0329,
+   "cardio": 0.1061,
+   "diabetes": 0.017,
+   "infect": 0.6589,
+   "resp": 0.0209
+  },
+  "CAN": {
+   "cancer": 0.2872,
+   "cardio": 0.2542,
+   "diabetes": 0.0192,
+   "infect": 0.0473,
+   "resp": 0.0659
+  },
+  "CHE": {
+   "cancer": 0.2741,
+   "cardio": 0.3079,
+   "diabetes": 0.014,
+   "infect": 0.0437,
+   "resp": 0.0503
+  },
+  "CHL": {
+   "cancer": 0.2572,
+   "cardio": 0.2601,
+   "diabetes": 0.0212,
+   "infect": 0.0941,
+   "resp": 0.0687
+  },
+  "CHN": {
+   "cancer": 0.2351,
+   "cardio": 0.4361,
+   "diabetes": 0.0151,
+   "infect": 0.0347,
+   "resp": 0.1139
+  },
+  "CIV": {
+   "cancer": 0.0698,
+   "cardio": 0.1469,
+   "diabetes": 0.0194,
+   "infect": 0.5394,
+   "resp": 0.0184
+  },
+  "CMR": {
+   "cancer": 0.0699,
+   "cardio": 0.1424,
+   "diabetes": 0.0235,
+   "infect": 0.5414,
+   "resp": 0.0187
+  },
+  "COD": {
+   "cancer": 0.0523,
+   "cardio": 0.138,
+   "diabetes": 0.0218,
+   "infect": 0.5751,
+   "resp": 0.0281
+  },
+  "COG": {
+   "cancer": 0.0469,
+   "cardio": 0.1648,
+   "diabetes": 0.0278,
+   "infect": 0.5569,
+   "resp": 0.0209
+  },
+  "COL": {
+   "cancer": 0.1867,
+   "cardio": 0.302,
+   "diabetes": 0.0245,
+   "infect": 0.0996,
+   "resp": 0.0806
+  },
+  "COM": {
+   "cancer": 0.0891,
+   "cardio": 0.199,
+   "diabetes": 0.0367,
+   "infect": 0.3522,
+   "resp": 0.0313
+  },
+  "CPV": {
+   "cancer": 0.1291,
+   "cardio": 0.353,
+   "diabetes": 0.0467,
+   "infect": 0.1678,
+   "resp": 0.0311
+  },
+  "CRI": {
+   "cancer": 0.2142,
+   "cardio": 0.2583,
+   "diabetes": 0.0488,
+   "infect": 0.0718,
+   "resp": 0.0597
+  },
+  "CUB": {
+   "cancer": 0.235,
+   "cardio": 0.3657,
+   "diabetes": 0.0118,
+   "infect": 0.0951,
+   "resp": 0.0521
+  },
+  "CYP": {
+   "cancer": 0.236,
+   "cardio": 0.2833,
+   "diabetes": 0.0527,
+   "infect": 0.059,
+   "resp": 0.0887
+  },
+  "CZE": {
+   "cancer": 0.2561,
+   "cardio": 0.4221,
+   "diabetes": 0.0369,
+   "infect": 0.0583,
+   "resp": 0.0433
+  },
+  "DEU": {
+   "cancer": 0.2598,
+   "cardio": 0.3566,
+   "diabetes": 0.0203,
+   "infect": 0.0459,
+   "resp": 0.0572
+  },
+  "DJI": {
+   "cancer": 0.0788,
+   "cardio": 0.2057,
+   "diabetes": 0.0363,
+   "infect": 0.3955,
+   "resp": 0.0218
+  },
+  "DNK": {
+   "cancer": 0.3232,
+   "cardio": 0.2277,
+   "diabetes": 0.022,
+   "infect": 0.0683,
+   "resp": 0.0891
+  },
+  "DOM": {
+   "cancer": 0.1766,
+   "cardio": 0.3206,
+   "diabetes": 0.0386,
+   "infect": 0.176,
+   "resp": 0.0223
+  },
+  "DZA": {
+   "cancer": 0.2073,
+   "cardio": 0.4121,
+   "diabetes": 0.021,
+   "infect": 0.1277,
+   "resp": 0.0315
+  },
+  "ECU": {
+   "cancer": 0.1789,
+   "cardio": 0.273,
+   "diabetes": 0.0455,
+   "infect": 0.13,
+   "resp": 0.0506
+  },
+  "EGY": {
+   "cancer": 0.1514,
+   "cardio": 0.4521,
+   "diabetes": 0.0441,
+   "infect": 0.0919,
+   "resp": 0.0237
+  },
+  "ERI": {
+   "cancer": 0.0657,
+   "cardio": 0.2228,
+   "diabetes": 0.0387,
+   "infect": 0.3698,
+   "resp": 0.037
+  },
+  "ESP": {
+   "cancer": 0.2694,
+   "cardio": 0.277,
+   "diabetes": 0.0185,
+   "infect": 0.052,
+   "resp": 0.0864
+  },
+  "EST": {
+   "cancer": 0.2551,
+   "cardio": 0.5102,
+   "diabetes": 0.012,
+   "infect": 0.036,
+   "resp": 0.02
+  },
+  "ETH": {
+   "cancer": 0.0991,
+   "cardio": 0.1187,
+   "diabetes": 0.0242,
+   "infect": 0.4924,
+   "resp": 0.0218
+  },
+  "FIN": {
+   "cancer": 0.2587,
+   "cardio": 0.388,
+   "diabetes": 0.0092,
+   "infect": 0.011,
+   "resp": 0.0351
+  },
+  "FJI": {
+   "cancer": 0.1088,
+   "cardio": 0.3597,
+   "diabetes": 0.2284,
+   "infect": 0.0987,
+   "resp": 0.0564
+  },
+  "FRA": {
+   "cancer": 0.3044,
+   "cardio": 0.2504,
+   "diabetes": 0.0175,
+   "infect": 0.0747,
+   "resp": 0.0424
+  },
+  "FSM": {
+   "cancer": 0.1112,
+   "cardio": 0.3876,
+   "diabetes": 0.0936,
+   "infect": 0.1293,
+   "resp": 0.0565
+  },
+  "GAB": {
+   "cancer": 0.0753,
+   "cardio": 0.183,
+   "diabetes": 0.043,
+   "infect": 0.4779,
+   "resp": 0.0204
+  },
+  "GBR": {
+   "cancer": 0.2844,
+   "cardio": 0.2488,
+   "diabetes": 0.0105,
+   "infect": 0.0725,
+   "resp": 0.0786
+  },
+  "GEO": {
+   "cancer": 0.1856,
+   "cardio": 0.5457,
+   "diabetes": 0.0214,
+   "infect": 0.0798,
+   "resp": 0.0271
+  },
+  "GHA": {
+   "cancer": 0.094,
+   "cardio": 0.2038,
+   "diabetes": 0.0287,
+   "infect": 0.4506,
+   "resp": 0.0147
+  },
+  "GIN": {
+   "cancer": 0.0676,
+   "cardio": 0.1453,
+   "diabetes": 0.0184,
+   "infect": 0.5853,
+   "resp": 0.02
+  },
+  "GMB": {
+   "cancer": 0.0648,
+   "cardio": 0.191,
+   "diabetes": 0.0227,
+   "infect": 0.4903,
+   "resp": 0.0244
+  },
+  "GNB": {
+   "cancer": 0.0548,
+   "cardio": 0.146,
+   "diabetes": 0.0174,
+   "infect": 0.59,
+   "resp": 0.0194
+  },
+  "GNQ": {
+   "cancer": 0.0706,
+   "cardio": 0.1281,
+   "diabetes": 0.0279,
+   "infect": 0.6179,
+   "resp": 0.0146
+  },
+  "GRC": {
+   "cancer": 0.2452,
+   "cardio": 0.392,
+   "diabetes": 0.0113,
+   "infect": 0.1086,
+   "resp": 0.0617
+  },
+  "GRD": {
+   "cancer": 0.1905,
+   "cardio": 0.3367,
+   "diabetes": 0.0876,
+   "infect": 0.1037,
+   "resp": 0.0335
+  },
+  "GTM": {
+   "cancer": 0.1051,
+   "cardio": 0.1694,
+   "diabetes": 0.0843,
+   "infect": 0.2161,
+   "resp": 0.0266
+  },
+  "GUY": {
+   "cancer": 0.1065,
+   "cardio": 0.3162,
+   "diabetes": 0.0793,
+   "infect": 0.1781,
+   "resp": 0.0323
+  },
+  "HND": {
+   "cancer": 0.1253,
+   "cardio": 0.2771,
+   "diabetes": 0.029,
+   "infect": 0.1349,
+   "resp": 0.0541
+  },
+  "HRV": {
+   "cancer": 0.263,
+   "cardio": 0.4234,
+   "diabetes": 0.0698,
+   "infect": 0.0121,
+   "resp": 0.0409
+  },
+  "HTI": {
+   "cancer": 0.0955,
+   "cardio": 0.3039,
+   "diabetes": 0.06,
+   "infect": 0.2654,
+   "resp": 0.0338
+  },
+  "HUN": {
+   "cancer": 0.2477,
+   "cardio": 0.4885,
+   "diabetes": 0.0216,
+   "infect": 0.02,
+   "resp": 0.0552
+  },
+  "IDN": {
+   "cancer": 0.1062,
+   "cardio": 0.4253,
+   "diabetes": 0.0334,
+   "infect": 0.1721,
+   "resp": 0.0638
+  },
+  "IND": {
+   "cancer": 0.0881,
+   "cardio": 0.3013,
+   "diabetes": 0.0342,
+   "infect": 0.2176,
+   "resp": 0.1391
+  },
+  "IRL": {
+   "cancer": 0.306,
+   "cardio": 0.2801,
+   "diabetes": 0.0129,
+   "infect": 0.0552,
+   "resp": 0.0905
+  },
+  "IRN": {
+   "cancer": 0.268,
+   "cardio": 0.3775,
+   "diabetes": 0.0342,
+   "infect": 0.062,
+   "resp": 0.0345
+  },
+  "IRQ": {
+   "cancer": 0.1401,
+   "cardio": 0.3545,
+   "diabetes": 0.0397,
+   "infect": 0.1529,
+   "resp": 0.014
+  },
+  "ISL": {
+   "cancer": 0.2739,
+   "cardio": 0.2959,
+   "diabetes": 0.0128,
+   "infect": 0.0475,
+   "resp": 0.0624
+  },
+  "ISR": {
+   "cancer": 0.2786,
+   "cardio": 0.235,
+   "diabetes": 0.0459,
+   "infect": 0.1058,
+   "resp": 0.0499
+  },
+  "ITA": {
+   "cancer": 0.2748,
+   "cardio": 0.3441,
+   "diabetes": 0.0306,
+   "infect": 0.0562,
+   "resp": 0.0606
+  },
+  "JAM": {
+   "cancer": 0.161,
+   "cardio": 0.3209,
+   "diabetes": 0.1096,
+   "infect": 0.0983,
+   "resp": 0.0317
+  },
+  "JOR": {
+   "cancer": 0.2609,
+   "cardio": 0.2896,
+   "diabetes": 0.0542,
+   "infect": 0.1114,
+   "resp": 0.0202
+  },
+  "JPN": {
+   "cancer": 0.3139,
+   "cardio": 0.2821,
+   "diabetes": 0.0043,
+   "infect": 0.1095,
+   "resp": 0.0575
+  },
+  "KAZ": {
+   "cancer": 0.1559,
+   "cardio": 0.492,
+   "diabetes": 0.0109,
+   "infect": 0.0502,
+   "resp": 0.065
+  },
+  "KEN": {
+   "cancer": 0.1161,
+   "cardio": 0.119,
+   "diabetes": 0.0213,
+   "infect": 0.4772,
+   "resp": 0.0266
+  },
+  "KGZ": {
+   "cancer": 0.1513,
+   "cardio": 0.4797,
+   "diabetes": 0.0116,
+   "infect": 0.0986,
+   "resp": 0.0352
+  },
+  "KHM": {
+   "cancer": 0.1269,
+   "cardio": 0.294,
+   "diabetes": 0.0326,
+   "infect": 0.2151,
+   "resp": 0.049
+  },
+  "KIR": {
+   "cancer": 0.0849,
+   "cardio": 0.2715,
+   "diabetes": 0.1159,
+   "infect": 0.2674,
+   "resp": 0.0606
+  },
+  "KOR": {
+   "cancer": 0.3056,
+   "cardio": 0.2213,
+   "diabetes": 0.0213,
+   "infect": 0.1304,
+   "resp": 0.0484
+  },
+  "KWT": {
+   "cancer": 0.194,
+   "cardio": 0.4042,
+   "diabetes": 0.0505,
+   "infect": 0.0794,
+   "resp": 0.0114
+  },
+  "LAO": {
+   "cancer": 0.1398,
+   "cardio": 0.3028,
+   "diabetes": 0.0294,
+   "infect": 0.2537,
+   "resp": 0.0533
+  },
+  "LBN": {
+   "cancer": 0.2281,
+   "cardio": 0.3078,
+   "diabetes": 0.0561,
+   "infect": 0.095,
+   "resp": 0.0457
+  },
+  "LBR": {
+   "cancer": 0.0744,
+   "cardio": 0.1455,
+   "diabetes": 0.0199,
+   "infect": 0.5581,
+   "resp": 0.018
+  },
+  "LBY": {
+   "cancer": 0.152,
+   "cardio": 0.3716,
+   "diabetes": 0.0322,
+   "infect": 0.0825,
+   "resp": 0.0336
+  },
+  "LCA": {
+   "cancer": 0.1352,
+   "cardio": 0.3167,
+   "diabetes": 0.0964,
+   "infect": 0.0787,
+   "resp": 0.0506
+  },
+  "LKA": {
+   "cancer": 0.1435,
+   "cardio": 0.389,
+   "diabetes": 0.0856,
+   "infect": 0.0624,
+   "resp": 0.0944
+  },
+  "LSO": {
+   "cancer": 0.0532,
+   "cardio": 0.1551,
+   "diabetes": 0.0369,
+   "infect": 0.5212,
+   "resp": 0.0395
+  },
+  "LTU": {
+   "cancer": 0.2143,
+   "cardio": 0.553,
+   "diabetes": 0.0142,
+   "infect": 0.0353,
+   "resp": 0.016
+  },
+  "LUX": {
+   "cancer": 0.2706,
+   "cardio": 0.2799,
+   "diabetes": 0.0135,
+   "infect": 0.0624,
+   "resp": 0.0733
+  },
+  "LVA": {
+   "cancer": 0.2182,
+   "cardio": 0.5515,
+   "diabetes": 0.0213,
+   "infect": 0.0327,
+   "resp": 0.0135
+  },
+  "MAR": {
+   "cancer": 0.1561,
+   "cardio": 0.4991,
+   "diabetes": 0.0285,
+   "infect": 0.0855,
+   "resp": 0.0369
+  },
+  "MDA": {
+   "cancer": 0.165,
+   "cardio": 0.5908,
+   "diabetes": 0.0108,
+   "infect": 0.0465,
+   "resp": 0.0203
+  },
+  "MDG": {
+   "cancer": 0.0769,
+   "cardio": 0.2002,
+   "diabetes": 0.0175,
+   "infect": 0.478,
+   "resp": 0.0394
+  },
+  "MDV": {
+   "cancer": 0.1014,
+   "cardio": 0.436,
+   "diabetes": 0.04,
+   "infect": 0.074,
+   "resp": 0.1095
+  },
+  "MEX": {
+   "cancer": 0.1227,
+   "cardio": 0.2507,
+   "diabetes": 0.1156,
+   "infect": 0.107,
+   "resp": 0.049
+  },
+  "MKD": {
+   "cancer": 0.2046,
+   "cardio": 0.5561,
+   "diabetes": 0.0582,
+   "infect": 0.0134,
+   "resp": 0.0492
+  },
+  "MLI": {
+   "cancer": 0.0749,
+   "cardio": 0.0863,
+   "diabetes": 0.0152,
+   "infect": 0.6079,
+   "resp": 0.027
+  },
+  "MLT": {
+   "cancer": 0.27,
+   "cardio": 0.3299,
+   "diabetes": 0.0474,
+   "infect": 0.084,
+   "resp": 0.0449
+  },
+  "MMR": {
+   "cancer": 0.1355,
+   "cardio": 0.3027,
+   "diabetes": 0.0514,
+   "infect": 0.2023,
+   "resp": 0.1022
+  },
+  "MNE": {
+   "cancer": 0.2678,
+   "cardio": 0.5764,
+   "diabetes": 0.023,
+   "infect": 0.0126,
+   "resp": 0.0077
+  },
+  "MNG": {
+   "cancer": 0.2204,
+   "cardio": 0.3779,
+   "diabetes": 0.012,
+   "infect": 0.0724,
+   "resp": 0.0236
+  },
+  "MOZ": {
+   "cancer": 0.0711,
+   "cardio": 0.1448,
+   "diabetes": 0.0221,
+   "infect": 0.5649,
+   "resp": 0.0179
+  },
+  "MRT": {
+   "cancer": 0.0837,
+   "cardio": 0.2115,
+   "diabetes": 0.0254,
+   "infect": 0.4422,
+   "resp": 0.02
+  },
+  "MUS": {
+   "cancer": 0.1302,
+   "cardio": 0.322,
+   "diabetes": 0.1648,
+   "infect": 0.1045,
+   "resp": 0.055
+  },
+  "MWI": {
+   "cancer": 0.1212,
+   "cardio": 0.1429,
+   "diabetes": 0.0234,
+   "infect": 0.4901,
+   "resp": 0.0208
+  },
+  "MYS": {
+   "cancer": 0.1531,
+   "cardio": 0.3616,
+   "diabetes": 0.028,
+   "infect": 0.1625,
+   "resp": 0.0424
+  },
+  "NAM": {
+   "cancer": 0.1029,
+   "cardio": 0.1497,
+   "diabetes": 0.0327,
+   "infect": 0.5114,
+   "resp": 0.0324
+  },
+  "NER": {
+   "cancer": 0.038,
+   "cardio": 0.0915,
+   "diabetes": 0.0103,
+   "infect": 0.666,
+   "resp": 0.0162
+  },
+  "NGA": {
+   "cancer": 0.0572,
+   "cardio": 0.0939,
+   "diabetes": 0.0143,
+   "infect": 0.6771,
+   "resp": 0.0105
+  },
+  "NIC": {
+   "cancer": 0.1253,
+   "cardio": 0.2631,
+   "diabetes": 0.0655,
+   "infect": 0.1226,
+   "resp": 0.0466
+  },
+  "NLD": {
+   "cancer": 0.3237,
+   "cardio": 0.2361,
+   "diabetes": 0.016,
+   "infect": 0.0568,
+   "resp": 0.07
+  },
+  "NOR": {
+   "cancer": 0.2847,
+   "cardio": 0.2485,
+   "diabetes": 0.0134,
+   "infect": 0.0757,
+   "resp": 0.0777
+  },
+  "NPL": {
+   "cancer": 0.0908,
+   "cardio": 0.2494,
+   "diabetes": 0.0292,
+   "infect": 0.2518,
+   "resp": 0.1578
+  },
+  "NZL": {
+   "cancer": 0.3023,
+   "cardio": 0.2928,
+   "diabetes": 0.0232,
+   "infect": 0.0438,
+   "resp": 0.0695
+  },
+  "OMN": {
+   "cancer": 0.157,
+   "cardio": 0.4007,
+   "diabetes": 0.0594,
+   "infect": 0.0993,
+   "resp": 0.0242
+  },
+  "PAK": {
+   "cancer": 0.082,
+   "cardio": 0.2605,
+   "diabetes": 0.0345,
+   "infect": 0.3434,
+   "resp": 0.0594
+  },
+  "PAN": {
+   "cancer": 0.1806,
+   "cardio": 0.2904,
+   "diabetes": 0.0583,
+   "infect": 0.1263,
+   "resp": 0.0507
+  },
+  "PER": {
+   "cancer": 0.2074,
+   "cardio": 0.1734,
+   "diabetes": 0.0262,
+   "infect": 0.2279,
+   "resp": 0.068
+  },
+  "PHL": {
+   "cancer": 0.1064,
+   "cardio": 0.3284,
+   "diabetes": 0.0376,
+   "infect": 0.2396,
+   "resp": 0.0491
+  },
+  "PNG": {
+   "cancer": 0.1389,
+   "cardio": 0.2137,
+   "diabetes": 0.0542,
+   "infect": 0.3488,
+   "resp": 0.0977
+  },
+  "POL": {
+   "cancer": 0.273,
+   "cardio": 0.4343,
+   "diabetes": 0.0238,
+   "infect": 0.0599,
+   "resp": 0.0358
+  },
+  "PRI": {
+   "cancer": 0.1716,
+   "cardio": 0.2418,
+   "diabetes": 0.0752,
+   "infect": 0.0819,
+   "resp": 0.058
+  },
+  "PRK": {
+   "cancer": 0.1741,
+   "cardio": 0.4062,
+   "diabetes": 0.0174,
+   "infect": 0.1153,
+   "resp": 0.1262
+  },
+  "PRT": {
+   "cancer": 0.2705,
+   "cardio": 0.3033,
+   "diabetes": 0.0297,
+   "infect": 0.0751,
+   "resp": 0.0656
+  },
+  "PRY": {
+   "cancer": 0.1539,
+   "cardio": 0.273,
+   "diabetes": 0.0735,
+   "infect": 0.1495,
+   "resp": 0.0463
+  },
+  "PSE": {
+   "cancer": 0.1823,
+   "cardio": 0.3694,
+   "diabetes": 0.0606,
+   "infect": 0.1375,
+   "resp": 0.027
+  },
+  "QAT": {
+   "cancer": 0.1523,
+   "cardio": 0.2793,
+   "diabetes": 0.0962,
+   "infect": 0.0606,
+   "resp": 0.0199
+  },
+  "ROU": {
+   "cancer": 0.1997,
+   "cardio": 0.5543,
+   "diabetes": 0.0102,
+   "infect": 0.0572,
+   "resp": 0.0336
+  },
+  "RUS": {
+   "cancer": 0.1726,
+   "cardio": 0.5378,
+   "diabetes": 0.0216,
+   "infect": 0.0401,
+   "resp": 0.0196
+  },
+  "RWA": {
+   "cancer": 0.0918,
+   "cardio": 0.1737,
+   "diabetes": 0.031,
+   "infect": 0.3895,
+   "resp": 0.0344
+  },
+  "SAU": {
+   "cancer": 0.1151,
+   "cardio": 0.3488,
+   "diabetes": 0.0558,
+   "infect": 0.0844,
+   "resp": 0.0244
+  },
+  "SDN": {
+   "cancer": 0.0698,
+   "cardio": 0.2839,
+   "diabetes": 0.0129,
+   "infect": 0.3893,
+   "resp": 0.0249
+  },
+  "SEN": {
+   "cancer": 0.1045,
+   "cardio": 0.2245,
+   "diabetes": 0.0317,
+   "infect": 0.3623,
+   "resp": 0.0279
+  },
+  "SGP": {
+   "cancer": 0.2848,
+   "cardio": 0.3007,
+   "diabetes": 0.0036,
+   "infect": 0.2251,
+   "resp": 0.0246
+  },
+  "SLB": {
+   "cancer": 0.0608,
+   "cardio": 0.3877,
+   "diabetes": 0.0853,
+   "infect": 0.203,
+   "resp": 0.0562
+  },
+  "SLE": {
+   "cancer": 0.0386,
+   "cardio": 0.1654,
+   "diabetes": 0.0165,
+   "infect": 0.5774,
+   "resp": 0.0198
+  },
+  "SLV": {
+   "cancer": 0.1202,
+   "cardio": 0.2101,
+   "diabetes": 0.0612,
+   "infect": 0.0937,
+   "resp": 0.0328
+  },
+  "SOM": {
+   "cancer": 0.0461,
+   "cardio": 0.0917,
+   "diabetes": 0.0183,
+   "infect": 0.6217,
+   "resp": 0.0221
+  },
+  "SRB": {
+   "cancer": 0.2299,
+   "cardio": 0.5132,
+   "diabetes": 0.0294,
+   "infect": 0.034,
+   "resp": 0.0401
+  },
+  "SSD": {
+   "cancer": 0.0514,
+   "cardio": 0.0952,
+   "diabetes": 0.0209,
+   "infect": 0.6151,
+   "resp": 0.0188
+  },
+  "STP": {
+   "cancer": 0.1055,
+   "cardio": 0.2624,
+   "diabetes": 0.0164,
+   "infect": 0.27,
+   "resp": 0.0785
+  },
+  "SUR": {
+   "cancer": 0.1614,
+   "cardio": 0.3055,
+   "diabetes": 0.062,
+   "infect": 0.1409,
+   "resp": 0.0278
+  },
+  "SVK": {
+   "cancer": 0.2635,
+   "cardio": 0.4406,
+   "diabetes": 0.0117,
+   "infect": 0.0634,
+   "resp": 0.0233
+  },
+  "SVN": {
+   "cancer": 0.317,
+   "cardio": 0.3878,
+   "diabetes": 0.0175,
+   "infect": 0.0263,
+   "resp": 0.0385
+  },
+  "SWE": {
+   "cancer": 0.2622,
+   "cardio": 0.3224,
+   "diabetes": 0.0196,
+   "infect": 0.0545,
+   "resp": 0.0556
+  },
+  "SWZ": {
+   "cancer": 0.0722,
+   "cardio": 0.1566,
+   "diabetes": 0.0541,
+   "infect": 0.4788,
+   "resp": 0.0387
+  },
+  "SYC": {
+   "cancer": 0.2022,
+   "cardio": 0.3286,
+   "diabetes": 0.035,
+   "infect": 0.1247,
+   "resp": 0.0392
+  },
+  "SYR": {
+   "cancer": 0.1227,
+   "cardio": 0.3566,
+   "diabetes": 0.0148,
+   "infect": 0.0665,
+   "resp": 0.0244
+  },
+  "TCD": {
+   "cancer": 0.0425,
+   "cardio": 0.0947,
+   "diabetes": 0.0109,
+   "infect": 0.6788,
+   "resp": 0.0146
+  },
+  "TGO": {
+   "cancer": 0.0664,
+   "cardio": 0.1918,
+   "diabetes": 0.0207,
+   "infect": 0.4612,
+   "resp": 0.026
+  },
+  "THA": {
+   "cancer": 0.218,
+   "cardio": 0.2357,
+   "diabetes": 0.0428,
+   "infect": 0.146,
+   "resp": 0.0427
+  },
+  "TJK": {
+   "cancer": 0.1284,
+   "cardio": 0.3667,
+   "diabetes": 0.018,
+   "infect": 0.2312,
+   "resp": 0.0363
+  },
+  "TKM": {
+   "cancer": 0.1241,
+   "cardio": 0.385,
+   "diabetes": 0.0201,
+   "infect": 0.2516,
+   "resp": 0.0102
+  },
+  "TLS": {
+   "cancer": 0.0712,
+   "cardio": 0.2854,
+   "diabetes": 0.0191,
+   "infect": 0.3859,
+   "resp": 0.0499
+  },
+  "TON": {
+   "cancer": 0.19,
+   "cardio": 0.2849,
+   "diabetes": 0.1338,
+   "infect": 0.1027,
+   "resp": 0.0714
+  },
+  "TTO": {
+   "cancer": 0.2052,
+   "cardio": 0.2809,
+   "diabetes": 0.1408,
+   "infect": 0.07,
+   "resp": 0.0222
+  },
+  "TUN": {
+   "cancer": 0.1966,
+   "cardio": 0.4497,
+   "diabetes": 0.027,
+   "infect": 0.0676,
+   "resp": 0.0371
+  },
+  "TUR": {
+   "cancer": 0.2597,
+   "cardio": 0.3781,
+   "diabetes": 0.0413,
+   "infect": 0.0547,
+   "resp": 0.0688
+  },
+  "TZA": {
+   "cancer": 0.1029,
+   "cardio": 0.1228,
+   "diabetes": 0.0186,
+   "infect": 0.5402,
+   "resp": 0.0151
+  },
+  "UGA": {
+   "cancer": 0.1179,
+   "cardio": 0.0979,
+   "diabetes": 0.0213,
+   "infect": 0.5278,
+   "resp": 0.0197
+  },
+  "UKR": {
+   "cancer": 0.1377,
+   "cardio": 0.6707,
+   "diabetes": 0.0041,
+   "infect": 0.0316,
+   "resp": 0.013
+  },
+  "URY": {
+   "cancer": 0.2667,
+   "cardio": 0.2665,
+   "diabetes": 0.0212,
+   "infect": 0.0787,
+   "resp": 0.0721
+  },
+  "USA": {
+   "cancer": 0.2164,
+   "cardio": 0.2995,
+   "diabetes": 0.0183,
+   "infect": 0.0513,
+   "resp": 0.0766
+  },
+  "UZB": {
+   "cancer": 0.1184,
+   "cardio": 0.5724,
+   "diabetes": 0.0376,
+   "infect": 0.0669,
+   "resp": 0.0167
+  },
+  "VCT": {
+   "cancer": 0.218,
+   "cardio": 0.3624,
+   "diabetes": 0.0646,
+   "infect": 0.1143,
+   "resp": 0.0241
+  },
+  "VEN": {
+   "cancer": 0.1945,
+   "cardio": 0.2884,
+   "diabetes": 0.055,
+   "infect": 0.1161,
+   "resp": 0.0316
+  },
+  "VNM": {
+   "cancer": 0.1763,
+   "cardio": 0.3826,
+   "diabetes": 0.0443,
+   "infect": 0.0913,
+   "resp": 0.0641
+  },
+  "VUT": {
+   "cancer": 0.0718,
+   "cardio": 0.4224,
+   "diabetes": 0.0688,
+   "infect": 0.1363,
+   "resp": 0.0826
+  },
+  "WSM": {
+   "cancer": 0.1586,
+   "cardio": 0.373,
+   "diabetes": 0.084,
+   "infect": 0.1103,
+   "resp": 0.0719
+  },
+  "YEM": {
+   "cancer": 0.0662,
+   "cardio": 0.2669,
+   "diabetes": 0.0085,
+   "infect": 0.2938,
+   "resp": 0.0244
+  },
+  "ZAF": {
+   "cancer": 0.1237,
+   "cardio": 0.1875,
+   "diabetes": 0.0574,
+   "infect": 0.3601,
+   "resp": 0.0367
+  },
+  "ZMB": {
+   "cancer": 0.0891,
+   "cardio": 0.0892,
+   "diabetes": 0.0136,
+   "infect": 0.6356,
+   "resp": 0.0118
+  },
+  "ZWE": {
+   "cancer": 0.1219,
+   "cardio": 0.1577,
+   "diabetes": 0.0297,
+   "infect": 0.4747,
+   "resp": 0.0241
+  }
+ },
+ "data_as_of": "2019",
+ "retrieved_at": "2027-01-01T11:32:33Z",
+ "source_id": "who_deaths"
+}

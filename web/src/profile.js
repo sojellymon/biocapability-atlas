@@ -33,6 +33,19 @@ function shares(atlas, c) {
     <p class="muted">Each bar is the share here, and the black mark is the share of all trials. A trial can count under several areas and modalities, or none. Tags are keyword matches and miss some trials.</p></details>`;
 }
 
+// What people die of beside what trials study. Two shares of different things, so never one number.
+function causes(atlas, c) {
+  const { taxonomy: tax, average, burden } = atlas;
+  const t = c.trials, d = c.who_deaths;
+  if (!burden?.length || !d || !t || t.total < tax.coverage_min_trials) return '';
+  const pc = (x) => `${(100 * x).toFixed(1)}%`;
+  const row = (b) => `<tr><th scope="row">${esc(b.label)}</th><td class="n">${pc(d[b.key])}<div class="muted">typical ${pc(b.typical)}</div></td><td>${b.areas.map((k) => `<div>${esc(tax.areas[k].label)}: ${pc((t.area[k] ?? 0) / t.total)} <span class="muted">(all trials ${pc(average.area[k] ?? 0)})</span></div>`).join('')}</td></tr>`;
+  const year = atlas.sources.who_deaths.data_as_of;
+  return `<details><summary>Trials here beside causes of death</summary><div class="scroll"><table><thead><tr><th scope="col">Cause of death</th><th scope="col" class="n">Share of deaths, ${esc(year)}</th><th scope="col">Nearest trial areas: share of open trials here</th></tr></thead><tbody>${burden.map(row).join('')}</tbody></table></div>
+    <p class="muted">Deaths are not the same as need: illness that disables without killing does not show. Trials here can also serve patients elsewhere. “Typical” is the middle country of those with at least ${tax.coverage_min_trials} open trials. Trial areas only roughly match WHO’s causes: metabolic and endocrine is wider than diabetes, and a trial can count in several areas. ${esc(year)} is the latest year WHO gives for most countries.</p>
+    <p class="cite">${cite(atlas, ['who_deaths', 'ctgov'])}</p></details>`;
+}
+
 // Trials started in each of the last ten full years.
 function byYear(atlas, c) {
   const years = atlas.trend_years, started = c.trends?.started, home = c.trends?.home;
@@ -60,7 +73,7 @@ function behind(atlas, c, q) {
       <h4>Area</h4>${bars(t.area, (k) => tax.areas[k].label, t.total)}<h4>Modality</h4>${bars(t.modality, (k) => tax.modalities[k].label, t.total)}
       <p class="muted">Area and modality are keyword matches: a trial can fall in several or none.${missed(tax.tag_check)}${t.other ? ` Not counted: ${t.other.toLocaleString('en-GB')} open trials of devices, surgery, behaviour and other non-drug interventions.` : ''}</p>`);
   }
-  if (q === 'focus') return shares(atlas, c);
+  if (q === 'focus') return shares(atlas, c) + causes(atlas, c);
   if (q === 'trend') return byYear(atlas, c);
   const key = `<div class="key">${['T1', 'T2', 'T3', 'T0', 'NA'].map((k) => chip(tax, k)).join('')}</div>`;
   const note = '<p class="muted">Press a tier to read its records. Research activity counts open trials and shows neither manufacturing nor access to treatment.</p>';

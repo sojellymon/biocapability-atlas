@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+who_deaths,WHO share of deaths by broad cause (Global Health Observatory),https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates,ad hoc,monthly automated,live,"WHO dataset terms: free for public health use, cite WHO and the year, never to promote a commercial enterprise. WHO's own estimates, not IHME's",

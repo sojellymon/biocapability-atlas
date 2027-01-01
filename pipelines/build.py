@@ -13,6 +13,7 @@ import unicodedata
 from collections import defaultdict
 from collections.abc import Iterator
 from datetime import date
+from statistics import median
 from urllib.parse import urlencode
 
 import anvisa_gmp
@@ -30,6 +31,7 @@ import oecd
 import overview
 import reasons
 import recognition
+import who_deaths
 import who_stats
 from common import REFRESHED, ROOT, now, rows, taxonomy
 from fda_labels import PHRASES, URL, naming, search, spellings
@@ -551,7 +553,14 @@ SNAPSHOTS = (
     "trials",
     "uhc",
     "us_labels",
+    "who_deaths",
 )
+
+
+def burden(countries: dict, least: int) -> list[dict]:
+    """The causes of death set beside trial areas, with the middle share of deaths among countries with enough trials."""
+    enough = [c["who_deaths"] for c in countries.values() if "who_deaths" in c and c.get("trials", {}).get("total", 0) >= least]
+    return [{"key": key, "label": label, "areas": areas, "typical": round(median(d[key] for d in enough), 4) if enough else None} for key, label, areas in who_deaths.CAUSES.values()]
 
 
 def build(today: date) -> dict:
@@ -709,6 +718,7 @@ def build(today: date) -> dict:
         "sources": {k: {"name": v["name"], "url": v["url"], "cadence": v["cadence"], "data_as_of": as_of.get(k, "")}
                     for k, v in sources.items() if v["status"] == "live"},
         "shortage_lists": [snapshots[k]["source_id"] for k in SNAPSHOTS if k.startswith("shortages_") and snapshots[k]],
+        "burden": burden(out, tax["coverage_min_trials"]) if refreshed["who_deaths"] else [],
         "scans": {"sources": scans(), "not_covered": {"openfda_labels": sorted(fda_labels.SKIP)}},
         "average": avg,
         "typical": typ,

@@ -17,7 +17,7 @@ SITE = "https://sojellymon.github.io/biocapability-atlas/"
 # WHO's dataset terms (clause 5) bar passing the data on to others, and do not clearly cover its prequalification lists.
 # Its lists of regulators state no licence. WHO's website notice covers extracts "for research or private study", not whole lists passed on.
 # The site cites these figures; the download leaves them out and says so.
-WHO_HELD = {"who_uhc", "who_ncd", "who_stats", "who_pq", "who_pir", "who_wla", "who_ml", "who_twla"}
+WHO_HELD = {"who_uhc", "who_ncd", "who_stats", "who_deaths", "who_pq", "who_pir", "who_wla", "who_ml", "who_twla"}
 # Sources whose terms are missing, unconfirmed or unclear on passing records on, or which bar republishing. Read from `terms_note`.
 UNCLEAR = {
     # Regulators, ministries, health services and other official or research bodies
