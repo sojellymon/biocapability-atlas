@@ -1,0 +1,116 @@
+{
+ "countries": {
+  "BGD": {
+   "band": [
+    1,
+    2
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 3,
+      "sites": 12,
+      "step": 2
+     },
+     {
+      "modalities": 4,
+      "sites": 12,
+      "step": 3
+     }
+    ]
+   }
+  },
+  "NGA": {
+   "band": [
+    1,
+    1
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 1,
+      "sites": 0,
+      "step": 1
+     },
+     {
+      "modalities": 2,
+      "sites": 0,
+      "step": 2
+     }
+    ]
+   }
+  },
+  "NPL": {
+   "band": [
+    0,
+    0
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 1,
+      "sites": 0,
+      "step": 1
+     },
+     {
+      "modalities": 2,
+      "sites": 0,
+      "step": 1
+     }
+    ]
+   }
+  },
+  "THA": {
+   "band": [
+    3,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 7,
+      "sites": 12,
+      "step": 4
+     },
+     {
+      "modalities": 8,
+      "sites": 12,
+      "step": 4
+     }
+    ]
+   }
+  },
+  "VEN": {
+   "band": [
+    null,
+    null
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 1,
+      "sites": 0,
+      "step": 1
+     },
+     {
+      "modalities": 2,
+      "sites": 0,
+      "step": 1
+     }
+    ]
+   }
+  }
+ },
+ "moves": [
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 3 to 4"
+   ],
+   "from": 1,
+   "iso3": "BGD",
+   "kind": "evidence",
+   "to": 2
+  }
+ ]
+}

@@ -21,11 +21,10 @@ rank,iso3,entry,reason
 20,CPV,modality/sm_dp/commercial_dp,A long-standing maker exists; look for a dated record of what it makes now
 21,BRN,modality/sm_dp/commercial_dp,"The health ministry lists preparations it makes, without a date; look for a dated record"
 22,FJI,modality/sm_dp/commercial_dp,A plant was being set up in July 2025; look for proof that production started
-23,NPL,modality/fillfinish/commercial_dp,A June 2025 recall concerned saline made in Nepal; look for a record from the last 12 months
-24,NGA,modality/fillfinish/commercial_dp,A maker's 2025 accounts list infusions among its products; look for a record that says they are made in Nigeria
-25,BIH,modality/fillfinish/commercial_dp,A maker's undated profile lists injectable medicines; look for a dated record
-26,SLV,modality/fillfinish/commercial_dp,An August 2025 report says a local maker produces injectables; look for a newer record
-27,KWT,modality/fillfinish/commercial_dp,A maker listed infusion solutions in 2022; look for a current record
-28,HND,modality/fillfinish/commercial_dp,"A July 2026 report says a local maker leads in infusion solutions, but the page reserves all rights; look for an open record"
-29,LAO,modality/fillfinish/commercial_dp,State and private factories are reported without dose forms; look for a record that names infusions
-30,SYR,modality/sm_api/commercial_ds,A sodium chloride line opened in January 2026; look for a record that it still runs
+23,NGA,modality/fillfinish/commercial_dp,The registrations on record were granted in January 2024 and pass 36 months at the end of January 2027; look for a newer one in the NAFDAC Greenbook
+24,BIH,modality/fillfinish/commercial_dp,A maker's undated profile lists injectable medicines; look for a dated record
+25,SLV,modality/fillfinish/commercial_dp,An August 2025 report says a local maker produces injectables; look for a newer record
+26,KWT,modality/fillfinish/commercial_dp,A maker listed infusion solutions in 2022; look for a current record
+27,HND,modality/fillfinish/commercial_dp,"A July 2026 report says a local maker leads in infusion solutions, but the page reserves all rights; look for an open record"
+28,LAO,modality/fillfinish/commercial_dp,State and private factories are reported without dose forms; look for a record that names infusions
+29,SYR,modality/sm_api/commercial_ds,A sodium chloride line opened in January 2026; look for a record that it still runs

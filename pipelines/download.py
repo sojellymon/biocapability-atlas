@@ -27,10 +27,11 @@ UNCLEAR = {
     "aben_bol", "minsa_pan",
     "bfa_sante", "unido", "waho", "who_afro",
     "dtu_hevesy", "pmda",
+    "nafdac_greenbook", "paho", "thai_red_cross",
     # News sites and companies
     "ada_derana", "beninwebtv", "business_in_cameroon", "el_peruano", "financial_afrik", "gulf_news", "gulf_times", "jw_therapeutics",
     "kuwait_times", "lusaka_times", "manila_bulletin", "marcopolis", "morocco_world_news", "myanmar_itv", "namibian", "news_of_bahrain",
-    "pharmvestnik", "phnom_penh_post", "times_of_oman", "vientiane_times",
+    "pharmvestnik", "phnom_penh_post", "ratopati", "square_pharma", "times_of_oman", "vientiane_times",
     "bidc_batch", "ctis", "hkpc", "kedrion", "parp_pol", "oecd_health", "oecd_industry", "oecd_patents",
     "jamaica_observer", "tt_parliament",
     "pudong_gov", "qazinform", "rtvi",
