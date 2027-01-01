@@ -1,0 +1,127 @@
+"""One modality at a time, worldwide: what is moving, where it is tested, where it is made, and who supplies it.
+
+Fixed rules write every sentence, as in the country profile. Trials are never read as manufacturing, and trade is
+described in sentences only: no map, table or order of countries by it.
+"""
+from __future__ import annotations
+
+from collections import Counter
+
+from insight import change, clear, join, low, pct, plural, signed, stages, the, trend
+
+# The customs group that holds each modality, and what else it holds. Modalities without a code of their own have none.
+TRADE = {
+    "vaccine": ("vaccine", "The customs code covers conventional and mRNA vaccines together."),
+    "mrna": ("vaccine", "The customs code covers conventional and mRNA vaccines together."),
+    "mab_mamm": ("immuno", "The customs codes cover antibodies, antibody-drug conjugates, interferons and growth factors together."),
+    "adc": ("immuno", "The customs codes cover antibodies, antibody-drug conjugates, interferons and growth factors together."),
+    "plasma": ("blood", "The customs code covers plasma-derived medicines, raw plasma and animal serum together."),
+    "sm_dp": ("packed", "The customs code covers packaged medicines apart from vaccines, blood and immunological products, so some are not small molecules."),
+    "sm_api": ("antibiotic", "Antibiotics are the only drug substance with a clear customs code, so this says nothing about other APIs."),
+}
+
+
+def moving(m: str, trends: dict, years: list[int]) -> list[tuple[str, list[str]]]:
+    world = (trends or {}).get("world", {})
+    started = world.get(m)
+    if not started or not years:
+        return []
+    a, b = sum(started[:3]), sum(started[-3:])
+    spans = f"from {a:,} in {years[0]} to {years[2]} to {b:,} in {years[-3]} to {years[-1]}"
+    if not clear(started):
+        return [(f"Trial starts went {spans}. Chance alone could explain that difference.", ["ctgov"])]
+    amount, than = change(b / a)
+    return [(f"Trial starts went {spans}: {amount}. All drug and biologic trials together: {signed(trend(world['all']))}.", ["ctgov"])]
+
+
+def tested(m: str, trends: dict, years: list[int], countries: dict, rules: dict) -> list[tuple[str, list[str]]]:
+    world = (trends or {}).get("world", {})
+    if not world.get(m) or sum(world[m][-3:]) < rules["min_trials"]:
+        return []
+    first, last = sum(world[m][:3]), sum(world[m][-3:])
+    pairs = {k: c["modality"][m] for k, c in trends["countries"].items() if m in c.get("modality", {}) and k in countries}
+    top = sorted(pairs, key=lambda k: (-pairs[k][1], k))[:3]
+    say = lambda k: f"{the(countries[k]['name'])} ({pct(pairs[k][1] / last)}{f', from {pct(pairs[k][0] / first)}' if first >= rules['min_trials'] else ''})"  # noqa: E731
+    since = f" The earlier figure is for {years[0]} to {years[2]}." if first >= rules["min_trials"] else ""
+    home = sum(world[f"home/{m}"][-3:]) / last
+    return [(f"Of the trials started from {years[-3]} to {years[-1]}, the most had a site in {join([say(k) for k in top])}.{since} A trial can have sites in several countries.", ["ctgov"]),
+            (f"{pct(home)} of these trials have sites in one country only.", ["ctgov"])]
+
+
+def made(m: str, tax: dict, countries: dict) -> tuple[list[tuple[str, list[str]]], dict]:
+    def held(axes: tuple, tier: str | None = None) -> dict[str, set]:
+        out = {}
+        for k, c in countries.items():
+            cells = [x for a in axes if (x := c.get("cells", {}).get(f"modality/{m}/{a}")) and x["evidence"] and (tier is None or x["tier"] == tier)]
+            if cells:
+                out[k] = {e["source_id"] for x in cells for e in x["evidence"]}
+        return out
+    ds, dp, firm = held(("clinical_ds", "commercial_ds")), held(("clinical_dp", "commercial_dp")), held(("commercial_ds",), "T1")
+    sources = lambda *found: sorted(set().union(*(s for f in found for s in f.values()), set()))  # noqa: E731
+    place = lambda n: "1 country" if n == 1 else f"{n} countries"  # noqa: E731
+    lines = []
+    one_kind = len({a[-2:] for a in stages(tax, m)}) == 1  # such as an active ingredient: the label already says which stage
+    if one_kind:
+        either = ds | dp
+        lines.append((f"{place(len(either))[0].upper() + place(len(either))[1:]} {'has' if len(either) == 1 else 'have'} a manufacturing record here.", sources(ds, dp)))
+    elif ds or dp:
+        both = len(set(ds) & set(dp))
+        text = f"Drug substance has a record in {place(len(ds)) if ds else 'no country'} and drug product in {place(len(dp)) if dp else 'no country'}; {both or 'none'} {'has' if both == 1 else 'have'} both."
+        lines.append((text, sources(ds, dp)))
+    else:
+        lines.append(("No manufacturing record is held for this modality yet. That is a gap in this site.", []))
+    if firm and not one_kind:
+        names = [the(x) for x in sorted(countries[k]["name"] for k in firm)]
+        lines.append((f"Official records show commercial drug substance in {place(len(firm))}{f': {join(names)}' if len(names) <= 12 else ''}.", sources(firm)))
+    elif (ds or dp) and not one_kind:
+        lines.append(("No country has an official record of commercial drug substance here yet.", sources(ds)))
+    return lines, {"ds": len(ds), "dp": len(dp)}
+
+
+def companies(m: str, countries: dict) -> tuple[list[tuple[str, list[str]]], int]:
+    where: dict[str, set] = {}
+    sources = set()
+    for k, c in countries.items():
+        for x in c.get("companies", []):
+            if found := [y for y in x["makes"] if y["item"] == m]:
+                where.setdefault(x["name"], set()).add(k)
+                sources |= {y["source_id"] for y in found}
+    if not where:
+        return [("No company is named as a maker yet.", [])], 0
+    places = len(set().union(*where.values()))
+    wide = sum(len(v) > 1 for v in where.values())
+    named = f"{len(where):,} compan{'y is' if len(where) == 1 else 'ies are'} named as maker{'' if len(where) == 1 else 's'}, in {places} countr{'y' if places == 1 else 'ies'}."
+    return [(f"{named}{f' {wide} of them {'is' if wide == 1 else 'are'} named in more than one country.' if wide else ''} More names can mean better sources, not more makers.", sorted(sources))], len(where)
+
+
+def supplied(m: str, trade: dict | None, tax: dict, countries: dict) -> list[tuple[str, list[str]]]:
+    if not trade or m not in TRADE:
+        return []
+    group, note = TRADE[m]
+    rows = [c["reliance"][group] for c in countries.values() if group in c.get("reliance", {})]
+    if not rows:
+        return []
+    names = trade.get("other_places", {})
+    (lead, n), = Counter(r["supplier"] for r in rows).most_common(1)
+    half = sum(r["share"] >= tax["profile_rules"]["reliance_half"] for r in rows)
+    name = the(countries[lead]["name"] if lead in countries else names.get(lead, lead))
+    hub = f" {name[0].upper() + name[1:]} may pass on goods made elsewhere." if any(r["passes"] for r in rows if r["supplier"] == lead) else ""
+    return [(f"{tax['trade_groups'][group]['label']}: {name} is the largest supplier to {n} of {len(rows)} importing countries in {trade['years'][-1]}. In {half} of the {len(rows)}, one supplier provides at least half of imports.{hub} {note}", ["baci"])]
+
+
+HEADINGS = {"moving": "Is it growing?", "tested": "Where is it tested?", "made": "Where is it made?", "companies": "Who makes it?", "supplied": "Who supplies it?"}
+
+
+def analyse(countries: dict, trends: dict | None, trade: dict | None, tax: dict) -> dict:
+    """For each modality: the answers, and the figures for the side-by-side table. Nothing here orders countries."""
+    rules = tax["profile_rules"] | {"min_trials": tax["coverage_min_trials"]}
+    years, out = (trends or {}).get("years", []), {}
+    for m in tax["modalities"]:
+        made_lines, counts = made(m, tax, countries)
+        firm_lines, firms = companies(m, countries)
+        answers = {"moving": moving(m, trends, years), "tested": tested(m, trends, years, countries, rules), "made": made_lines, "companies": firm_lines, "supplied": supplied(m, trade, tax, countries)}
+        started = (trends or {}).get("world", {}).get(m)
+        out[m] = {"answers": {q: [{"text": t, "sources": s} for t, s in lines] for q, lines in answers.items() if lines}, "companies": firms} | counts
+        if started:
+            out[m] |= {"started": started, "clear": clear(started)}
+    return {"headings": HEADINGS, "years": years, "all": (trends or {}).get("world", {}).get("all", []), "items": out}

@@ -349,6 +349,7 @@ function showPage(kind) {
   if (['modality', 'methods', 'company'].includes(kind) || !kind) latest.delete($('page'));
   if (kind === 'modality') {
     renderModality($('page'), atlas, modality, {
+      analysis: () => load('index/modalities.json'),
       onBack: back,
       onPick: (m) => { modality = m; showPage('modality'); $('pick').focus(); },
       onCountry: (k) => { page = ''; $('page').hidden = true; select(k); },

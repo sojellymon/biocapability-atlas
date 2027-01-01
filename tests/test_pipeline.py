@@ -29,6 +29,7 @@ import openalex  # noqa: E402
 import overview  # noqa: E402
 import population  # noqa: E402
 import trade  # noqa: E402
+import modalities  # noqa: E402
 import trends  # noqa: E402
 import who_ncd  # noqa: E402
 import who_pq  # noqa: E402
@@ -404,6 +405,30 @@ class Trends(unittest.TestCase):
         typ = {"high-income": {"per_million": {"value": 62.9, "countries": 40}, "industry": {"value": 0.8, "countries": 40}}}
         self.assertEqual(insight.income_peers({"income": {"group": "high-income"}}, typ)[0], "Among 40 high-income countries, the typical one has 62.9 open trials per million people, with 80% led by industry.")
         self.assertIsNone(insight.income_peers({}, typ))
+
+    def test_modality_analysis_counts_once_and_keeps_stages_apart(self):
+        rules = common.matcher(common.taxonomy()["modalities"])
+        world, local = trends.by_modality([study(["Egypt", "Kenya"], "trastuzumab deruxtecan"), study(["Egypt"], "BNT162 mRNA"), study(["Atlantis"], "mRNA")], common.country_lookup(), rules)
+        self.assertEqual((world["all"], world["adc"], world["home/adc"], world["mrna"], world["home/mrna"]), (2, 1, 0, 1, 1))  # a trial with no placed site is not counted
+        self.assertEqual(local["adc"], {"EGY": 1, "KEN": 1})
+        self.assertEqual(trends.ends([local] * 10, "KEN")["adc"], [3, 3])
+        cell = lambda tier, source: {"tier": tier, "evidence": [{"source_id": source}]}  # noqa: E731
+        made = lambda name, **axes: {"name": name, "cells": {f"modality/adc/{a}": x for a, x in axes.items()}}  # noqa: E731
+        countries = {"AAA": made("United Kingdom", commercial_ds=cell("T1", "ema_sites"), commercial_dp=cell("T3", "x")), "BBB": made("Japan", clinical_ds=cell("T3", "y")), "CCC": {"name": "Chad"}}
+        for k in ("AAA", "BBB"):
+            countries[k]["reliance"] = {"immuno": {"supplier": "CCC", "share": 0.6 if k == "AAA" else 0.2, "passes": False}}
+        lines, counts = modalities.made("adc", common.taxonomy(), countries)
+        self.assertEqual(counts, {"ds": 2, "dp": 1})
+        self.assertEqual([t for t, _ in lines], ["Drug substance has a record in 2 countries and drug product in 1 country; 1 has both.", "Official records show commercial drug substance in 1 country: the United Kingdom."])
+        said = modalities.supplied("adc", {"years": ["2024"]}, common.taxonomy(), countries)[0][0]
+        self.assertIn("Chad is the largest supplier to 2 of 2 importing countries in 2024. In 1 of the 2, one supplier provides at least half", said)
+        self.assertEqual(modalities.supplied("gene", {"years": ["2024"]}, common.taxonomy(), countries), [])
+
+    def test_the_fastest_riser_is_set_beside_the_world(self):
+        rules, world = self.RULES | {"standout_trials": 10}, {"adc": [10] * 7 + [40] * 3, "mrna": [10] * 10}
+        c = {"trends": {"modality": {"adc": [19, 92], "mrna": [1, 60]}}}  # one early trial is too few to call a rise
+        self.assertEqual(insight.riser(c, world, common.taxonomy(), rules)[0], "By modality, trials rose most in antibody-drug conjugates, from 19 to 92 (4.8 times as many; worldwide 4.0 times as many).")
+        self.assertIsNone(insight.riser({"trends": {}}, world, common.taxonomy(), rules))
 
     def test_home_and_shared_trials_are_compared_apart(self):
         c = {"trends": {"started": [100] * 7 + [90] * 3, "home": [60] * 7 + [20] * 3}}

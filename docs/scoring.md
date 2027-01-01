@@ -210,6 +210,22 @@ For a chosen country, `insight.reliance` gives the largest supplier's share of i
 
 Open trials are divided by the World Bank's latest mid-year population. The rate needs 20 trials, like any percentage. Small countries that join many multi-country trials will look high. Taiwan has no World Bank figure, so it has no rate.
 
+## Modalities
+
+`pipelines/modalities.py` answers up to five questions for each modality, by fixed rules. Trials are matched by the keyword rules in `taxonomy.json`, as on the globe.
+
+| Question | Rule |
+|---|---|
+| Is it growing? | Trial starts worldwide, each trial counted once, in the last three years against the first three, tested for chance as under Trends |
+| Where is it tested? | The three countries with a site in the largest share of recent trials, with their earlier share. Each period needs 20 trials |
+| Where is it made? | Countries with a drug substance record, a drug product record and both, then those with an Official commercial drug substance record |
+| Who makes it? | Companies named as makers, and how many are named in more than one country |
+| Who supplies it? | Where a customs code holds the modality: the commonest largest supplier, counting countries that import at least $1 million, and how many rely on one supplier for half or more |
+
+Trade appears in sentences only, never as a map or a ranking of countries. The side-by-side table keeps the menu's order.
+
+A country's short conclusion also names the modality whose trials rose most there, beside the worldwide rise. It needs 10 trials in the first three years, 20 in the last three and a change larger than chance.
+
 ## Opening view
 
 A first visit shows four findings, one per theme. `insight.highlights` picks each by a fixed rule and prints the rule beside it, with its source and date.

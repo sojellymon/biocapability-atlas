@@ -23,6 +23,7 @@ import eurostat
 import fda_biologics
 import fda_labels
 import insight
+import modalities
 import national_approvals
 import oecd
 import overview
@@ -470,6 +471,8 @@ def summary(c: dict) -> dict:
     out = {k: c[k] for k in SHARED_KEYS if k in c}
     out["overview"] = {k: c["overview"][k] for k in ("band", "provisional") if k in c["overview"]} | ({"relies": True} if "without_searches" in c["overview"] else {})
     out["profile"] = {q: {k: a[k] for k in ("headline", "status", "support", "well") if k in a} for q, a in c["profile"].items()}
+    if "trends" in out:
+        out["trends"] = {k: v for k, v in out["trends"].items() if k != "modality"}  # only the country's own page needs it
     if "trials" in c:
         out["trials"] = {"total": c["trials"]["total"]}
     if "cells" in c:
@@ -638,7 +641,7 @@ def build(today: date) -> dict:
             if moved["to"] == c["overview"]["band"]:
                 c["overview"]["moved"] = moved
         c["profile"] = insight.profile(c, avg, tax, ema.get(iso3), years, typ)
-        c["conclusion"] = insight.conclusion(c, c["profile"], trade, tax, years, countries | (trade or {}).get("other_places", {}))
+        c["conclusion"] = insight.conclusion(c, c["profile"], trade, tax, years, countries | (trade or {}).get("other_places", {}), (refreshed["trends"] or {}).get("world"))
 
     as_of = {r["source_id"]: r["data_as_of"] for r in regulatory}
     as_of |= {r["source_id"]: r["data_as_of"] for r in listed_interim if interim}
@@ -679,7 +682,8 @@ def build(today: date) -> dict:
         # Shared look-ups by name, each published as index/NAME.json. The trial tag rules also let the search box place a product or disease.
         "indexes": {"topics": {f"{dimension}/{k}": v["match"] for dimension, group in (("modality", "modalities"), ("treatment", "areas"))
                                for k, v in tax[group].items() if v.get("match")},
-                    "companies": dict(sorted(named.items()))},
+                    "companies": dict(sorted(named.items())),
+                    "modalities": modalities.analyse(out, refreshed["trends"], trade, tax)},
     }
 
 

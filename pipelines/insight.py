@@ -565,6 +565,19 @@ def changes(c: dict, rules: dict, years: list[int]) -> tuple[str, list[str]]:
     return text + role, ["ctgov"]
 
 
+def riser(c: dict, world: dict, tax: dict, rules: dict) -> tuple[str, list[str]] | None:
+    """The modality whose trials rose most here, beside the worldwide rise, so a global wave does not read as a national one."""
+    found = []
+    for m, (a, b) in c.get("trends", {}).get("modality", {}).items():
+        if a >= rules["standout_trials"] and b >= rules["min_trials"] and b > a and clear([a, 0, 0, b]) and world.get(m):
+            found.append((b / a, m, a, b))
+    if not found:
+        return None
+    ratio, m, a, b = max(found)
+    grew = lambda r: f"{times(r)} times as many" if r >= 2 else signed(r)  # noqa: E731
+    return f"By modality, trials rose most in {low(tax['modalities'][m]['label'])}, from {a:,} to {b:,} ({grew(ratio)}; worldwide {grew(trend(world[m]))}).", ["ctgov"]
+
+
 def depends(c: dict, trade: dict | None, tax: dict, rules: dict, names: dict[str, str]) -> tuple[str, list[str]]:
     flows = c.get("trade", {}).get("all")
     if not trade or not flows:
@@ -602,7 +615,7 @@ def trust(answers: dict, tax: dict) -> tuple[str, list[str]]:
     return f"How far to trust this: no heading is well supported yet{f', and evidence is thin on {join(thin)}' if thin else ''}.", []
 
 
-def conclusion(c: dict, answers: dict, trade: dict | None, tax: dict, years: list[int], names: dict[str, str]) -> list[dict]:
+def conclusion(c: dict, answers: dict, trade: dict | None, tax: dict, years: list[int], names: dict[str, str], world: dict | None = None) -> list[dict]:
     """What the headings add up to, in the same order for every country: what it does, what is changing, what it depends on, how far to trust it.
 
     Fixed rules write each sentence from figures shown further down. No sentence ranks or scores a country.
@@ -610,7 +623,10 @@ def conclusion(c: dict, answers: dict, trade: dict | None, tax: dict, years: lis
     rules = tax["profile_rules"] | {"min_trials": tax["coverage_min_trials"]}
     if not c.get("coverage"):
         return [{"text": "This site holds too little evidence to describe it. That is a gap here, not a finding about the country.", "sources": []}]
-    return [{"text": text, "sources": sources} for text, sources in (makes(c, tax), changes(c, rules, years), depends(c, trade, tax, rules, names), trust(answers, tax))]
+    change_text, cited = changes(c, rules, years)
+    if rise := riser(c, world or {}, tax, rules):
+        change_text += f" {rise[0]}"
+    return [{"text": text, "sources": sources} for text, sources in (makes(c, tax), (change_text, cited), depends(c, trade, tax, rules, names), trust(answers, tax))]
 
 
 def highlights(countries: dict, avg: dict, tax: dict, years: list[int]) -> list[dict]:

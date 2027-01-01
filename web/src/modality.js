@@ -1,10 +1,35 @@
-// One modality at a time: which countries research it, which have manufacturing evidence, and where evidence is missing.
+// One modality at a time: how it is moving, where it is tested and made, and who supplies it. Then which countries research it, which have manufacturing evidence, and where evidence is missing.
 import { asOf } from './profile.js';
 import { esc } from './text.js';
 
 const ORDER = ['T1', 'T2', 'T3'];
 
-export function renderModality(el, atlas, item, { onPick, onCountry, onBack }) {
+const n = (x) => x.toLocaleString('en-GB');
+const sum = (list) => list.reduce((a, b) => a + b, 0);
+
+// The pipeline's sentences, with a source under each run of lines that share one, and a bar for each year.
+function answers(atlas, found, item) {
+  const { headings, years, items } = found, mine = items[item];
+  const cite = (ids) => (ids.length ? `<span class="cite">${ids.map((id) => `<a href="${esc(atlas.sources[id].url)}" target="_blank" rel="noopener">${esc(atlas.sources[id].name)}</a>`).join('; ')}, data as of ${esc(asOf(atlas, ids))}</span>` : '');
+  const top = mine.started && Math.max(...mine.started);
+  const bars = top ? `<details open><summary>Trials started each year, worldwide</summary>${years.map((y, i) => `<div class="bar years"><span>${y}</span><b style="width:${(100 * mine.started[i]) / top}%"></b><span>${n(mine.started[i])}</span></div>`).join('')}<p class="muted">Each trial counts once. Tags are keyword matches and miss some trials. Late registration can still raise the latest years.</p></details>` : '';
+  return Object.entries(headings).filter(([q]) => mine.answers[q]).map(([q, title]) => {
+    const lines = mine.answers[q];
+    return `<section><h3>${esc(title)}</h3>${lines.map((l, i) => `<p>${esc(l.text)}${String(l.sources) === String(lines[i + 1]?.sources) ? '' : cite(l.sources)}</p>`).join('')}${q === 'moving' ? bars : ''}</section>`;
+  }).join('');
+}
+
+// Every modality in the menu's order, so nothing reads as a ranking.
+function sideBySide(atlas, { years, all, items }) {
+  const change = (s, sure) => { const r = sum(s.slice(-3)) / sum(s.slice(0, 3)); return !sure ? '<span class="muted">No clear change</span>' : r >= 2 ? `${r.toFixed(1)} times` : `${r >= 1 ? '+' : '−'}${Math.abs(Math.round(100 * (r - 1)))}%`; };
+  const row = (label, x, sure, rest) => `<tr><th scope="row">${label}</th><td class="n">${x ? n(sum(x.slice(0, 3))) : ''}</td><td class="n">${x ? n(sum(x.slice(-3))) : ''}</td><td class="n">${x ? change(x, sure) : '<span class="muted">Not tagged</span>'}</td>${rest.map((v) => `<td class="n">${v}</td>`).join('')}</tr>`;
+  return `<details><summary>All modalities side by side</summary><div class="scroll"><table><thead><tr><th scope="col">Modality</th><th scope="col" class="n">Trials started, ${years[0]} to ${years[2]}</th><th scope="col" class="n">${years.at(-3)} to ${years.at(-1)}</th><th scope="col" class="n">Change</th><th scope="col" class="n">Countries with a drug substance record</th><th scope="col" class="n">With a drug product record</th><th scope="col" class="n">Companies named</th></tr></thead><tbody>
+    ${Object.entries(items).map(([k, x]) => row(`<button class="link" data-modality="${esc(k)}">${esc(atlas.taxonomy.modalities[k].label)}</button>`, x.started, x.clear, [x.ds, x.dp, x.companies])).join('')}
+    ${all.length ? row('All drug and biologic trials', all, true, ['', '', '']) : ''}</tbody></table></div>
+    <p class="muted">A trial can count under several modalities, or none. Countries and companies are those on record here, so a low number can be a gap in this site.</p></details>`;
+}
+
+export function renderModality(el, atlas, item, { analysis, onPick, onCountry, onBack }) {
   const { taxonomy: tax } = atlas;
   const items = tax.modalities, axes = tax.modality_axes;
   const least = tax.profile_rules?.standout_trials ?? 10;
@@ -31,7 +56,9 @@ export function renderModality(el, atlas, item, { onPick, onCountry, onBack }) {
 
   el.innerHTML = `<div><button id="back">Back</button><h2>${esc(label)}</h2>
     <p><label>Modality <select id="pick">${Object.entries(items).map(([k, v]) => `<option value="${esc(k)}" ${k === item ? 'selected' : ''}>${esc(v.label)}</option>`).join('')}</select></label></p>
-    <p class="muted">Trials show where products are tested, never where they are made. This page sets the two side by side to show where manufacturing evidence is missing. Countries are listed by name.</p>
+    <p class="muted">Trials show where products are tested, never where they are made. Trade shows goods crossing a border, not who made them.</p>
+    <div id="analysis"><p role="status">Loading…</p></div>
+    <h3>Country by country</h3><p class="muted">Research and manufacturing evidence side by side, to show where evidence is missing. Countries are listed by name.</p>
     ${tracked ? `${group('Research and manufacturing evidence', `At least ${least} open trials, and at least one manufacturing record.`, both)}
     ${group('Research, but no manufacturing evidence yet', `At least ${least} open trials and no manufacturing record. This is a gap in this site’s evidence, not a finding about the country.`, missing)}
     ${group('Manufacturing evidence, with little or no research', `A manufacturing record and fewer than ${least} open trials.`, made)}
@@ -40,5 +67,10 @@ export function renderModality(el, atlas, item, { onPick, onCountry, onBack }) {
     <p class="cite">${tracked ? `Trials: ClinicalTrials.gov, data as of ${esc(asOf(atlas, ['ctgov']))}. Tags are keyword matches and miss some trials. ` : ''}${sources.length ? `Manufacturing records: data as of ${esc(asOf(atlas, sources))}. Open a country to read them.` : 'No manufacturing record for this modality yet.'}</p></div>`;
   el.querySelector('#back').onclick = onBack;
   el.querySelector('#pick').onchange = (e) => onPick(e.target.value);
+  const box = el.querySelector('#analysis');
+  analysis().then((found) => {
+    box.innerHTML = found.items[item] ? answers(atlas, found, item) + sideBySide(atlas, found) : '';
+    for (const b of box.querySelectorAll('[data-modality]')) b.onclick = () => onPick(b.dataset.modality);
+  }).catch(() => { box.innerHTML = '<p role="status">The analysis did not load. Check your connection and open the page again.</p>'; });
   for (const b of el.querySelectorAll('[data-iso]')) b.onclick = () => onCountry(b.dataset.iso);
 }
