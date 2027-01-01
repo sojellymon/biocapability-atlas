@@ -1,1 +1,8 @@
 rank,iso3,entry,reason
+1,RUS,modality/mab_mamm/commercial_ds,A Moscow plant was reported to have started antibody drug substance in December 2025; look for a 2026 report that output continues
+2,GBR,modality/mab_mamm/clinical_ds,A contract maker said a new antibody plant would run from the first half of 2026; look for proof that it started
+3,TWN,modality/mab_mamm/commercial_dp,A contract maker's news page on commercial antibody manufacture could not be read on 2027-01-01
+4,TUR,modality/mab_mamm/commercial_ds,Only sponsored content found so far; look for a regulator or trade body record of local drug substance
+5,SAU,modality/mab_mamm/commercial_dp,A biologics filling plant was reported approved in August 2025; that report is too old to count
+6,UKR,modality/protein_micro/commercial_ds,One insulin maker is called full-cycle; look for a record that the active substance is made there now
+7,CAN,modality/mab_mamm/clinical_ds,A public facility's page lists antibody production for trials but shows no date
