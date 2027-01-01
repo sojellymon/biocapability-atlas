@@ -1,5 +1,5 @@
 import { STAGES } from './records.js';
-import { day, esc } from './text.js';
+import { day, doubt, esc } from './text.js';
 import { WAYS, WIDTHS } from './trade.js';
 
 // Each layer maps a country to a colour, a legend, a plain-words value and a sort key for the table (`order`).
@@ -155,9 +155,9 @@ export function makeLayers(atlas) {
   const words = { 3: 'WHO-Listed Authority', 2: 'WHO maturity level 4', 1: 'WHO maturity level 3', 0: 'WHO transitional list only', '-1': 'On none of these WHO lists' };
   const known = (c) => c.coverage ?? [];
   const bands = atlas.taxonomy.overview?.bands;
-  const unsure = (b) => { // how many countries in a band are provisional, in words beside its colour
-    const held = Object.values(atlas.countries).filter((c) => c.overview?.band === b), n = held.filter((c) => c.overview.provisional).length;
-    return n ? ` (${n} of ${held.length} provisional)` : '';
+  const unsure = (b) => { // how many countries in a band are provisional or borderline, in words beside its colour
+    const held = Object.values(atlas.countries).filter((c) => c.overview?.band === b), said = ['provisional', 'borderline'].map((k) => [held.filter((c) => c.overview[k]).length, k]).filter(([n]) => n);
+    return said.length ? ` (of ${held.length}, ${said.map(([n, k]) => `${n} ${k}`).join(' and ')})` : '';
   };
   const dates = OVERVIEW.map((id) => atlas.sources[id]?.data_as_of).filter(Boolean).sort();
   const standing = {
@@ -172,9 +172,9 @@ export function makeLayers(atlas) {
     bands ? {
       id: 'overview', theme: 'overview', label: 'Overview, strongest to weakest', ready: true, ramp: BANDS, asOf: `${day(dates[0])} to ${day(dates.at(-1))}`,
       unsure: (c) => Boolean(c.overview?.provisional),
-      bin: (c) => c.overview?.band ?? -1, order: (c) => (c.overview?.band ?? -1) + 1, text: (c) => (bands[c.overview?.band] ? `${bands[c.overview.band]}${c.overview.provisional ? ', provisional' : ''}` : 'Not enough evidence'),
+      bin: (c) => c.overview?.band ?? -1, order: (c) => (c.overview?.band ?? -1) + 1, text: (c) => (bands[c.overview?.band] ? `${bands[c.overview.band]}${doubt(c.overview)}` : 'Not enough evidence'),
       legend: [...[4, 3, 2, 1, 0].map((b) => [b, `${bands[b]}${unsure(b)}`]), ['unsure', 'Striped: provisional'], [-1, 'Not enough evidence']],
-      note: 'A provisional band could change with a small change in the rules, or rests on extra searching or on few open trials. Broad bands from evidence on R&amp;D, manufacturing, regulator and health services. Not a ranking: countries in one band are not placed in order. Open a country to see why it is there.',
+      note: 'A provisional band rests on extra searching or on few open trials. A borderline band sits close to a cut-off, so a small change could move it; it has no stripes. Broad bands from evidence on R&amp;D, manufacturing, regulator and health services. Not a ranking: countries in one band are not placed in order. Open a country to see why it is there.',
     } : { ...standing, id: 'overview', theme: 'overview', label: 'Overview, coloured by regulatory standing' },
     standing,
     {

@@ -417,10 +417,13 @@ def score(items: list[dict], searched: bool, today: date, shelf: dict[str, int])
 
 
 def evenly_gathered(c: dict, automated: set[str], today: date, shelf: dict[str, int]) -> dict:
-    """The country with only the records from automated sources, graded again. Used to see whether a band rests on searching by hand."""
+    """The country without what only searching by hand found, graded again. Used to see whether a band rests on it.
+
+    Records from automated sources stay, and so do official records in date: a regulator's own record is firm however it was found.
+    """
     cells = {}
     for key, cell in c.get("cells", {}).items():
-        kept = [e for e in cell["evidence"] if e["source_id"] in automated]
+        kept = [e for e in cell["evidence"] if e["source_id"] in automated or (e["evidence_class"] == "official" and e["record_date"] and not lapsed(e, today, shelf))]
         cells[key] = cell | score(kept, False, today, shelf) | {"evidence": kept}
     return c | {"cells": cells}
 
@@ -508,7 +511,7 @@ SHARED_KEYS = ("name", "region", "regulatory", "transitional", "activity", "tren
 def summary(c: dict) -> dict:
     """The part of a country that the globe, table and search need. Keep it small: every reader loads it for every country."""
     out = {k: c[k] for k in SHARED_KEYS if k in c}
-    out["overview"] = {k: c["overview"][k] for k in ("band", "provisional") if k in c["overview"]} | ({"relies": True} if "without_searches" in c["overview"] else {})
+    out["overview"] = {k: c["overview"][k] for k in ("band", "provisional", "borderline") if k in c["overview"]} | ({"relies": True} if "without_searches" in c["overview"] else {})
     out["profile"] = {q: {k: a[k] for k in ("headline", "status", "support", "well") if k in a} for q, a in c["profile"].items()}
     if "trends" in out:
         out["trends"] = {k: v for k, v in out["trends"].items() if k != "modality"}  # only the country's own page needs it

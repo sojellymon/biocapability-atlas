@@ -4,7 +4,7 @@ import { companyList } from './companies.js';
 import { answer, asOf, conclusion, headline, headlineSources, supported } from './profile.js';
 import { OVERVIEW } from './layers.js';
 import { chip, openRecords, recordList, terms } from './records.js';
-import { day, esc, moveText, reportLink, stagesOf } from './text.js';
+import { day, doubt, esc, moveText, reportLink, stagesOf } from './text.js';
 import { someTrials } from './registry.js';
 import { tradeCard, tradeDetail } from './trade.js';
 
@@ -38,13 +38,13 @@ function band(atlas, c) {
     ...(o.near === undefined ? [] : [`It sits close to the line with ${esc(rules.bands[o.near])}, so a small change in the rules would move it.`]),
     ...(without === undefined ? [] : [`It relies on records found by extra searching, which some countries have had more of. Without them ${without === null ? 'there would not be enough evidence for a band' : `it would be ${esc(rules.bands[without])}`}.`]),
   ];
-  const doubts = reasons.length ? `<p class="muted"><strong>Why provisional?</strong> ${reasons.join(' ')}</p>` : '';
+  const doubts = reasons.length ? `<p class="muted"><strong>Why ${o.provisional ? 'provisional' : 'borderline'}?</strong> ${reasons.join(' ')}</p>` : '';
   const moved = o.moved ? `<p class="muted">${esc(moveText(rules.bands, o.moved))}</p>` : '';
   const lines = Object.entries(rules.labels).map(([t, label]) => `<div><dt>${esc(label)}</dt><dd>${o.themes[t] ? `<strong>${level(o.themes[t].step)}</strong>: ${why[t](o.themes[t])}${credit(t, o.themes[t])}` : `<span class="muted">${t === 'regulator' ? (c.transitional ? 'On WHO’s transitional list only, so left out' : 'Not on a WHO list, so left out') : 'Not enough evidence'}</span>`}</dd></div>`).join('');
   // The card shows the four levels in one line. The counts behind them fold away, because the headings below give most of them again.
   const left = { regulator: 'left out' };
   const steps = Object.entries(rules.labels).map(([t, label]) => `<span>${esc(label)} <strong>${o.themes[t] ? level(o.themes[t].step).toLowerCase() : left[t] ?? 'not enough evidence'}</strong></span>`).join(' ');
-  return `<section class="band"><p class="headline${o.band == null ? ' quiet' : ''}">${esc(rules.bands[o.band] ?? 'Not enough evidence')}${o.provisional ? ', provisional' : ''}</p>
+  return `<section class="band"><p class="headline${o.band == null ? ' quiet' : ''}">${esc(rules.bands[o.band] ?? 'Not enough evidence')}${doubt(o)}</p>
     <p class="muted">${o.band == null ? `${esc(o.why)} This is a gap in the evidence, not a finding of weakness.` : `One of five broad bands, from ${esc(rules.bands[4])} to ${esc(rules.bands[0])}. What put it there:`}</p>
     <p class="steps">${steps}</p>${doubts}${moved}<details><summary>The evidence behind each level</summary><dl>${lines}</dl></details>
     <p class="cite">Data as of ${esc(asOf(atlas, OVERVIEW))}. The Methods page gives the rules.</p></section>`;
