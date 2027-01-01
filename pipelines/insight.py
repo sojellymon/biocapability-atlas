@@ -133,6 +133,16 @@ def signed(ratio: float) -> str:
     return "no change" if abs(ratio - 1) < 0.005 else f"{ratio - 1:+.0%}".replace("-", "\u2212")
 
 
+def reasons(c: dict, rules: dict) -> list[dict]:
+    """The published reasons whose change the data still shows, and shows clearly."""
+    started = c.get("trends", {}).get("started") or []
+    if sum(started[:3]) < rules["min_trials"]:
+        return []
+    seen = {"all": trend(started)} if clear(started) else {}
+    seen |= {name: b / a for name, a, b, said in split(c, rules) if said not in ("too few to compare", "no clear change")}
+    return [r for r in c.get("reasons", []) if r["trials"] in seen and (seen[r["trials"]] > 1) == (r["direction"] == "rise")]
+
+
 def trend_line(c: dict, typ: dict | None, years: list[int], rules: dict) -> list[tuple[str, list[str]]]:
     started = c.get("trends", {}).get("started")
     if not started or not years:
@@ -495,7 +505,7 @@ def profile(c: dict, avg: dict, tax: dict, ema: dict | None = None, years: list[
     rules = tax["profile_rules"] | {"min_trials": tax["coverage_min_trials"]}
     answers = {
         "regulator": regulator(c), "research": research(c, typ, rules), "focus": focus(c, avg, tax, rules, typ),
-        "trend": direction(c, typ, rules, years),
+        "trend": direction(c, typ, rules, years) | {"reasons": reasons(c, rules)},
         "manufacturing": manufacturing(c, tax), "treatment": treatment(c, tax, ema), "certainty": certainty(c, tax),
     }
     answers["focus"]["standouts"] = [f"{s['group']}/{s['key']}" for s in standouts(c["trials"], avg, rules, peer_shares(typ, c)[0])] if c.get("trials") else []

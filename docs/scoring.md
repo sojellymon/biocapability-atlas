@@ -206,6 +206,10 @@ A country with no data on any of the four themes gets one sentence saying the si
 
 For a chosen country, `insight.reliance` gives the largest supplier's share of import value in each product group, and the share of the largest three, in the latest year. Groups with under $1 million of imports are left out (`reliance_imports`). A supplier whose own imports in the group are at least half its exports is marked as one that may pass on goods made elsewhere (`passes_on`). These are patterns in one year of customs records. They are not a measure of risk, feed no tier or band, and stay out of the shared file so no map or table can order countries by them.
 
+### Published reasons
+
+`data/curated/reasons/` holds published reasons for large changes in trial starts, one row per country and kind of trial. Each needs a live source, a link, a date and a summary that states the limits of the source. A row shows only while the data still shows that change clearly. The list is reviewed quarterly and is not complete: on 1 January 2027 a search found no published reason for the rises in Egypt, Türkiye, Pakistan or Australia. No reason feeds a tier or band.
+
 ### Per million people
 
 Open trials are divided by the World Bank's latest mid-year population. The rate needs 20 trials, like any percentage. Small countries that join many multi-country trials will look high. Taiwan has no World Bank figure, so it has no rate.

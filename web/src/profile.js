@@ -76,9 +76,10 @@ export const headline = (s) => (s.parts?.length ? `<ul class="parts">${s.parts.m
 // One answer in full: headline, sentences with their sources, and the folded counts. The profile and the sidebar share it.
 export function answer(atlas, c, q) {
   const s = c.profile[q];
+  const why = s.reasons?.length ? `<h4>Published reasons</h4>${s.reasons.map((r) => `<p>${esc(r.summary)}<span class="cite"><a href="${esc(r.record_url)}" target="_blank" rel="noopener">${esc(atlas.sources[r.source_id].name)}</a>, data as of ${esc(day(r.record_date))}</span></p>`).join('')}<p class="muted">Each is one source’s account, not proof of cause. Other reasons may apply.</p>` : '';
   const cites = s.lines.map((l) => (l.sources.length ? cite(atlas, l.sources) : `Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}`));
   // Neighbouring lines with the same source share one citation, under the last of them.
-  return `${s.parts?.length ? headline(s) : `<p class="headline">${esc(s.headline)}</p>`}${supported(s)}${s.lines.map((l, i) => `<p>${esc(l.text)}${cites[i] === cites[i + 1] ? '' : `<span class="cite">${cites[i]}</span>`}</p>`).join('')}${behind(atlas, c, q)}`;
+  return `${s.parts?.length ? headline(s) : `<p class="headline">${esc(s.headline)}</p>`}${supported(s)}${s.lines.map((l, i) => `<p>${esc(l.text)}${cites[i] === cites[i + 1] ? '' : `<span class="cite">${cites[i]}</span>`}</p>`).join('')}${why}${behind(atlas, c, q)}`;
 }
 
 // What the headings add up to, in the same order for every country. Written by the pipeline's fixed rules.
@@ -92,7 +93,7 @@ export function renderProfile(el, atlas, iso3, onBack, { onTrade, onCountry }) {
   const c = atlas.countries[iso3];
   const { taxonomy: tax } = atlas;
   const sections = c.profile && tax.profile_questions ? Object.entries(tax.profile_questions).map(([q, label]) => `<section><h3>${esc(label)}</h3>${answer(atlas, c, q)}</section>`).join('') : '<p>The profile arrives with the next data build.</p>';
-  const ids = [...new Set([...Object.values(c.profile ?? {}).flatMap(used), ...Object.values(c.cells ?? {}).flatMap((x) => x.evidence.map((e) => e.source_id)), ...(c.trade ? ['baci'] : [])])];
+  const ids = [...new Set([...Object.values(c.profile ?? {}).flatMap(used), ...Object.values(c.cells ?? {}).flatMap((x) => x.evidence.map((e) => e.source_id)), ...(c.trade ? ['baci'] : []), ...(c.profile?.trend?.reasons ?? []).map((r) => r.source_id)])];
   const every = ids.length ? `<h3>Sources</h3><details><summary>${ids.length} source${ids.length === 1 ? '' : 's'} used for this country</summary><ul>${ids.map((id) => `<li>${cite(atlas, [id])}</li>`).join('')}</ul></details>` : '';
   el.innerHTML = `<div><button id="back">Back</button><h2>${esc(c.name)}</h2>
     <p class="muted">Every country gets the same questions, answered by fixed rules from public sources. This is an indicative picture, with no scores or positions. It sharpens as sources are added.</p>${conclusion(atlas, c)}${sections}${tradeProfile(atlas, c)}${every}</div>`;

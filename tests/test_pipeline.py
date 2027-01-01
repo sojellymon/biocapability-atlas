@@ -30,6 +30,7 @@ import overview  # noqa: E402
 import population  # noqa: E402
 import trade  # noqa: E402
 import modalities  # noqa: E402
+import reasons  # noqa: E402
 import trends  # noqa: E402
 import who_ncd  # noqa: E402
 import who_pq  # noqa: E402
@@ -429,6 +430,16 @@ class Trends(unittest.TestCase):
         c = {"trends": {"modality": {"adc": [19, 92], "mrna": [1, 60]}}}  # one early trial is too few to call a rise
         self.assertEqual(insight.riser(c, world, common.taxonomy(), rules)[0], "By modality, trials rose most in antibody-drug conjugates, from 19 to 92 (4.8 times as many; worldwide 4.0 times as many).")
         self.assertIsNone(insight.riser({"trends": {}}, world, common.taxonomy(), rules))
+
+    def test_a_published_reason_shows_only_while_its_change_does(self):
+        row = {"iso3": "JPN", "trials": "only here", "direction": "fall", "source_id": "s", "record_url": "https://x", "record_date": "2021-10-22", "summary": "Why."}
+        found = reasons.by_country([row], {"JPN"}, {"s": {"status": "live"}})["JPN"]
+        falling = {"trends": {"started": [100] * 7 + [90] * 3, "home": [60] * 7 + [20] * 3}, "reasons": found}
+        level = {"trends": {"started": [100] * 10, "home": [60] * 10}, "reasons": found}
+        self.assertEqual([len(insight.reasons(c, self.RULES)) for c in (falling, level, falling | {"reasons": [found[0] | {"direction": "rise"}]}, {})], [1, 0, 0, 0])
+        for change in ({"source_id": "other"}, {"trials": "some"}, {"direction": "up"}, {"record_url": "http://x"}, {"record_date": "2021"}, {"summary": ""}, {"iso3": "ZZZ"}):
+            with self.assertRaises(SystemExit):
+                reasons.by_country([row | change], {"JPN"}, {"s": {"status": "live"}})
 
     def test_home_and_shared_trials_are_compared_apart(self):
         c = {"trends": {"started": [100] * 7 + [90] * 3, "home": [60] * 7 + [20] * 3}}
