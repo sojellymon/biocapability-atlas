@@ -676,7 +676,10 @@ def build(today: date) -> dict:
     if (path := REFRESHED / "who_makers.json").exists():
         naming["who_makers"] = json.loads(path.read_text(encoding="utf-8"))
     listed = medicines.ema_products(snapshots.get("ema") or {})
-    made = medicines.by_medicine(medicines.named(naming, listed), medicines.Names(rows("medicine_names.csv")), shown, countries, listed)
+    called = medicines.Names(rows("medicine_names.csv"))
+    made = medicines.by_medicine(medicines.named(naming, listed), called, shown, countries, listed)
+    products = medicines.authorised(naming.get("ema_sites") or {}, listed, called)
+    medicines.add_eu(made, products)
     for iso3, found in companies.stated_capacity(rows("capacity.csv"), tax, set(countries), sources).items():
         in_date = [r for r in found if not lapsed({**r, "evidence_class": "proxy"}, today, tax["shelf_life_months"])]
         if in_date:
@@ -707,7 +710,7 @@ def build(today: date) -> dict:
                                for k, v in tax[group].items() if v.get("match")},
                     "companies": dict(sorted(named.items())),
                     "medicines": {name: [len(m["made"]), *m["also"], *m["brands"]] for name, m in made.items()},  # how many countries, then its other names
-                    "modalities": modalities.analyse(out, refreshed["trends"], trade, tax)},
+                    "modalities": modalities.analyse(out, refreshed["trends"], trade, tax, products)},
     }
 
 

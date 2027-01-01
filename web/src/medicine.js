@@ -37,6 +37,15 @@ function table(atlas, m, step) {
   return `<div class="scroll"><table class="makers"><thead><tr><th scope="col">Country</th><th scope="col">Companies named, and the products</th></tr></thead><tbody>${held.map(row).join('')}</tbody></table></div>`;
 }
 
+// How many EU products rest on one country. The documents name every maker authorised for the EU product.
+function eu(atlas, x) {
+  if (!x) return '';
+  const many = x.products > 1;
+  const first = many ? `EMA documents name the makers for ${x.products} EU-authorised products: ${count(x.countries)} in all. For ${x.single || 'none'} of the products, every maker named is in one country.`
+    : `EMA documents name the makers for 1 EU-authorised product, in ${count(x.countries)}.`;
+  return `<p>${first}${x.biosimilars ? ` ${x.biosimilars} ${x.biosimilars === 1 ? 'is a biosimilar' : 'are biosimilars'}.` : ''} Other markets can have other makers. <span class="cite">${['ema_sites', 'ema_medicines'].map((id) => `<a href="${esc(atlas.sources[id].url)}" target="_blank" rel="noopener">${esc(atlas.sources[id].name)}</a>`).join('; ')}, data as of ${esc(asOf(atlas, ['ema_sites', 'ema_medicines']))}</span></p>`;
+}
+
 export function renderMedicine(el, atlas, m, { onBack, onMap, onCountry }) {
   const kinds = m.items.map((k) => atlas.taxonomy.modalities[k].label).join('; ');
   const names = [m.also.length ? `Also called ${esc(m.also.join(', '))}.` : '', m.brands.length ? `EU brand names include ${esc(m.brands.slice(0, 12).join(', '))}${m.brands.length > 12 ? ` and ${m.brands.length - 12} more` : ''}.` : ''].filter(Boolean).join(' ');
@@ -46,7 +55,7 @@ export function renderMedicine(el, atlas, m, { onBack, onMap, onCountry }) {
     ${names ? `<p>${names}</p>` : ''}<p class="muted">Counted under: ${esc(kinds)}.</p>
     <p>${m.made.length === 1 ? 'One country on record does not mean this medicine is made only there. ' : ''}${LIMITS} ${NOTE}</p>
     ${onMap ? '<p class="actions"><button id="onmap">Show on the map</button></p>' : ''}
-    ${Object.entries(STEPS).map(([step, label]) => `<section><h3>${label}</h3>${table(atlas, m, step)}</section>`).join('')}
+    ${Object.entries(STEPS).map(([step, label]) => `<section><h3>${label}</h3>${step === 'commercial_ds' ? eu(atlas, m.eu) : ''}${table(atlas, m, step)}</section>`).join('')}
     <h3>Sources</h3><p class="cite">${sources(m).map((id) => `<a href="${esc(atlas.sources[id].url)}" target="_blank" rel="noopener">${esc(atlas.sources[id].name)}</a>, data as of ${esc(asOf(atlas, [id]))}`).join('; ')}</p>
     <p class="muted">Salts, strengths and forms of one medicine are grouped by name, so a tablet and an injection can share a page. Names are matched by spelling, and a few may be missed. Where a medicine is made does not show where it is approved or available. Not medical advice.</p>
     <p class="muted">Something wrong or missing? ${reportLink(m.name, [], 'Tell us on GitHub')}. Reports are public and need a free account.</p></div>`;

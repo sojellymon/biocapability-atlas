@@ -173,3 +173,23 @@ def named(snaps: dict[str, dict], listed: dict[str, tuple]) -> Iterator[tuple]:
         yield from who(snaps["who_makers"])
     if snaps.get("us_labels"):
         yield from us(snaps["us_labels"])
+
+
+def authorised(sites: dict, listed: dict[str, tuple], names: Names) -> list[dict]:
+    """Each EU-authorised biologic whose document names where the active substance is made. The document names every maker authorised for it."""
+    return [{"medicine": names.medicine(listed[slug][1]), "biosimilar": listed[slug][2], "items": m["items"], "countries": m["countries"]}
+            for slug, m in sites.get("medicines", {}).items() if slug in listed and m["countries"]]
+
+
+def single(products: list[dict]) -> int:
+    return sum(len(set(p["countries"])) == 1 for p in products)
+
+
+def add_eu(made: dict[str, dict], products: list[dict]) -> None:
+    """On each medicine: its EU products, how many have makers in one country only, and how many are biosimilars."""
+    grouped: dict[str, list] = defaultdict(list)
+    for p in products:
+        grouped[p["medicine"]].append(p)
+    for name, mine in grouped.items():
+        if name in made:
+            made[name]["eu"] = {"products": len(mine), "single": single(mine), "biosimilars": sum(p["biosimilar"] for p in mine), "countries": len({k for p in mine for k in p["countries"]})}
