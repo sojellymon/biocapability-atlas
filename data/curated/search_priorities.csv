@@ -10,3 +10,7 @@ rank,iso3,entry,reason
 9,BRA,modality/peptide/commercial_dp,Semaglutide pens approved in December 2026 are to be made in Brazil; look for a record that production runs
 10,RUS,modality/mrna/clinical_ds,A personalised mRNA vaccine was first given in April 2026; look for a record that says who makes it and where
 11,ZAF,modality/mrna/clinical_ds,The mRNA hub gained a manufacturing licence for trial products in May 2026; look for a first batch
+12,IRN,modality/sm_api/commercial_ds,Iranian news agency ANA reports ten new active ingredients in February 2026 but names none; look for a record that names one
+13,PER,modality/fillfinish/commercial_dp,Consumer regulator rulings in 2025 and 2026 concern saline from a Peruvian maker; look for a record that sterile production runs now
+14,KAZ,modality/fillfinish/commercial_dp,A plant making 90 million infusion bottles a year was reported in 2020; look for a current record
+15,EST,modality/fillfinish/commercial_dp,Look up current GMP certificates for sterile products by hand

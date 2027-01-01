@@ -1,0 +1,156 @@
+{
+ "countries": {
+  "IDN": {
+   "band": [
+    3,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 6,
+      "sites": 5,
+      "step": 4
+     },
+     {
+      "modalities": 7,
+      "sites": 5,
+      "step": 4
+     }
+    ]
+   }
+  },
+  "LTU": {
+   "band": [
+    2,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 3,
+      "sites": 5,
+      "step": 2
+     },
+     {
+      "modalities": 4,
+      "sites": 5,
+      "step": 3
+     }
+    ]
+   }
+  },
+  "NZL": {
+   "band": [
+    2,
+    2
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 2,
+      "sites": 11,
+      "step": 2
+     },
+     {
+      "modalities": 3,
+      "sites": 11,
+      "step": 2
+     }
+    ]
+   }
+  },
+  "RUS": {
+   "band": [
+    3,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 9,
+      "sites": 0,
+      "step": 4
+     },
+     {
+      "modalities": 10,
+      "sites": 0,
+      "step": 4
+     }
+    ]
+   }
+  },
+  "TUN": {
+   "band": [
+    1,
+    2
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 4,
+      "sites": 0,
+      "step": 2
+     },
+     {
+      "modalities": 4,
+      "sites": 0,
+      "step": 3
+     }
+    ]
+   }
+  },
+  "UGA": {
+   "band": [
+    0,
+    1
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 1,
+      "sites": 0,
+      "step": 1
+     },
+     {
+      "modalities": 2,
+      "sites": 0,
+      "step": 2
+     }
+    ]
+   }
+  }
+ },
+ "moves": [
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 3 to 4"
+   ],
+   "from": 2,
+   "iso3": "LTU",
+   "kind": "evidence",
+   "to": 3
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "stronger manufacturing records"
+   ],
+   "from": 1,
+   "iso3": "TUN",
+   "kind": "evidence",
+   "to": 2
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 1 to 2"
+   ],
+   "from": 0,
+   "iso3": "UGA",
+   "kind": "evidence",
+   "to": 1
+  }
+ ]
+}
