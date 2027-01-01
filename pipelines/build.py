@@ -501,6 +501,7 @@ SNAPSHOTS = (
     "fda_approvals",
     "fda_cgt",
     "fda_vaccines",
+    "income",
     "openalex",
     "population",
     "trends",

@@ -27,6 +27,9 @@ jobs:
       - id: population
         continue-on-error: true
         run: python pipelines/population.py
+      - id: income
+        continue-on-error: true
+        run: python pipelines/income.py
       - id: uhc
         continue-on-error: true
         run: python pipelines/who_uhc.py

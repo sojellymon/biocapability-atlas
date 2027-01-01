@@ -12,6 +12,7 @@ export function renderCompare(el, atlas, picked, { search, onChange, onBack }) {
   const { taxonomy: tax, average, sources } = atlas;
   const usual = (k) => atlas.typical?.['']?.[k]?.value; // the middle country worldwide
   const all = picked.map((k) => atlas.countries[k]);
+  const alike = (c) => atlas.typical?.[c.income?.group]?.per_million?.value; // the middle country of similar income
   const date = (id) => esc(day(sources[id]?.data_as_of) || 'not loaded');
   const enough = (c) => (c.trials?.total ?? 0) >= tax.coverage_min_trials;
   const muted = (t) => `<span class="muted">${t}</span>`;
@@ -28,8 +29,9 @@ export function renderCompare(el, atlas, picked, { search, onChange, onBack }) {
   const signed = (r) => Math.abs(r - 1) < 0.005 ? 'No change' : `${r >= 1 ? '+' : '−'}${Math.abs(Math.round(100 * (r - 1)))}%`;
   const million = (x) => x.toLocaleString('en-GB', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   const trials = !average ? '' : table('Trials', [
+    ...(all.some((c) => c.income) ? [['World Bank income group', ...all.map((c) => (c.income ? esc(c.income.group[0].toUpperCase() + c.income.group.slice(1)) : muted('Not classed'))), '']] : []),
     ['Open drug and biologic trials', ...all.map((c) => n(c.trials?.total ?? 0)), ''],
-    ...(usual('per_million') ? [['Open trials per million people', ...all.map((c) => (!enough(c) ? muted('Too few trials') : c.population ? million(c.trials.total / c.population.value * 1e6) : muted('No population figure'))), million(usual('per_million'))]] : []),
+    ...(usual('per_million') ? [['Open trials per million people', ...all.map((c) => (!enough(c) ? muted('Too few trials') : c.population ? `${million(c.trials.total / c.population.value * 1e6)}${alike(c) ? `<br>${muted(`Typical ${esc(c.income.group)} country: ${million(alike(c))}`)}` : ''}` : muted('No population figure'))), million(usual('per_million'))]] : []),
     share('Led by industry', (t) => t.industry / t.total, usual('industry')),
     share('Phase 1 or earlier', (t) => early(t.phase) / t.total, usual('early')),
     share('Phase 3', (t) => (t.phase.PHASE3 ?? 0) / t.total, usual('phase3')),
@@ -75,7 +77,7 @@ export function renderCompare(el, atlas, picked, { search, onChange, onBack }) {
     <h3>At a glance</h3>${questions || '<p>Profiles arrive with the next data build.</p>'}
     <h3>Clinical research</h3>${trials}
     ${mix ? `<h3>What each country’s trials are about</h3><p class="muted">Share of the country’s own trials, with the number in brackets. A trial can fall in several rows or none, and keyword tags miss some.</p>${mix}` : ''}
-    <p class="cite">ClinicalTrials.gov, data as of ${date('ctgov')}. Percentages need at least ${tax.coverage_min_trials} trials. The typical country is the middle one of all countries with that many. “All trials” pools every country’s listings.${usual('per_million') ? ` Population: World Bank, data as of ${date('wb_population')}.` : ''}</p>
+    <p class="cite">ClinicalTrials.gov, data as of ${date('ctgov')}. Percentages need at least ${tax.coverage_min_trials} trials. The typical country is the middle one of all countries with that many. “All trials” pools every country’s listings.${usual('per_million') ? ` Population: World Bank, data as of ${date('wb_population')}.` : ''}${sources.wb_income ? ` Income groups: World Bank, data as of ${date('wb_income')}.` : ''}</p>
     <h3>Manufacturing evidence</h3>${tiers('modality', tax.modalities, tax.modality_axes, 'Modality')}
     ${table('Sites', [['Registered with FDA to supply the US', ...all.map((c) => (c.decrs ? n(c.decrs.sites) : 'None listed'))]])}
     <p class="cite">Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}. FDA registration, data as of ${date('fda_decrs')}; it names no modality and is not approval.</p>

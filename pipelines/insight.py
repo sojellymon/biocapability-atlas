@@ -61,11 +61,11 @@ def rates(c: dict, rules: dict) -> dict:
 
 
 def typical(countries: dict, rules: dict) -> dict:
-    """The middle country's rates, in each region and worldwide. Every country counts once, however many trials it has."""
+    """The middle country's rates, in each region, in each income group and worldwide. Every country counts once, however many trials it has."""
     groups = {"": []}
     for c in countries.values():
         r = rates(c, rules)
-        for name in {"", c.get("region") or ""}:
+        for name in {"", c.get("region") or "", c.get("income", {}).get("group", "")}:
             groups.setdefault(name, []).append(r)
     out = {}
     for name, members in groups.items():
@@ -75,7 +75,7 @@ def typical(countries: dict, rules: dict) -> dict:
                 out.setdefault(name, {})[metric] = {"value": round(median(values), 4), "countries": len(values)}
     enough = [c for c in countries.values() if (c.get("trials") or {"total": 0})["total"] >= rules["min_trials"]]
     for name in out:
-        mine = [c["trials"] for c in enough if name in ("", c.get("region"))]
+        mine = [c["trials"] for c in enough if name in ("", c.get("region"), c.get("income", {}).get("group"))]
         if len(mine) >= (1 if name == "" else rules["region_countries"]):
             out[name]["shares"] = {f"{g}/{k}": round(median(t[g].get(k, 0) / t["total"] for t in mine), 4)
                                    for g in ("area", "modality") for k in sorted(set().union(*(t[g] for t in mine)))}
@@ -88,6 +88,17 @@ def usual(typ: dict | None, c: dict, metric: str) -> tuple[float, str, int] | No
         if name is not None and (found := (typ or {}).get(name, {}).get(metric)):
             return found["value"], words, found["countries"]
     return None
+
+
+def income_peers(c: dict, typ: dict | None) -> tuple[str, list[str]] | None:
+    """The same rates for the typical country of similar income: trials per person differ more by income than by region."""
+    group = c.get("income", {}).get("group")
+    found = (typ or {}).get(group, {}) if group else {}
+    if "per_million" not in found:
+        return None
+    rest = [f"{pct(found[k]['value'])} {words}" for k, words in (("industry", "led by industry"), ("home", "with sites only in that country")) if k in found]
+    text = f"Among {found['per_million']['countries']} {group} countries, the typical one has {found['per_million']['value']:,.1f} open trials per million people"
+    return f"{text}{f', with {join(rest)}' if rest else ''}.", ["ctgov", "wb_population", "wb_income"]
 
 
 def change(ratio: float) -> tuple[str, str]:
@@ -230,6 +241,8 @@ def research(c: dict, typ: dict | None, rules: dict) -> dict:
             lines.append((f"{pct(t['home'] / n)} have sites only here{against('home', pct)}. The rest also run in other countries, so they show that sponsors include this country, not that they are led from it.", ["ctgov"]))
         if ref:
             lines.append((f"The typical country is the middle one of the {ref[2]} {ref[1]} with at least {rules['min_trials']} open trials.", ["ctgov"]))
+        if peers := income_peers(c, typ):
+            lines.append(peers)
     if c.get("openalex", {}).get("total"):
         lines.append((f"{plural(c['openalex']['total'], 'research article')} in any field over the last 24 months {'has' if c['openalex']['total'] == 1 else 'have'} an author here. This is research output, not clinical or manufacturing activity.", ["openalex"]))
     return {"status": status, "headline": headline, "note": note, "lines": lines}
