@@ -1,14 +1,17 @@
 // Companies that official records name as makers in a country. Alphabetical, never ranked, and never fed into a tier.
 import { day, esc } from './text.js';
 
-const KIND = { official: 'Official record', proxy: 'Indirect evidence', announcement: 'Announcement' };
+export const KIND = { official: 'Official record', proxy: 'Indirect evidence', announcement: 'Announcement' };
 const FEW = 12; // more than this folds away
 
-const NOTE = 'Being named does not show that a plant is running now, how much it makes, or who owns the company.';
-const BASIS = 'The sources are EMA documents (biological active substances only), WHO’s prequalification lists, US medicine labels, Brazil’s GMP certificates, and the licence lists of Ghana and Rwanda. US labels rarely name who makes the active ingredient. Some firms listed may only pack. Makers that sell only at home are mostly missing.';
+export const NOTE = 'Being named does not show that a plant is running now, how much it makes, or who owns the company.';
+export const BASIS = 'The sources are EMA documents (biological active substances only), WHO’s prequalification lists, US medicine labels, Brazil’s GMP certificates, and the licence lists of Ghana and Rwanda. US labels rarely name who makes the active ingredient. Some firms listed may only pack. Makers that sell only at home are mostly missing.';
+
+// The products a record names, as links to it.
+export const products = (m) => `${m.examples.map(([p, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(p)}</a>`).join(', ')}${m.products > m.examples.length ? ` and ${m.products - m.examples.length} more` : ''}`;
 
 // Figures are the company's own words. They are never compared, added up or ranked.
-function capacity(tax, c, item, axes) {
+export function capacity(tax, c, item, axes) {
   const mine = (c.capacity ?? []).filter((r) => (!item || r.item === item) && (!axes || axes.includes(r.axis)));
   if (!mine.length) return '';
   return `<h4>Capacity, in the company’s own words</h4><ul class="capacity">${mine.map((r) => `<li><strong>${esc(r.company)}</strong>: “${esc(r.quote)}”. ${item ? '' : `${esc(tax.modalities[r.item].label)}, `}${esc(tax.modality_axes[r.axis])}.
@@ -22,7 +25,7 @@ export function companyList(atlas, c, { item = null, axes = null } = {}) {
   const mine = (c.companies ?? []).map((x) => ({ ...x, makes: x.makes.filter((m) => (!item || m.item === item) && (!axes || axes.includes(m.axis))) })).filter((x) => x.makes.length);
   if (!mine.length) return `<p class="muted">No company named in our sources${item ? ' for this choice' : ''}. That is a gap in the sources, not a finding about the country.</p>${capacity(tax, c, item, axes)}`;
   const used = [...new Set(mine.flatMap((x) => x.makes.map((m) => m.source_id)))];
-  const rows = mine.map((x) => `<tr><th scope="row">${esc(x.name)}</th><td>${x.makes.map((m) => `<div>${item ? '' : `${esc(tax.modalities[m.item].label)}, `}${esc(tax.modality_axes[m.axis])}: ${m.examples.map(([p, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(p)}</a>`).join(', ')}${m.products > m.examples.length ? ` and ${m.products - m.examples.length} more` : ''} <span class="muted">${KIND[m.evidence_class]}</span></div>`).join('')}</td></tr>`).join('');
+  const rows = mine.map((x) => `<tr><th scope="row"><button class="link" data-firm="${esc(x.name)}">${esc(x.name)}</button></th><td>${x.makes.map((m) => `<div>${item ? '' : `${esc(tax.modalities[m.item].label)}, `}${esc(tax.modality_axes[m.axis])}: ${products(m)} <span class="muted">${KIND[m.evidence_class]}</span></div>`).join('')}</td></tr>`).join('');
   const table = `<div class="scroll"><table class="makers"><thead><tr><th scope="col">Company</th><th scope="col">Named as a maker of</th></tr></thead><tbody>${rows}</tbody></table></div>`;
   const count = `${mine.length} compan${mine.length === 1 ? 'y' : 'ies'} named`;
   return `${mine.length > FEW ? `<details><summary>${count}, A to Z</summary>${table}</details>` : table}

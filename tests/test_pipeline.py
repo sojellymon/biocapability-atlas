@@ -832,6 +832,10 @@ class Build(unittest.TestCase):
         shared = out["atlas.json"]["countries"]
         self.assertEqual(set(shared), set(atlas["countries"]))
         self.assertEqual(out["index/names.json"], {"a": 1})
+        listed = {(iso3, x["name"]) for iso3, c in atlas["countries"].items() for x in c.get("companies", [])}
+        held = {(r["iso3"], name) for path, x in out.items() if path.startswith("company/") for name, where in x.items() for r in where}
+        self.assertEqual(held, listed, "company files and country files name the same makers")
+        self.assertEqual([build.shelf(n) for n in ("Pfizer", "3P Biopharmaceuticals", "Éclair", "\u00d8rsted")], ["P", "0", "E", "R"])
         for iso3, c in atlas["countries"].items():
             self.assertEqual(out[f"country/{iso3}.json"], c | {"later": 1})
             self.assertNotIn("later", shared[iso3], "new data stays out of the shared file unless added on purpose")

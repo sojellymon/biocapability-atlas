@@ -68,3 +68,7 @@ Anvisa certifies plants in Brazil and plants abroad that supply Brazil. `anvisa_
 ## Refresh
 
 `who_makers.py` and `anvisa_gmp.py` run monthly. `who_makers.py` opens pages for new products and the 60 pages read longest ago. `ema_sites.py` and `us_labels.py` are run by hand each quarter.
+
+## Company pages
+
+The build also writes `web/public/data/company/`, the same records arranged by company and split by first letter. Searching for a company colours the countries where records name it, and its page lists what each record names it for. Countries are in order of name, never ranked.
