@@ -724,6 +724,7 @@ def build(today: date) -> dict:
         "scans": {"sources": scans(), "not_covered": {"openfda_labels": sorted(fda_labels.SKIP)}},
         "average": avg,
         "typical": typ,
+        "spread": insight.spread(out, tax["profile_rules"] | {"min_trials": tax["coverage_min_trials"]}),
         "trend_years": years,
         "band_moves": moves,
         "trade": trade and {k: trade[k] for k in ("years", "released", "other_places")},

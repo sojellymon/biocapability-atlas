@@ -82,6 +82,16 @@ def typical(countries: dict, rules: dict) -> dict:
     return out
 
 
+def spread(countries: dict, rules: dict) -> dict[str, dict]:
+    """Each country's own rates, for the strips that set one country beside the others. Never combined, and no order is given."""
+    out = {}
+    for iso3, c in countries.items():
+        r = {k: v for k, v in rates(c, rules).items() if k in ("per_million", "industry", "home", "trend") and v is not None}
+        if "industry" in r:  # enough trials for a share
+            out[iso3] = {k: round(v, 4) for k, v in (r | {"mab": c["trials"]["modality"].get("mab_mamm", 0) / c["trials"]["total"]}).items()}
+    return out
+
+
 def usual(typ: dict | None, c: dict, metric: str) -> tuple[float, str, int] | None:
     """What to compare a country with: its region where enough countries have the rate, otherwise the world."""
     for name, words in ((c.get("region"), "in this region"), ("", "worldwide")):

@@ -1,7 +1,7 @@
 """One modality at a time, worldwide: what is moving, where it is tested, where it is made, and who supplies it.
 
 Fixed rules write every sentence, as in the country profile. Trials are never read as manufacturing, and trade is
-described in sentences only: no map, table or order of countries by it.
+shown without a map, a value or an order of countries: sentences, and each importer grouped under its largest supplier, A to Z.
 """
 from __future__ import annotations
 
@@ -148,7 +148,11 @@ def analyse(countries: dict, trends: dict | None, trade: dict | None, tax: dict,
         out[m] = {"answers": {q: [{"text": t, "sources": s} for t, s in lines] for q, lines in answers.items() if lines}, "companies": firms} | counts
         if started:
             out[m] |= {"started": started, "clear": clear(started)}
-    return {"headings": HEADINGS, "years": years, "all": (trends or {}).get("world", {}).get("all", []), "items": out}
+        if m in TRADE and answers["supplied"]:
+            out[m]["group"] = TRADE[m][0]
+    used = {x["group"] for x in out.values() if "group" in x}
+    return {"suppliers": {g: {k: c["reliance"][g]["supplier"] for k, c in countries.items() if g in c.get("reliance", {})} for g in sorted(used)},
+            "headings": HEADINGS, "years": years, "all": (trends or {}).get("world", {}).get("all", []), "items": out}
 
 
 def findings(trends: dict | None, trade: dict | None, countries: dict, tax: dict) -> list[dict]:

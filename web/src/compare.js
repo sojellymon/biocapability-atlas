@@ -1,4 +1,5 @@
 // Two or three countries side by side: the same rows for each, in the order chosen. No score, no winner, no ranking.
+import { chainRows } from './chain.js';
 import { asOf, headline, headlineSources, supported } from './profile.js';
 import { attach } from './search.js';
 import { day, esc } from './text.js';
@@ -91,6 +92,8 @@ export function renderCompare(el, atlas, picked, { search, onChange, onBack }) {
     ${picked.length < 2 ? `<p>Choose ${picked.length ? 'a second country to see both' : `two or ${MOST} countries to see them`} side by side.</p>` : `
     <p class="muted">The same facts for each country, in the order you chose them. More evidence can mean more searching, not more capability, so read a gap as a gap in this site.</p>
     <h3>At a glance</h3>${questions || '<p>Profiles arrive with the next data build.</p>'}
+    <h3>From trial to product</h3>${table('Modality', chainRows(atlas, all))}
+    <p class="cite">Trials: ClinicalTrials.gov, data as of ${date('ctgov')}. They never count as evidence of making. DS is drug substance and DP is drug product, each at its best grade, clinical or commercial. Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}.</p>
     <h3>Clinical research</h3>${trials}
     ${mix ? `<h3>What each country’s trials are about</h3><p class="muted">Share of the country’s own trials, with the number in brackets. A trial can fall in several rows or none, and keyword tags miss some.</p>${mix}` : ''}
     <p class="cite">ClinicalTrials.gov, data as of ${date('ctgov')}. Percentages need at least ${tax.coverage_min_trials} trials. The typical country is the middle one of all countries with that many. “All trials” pools every country’s listings.${usual('per_million') ? ` Population: World Bank, data as of ${date('wb_population')}.` : ''}${sources.wb_income ? ` Income groups: World Bank, data as of ${date('wb_income')}.` : ''}</p>
