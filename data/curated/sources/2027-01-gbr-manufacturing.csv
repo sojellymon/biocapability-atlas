@@ -1,0 +1,3 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+fda_biologics,FDA approval letters and review summaries for biological products,https://www.fda.gov/vaccines-blood-biologics,continuous,quarterly manual,live,FDA website policy: public domain unless noted. Cite FDA; do not use its logo. Site names are often redacted,
+mhra_sites,MHRA register of licensed manufacturing sites,https://www.gov.uk/government/publications/human-and-veterinary-medicines-register-of-licensed-manufacturing-sites,monthly,quarterly manual,live,Open Government Licence v3.0; credit MHRA. The list used covers licences to make unlicensed medicines (specials),
