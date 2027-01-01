@@ -18,6 +18,7 @@ from statistics import median
 from urllib.parse import urlencode
 
 import anvisa_gmp
+import azerbaijan
 import bands
 import companies
 import download
@@ -104,7 +105,7 @@ def scans() -> dict[str, list[str]]:
     for key in ("sm_api/commercial_ds", "sm_dp/commercial_dp", "fillfinish/commercial_dp", "radio/commercial_dp"):
         out[f"modality/{key}"].append("anvisa_gmp")
     for item in (*fda_labels.NAMES, "plasma", "vaccine", "mrna", "radio", "sm_dp", "fillfinish"):
-        out[f"modality/{item}/commercial_dp"] += ["ukraine_register", "moldova_register", "hsa_products"]
+        out[f"modality/{item}/commercial_dp"] += ["ukraine_register", "moldova_register", "hsa_products", "azerbaijan_register"]
     out["modality/sm_api/commercial_ds"].append("ukraine_register")
     return dict(sorted(out.items()))
 
@@ -382,6 +383,7 @@ def moldova_evidence(snap: dict) -> list[dict]:
 # Registers read with kinds.py: what to call each, and the page a reader can open.
 REGISTERS = {
     "singapore_makers": ("Singapore's list of registered medicines", national_approvals.SINGAPORE_PAGE),
+    "azerbaijan_makers": ("Azerbaijan's medicine register", azerbaijan.PAGE),
 }
 
 
