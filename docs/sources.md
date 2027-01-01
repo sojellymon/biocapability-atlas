@@ -19,6 +19,8 @@
 | WHO-Listed Authorities; ML3 and ML4 lists | Regulator standing, by product scope | Any manufacturing or treatment capability |
 | WHO transitional list | That WHO recognised a regulator under an earlier scheme | That it is a WHO-Listed Authority, or has passed the newer evaluation |
 | MHRA-GMDP, EudraGMDP | Licensed manufacturing activity | Capacity, utilisation, often the exact modality |
+| MHRA register of licensed manufacturing sites (specials) | UK organisations licensed to make unlicensed medicines for individual patients, by product type | Trial or marketed supply, output, or whether a hospital makes the product or only prepares doses |
+| FDA approval letters and review summaries for biological products | That FDA approved a product made in the named country; review summaries often say which steps | Steps the document leaves out or redacts, scale, or current output |
 | Egyptian Drug Authority reports | Licensed or inspected manufacturing activity in Egypt | Capacity; often the exact modality, or whether supply is clinical or commercial |
 | FDA DECRS | How many sites in a country are registered with FDA to make drugs or APIs for the US | Modality, scale, FDA approval, or sites that do not supply the US |
 | US medicine labels (DailyMed), placed by FDA registration | Companies a current US label lists as makers, by country, and so that the country makes that type of medicine | Scale, current output, or medicines not sold in the US. Labels rarely name the API maker |
