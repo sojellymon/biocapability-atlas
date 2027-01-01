@@ -4,7 +4,7 @@ import { companyList } from './companies.js';
 import { answer, asOf, headline, headlineSources } from './profile.js';
 import { OVERVIEW } from './layers.js';
 import { chip, openRecords, recordList } from './records.js';
-import { day, esc, moveText, reportLink } from './text.js';
+import { day, esc, moveText, reportLink, stagesOf } from './text.js';
 import { tradeCard, tradeDetail } from './trade.js';
 
 const n = (x) => x.toLocaleString('en-GB');
@@ -83,8 +83,9 @@ function evidence(atlas, c, layer, iso3) {
   const made = dim === 'modality';
   const items = made ? tax.modalities : tax.areas, axes = made ? tax.modality_axes : tax.treatment_axes;
   const cell = (a, i = item) => c.cells?.[`${dim}/${i}/${a}`];
-  const chosen = layer.axis === 'any' ? Object.keys(axes) : [layer.axis];
-  const held = chosen.filter((a) => cell(a)), none = chosen.filter((a) => !cell(a)), rest = Object.keys(axes).filter((a) => !chosen.includes(a));
+  const mine = stagesOf(tax, dim, item);
+  const chosen = layer.axis === 'any' ? Object.keys(mine) : [layer.axis];
+  const held = chosen.filter((a) => cell(a)), none = chosen.filter((a) => !cell(a)), rest = Object.keys(mine).filter((a) => !chosen.includes(a));
   const names = (list) => new Intl.ListFormat('en-GB').format(list.map((a) => axes[a]));
   const dates = held.flatMap((a) => cell(a).evidence.map((e) => e.record_date)).filter(Boolean).sort();
   const known = Object.keys(items).filter((i) => i !== item && Object.keys(axes).some((a) => cell(a, i)?.evidence.length));

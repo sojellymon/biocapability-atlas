@@ -53,8 +53,8 @@
   "modality_axes": {"clinical_ds": "Clinical DS", "commercial_ds": "Commercial DS", "clinical_dp": "Clinical DP", "commercial_dp": "Commercial DP"},
   "treatment_axes": {"approved": "Approved", "available": "Available", "deliverable": "Deliverable"},
   "modalities": {
-    "sm_api": {"label": "Small-molecule API"},
-    "sm_dp": {"label": "Small-molecule drug product"},
+    "sm_api": {"label": "Small-molecule API", "stages": ["clinical_ds", "commercial_ds"]},
+    "sm_dp": {"label": "Small-molecule drug product", "stages": ["clinical_dp", "commercial_dp"]},
     "peptide": {"label": "Peptides", "match": "\\bpeptide\\b|\\w+glutide\\b|tirzepatide|\\w+(tatrutide|dutide)\\b|cagrilintide|exenatide|lixisenatide|teriparatide|\\w+(reotide|relin)\\b|leuprolide|degarelix|oxytocin|linaclotide", "papers": ["therapeutic peptide", "peptide drug", "peptide therapeutics", "GLP-1 receptor agonist"]},
     "oligo": {"label": "Oligonucleotides", "match": "antisense|\\bsirna\\b|oligonucleotide|\\w+siran\\b|\\w{3,}rsen\\b", "papers": ["antisense oligonucleotide", "small interfering RNA therapeutic", "oligonucleotide therapeutics", "siRNA therapeutics"]},
     "mab_mamm": {"label": "mAbs and recombinant proteins (mammalian)", "match": "monoclonal|bispecific|\\w{3,}mab\\b|\\bxmab|\\w{4,}(tamig|bart|tug)\\b|anti-?pd-?l?1|pd-?l?-?1 (antibod|inhibitor|blockade|mono)|(?<!antibody )\\bantibody\\b(?![- ]drug)|\\w+(ercept|tacept)\\b|epoetin", "papers": ["therapeutic monoclonal antibody", "bispecific antibody", "Chinese hamster ovary cells", "therapeutic antibodies"]},
@@ -68,7 +68,7 @@
     "gene": {"label": "In vivo gene therapy and editing", "match": "gene therapy|gene editing|crispr|base edit|parvovec", "papers": ["gene therapy", "therapeutic genome editing", "in vivo gene editing"]},
     "radio": {"label": "Radiopharmaceuticals", "match": "radioligand|radiopharm|radiolabel|177 ?lu|\\blu[- ]?177|\\blu-psma|lutetium|225 ?ac|\\bac[- ]?225|actinium|131 ?i\\b|\\bi[- ]?131|68 ?ga|\\bga[- ]?68|gallium ga|64 ?cu\\b|copper cu 64|\\bcu[- ]?64|89 ?zr|zirconium|18f\\b(?!-?(fdg|fluorodeoxy))|(?<!fludeoxyglucose )\\bf[- ]?18\\b(?! ?-?(fdg|fluorodeoxy))|dotatate|dotatoc|psma-(11|617)|radium[- ]?223|223 ?ra|212 ?pb|iobenguane", "papers": ["radiopharmaceutical", "radioligand therapy", "targeted alpha therapy"]},
     "plasma": {"label": "Plasma-derived products", "match": "immunoglobulin|immune globulin|\\bivig\\b|\\bscig\\b|plasma[- ]derived|convalescent plasma|(human|serum) albumin|prothrombin complex|fibrinogen concentrate", "papers": ["intravenous immunoglobulin", "plasma-derived"]},
-    "fillfinish": {"label": "Sterile fill-finish"}
+    "fillfinish": {"label": "Sterile fill-finish", "stages": ["clinical_dp", "commercial_dp"]}
   },
   "trade_groups": {
     "all": {"label": "All pharmaceutical products", "codes": ["30"], "note": "Customs chapter 30. Also holds dressings, dental cements and first-aid kits. Most bulk drug substances fall outside it."},

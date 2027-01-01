@@ -56,6 +56,13 @@ class Scoring(unittest.TestCase):
         self.assertEqual(tier(ev(when="2023-01-01")), "T2", "lapsed record drops a tier")
         self.assertEqual(tier(ev(when="")), "T3", "an undated record cannot rise above Signal")
 
+    def test_years_a_study_covers(self):
+        years = lambda text: build.study_years({"summary": text, "record_date": "2026-05-01"})  # noqa: E731
+        self.assertEqual(years("A 2026 study covers 12 patients between May 2009 and June 2020."), [2009, 2020])
+        self.assertEqual(years("One clinic treated 2,018 patients in 2024; published 2026."), [2024, 2024])
+        self.assertEqual(years("Patients were treated after July 2016."), [2016, None])
+        self.assertIsNone(years("A 2026 study covers 12 patients; published 2026, dates of care not given in the abstract."))
+
     def test_review_does_not_change_a_tier(self):
         for item in (ev(), ev("proxy"), ev("announcement"), ev(when="")):
             self.assertEqual(tier(item), tier(item | {"reviewed_on": "2026-12-01"}))
@@ -195,6 +202,17 @@ class Profile(unittest.TestCase):
         c = country(cells={"treatment/infect/approved": cell})
         self.assertEqual(insight.certainty(c, self.TAX)["status"], "none")
         self.assertIn("EU-wide", insight.treatment(c, self.TAX, {"total": 5})["lines"][0][0])
+
+    def test_studies_say_how_old_their_care_is(self):
+        study = lambda url, years: ev("proxy", "x", "2026-05-01") | {"record_url": url, "lapsed": False, "years": years}  # noqa: E731
+        cell = {"tier": "T2", "evidence": [study("a", [2009, 2020]), study("b", [2020, 2025]), study("c", None), study("d", [2016, None])]}
+        said = " ".join(text for text, _ in insight.treatment(country(cells={"treatment/renal/deliverable": cell}), self.TAX, None)["lines"])
+        self.assertIn("4 of the records are published studies", said)
+        self.assertIn("for 3 of them, and 1 of those covers nothing from the five years before", said)
+
+    def test_impossible_stages_are_not_counted(self):
+        self.assertEqual(insight.stages(self.TAX, "sm_api"), ["clinical_ds", "commercial_ds"])
+        self.assertIn("of 100 ", insight.certainty(country(), self.TAX)["lines"][0][0] + insight.certainty(country(), self.TAX)["headline"] + " ")
 
     def test_older_treatment_records_are_counted_apart(self):
         old = ev("proxy", "who_ncd", "2021-12-31") | {"lapsed": True}
@@ -854,6 +872,11 @@ class Build(unittest.TestCase):
                "source_id": "baci", "record_url": "https://example.org", "record_date": "2026-01-22", "reviewed_on": ""}
         with self.assertRaisesRegex(SystemExit, "trade data"):
             build.validate([row], [], [], taxonomy(), {"BEL"}, {"baci": {"status": "live"}})
+
+    def test_impossible_stage_rejected(self):
+        row = ev() | {"iso3": "BEL", "dimension": "modality", "item": "sm_api", "axis": "commercial_dp", "record_url": "https://x"}
+        with self.assertRaisesRegex(SystemExit, "has no 'commercial_dp' stage"):
+            build.validate([row], [], [], taxonomy(), {"BEL"}, {"a": {"status": "live"}})
 
     def test_repeated_source_is_rejected(self):
         with self.assertRaises(SystemExit):
