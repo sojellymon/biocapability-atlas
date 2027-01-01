@@ -65,14 +65,19 @@ function accepted(atlas, c, fold) {
 
 // How large the industry is in jobs and money. On a country's own page only, and never a ranking.
 function industry(atlas, c, fold) {
-  const e = c.industry_eurostat;
-  if (!e || !atlas.sources.eurostat_industry) return '';
+  const e = atlas.sources.eurostat_industry && c.industry_eurostat, o = atlas.sources.oecd_industry && c.industry_oecd;
+  if (!e && !o) return '';
   const n = (x) => Math.round(x).toLocaleString('en-GB');
-  const row = (label, x, text, share, of) => `<tr><th scope="row">${label}</th><td>${x ? `${text(x.value)}${share && share.year === x.year ? `<div class="muted">${share.value.toFixed(1)}% of ${of}</div>` : ''}` : '<span class="muted">Not published for recent years</span>'}</td><td>${x ? `${x.year}${x.estimate ? '<div class="muted">Estimate</div>' : ''}` : ''}</td></tr>`;
-  return fold('Size of the industry', `<div class="scroll"><table><thead><tr><th scope="col">Pharmaceutical manufacturing</th><th scope="col">Figure</th><th scope="col">Year</th></tr></thead><tbody>
-    ${row('People employed', e.people, n, e.people_share, 'all manufacturing jobs')}${row('Value added', e.value, (v) => `€${n(v)} million`, e.value_share, 'all manufacturing')}${row('Companies', e.companies, n)}</tbody></table></div>
-    <p class="muted">All medicines together, so this does not show which kinds are made. Companies count under their main activity: research firms and wholesalers sit elsewhere, and people employed need not work in a plant. Some offices keep figures confidential when few companies report.</p>
-    <p class="cite">${cite(atlas, ['eurostat_industry'])}</p>`);
+  const dollars = (v) => `US$${v < 10 ? v.toFixed(1) : n(v)} million`;
+  const row = (label, from, x, text, share, of) => `<tr><th scope="row">${label}<div class="muted">${from}</div></th><td>${x ? `${text(x.value)}${share && share.year === x.year ? `<div class="muted">${share.value.toFixed(1)}% of ${of}</div>` : ''}` : '<span class="muted">Not published for recent years</span>'}</td><td>${x ? `${x.year}${x.estimate ? '<div class="muted">Estimate</div>' : ''}` : ''}</td></tr>`;
+  const body = [
+    e && row('People employed', 'Eurostat', e.people, n, e.people_share, 'all manufacturing jobs'), o?.people && row('People employed', 'OECD', o.people, n),
+    e && row('Value added', 'Eurostat', e.value, (v) => `€${n(v)} million`, e.value_share, 'all manufacturing'), e && row('Companies', 'Eurostat', e.companies, n),
+    o?.research && row('Research spending by firms in this industry', 'OECD', o.research, dollars), o?.research_for && row('Research spending by any firm, for this industry', 'OECD', o.research_for, dollars),
+  ].filter(Boolean).join('');
+  return fold('Size of the industry', `<div class="scroll"><table><thead><tr><th scope="col">Pharmaceutical manufacturing</th><th scope="col">Figure</th><th scope="col">Year</th></tr></thead><tbody>${body}</tbody></table></div>
+    <p class="muted">All medicines together, so this does not show which kinds are made. Firms count under their main activity: research firms and wholesalers sit elsewhere, and people employed need not work in a plant. Some offices keep figures confidential when few firms report.${e && o?.people ? ' Eurostat and the OECD count jobs in different ways, so both are shown.' : ''}${o?.research || o?.research_for ? ' Research spending is adjusted for price levels between countries.' : ''}</p>
+    <p class="cite">${cite(atlas, [e && 'eurostat_industry', o && 'oecd_industry'].filter(Boolean))}</p>`);
 }
 
 // The counts and records behind each answer, folded away.

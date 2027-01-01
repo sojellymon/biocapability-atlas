@@ -546,6 +546,7 @@ SNAPSHOTS = (
     "fda_vaccines",
     "income",
     "industry_eurostat",
+    "industry_oecd",
     "openalex",
     "population",
     "shortages_fda",
