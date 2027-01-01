@@ -1,0 +1,134 @@
+name,medicine,kind
+acetaminophen,paracetamol,name
+albuterol,salbutamol,name
+levalbuterol,levosalbutamol,name
+rifampin,rifampicin,name
+glyburide,glibenclamide,name
+meperidine,pethidine,name
+adrenaline,epinephrine,name
+noradrenaline,norepinephrine,name
+cyclosporine,ciclosporin,name
+isoproterenol,isoprenaline,name
+hydroxyurea,hydroxycarbamide,name
+mesalamine,mesalazine,name
+acyclovir,aciclovir,name
+torsemide,torasemide,name
+cholestyramine,colestyramine,name
+cephalexin,cefalexin,name
+leucovorin,folinic acid,name
+leucovorin calcium,folinic acid,spelling
+calcium folinate,folinic acid,name
+levoleucovorin,levofolinic acid,name
+nitroglycerin,glyceryl trinitrate,name
+penicillin g,benzylpenicillin,name
+penicillin g benzathine,benzathine benzylpenicillin,name
+penicillin v,phenoxymethylpenicillin,name
+clavulanate,clavulanic acid,name
+divalproex,valproic acid,name
+valproate,valproic acid,spelling
+ethinyl estradiol,ethinylestradiol,name
+norethindrone,norethisterone,name
+dextrose,glucose,name
+insulin human,human insulin,name
+human insulin recombinant,human insulin,spelling
+insulin human recombinant,human insulin,spelling
+aspirin,acetylsalicylic acid,name
+amoxycillin,amoxicillin,name
+frusemide,furosemide,name
+lignocaine,lidocaine,name
+phytonadione,phytomenadione,name
+vitamin k,phytomenadione,name
+glycopyrrolate,glycopyrronium,name
+methimazole,thiamazole,name
+beclomethasone,beclometasone,name
+chlorthalidone,chlortalidone,name
+dicyclomine,dicycloverine,name
+trimethoprim sulfamethoxazole,sulfamethoxazole and trimethoprim,spelling
+pegflilgrastim,pegfilgrastim,spelling
+rosuvstatin,rosuvastatin,spelling
+indomethacin,indometacin,name
+bendamustine hcl,bendamustine,spelling
+hyoscine,scopolamine,name
+ipratropium bromide,ipratropium,spelling
+tiotropium bromide,tiotropium,spelling
+rocuronium bromide,rocuronium,spelling
+vecuronium bromide,vecuronium,spelling
+succinylcholine,suxamethonium,name
+succinylcholine chloride,suxamethonium,spelling
+suxamethonium chloride,suxamethonium,spelling
+paroxetine hydrochloride hemihydrate,paroxetine,spelling
+para-aminosalicylate,aminosalicylic acid,name
+medronate tc-99m,technetium tc-99m medronate,spelling
+tc-99m medronate,technetium tc-99m medronate,spelling
+fludeoxyglucose,fludeoxyglucose f-18,spelling
+aamlodipine,amlodipine,spelling
+olmesartran medoxomil,olmesartan medoxomil,spelling
+cafeine,caffeine,spelling
+cholestyramine light,colestyramine,spelling
+choleystyramine light,colestyramine,spelling
+choleystyramine,colestyramine,spelling
+ciprofolxacin,ciprofloxacin,spelling
+ddorzolamide hydrochloride timolol,dorzolamide and timolol,spelling
+dorzolamide hydrochloride timolol,dorzolamide and timolol,spelling
+timolol maleate preservative free,timolol,spelling
+doxyclycline,doxycycline,spelling
+gaunfacine,guanfacine,spelling
+hydrocholorothiazide,hydrochlorothiazide,spelling
+olmesartan medoxomil amlodipine,amlodipine and olmesartan medoxomil,spelling
+lamotirigine,lamotrigine,spelling
+lidicaine,lidocaine,spelling
+magnesium sulphate,magnesium sulfate,name
+sitaglitpin,sitagliptin,spelling
+metoroprolol,metoprolol,spelling
+mycophenilic acid,mycophenolic acid,spelling
+nitrofurantion,nitrofurantoin,spelling
+nitrofurantoin macrocrystals,nitrofurantoin,spelling
+potassium phosphates,potassium phosphate,spelling
+pregablin,pregabalin,spelling
+ticagrelore,ticagrelor,spelling
+tizanidne,tizanidine,spelling
+ursosiol,ursodeoxycholic acid,spelling
+ursodiol,ursodeoxycholic acid,name
+l-glutamine,glutamine,spelling
+soldium chloride,sodium chloride,spelling
+clomiphene citrtae,clomifene,spelling
+clomiphene,clomifene,name
+irinotecan hydrochloide,irinotecan,spelling
+ipratroprium bromide,ipratropium,spelling
+benztropine,benzatropine,name
+calcipotriene,calcipotriol,name
+cromolyn,cromoglicic acid,name
+leuprolide,leuprorelin,name
+cysteamine,mercaptamine,name
+valacyclovir,valaciclovir,name
+metformin er,metformin,spelling
+estradiol hemihydrate,estradiol,spelling
+alendronate,alendronic acid,name
+ibandronate,ibandronic acid,name
+risedronate,risedronic acid,name
+mycophenolate,mycophenolic acid,name
+candesartan cilexetil,candesartan,spelling
+sevelamer carbonate,sevelamer,spelling
+cosyntropin,tetracosactide,name
+benoxinate,oxybuprocaine,name
+proparacaine,proxymetacaine,name
+pramoxine,pramocaine,name
+topiramate spinkle,topiramate,spelling
+travoprost intracameral,travoprost,spelling
+rivaroxaban granule,rivaroxaban,spelling
+remdesivir lyophilised,remdesivir,spelling
+oseltamivir acid,oseltamivir,spelling
+ziv-aflibercept,aflibercept,name
+polyethylene glycol 3350,macrogol 3350,name
+glyburide-metformin,glibenclamide and metformin,spelling
+olmesartan medoxomil-hydrochlorothiazide,hydrochlorothiazide and olmesartan medoxomil,spelling
+zinc sulfate heptahydrate,zinc sulfate,spelling
+flu vaccine,influenza vaccine,name
+covid vaccine,covid-19 vaccine,name
+mmr vaccine,"measles, mumps and rubella vaccine",name
+hpv vaccine,human papillomavirus vaccine,name
+meningitis vaccine,meningococcal conjugate vaccine,name
+ivig,human normal immunoglobulin,name
+dtp vaccine,"diphtheria, tetanus and pertussis vaccine",name
+co-amoxiclav,amoxicillin and clavulanic acid,name
+co-trimoxazole,sulfamethoxazole and trimethoprim,name

@@ -1,6 +1,6 @@
 import { esc } from './text.js';
 
-// Finds countries, products, diseases and companies from what people actually type: common names, ISO codes, no accents, part of a name, or a small slip.
+// Finds countries, products, medicines, diseases and companies from what people actually type: common names, ISO codes, no accents, part of a name, or a small slip.
 const ALIASES = {
   GBR: 'uk|great britain|britain|england|scotland|wales|northern ireland', USA: 'us|usa|america|united states of america', ARE: 'uae|emirates', SAU: 'ksa',
   TUR: 'turkey', CZE: 'czech republic', CIV: 'ivory coast', KOR: 'republic of korea', PRK: 'dprk', NLD: 'holland',
@@ -8,7 +8,7 @@ const ALIASES = {
   COG: 'congo brazzaville', TLS: 'east timor', PSE: 'state of palestine', RUS: 'russian federation', VAT: 'holy see',
 };
 const plain = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
-// The file that holds a company, by first letter. `shelf` in pipelines/build.py must agree.
+// The file that holds a company or medicine, by first letter. `shelf` in pipelines/build.py must agree.
 export const shelf = (name) => (/^[a-z]/.test(plain(name)) ? plain(name)[0].toUpperCase() : '0');
 const SHOWN = 6; // the most listed in one group
 
@@ -59,21 +59,22 @@ const TOPICS = {
   'treatment/maternal': 'pregnancy', 'treatment/gastro': 'liver disease',
 };
 
-// Everything that can be searched. `suggest` gives what matches, in groups. `slow` loads the product rules and company names.
-export function makeSearch({ countries, taxonomy: tax }, { rules, companies }) {
+// Everything that can be searched. `suggest` gives what matches, in groups. `slow` loads the product rules, and the company and medicine names.
+export function makeSearch({ countries, taxonomy: tax }, { rules, companies, medicines }) {
   const places = Object.entries(countries).map(([id, c]) => ({ kind: 'country', id, label: c.name, names: [c.name, id, ...(ALIASES[id]?.split('|') ?? [])].map(plain) }));
   const topics = [['modality', tax.modalities, 'product'], ['treatment', tax.areas, 'disease']].flatMap(([dim, items, kind]) => Object.entries(items)
     .map(([k, v]) => ({ kind, id: `${dim}/${k}`, label: v.label, names: [v.label, ...(TOPICS[`${dim}/${k}`]?.split('|') ?? [])].map(plain) })));
-  let tests = {}, firms = [], started = null;
-  const slow = () => (started ??= Promise.all([rules(), companies()]).then(([r, c]) => {
+  let tests = {}, firms = [], drugs = [], started = null;
+  const slow = () => (started ??= Promise.all([rules(), companies(), medicines()]).then(([r, c, m]) => {
     tests = r;
     firms = Object.entries(c).map(([name, where]) => ({ kind: 'company', id: name, label: name, where, names: [plain(name)] }));
+    drugs = Object.entries(m).map(([name, [where, ...also]]) => ({ kind: 'medicine', id: name, label: name, where, names: [name, ...also].map(plain) }));
   }).catch((e) => { started = null; throw e; }));
 
   function suggest(typed, kinds = Object.keys(GROUPS)) {
     const q = plain(typed);
     if (!q) return [];
-    const all = [...places, ...topics, ...firms].filter((e) => kinds.includes(e.kind));
+    const all = [...places, ...topics, ...drugs, ...firms].filter((e) => kinds.includes(e.kind));
     let hits = rank(q, all);
     // The pipeline's own tag rules know many medicines and conditions by name.
     if (q.length > 3) hits.push(...topics.filter((t) => kinds.includes(t.kind) && tests[t.id] && !hits.some((h) => h.id === t.id) && new RegExp(tests[t.id], 'i').test(typed)).map((t) => ({ ...t, fit: 1 })));
@@ -82,6 +83,7 @@ export function makeSearch({ countries, taxonomy: tax }, { rules, companies }) {
     // Says why a result is there when its own name does not.
     const why = (e) => {
       if (e.kind === 'company') return `named in ${e.where.length === 1 ? countries[e.where[0]].name : `${e.where.length} countries`}`;
+      if (e.kind === 'medicine' && (guess || fit(q, e.names.slice(0, 1)) < 3)) return `makers in ${e.where} countr${e.where === 1 ? 'y' : 'ies'} on record`;
       return guess || fit(q, e.names.slice(0, e.kind === 'country' ? 2 : 1)) < 3 ? '' : `for “${typed.trim()}”`;
     };
     return kinds.map((kind) => {
@@ -92,7 +94,7 @@ export function makeSearch({ countries, taxonomy: tax }, { rules, companies }) {
   return { suggest, slow };
 }
 
-const GROUPS = { country: 'Countries', product: 'Products', disease: 'Diseases', company: 'Companies' };
+const GROUPS = { country: 'Countries', medicine: 'Medicines', product: 'Products', disease: 'Diseases', company: 'Companies' };
 // A text box with a grouped list under it. Arrow keys move, Enter takes the marked or only result, Escape shuts the list.
 export function attach(input, { search, kinds, onPick, onMiss }) {
   const id = `${input.id}-hits`, box = Object.assign(document.createElement('div'), { id, className: 'hits', hidden: true });
@@ -129,7 +131,8 @@ export function attach(input, { search, kinds, onPick, onMiss }) {
     if (input.value !== typed) return;
     show();
     const whole = flat.filter((e) => e.fit === 0);
-    if (whole.length === 1) take(whole[0]);
+    const drug = whole.filter((e) => e.kind === 'medicine'); // “Humira” is a medicine first, and an antibody second
+    if (whole.length === 1 || drug.length === 1) take(drug[0] ?? whole[0]);
     else if (flat.length === 1 && flat[0].fit < 3) take(flat[0]);
     else if (flat.length) mark(0);
     else onMiss(typed.trim());

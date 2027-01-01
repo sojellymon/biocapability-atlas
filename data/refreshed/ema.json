@@ -1021,7 +1021,7884 @@
    "total": 1575
   }
  },
- "data_as_of": "2026-12-31",
- "retrieved_at": "2026-12-31T17:23:15Z",
+ "data_as_of": "2027-01-01",
+ "products": {
+  "abasaglar": [
+   "Abasaglar (previously Abasria)",
+   "insulin glargine",
+   true
+  ],
+  "abecma": [
+   "Abecma",
+   "idecabtagene vicleucel",
+   false
+  ],
+  "abevmy": [
+   "Abevmy",
+   "bevacizumab",
+   true
+  ],
+  "abilify": [
+   "Abilify",
+   "aripiprazole",
+   false
+  ],
+  "abilify-maintena": [
+   "Abilify Maintena",
+   "aripiprazole",
+   false
+  ],
+  "abiraterone-accord": [
+   "Abiraterone Accord",
+   "abiraterone",
+   false
+  ],
+  "abiraterone-krka": [
+   "Abiraterone Krka",
+   "abiraterone acetate",
+   false
+  ],
+  "abiraterone-mylan": [
+   "Abiraterone Mylan",
+   "abiraterone acetate",
+   false
+  ],
+  "ablymico": [
+   "Ablymico",
+   "liraglutide",
+   false
+  ],
+  "abraxane": [
+   "Abraxane",
+   "paclitaxel",
+   false
+  ],
+  "abrysvo": [
+   "Abrysvo",
+   "respiratory syncytial virus vaccine (bivalent, recombinant)",
+   false
+  ],
+  "abseamed": [
+   "Abseamed",
+   "epoetin alfa",
+   true
+  ],
+  "accofil": [
+   "Accofil",
+   "filgrastim",
+   true
+  ],
+  "aclasta": [
+   "Aclasta",
+   "zoledronic acid",
+   false
+  ],
+  "actelsar-hct": [
+   "Actelsar HCT",
+   "telmisartan;hydrochlorothiazide",
+   false
+  ],
+  "actos": [
+   "Actos",
+   "pioglitazone",
+   false
+  ],
+  "actraphane": [
+   "Actraphane",
+   "insulin human (rDNA)",
+   false
+  ],
+  "actrapid": [
+   "Actrapid",
+   "human insulin (rDNA)",
+   false
+  ],
+  "acvybra": [
+   "Acvybra",
+   "denosumab",
+   true
+  ],
+  "adasuve": [
+   "Adasuve",
+   "loxapine",
+   false
+  ],
+  "adcetris": [
+   "Adcetris",
+   "brentuximab vedotin",
+   false
+  ],
+  "adcirca": [
+   "Adcirca (previously Tadalafil Lilly)",
+   "tadalafil",
+   false
+  ],
+  "adempas": [
+   "Adempas",
+   "riociguat",
+   false
+  ],
+  "adenuric": [
+   "Adenuric",
+   "febuxostat",
+   false
+  ],
+  "adjupanrix": [
+   "Adjupanrix (previously Pandemic influenza vaccine (H5N1) (split virion, inactivated, adjuvanted) GlaxoSmithKline Biologicals)",
+   "pandemic influenza vaccine (H5N1) (split virion, inactivated, adjuvanted)",
+   false
+  ],
+  "adrovance": [
+   "Adrovance",
+   "alendronic acid;colecalciferol",
+   false
+  ],
+  "adstiladrin": [
+   "Adstiladrin",
+   "nadofaragene firadenovec",
+   false
+  ],
+  "adtralza": [
+   "Adtralza",
+   "tralokinumab",
+   false
+  ],
+  "advagraf": [
+   "Advagraf",
+   "tacrolimus",
+   false
+  ],
+  "advate": [
+   "Advate",
+   "octocog alfa",
+   false
+  ],
+  "adynovi": [
+   "Adynovi",
+   "rurioctocog alfa pegol",
+   false
+  ],
+  "adzynma": [
+   "Adzynma",
+   "rADAMTS13",
+   false
+  ],
+  "aerinaze": [
+   "Aerinaze",
+   "desloratadine;pseudoephedrine",
+   false
+  ],
+  "aerius": [
+   "Aerius",
+   "desloratadine",
+   false
+  ],
+  "afinitor": [
+   "Afinitor",
+   "everolimus",
+   false
+  ],
+  "afiveg": [
+   "Afiveg",
+   "aflibercept",
+   true
+  ],
+  "aflunov": [
+   "Aflunov",
+   "zoonotic influenza vaccine (H5N1) (surface antigen, inactivated, adjuvanted)",
+   false
+  ],
+  "afqlir": [
+   "Afqlir",
+   "aflibercept",
+   true
+  ],
+  "afstyla": [
+   "Afstyla",
+   "lonoctocog alfa",
+   false
+  ],
+  "agamree": [
+   "Agamree",
+   "vamorolone",
+   false
+  ],
+  "agilus": [
+   "Agilus",
+   "dantrolene sodium, hemiheptahydrate",
+   false
+  ],
+  "ahzantive": [
+   "Ahzantive",
+   "aflibercept",
+   true
+  ],
+  "aimovig": [
+   "Aimovig",
+   "erenumab",
+   false
+  ],
+  "ajovy": [
+   "Ajovy",
+   "fremanezumab",
+   false
+  ],
+  "akantior": [
+   "Akantior",
+   "polihexanide",
+   false
+  ],
+  "akeega": [
+   "Akeega",
+   "niraparib;abiraterone acetate",
+   false
+  ],
+  "akynzeo": [
+   "Akynzeo",
+   "netupitant;palonosetron",
+   false
+  ],
+  "aldara": [
+   "Aldara",
+   "imiquimod",
+   false
+  ],
+  "aldurazyme": [
+   "Aldurazyme",
+   "laronidase",
+   false
+  ],
+  "alecensa": [
+   "Alecensa",
+   "alectinib",
+   false
+  ],
+  "alhemo": [
+   "Alhemo",
+   "concizumab",
+   false
+  ],
+  "alimta": [
+   "Alimta",
+   "pemetrexed",
+   false
+  ],
+  "alkindi": [
+   "Alkindi",
+   "hydrocortisone",
+   false
+  ],
+  "alli": [
+   "Alli (previously Orlistat GSK)",
+   "orlistat",
+   false
+  ],
+  "aloxi": [
+   "Aloxi",
+   "palonosetron",
+   false
+  ],
+  "alprolix": [
+   "Alprolix",
+   "eftrenonacog alfa",
+   false
+  ],
+  "altuvoct": [
+   "Altuvoct",
+   "efanesoctocog alfa",
+   false
+  ],
+  "alunbrig": [
+   "Alunbrig",
+   "brigatinib",
+   false
+  ],
+  "alyftrek": [
+   "Alyftrek",
+   "deutivacaftor / tezacaftor / vanzacaftor",
+   false
+  ],
+  "alymsys": [
+   "Alymsys",
+   "bevacizumab",
+   true
+  ],
+  "ambirix": [
+   "Ambirix",
+   "hepatitis A (inactivated) and hepatitis B (rDNA) (HAB) vaccine (adsorbed)",
+   false
+  ],
+  "ambrisentan-viatris": [
+   "Ambrisentan Viatris (previously Ambrisentan Mylan)",
+   "ambrisentan",
+   false
+  ],
+  "ameluz": [
+   "Ameluz",
+   "5-aminolevulinic acid hydrochloride",
+   false
+  ],
+  "amgevita": [
+   "Amgevita",
+   "adalimumab",
+   true
+  ],
+  "amglidia": [
+   "Amglidia",
+   "glibenclamide",
+   false
+  ],
+  "amifampridine-serb": [
+   "Amifampridine SERB",
+   "amifampridine",
+   false
+  ],
+  "amlodipine-valsartan-mylan": [
+   "Amlodipine  / Valsartan Mylan",
+   "amlodipine;valsartan",
+   false
+  ],
+  "ammonaps": [
+   "Ammonaps",
+   "sodium phenylbutyrate",
+   false
+  ],
+  "amsparity": [
+   "Amsparity",
+   "adalimumab",
+   true
+  ],
+  "amversio": [
+   "Amversio",
+   "betaine anhydrous",
+   false
+  ],
+  "amvuttra": [
+   "Amvuttra",
+   "vutrisiran",
+   false
+  ],
+  "amyvid": [
+   "Amyvid",
+   "florbetapir (18F)",
+   false
+  ],
+  "anagrelide-viatris": [
+   "Anagrelide Viatris (previously Anagrelide Mylan)",
+   "anagrelide",
+   false
+  ],
+  "andembry": [
+   "Andembry",
+   "garadacimab",
+   false
+  ],
+  "anktiva": [
+   "Anktiva",
+   "nogapendekin alfa inbakicept",
+   false
+  ],
+  "anoro-ellipta": [
+   "Anoro Ellipta (previously Anoro)",
+   "umeclidinium bromide;vilanterol",
+   false
+  ],
+  "anzupgo": [
+   "Anzupgo",
+   "delgocitinib",
+   false
+  ],
+  "apexelsin": [
+   "Apexelsin",
+   "paclitaxel",
+   false
+  ],
+  "apidra": [
+   "Apidra",
+   "insulin glulisine",
+   false
+  ],
+  "apixaban-accord": [
+   "Apixaban Accord",
+   "apixaban",
+   false
+  ],
+  "apremilast-accord": [
+   "Apremilast Accord",
+   "apremilast",
+   false
+  ],
+  "apretude": [
+   "Apretude",
+   "cabotegravir",
+   false
+  ],
+  "aprovel": [
+   "Aprovel",
+   "irbesartan",
+   false
+  ],
+  "aptivus": [
+   "Aptivus",
+   "tipranavir",
+   false
+  ],
+  "aqneursa": [
+   "Aqneursa",
+   "L-acetylleucine",
+   false
+  ],
+  "aquipta": [
+   "Aquipta",
+   "atogepant",
+   false
+  ],
+  "aqumeldi": [
+   "Aqumeldi",
+   "enalapril maleate",
+   false
+  ],
+  "aranesp": [
+   "Aranesp",
+   "darbepoetin alfa",
+   false
+  ],
+  "arava": [
+   "Arava",
+   "leflunomide",
+   false
+  ],
+  "arexvy": [
+   "Arexvy",
+   "Respiratory Syncytial Virus (RSV) vaccine (recombinant, adjuvanted)",
+   false
+  ],
+  "arikayce-liposomal": [
+   "Arikayce liposomal",
+   "amikacin",
+   false
+  ],
+  "aripiprazole-accord": [
+   "Aripiprazole Accord",
+   "aripiprazole",
+   false
+  ],
+  "aripiprazole-mylan-pharma": [
+   "Aripiprazole Mylan Pharma (previously Aripiprazole Pharmathen)",
+   "aripiprazole",
+   false
+  ],
+  "aripiprazole-sandoz": [
+   "Aripiprazole Sandoz",
+   "aripiprazole",
+   false
+  ],
+  "aripiprazole-zentiva": [
+   "Aripiprazole Zentiva",
+   "aripiprazole",
+   false
+  ],
+  "arixtra": [
+   "Arixtra",
+   "fondaparinux sodium",
+   false
+  ],
+  "armisarte": [
+   "Armisarte (previously Pemetrexed Actavis)",
+   "pemetrexed",
+   false
+  ],
+  "arsenic-trioxide-accord": [
+   "Arsenic trioxide Accord",
+   "arsenic trioxide",
+   false
+  ],
+  "arsenic-trioxide-medac": [
+   "Arsenic trioxide medac",
+   "arsenic trioxide",
+   false
+  ],
+  "artesunate-amivas": [
+   "Artesunate Amivas",
+   "artesunate",
+   false
+  ],
+  "aspaveli": [
+   "Aspaveli",
+   "pegcetacoplan",
+   false
+  ],
+  "atazanavir-viatris": [
+   "Atazanavir Viatris (previously Atazanavir Mylan)",
+   "atazanavir",
+   false
+  ],
+  "atectura-breezhaler": [
+   "Atectura Breezhaler",
+   "indacaterol;mometasone",
+   false
+  ],
+  "atosiban-sun": [
+   "Atosiban SUN",
+   "atosiban",
+   false
+  ],
+  "atriance": [
+   "Atriance",
+   "nelarabine",
+   false
+  ],
+  "attrogy": [
+   "Attrogy",
+   "diflunisal",
+   false
+  ],
+  "aubagio": [
+   "Aubagio",
+   "teriflunomide",
+   false
+  ],
+  "aucatzyl": [
+   "Aucatzyl",
+   "obecabtagene autoleucel",
+   false
+  ],
+  "augtyro": [
+   "Augtyro",
+   "repotrectinib",
+   false
+  ],
+  "aujemflu": [
+   "Aujemflu",
+   "Influenza vaccine (surface antigen, inactivated, adjuvanted, prepared in cell culture)",
+   false
+  ],
+  "austedo": [
+   "Austedo",
+   "deutetrabenazine",
+   false
+  ],
+  "avamys": [
+   "Avamys",
+   "fluticasone furoate",
+   false
+  ],
+  "avastin": [
+   "Avastin",
+   "bevacizumab",
+   false
+  ],
+  "avonex": [
+   "Avonex",
+   "interferon beta-1a",
+   false
+  ],
+  "avtozma": [
+   "Avtozma",
+   "tocilizumab",
+   true
+  ],
+  "avzivi": [
+   "Avzivi",
+   "bevacizumab",
+   true
+  ],
+  "awiqli": [
+   "Awiqli",
+   "insulin icodec",
+   false
+  ],
+  "axitinib-accord": [
+   "Axitinib Accord",
+   "axitinib",
+   false
+  ],
+  "axumin": [
+   "Axumin",
+   "fluciclovine (18F)",
+   false
+  ],
+  "axura": [
+   "Axura",
+   "memantine",
+   false
+  ],
+  "aybintio": [
+   "Aybintio",
+   "bevacizumab",
+   true
+  ],
+  "ayvakyt": [
+   "Ayvakyt",
+   "avapritinib",
+   false
+  ],
+  "azacitidine-accord": [
+   "Azacitidine Accord",
+   "azacitidine",
+   false
+  ],
+  "azacitidine-betapharm": [
+   "Azacitidine betapharm",
+   "azacitidine",
+   false
+  ],
+  "azacitidine-kabi": [
+   "Azacitidine Kabi",
+   "azacitidine",
+   false
+  ],
+  "azacitidine-mylan": [
+   "Azacitidine Mylan",
+   "azacitidine",
+   false
+  ],
+  "azarga": [
+   "Azarga",
+   "brinzolamide;timolol",
+   false
+  ],
+  "azilect": [
+   "Azilect",
+   "rasagiline",
+   false
+  ],
+  "azomyr": [
+   "Azomyr",
+   "desloratadine",
+   false
+  ],
+  "azopt": [
+   "Azopt",
+   "brinzolamide",
+   false
+  ],
+  "baiama": [
+   "Baiama",
+   "aflibercept",
+   true
+  ],
+  "balversa": [
+   "Balversa",
+   "erdafitinib",
+   false
+  ],
+  "baqsimi": [
+   "Baqsimi",
+   "glucagon",
+   false
+  ],
+  "baraclude": [
+   "Baraclude",
+   "entecavir",
+   false
+  ],
+  "bavencio": [
+   "Bavencio",
+   "avelumab",
+   false
+  ],
+  "bekemv": [
+   "Bekemv",
+   "eculizumab",
+   true
+  ],
+  "bemfola": [
+   "Bemfola",
+   "follitropin alfa",
+   true
+  ],
+  "bemrist-breezhaler": [
+   "Bemrist Breezhaler",
+   "indacaterol;mometasone",
+   false
+  ],
+  "benefix": [
+   "BeneFIX",
+   "nonacog alfa",
+   false
+  ],
+  "benepali": [
+   "Benepali",
+   "etanercept",
+   true
+  ],
+  "benlysta": [
+   "Benlysta",
+   "belimumab",
+   false
+  ],
+  "beovu": [
+   "Beovu",
+   "brolucizumab",
+   false
+  ],
+  "beromun": [
+   "Beromun",
+   "tasonermin",
+   false
+  ],
+  "besponsa": [
+   "Besponsa",
+   "inotuzumab ozogamicin",
+   false
+  ],
+  "besremi": [
+   "Besremi",
+   "ropeginterferon alfa-2b",
+   false
+  ],
+  "betaferon": [
+   "Betaferon",
+   "interferon beta-1b",
+   false
+  ],
+  "betmiga": [
+   "Betmiga",
+   "mirabegron",
+   false
+  ],
+  "bevespi-aerosphere": [
+   "Bevespi Aerosphere",
+   "glycopyrronium;formoterol fumarate dihydrate",
+   false
+  ],
+  "bexsero": [
+   "Bexsero",
+   "meningococcal group B Vaccine (rDNA, component, adsorbed)",
+   false
+  ],
+  "beyfortus": [
+   "Beyfortus",
+   "nirsevimab",
+   false
+  ],
+  "beyonttra": [
+   "Beyonttra",
+   "acoramidis",
+   false
+  ],
+  "biktarvy": [
+   "Biktarvy",
+   "bictegravir;emtricitabine;tenofovir alafenamide",
+   false
+  ],
+  "bildyos": [
+   "Bildyos",
+   "denosumab",
+   true
+  ],
+  "bilprevda": [
+   "Bilprevda",
+   "denosumab",
+   true
+  ],
+  "bimervax": [
+   "Bimervax",
+   "COVID-19 Vaccine (recombinant, adjuvanted)",
+   false
+  ],
+  "bimzelx": [
+   "Bimzelx",
+   "bimekizumab",
+   false
+  ],
+  "binocrit": [
+   "Binocrit",
+   "epoetin alfa",
+   true
+  ],
+  "biopoin": [
+   "Biopoin",
+   "epoetin theta",
+   false
+  ],
+  "biresp-spiromax": [
+   "BiResp Spiromax",
+   "budesonide;formoterol",
+   false
+  ],
+  "blenrep": [
+   "Blenrep",
+   "belantamab mafodotin",
+   false
+  ],
+  "blincyto": [
+   "Blincyto",
+   "blinatumomab",
+   false
+  ],
+  "blitzima": [
+   "Blitzima",
+   "rituximab",
+   true
+  ],
+  "boey": [
+   "Boey",
+   "trenibotulinumtoxinE",
+   false
+  ],
+  "bomyntra": [
+   "Bomyntra",
+   "denosumab",
+   true
+  ],
+  "bondronat": [
+   "Bondronat",
+   "ibandronic acid",
+   false
+  ],
+  "bonviva": [
+   "Bonviva",
+   "ibandronic acid",
+   false
+  ],
+  "bopediat": [
+   "Bopediat",
+   "furosemide",
+   false
+  ],
+  "bortezomib-accord": [
+   "Bortezomib Accord",
+   "bortezomib",
+   false
+  ],
+  "bortezomib-fresenius-kabi": [
+   "Bortezomib Fresenius Kabi",
+   "bortezomib",
+   false
+  ],
+  "bortezomib-sun": [
+   "Bortezomib Sun",
+   "bortezomib",
+   false
+  ],
+  "bosulif": [
+   "Bosulif",
+   "bosutinib",
+   false
+  ],
+  "braftovi": [
+   "Braftovi",
+   "encorafenib",
+   false
+  ],
+  "bretaris-genuair": [
+   "Bretaris Genuair",
+   "aclidinium bromide",
+   false
+  ],
+  "breyanzi": [
+   "Breyanzi",
+   "lisocabtagene maraleucel",
+   false
+  ],
+  "bridion": [
+   "Bridion",
+   "sugammadex",
+   false
+  ],
+  "brilique": [
+   "Brilique",
+   "ticagrelor",
+   false
+  ],
+  "brimica-genuair": [
+   "Brimica Genuair",
+   "aclidinium;formoterol fumarate dihydrate",
+   false
+  ],
+  "brinavess": [
+   "Brinavess",
+   "vernakalant hydrochloride",
+   false
+  ],
+  "brineura": [
+   "Brineura",
+   "cerliponase alfa",
+   false
+  ],
+  "brinsupri": [
+   "Brinsupri",
+   "Brensocatib",
+   false
+  ],
+  "brintellix": [
+   "Brintellix",
+   "vortioxetine",
+   false
+  ],
+  "briumvi": [
+   "Briumvi",
+   "ublituximab",
+   false
+  ],
+  "briviact-italy-nubriveo": [
+   "Briviact (in Italy: Nubriveo)",
+   "brivaracetam",
+   false
+  ],
+  "bronchitol": [
+   "Bronchitol",
+   "mannitol",
+   false
+  ],
+  "brukinsa": [
+   "Brukinsa",
+   "zanubrutinib",
+   false
+  ],
+  "buccolam": [
+   "Buccolam",
+   "midazolam",
+   false
+  ],
+  "buprenorphine-neuraxpharm": [
+   "Buprenorphine Neuraxpharm",
+   "buprenorphine",
+   false
+  ],
+  "busulfan-fresenius-kabi": [
+   "Busulfan Fresenius Kabi",
+   "busulfan",
+   false
+  ],
+  "buvidal": [
+   "Buvidal",
+   "buprenorphine",
+   false
+  ],
+  "byannl": [
+   "Byannli (previously Paliperidone Janssen-Cilag International)",
+   "paliperidone",
+   false
+  ],
+  "byfavo": [
+   "Byfavo",
+   "remimazolam",
+   false
+  ],
+  "bylvay": [
+   "Bylvay",
+   "odevixibat",
+   false
+  ],
+  "byooviz": [
+   "Byooviz",
+   "ranibizumab",
+   true
+  ],
+  "bysumlog": [
+   "Bysumlog",
+   "insulin lispro",
+   true
+  ],
+  "cabazitaxel-accord": [
+   "Cabazitaxel Accord",
+   "cabazitaxel",
+   false
+  ],
+  "cablivi": [
+   "Cablivi",
+   "caplacizumab",
+   false
+  ],
+  "cabometyx": [
+   "Cabometyx",
+   "cabozantinib",
+   false
+  ],
+  "caelyx-pegylated-liposomal": [
+   "Caelyx pegylated liposomal",
+   "doxorubicin",
+   false
+  ],
+  "calquence": [
+   "Calquence",
+   "acalabrutinib",
+   false
+  ],
+  "camcevi": [
+   "Camcevi",
+   "leuprorelin",
+   false
+  ],
+  "camzyos": [
+   "Camzyos",
+   "mavacamten",
+   false
+  ],
+  "cancidas": [
+   "Cancidas (previously Caspofungin MSD)",
+   "caspofungin",
+   false
+  ],
+  "capecitabine-accord": [
+   "Capecitabine Accord",
+   "capecitabine",
+   false
+  ],
+  "capecitabine-medac": [
+   "Capecitabine Medac",
+   "capecitabine",
+   false
+  ],
+  "capecitabine-teva": [
+   "Capecitabine Teva",
+   "capecitabine",
+   false
+  ],
+  "caprelsa": [
+   "Caprelsa",
+   "vandetanib",
+   false
+  ],
+  "capvaxive": [
+   "Capvaxive",
+   "pneumococcal polysaccharide conjugate vaccine (21-valent)",
+   false
+  ],
+  "carbaglu": [
+   "Carbaglu",
+   "carglumic acid",
+   false
+  ],
+  "carmustine-medac": [
+   "Carmustine medac (previously Carmustine Obvius)",
+   "carmustine",
+   false
+  ],
+  "carvykti": [
+   "Carvykti",
+   "ciltacabtagene autoleucel",
+   false
+  ],
+  "casgevy": [
+   "Casgevy",
+   "exagamglogene autotemcel",
+   false
+  ],
+  "catiolanze": [
+   "Catiolanze",
+   "latanoprost",
+   false
+  ],
+  "cavoley": [
+   "Cavoley",
+   "pegfilgrastim",
+   true
+  ],
+  "cayston": [
+   "Cayston",
+   "aztreonam",
+   false
+  ],
+  "cegfila": [
+   "Cegfila (previously Pegfilgrastim Mundipharma)",
+   "pegfilgrastim",
+   true
+  ],
+  "cejemly": [
+   "Cejemly",
+   "sugemalimab",
+   false
+  ],
+  "cellcept": [
+   "CellCept",
+   "mycophenolate mofetil",
+   false
+  ],
+  "celldemic": [
+   "Celldemic",
+   "zoonotic influenza vaccine (H5N1) (surface antigen, inactivated, adjuvanted, prepared in cell cultures)",
+   false
+  ],
+  "celsentri": [
+   "Celsentri",
+   "maraviroc",
+   false
+  ],
+  "celsunax": [
+   "Celsunax",
+   "ioflupane (123I)",
+   false
+  ],
+  "cenrifki": [
+   "Cenrifki",
+   "tolebrutinib",
+   false
+  ],
+  "ceplene": [
+   "Ceplene",
+   "histamine dihydrochloride",
+   false
+  ],
+  "ceprotin": [
+   "Ceprotin",
+   "human protein C",
+   false
+  ],
+  "cerdelga": [
+   "Cerdelga",
+   "eliglustat",
+   false
+  ],
+  "cerezyme": [
+   "Cerezyme",
+   "imiglucerase",
+   false
+  ],
+  "cervarix": [
+   "Cervarix",
+   "human papillomavirus vaccine [types 16, 18] (recombinant, adjuvanted, adsorbed)",
+   false
+  ],
+  "cetrotide": [
+   "Cetrotide",
+   "cetrorelix",
+   false
+  ],
+  "cevenfacta": [
+   "Cevenfacta",
+   "eptacog beta (activated)",
+   false
+  ],
+  "champix": [
+   "Champix",
+   "varenicline",
+   false
+  ],
+  "chenodeoxycholic-acid-leadiant": [
+   "Chenodeoxycholic acid Leadiant (previously Chenodeoxycholic acid sigma-tau)",
+   "chenodeoxycholic acid",
+   false
+  ],
+  "cholestagel": [
+   "Cholestagel",
+   "colesevelam",
+   false
+  ],
+  "cholib": [
+   "Cholib",
+   "fenofibrate;simvastatin",
+   false
+  ],
+  "cialis": [
+   "Cialis",
+   "tadalafil",
+   false
+  ],
+  "cibinqo": [
+   "Cibinqo",
+   "abrocitinib",
+   false
+  ],
+  "cimzia": [
+   "Cimzia",
+   "certolizumab pegol",
+   false
+  ],
+  "cinacalcet-accordpharma": [
+   "Cinacalcet Accordpharma",
+   "cinacalcet",
+   false
+  ],
+  "cinacalcet-viatris": [
+   "Cinacalcet Viatris (previously Cinacalcet Mylan)",
+   "cinacalcet",
+   false
+  ],
+  "cinqaero": [
+   "Cinqaero",
+   "reslizumab",
+   false
+  ],
+  "cinryze": [
+   "Cinryze",
+   "C1 inhibitor (human)",
+   false
+  ],
+  "circadin": [
+   "Circadin",
+   "melatonin",
+   false
+  ],
+  "clopidogrel-acetylsalicylic-acid-viatris": [
+   "Clopidogrel / Acetylsalicylic acid Viatris (previously Clopidogrel / Acetylsalicylic acid Mylan)",
+   "clopidogrel;acetylsalicylic acid",
+   false
+  ],
+  "clopidogrel-acetylsalicylic-acid-zentiva": [
+   "Clopidogrel/Acetylsalicylic acid Zentiva (previously DuoCover)",
+   "clopidogrel;acetylsalicylic acid",
+   false
+  ],
+  "clopidogrel-bgr": [
+   "Clopidogrel BGR (previously Zylagren)",
+   "clopidogrel",
+   false
+  ],
+  "clopidogrel-hcs": [
+   "Clopidogrel HCS",
+   "clopidogrel",
+   false
+  ],
+  "clopidogrel-krka": [
+   "Clopidogrel Krka",
+   "clopidogrel",
+   false
+  ],
+  "clopidogrel-krka-dd": [
+   "Clopidogrel Krka d.d. (previously Zopya)",
+   "clopidogrel",
+   false
+  ],
+  "clopidogrel-ratiopharm": [
+   "Clopidogrel ratiopharm",
+   "clopidogrel",
+   false
+  ],
+  "clopidogrel-tad": [
+   "Clopidogrel TAD",
+   "clopidogrel",
+   false
+  ],
+  "clopidogrel-taw-pharma": [
+   "Clopidogrel Taw Pharma (previously Clopidogrel Mylan)",
+   "clopidogrel",
+   false
+  ],
+  "clopidogrel-teva-hydrogen-sulphate": [
+   "Clopidogrel Teva (hydrogen sulphate)",
+   "clopidogrel",
+   false
+  ],
+  "clopidogrel-viatris": [
+   "Clopidogrel Viatris (previously Clopidogrel Taw Pharma)",
+   "clopidogrel",
+   false
+  ],
+  "clopidogrel-zentiva": [
+   "Clopidogrel Zentiva (previously Clopidogrel Winthrop)",
+   "clopidogrel",
+   false
+  ],
+  "coagadex": [
+   "Coagadex",
+   "human coagulation factor X",
+   false
+  ],
+  "coaprovel": [
+   "CoAprovel",
+   "irbesartan;hydrochlorothiazide",
+   false
+  ],
+  "colchicine-agepha-pharma": [
+   "Colchicine Agepha Pharma",
+   "colchicine",
+   false
+  ],
+  "colobreathe": [
+   "Colobreathe",
+   "colistimethate sodium",
+   false
+  ],
+  "columvi": [
+   "Columvi",
+   "glofitamab",
+   false
+  ],
+  "combivir": [
+   "Combivir",
+   "lamivudine;zidovudine",
+   false
+  ],
+  "cometriq": [
+   "Cometriq",
+   "cabozantinib",
+   false
+  ],
+  "comirnaty": [
+   "Comirnaty",
+   "COVID-19 mRNA vaccine",
+   false
+  ],
+  "competact": [
+   "Competact",
+   "pioglitazone;metformin",
+   false
+  ],
+  "comtan": [
+   "Comtan",
+   "entacapone",
+   false
+  ],
+  "conbriza": [
+   "Conbriza",
+   "bazedoxifene",
+   false
+  ],
+  "conexxence": [
+   "Conexxence",
+   "denosumab",
+   true
+  ],
+  "constella": [
+   "Constella",
+   "linaclotide",
+   false
+  ],
+  "controloc-control": [
+   "Controloc Control",
+   "pantoprazole",
+   false
+  ],
+  "copalia": [
+   "Copalia",
+   "amlodipine;valsartan",
+   false
+  ],
+  "copalia-hct": [
+   "Copalia HCT",
+   "amlodipine;valsartan;hydrochlorothiazide",
+   false
+  ],
+  "corbilta": [
+   "Corbilta (previously Levodopa/Carbidopa/Entacapone Sandoz)",
+   "levodopa;carbidopa;entacapone",
+   false
+  ],
+  "corlentor": [
+   "Corlentor",
+   "ivabradine",
+   false
+  ],
+  "cosentyx": [
+   "Cosentyx",
+   "secukinumab",
+   false
+  ],
+  "cotellic": [
+   "Cotellic",
+   "cobimetinib",
+   false
+  ],
+  "cresemba": [
+   "Cresemba",
+   "isavuconazole",
+   false
+  ],
+  "crysvita": [
+   "Crysvita",
+   "burosumab",
+   false
+  ],
+  "cubicin": [
+   "Cubicin",
+   "daptomycin",
+   false
+  ],
+  "cufence": [
+   "Cufence",
+   "trientine dihydrochloride",
+   false
+  ],
+  "cuprior": [
+   "Cuprior",
+   "trientine",
+   false
+  ],
+  "cuprymina": [
+   "Cuprymina",
+   "copper (64Cu) chloride",
+   false
+  ],
+  "cyanokit": [
+   "Cyanokit",
+   "hydroxocobalamin",
+   false
+  ],
+  "cymbalta": [
+   "Cymbalta",
+   "duloxetine",
+   false
+  ],
+  "cyramza": [
+   "Cyramza",
+   "ramucirumab",
+   false
+  ],
+  "cystadane": [
+   "Cystadane",
+   "betaine anhydrous",
+   false
+  ],
+  "cystadrops": [
+   "Cystadrops",
+   "mercaptamine",
+   false
+  ],
+  "cystagon": [
+   "Cystagon",
+   "mercaptamine bitartrate",
+   false
+  ],
+  "dabigatran-etexilate-accord": [
+   "Dabigatran Etexilate Accord",
+   "dabigatran etexilate",
+   false
+  ],
+  "dabigatran-etexilate-teva": [
+   "Dabigatran etexilate Teva (previously Dabigatran etexilate Leon Farma)",
+   "dabigatran etexilate",
+   false
+  ],
+  "dacogen": [
+   "Dacogen",
+   "decitabine",
+   false
+  ],
+  "dafiro": [
+   "Dafiro",
+   "amlodipine;valsartan",
+   false
+  ],
+  "dafiro-hct": [
+   "Dafiro HCT",
+   "amlodipine besilate;valsartan;hydrochlorothiazide",
+   false
+  ],
+  "dapagliflozin-viatris": [
+   "Dapagliflozin Viatris",
+   "dapagliflozin",
+   false
+  ],
+  "daptomycin-hospira": [
+   "Daptomycin Hospira",
+   "daptomycin",
+   false
+  ],
+  "darunavir-krka": [
+   "Darunavir Krka",
+   "darunavir",
+   false
+  ],
+  "darunavir-viatris": [
+   "Darunavir Viatris (previously Darunavir Mylan)",
+   "darunavir",
+   false
+  ],
+  "darzalex": [
+   "Darzalex",
+   "daratumumab",
+   false
+  ],
+  "dasatinib-accord-healthcare": [
+   "Dasatinib Accord Healthcare",
+   "dasatinib",
+   false
+  ],
+  "dasselta": [
+   "Dasselta",
+   "desloratadine",
+   false
+  ],
+  "datroway": [
+   "Datroway",
+   "datopotamab deruxtecan",
+   false
+  ],
+  "datscan": [
+   "DaTSCAN",
+   "ioflupane (123l)",
+   false
+  ],
+  "daurismo": [
+   "Daurismo",
+   "glasdegib",
+   false
+  ],
+  "dawnzera": [
+   "Dawnzera",
+   "donidalorsen",
+   false
+  ],
+  "daxas": [
+   "Daxas",
+   "roflumilast",
+   false
+  ],
+  "daybu": [
+   "Daybu",
+   "trofinetide",
+   false
+  ],
+  "dazparda": [
+   "Dazparda",
+   "insulin aspart",
+   true
+  ],
+  "dazublys": [
+   "Dazublys",
+   "trastuzumab",
+   true
+  ],
+  "dectova": [
+   "Dectova",
+   "zanamivir",
+   false
+  ],
+  "deferasirox-accord": [
+   "Deferasirox Accord",
+   "deferasirox",
+   false
+  ],
+  "deferasirox-mylan": [
+   "Deferasirox Mylan",
+   "deferasirox",
+   false
+  ],
+  "deferiprone-lipomed": [
+   "Deferiprone Lipomed",
+   "deferiprone",
+   false
+  ],
+  "defitelio": [
+   "Defitelio",
+   "defibrotide",
+   false
+  ],
+  "degarelix-accord": [
+   "Degarelix Accord",
+   "degarelix",
+   false
+  ],
+  "degevma": [
+   "Degevma",
+   "denosumab",
+   true
+  ],
+  "delstrigo": [
+   "Delstrigo",
+   "doravirine;lamivudine;tenofovir disoproxil",
+   false
+  ],
+  "deltyba": [
+   "Deltyba",
+   "delamanid",
+   false
+  ],
+  "denbrayce": [
+   "Denbrayce",
+   "denosumab",
+   true
+  ],
+  "denosumab-ascend": [
+   "Denosumab Ascend",
+   "denosumab",
+   true
+  ],
+  "deqsiga": [
+   "Deqsiga",
+   "human normal immunoglobulin",
+   false
+  ],
+  "descovy": [
+   "Descovy",
+   "emtricitabine;tenofovir alafenamide",
+   false
+  ],
+  "desloratadine-actavis": [
+   "Desloratadine Actavis",
+   "desloratadine",
+   false
+  ],
+  "desloratadine-ratiopharm": [
+   "Desloratadine ratiopharm",
+   "desloratadine",
+   false
+  ],
+  "desloratadine-teva": [
+   "Desloratadine Teva",
+   "desloratadine",
+   false
+  ],
+  "dexdor": [
+   "Dexdor",
+   "dexmedetomidine",
+   false
+  ],
+  "diacomit": [
+   "Diacomit",
+   "stiripentol",
+   false
+  ],
+  "dificlir": [
+   "Dificlir",
+   "fidaxomicin",
+   false
+  ],
+  "dimethyl-fumarate-accord": [
+   "Dimethyl fumarate Accord",
+   "dimethyl fumarate",
+   false
+  ],
+  "dimethyl-fumarate-mylan": [
+   "Dimethyl fumarate Mylan",
+   "dimethyl fumarate",
+   false
+  ],
+  "dimethyl-fumarate-neuraxpharm": [
+   "Dimethyl fumarate Neuraxpharm",
+   "dimethyl fumarate",
+   false
+  ],
+  "docetaxel-accord": [
+   "Docetaxel Accord",
+   "docetaxel",
+   false
+  ],
+  "docetaxel-kabi": [
+   "Docetaxel Kabi",
+   "docetaxel",
+   false
+  ],
+  "doptelet": [
+   "Doptelet",
+   "avatrombopag",
+   false
+  ],
+  "dovato": [
+   "Dovato",
+   "dolutegravir;lamivudine",
+   false
+  ],
+  "dovprela": [
+   "Dovprela (previously Pretomanid FGK)",
+   "pretomanid",
+   false
+  ],
+  "drovelis": [
+   "Drovelis",
+   "estetrol;drospirenone",
+   false
+  ],
+  "duaklir-genuair": [
+   "Duaklir Genuair",
+   "aclidinium bromide;formoterol",
+   false
+  ],
+  "duavive": [
+   "Duavive",
+   "oestrogens conjugated;bazedoxifene",
+   false
+  ],
+  "dukoral": [
+   "Dukoral",
+   "cholera vaccine (inactivated, oral)",
+   false
+  ],
+  "duloxetine-lilly": [
+   "Duloxetine Lilly",
+   "duloxetine",
+   false
+  ],
+  "duloxetine-viatris": [
+   "Duloxetine Viatris (previously Duloxetine Mylan)",
+   "duloxetine",
+   false
+  ],
+  "duloxetine-zentiva": [
+   "Duloxetine Zentiva",
+   "duloxetine",
+   false
+  ],
+  "duoplavin": [
+   "DuoPlavin",
+   "clopidogrel;acetylsalicylic acid",
+   false
+  ],
+  "duoresp-spiromax": [
+   "DuoResp Spiromax",
+   "budesonide;formoterol",
+   false
+  ],
+  "duotrav": [
+   "DuoTrav",
+   "travoprost;timolol",
+   false
+  ],
+  "dupixent": [
+   "Dupixent",
+   "dupilumab",
+   false
+  ],
+  "duvyzat": [
+   "Duvyzat",
+   "givinostat",
+   false
+  ],
+  "dynastat": [
+   "Dynastat",
+   "parecoxib",
+   false
+  ],
+  "dyrupeg": [
+   "Dyrupeg",
+   "pegfilgrastim",
+   true
+  ],
+  "dzuveo": [
+   "Dzuveo",
+   "sufentanil",
+   false
+  ],
+  "ebglyss": [
+   "Ebglyss",
+   "lebrikizumab",
+   false
+  ],
+  "ebilfumin": [
+   "Ebilfumin",
+   "oseltamivir",
+   false
+  ],
+  "ebixa": [
+   "Ebixa",
+   "memantine",
+   false
+  ],
+  "ebvallo": [
+   "Ebvallo",
+   "tabelecleucel",
+   false
+  ],
+  "ebymect": [
+   "Ebymect",
+   "dapagliflozin;metformin",
+   false
+  ],
+  "ecalta": [
+   "Ecalta",
+   "anidulafungin",
+   false
+  ],
+  "ecansya": [
+   "Ecansya (previously Capecitabine Krka)",
+   "capecitabine",
+   false
+  ],
+  "edarbi": [
+   "Edarbi",
+   "azilsartan medoxomil",
+   false
+  ],
+  "edistride": [
+   "Edistride",
+   "dapagliflozin",
+   false
+  ],
+  "edurant": [
+   "Edurant",
+   "rilpivirine",
+   false
+  ],
+  "efavirenz-emtricitabine-tenofovir-disoproxil-krka": [
+   "Efavirenz/Emtricitabine/Tenofovir disoproxil Krka",
+   "efavirenz;emtricitabine;tenofovir disoproxil",
+   false
+  ],
+  "efavirenz-emtricitabine-tenofovir-disoproxil-mylan": [
+   "Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan",
+   "efavirenz;emtricitabine;tenofovir disoproxil",
+   false
+  ],
+  "efavirenz-emtricitabine-tenofovir-disoproxil-zentiva": [
+   "Efavirenz/Emtricitabine/Tenofovir disoproxil Zentiva",
+   "efavirenz;emtricitabine;tenofovir disoproxil",
+   false
+  ],
+  "efavirenz-teva": [
+   "Efavirenz Teva",
+   "efavirenz",
+   false
+  ],
+  "effentora": [
+   "Effentora",
+   "fentanyl",
+   false
+  ],
+  "efficib": [
+   "Efficib",
+   "sitagliptin;metformin",
+   false
+  ],
+  "efient": [
+   "Efient",
+   "prasugrel",
+   false
+  ],
+  "efmody": [
+   "Efmody",
+   "hydrocortisone",
+   false
+  ],
+  "eiyzey": [
+   "Eiyzey",
+   "aflibercept",
+   true
+  ],
+  "eklira-genuair": [
+   "Eklira Genuair",
+   "aclidinium bromide",
+   false
+  ],
+  "ekterly": [
+   "Ekterly",
+   "sebetralstat",
+   false
+  ],
+  "eladynos": [
+   "Eladynos",
+   "abaloparatide",
+   false
+  ],
+  "elahere": [
+   "Elahere",
+   "mirvetuximab soravtansine",
+   false
+  ],
+  "elaprase": [
+   "Elaprase",
+   "idursulfase",
+   false
+  ],
+  "elebrato-ellipta": [
+   "Elebrato Ellipta",
+   "fluticasone furoate;umeclidinium;vilanterol",
+   false
+  ],
+  "elfabrio": [
+   "Elfabrio",
+   "pegunigalsidase alfa",
+   false
+  ],
+  "eliquis": [
+   "Eliquis",
+   "apixaban",
+   false
+  ],
+  "ellaone": [
+   "ellaOne",
+   "ulipristal acetate",
+   false
+  ],
+  "elmiron": [
+   "Elmiron",
+   "pentosan polysulfate sodium",
+   false
+  ],
+  "elocta": [
+   "Elocta",
+   "efmoroctocog alfa",
+   false
+  ],
+  "elonva": [
+   "Elonva",
+   "corifollitropin alfa",
+   false
+  ],
+  "elrexfio": [
+   "Elrexfio",
+   "elranatamab",
+   false
+  ],
+  "eltrombopag-accord": [
+   "Eltrombopag Accord",
+   "eltrombopag",
+   false
+  ],
+  "eltrombopag-viatris": [
+   "Eltrombopag Viatris",
+   "eltrombopag",
+   false
+  ],
+  "elucirem": [
+   "Elucirem",
+   "gadopiclenol",
+   false
+  ],
+  "elzonris": [
+   "Elzonris",
+   "tagraxofusp",
+   false
+  ],
+  "emadine": [
+   "Emadine",
+   "emedastine",
+   false
+  ],
+  "emblaveo": [
+   "Emblaveo",
+   "aztreonam;avibactam",
+   false
+  ],
+  "emcitate": [
+   "Emcitate",
+   "tiratricol",
+   false
+  ],
+  "emend": [
+   "Emend",
+   "aprepitant",
+   false
+  ],
+  "emgality": [
+   "Emgality",
+   "galcanezumab",
+   false
+  ],
+  "empliciti": [
+   "Empliciti",
+   "elotuzumab",
+   false
+  ],
+  "emselex": [
+   "Emselex",
+   "darifenacin hydrobromide",
+   false
+  ],
+  "emtricitabine-rilpivirine-tenofovir-alafenamide-viatris": [
+   "Emtricitabine / Rilpivirine / Tenofovir Alafenamide Viatris",
+   "emtricitabine;rilpivirine;tenofovir alafenamide",
+   false
+  ],
+  "emtricitabine-tenofovir-alafenamide-viatris": [
+   "Emtricitabine / Tenofovir alafenamide Viatris",
+   "emtricitabine;tenofovir alafenamide",
+   false
+  ],
+  "emtricitabine-tenofovir-disoproxil-krka": [
+   "Emtricitabine/Tenofovir disoproxil Krka",
+   "emtricitabine;tenofovir disoproxil",
+   false
+  ],
+  "emtricitabine-tenofovir-disoproxil-krka-dd": [
+   "Emtricitabine/Tenofovir disoproxil Krka d.d.",
+   "emtricitabine;tenofovir disoproxil",
+   false
+  ],
+  "emtricitabine-tenofovir-disoproxil-mylan": [
+   "Emtricitabine/Tenofovir disoproxil Mylan",
+   "emtricitabine;tenofovir disoproxil",
+   false
+  ],
+  "emtricitabine-tenofovir-disoproxil-zentiva": [
+   "Emtricitabine/Tenofovir disoproxil Zentiva",
+   "emtricitabine;tenofovir disoproxil",
+   false
+  ],
+  "emtriva": [
+   "Emtriva",
+   "emtricitabine",
+   false
+  ],
+  "enbrel": [
+   "Enbrel",
+   "etanercept",
+   false
+  ],
+  "endolucinbeta": [
+   "EndolucinBeta",
+   "lutetium (177Lu) chloride",
+   false
+  ],
+  "enerzair-breezhaler": [
+   "Enerzair Breezhaler",
+   "indacaterol;glycopyrronium bromide;mometasone",
+   false
+  ],
+  "enflonsia": [
+   "Enflonsia",
+   "clesrovimab",
+   false
+  ],
+  "enhertu": [
+   "Enhertu",
+   "trastuzumab deruxtecan",
+   false
+  ],
+  "enjaymo": [
+   "Enjaymo",
+   "sutimlimab",
+   false
+  ],
+  "enrylaze": [
+   "Enrylaze",
+   "crisantaspase",
+   false
+  ],
+  "enspryng": [
+   "Enspryng",
+   "satralizumab",
+   false
+  ],
+  "entacapone-teva": [
+   "Entacapone Teva",
+   "entacapone",
+   false
+  ],
+  "entecavir-accord": [
+   "Entecavir Accord",
+   "entecavir",
+   false
+  ],
+  "entecavir-viatris": [
+   "Entecavir Viatris (previously Entecavir Mylan)",
+   "entecavir",
+   false
+  ],
+  "entresto": [
+   "Entresto",
+   "sacubitril;valsartan",
+   false
+  ],
+  "entyvio": [
+   "Entyvio",
+   "vedolizumab",
+   false
+  ],
+  "envarsus": [
+   "Envarsus",
+   "tacrolimus",
+   false
+  ],
+  "enwylma": [
+   "Enwylma",
+   "denosumab",
+   true
+  ],
+  "enyglid": [
+   "Enyglid",
+   "repaglinide",
+   false
+  ],
+  "enzalutamide-accordpharma": [
+   "Enzalutamide Accordpharma",
+   "enzalutamide",
+   false
+  ],
+  "enzalutamide-viatris": [
+   "Enzalutamide Viatris",
+   "enzalutamide",
+   false
+  ],
+  "epclusa": [
+   "Epclusa",
+   "sofosbuvir;velpatasvir",
+   false
+  ],
+  "epidyolex": [
+   "Epidyolex",
+   "cannabidiol",
+   false
+  ],
+  "epivir": [
+   "Epivir",
+   "lamivudine",
+   false
+  ],
+  "epoetin-alfa-hexal": [
+   "Epoetin Alfa Hexal",
+   "epoetin alfa",
+   true
+  ],
+  "eporatio": [
+   "Eporatio",
+   "epoetin theta",
+   false
+  ],
+  "epruvy": [
+   "Epruvy (previously Ranibizumab Midas)",
+   "ranibizumab",
+   true
+  ],
+  "eptifibatide-accord": [
+   "Eptifibatide Accord",
+   "eptifibatide",
+   false
+  ],
+  "epysqli": [
+   "Epysqli",
+   "eculizumab",
+   true
+  ],
+  "erbitux": [
+   "Erbitux",
+   "cetuximab",
+   false
+  ],
+  "erelzi": [
+   "Erelzi",
+   "etanercept",
+   true
+  ],
+  "eribulin-baxter": [
+   "Eribulin Baxter",
+   "eribulin",
+   false
+  ],
+  "erivedge": [
+   "Erivedge",
+   "vismodegib",
+   false
+  ],
+  "erleada": [
+   "Erleada",
+   "apalutamide",
+   false
+  ],
+  "ertapenem-sun": [
+   "Ertapenem SUN",
+   "ertapenem",
+   false
+  ],
+  "ervebo": [
+   "Ervebo",
+   "Ebola Zaire vaccine (rVSV∆G-ZEBOV-GP, live)",
+   false
+  ],
+  "esbriet": [
+   "Esbriet",
+   "pirfenidone",
+   false
+  ],
+  "esperoct": [
+   "Esperoct",
+   "turoctocog alfa pegol",
+   false
+  ],
+  "etcamah": [
+   "Etcamah",
+   "camizestrant",
+   false
+  ],
+  "eucreas": [
+   "Eucreas",
+   "vildagliptin;metformin",
+   false
+  ],
+  "eurartesim": [
+   "Eurartesim",
+   "piperaquine tetraphosphate;artenimol",
+   false
+  ],
+  "eurneffy": [
+   "Eurneffy",
+   "epinephrine",
+   false
+  ],
+  "evenity": [
+   "Evenity",
+   "romosozumab",
+   false
+  ],
+  "evfraxy": [
+   "Evfraxy",
+   "denosumab",
+   true
+  ],
+  "eviplera": [
+   "Eviplera",
+   "emtricitabine;rilpivirine;tenofovir disoproxil",
+   false
+  ],
+  "evista": [
+   "Evista",
+   "raloxifene",
+   false
+  ],
+  "evkeeza": [
+   "Evkeeza",
+   "evinacumab",
+   false
+  ],
+  "evlarco": [
+   "Evlarco",
+   "obicetrapib;ezetimibe",
+   false
+  ],
+  "evoltra": [
+   "Evoltra",
+   "clofarabine",
+   false
+  ],
+  "evotaz": [
+   "Evotaz",
+   "atazanavir;cobicistat",
+   false
+  ],
+  "evra": [
+   "Evra",
+   "norelgestromin;ethinyl estradiol",
+   false
+  ],
+  "evrenzo": [
+   "Evrenzo",
+   "roxadustat",
+   false
+  ],
+  "evrysdi": [
+   "Evrysdi",
+   "risdiplam",
+   false
+  ],
+  "exblifep": [
+   "Exblifep",
+   "cefepime;enmetazobactam",
+   false
+  ],
+  "exdensur": [
+   "Exdensur",
+   "depemokimab",
+   false
+  ],
+  "exelon": [
+   "Exelon",
+   "rivastigmine",
+   false
+  ],
+  "exforge": [
+   "Exforge",
+   "amlodipine;valsartan",
+   false
+  ],
+  "exforge-hct": [
+   "Exforge HCT",
+   "amlodipine besilate;valsartan;hydrochlorothiazide",
+   false
+  ],
+  "exjade": [
+   "Exjade",
+   "deferasirox",
+   false
+  ],
+  "exparel-liposomal": [
+   "Exparel liposomal",
+   "bupivacaine",
+   false
+  ],
+  "eydenzelt": [
+   "Eydenzelt",
+   "aflibercept",
+   true
+  ],
+  "eylea": [
+   "Eylea",
+   "aflibercept",
+   false
+  ],
+  "eyluxvi": [
+   "Eyluxvi",
+   "aflibercept",
+   true
+  ],
+  "ezmekly": [
+   "Ezmekly",
+   "mirdametinib",
+   false
+  ],
+  "fabhalta": [
+   "Fabhalta",
+   "iptacopan",
+   false
+  ],
+  "fabrazyme": [
+   "Fabrazyme",
+   "agalsidase beta",
+   false
+  ],
+  "fampridine-accord": [
+   "Fampridine Accord",
+   "fampridine",
+   false
+  ],
+  "fampyra": [
+   "Fampyra",
+   "fampridine",
+   false
+  ],
+  "fareston": [
+   "Fareston",
+   "toremifene",
+   false
+  ],
+  "farydak": [
+   "Farydak",
+   "panobinostat",
+   false
+  ],
+  "fasenra": [
+   "Fasenra",
+   "benralizumab",
+   false
+  ],
+  "faslodex": [
+   "Faslodex",
+   "fulvestrant",
+   false
+  ],
+  "fasturtec": [
+   "Fasturtec",
+   "rasburicase",
+   false
+  ],
+  "febuxostat-krka": [
+   "Febuxostat Krka",
+   "febuxostat",
+   false
+  ],
+  "febuxostat-viatris": [
+   "Febuxostat Viatris (previously Febuxostat Mylan)",
+   "febuxostat",
+   false
+  ],
+  "fendrix": [
+   "Fendrix",
+   "hepatitis B (rDNA) vaccine (adjuvanted, adsorbed)",
+   false
+  ],
+  "feraccru": [
+   "Feraccru",
+   "ferric maltol",
+   false
+  ],
+  "ferriprox": [
+   "Ferriprox",
+   "deferiprone",
+   false
+  ],
+  "fetcroja": [
+   "Fetcroja",
+   "cefiderocol",
+   false
+  ],
+  "fiasp": [
+   "Fiasp",
+   "insulin aspart",
+   false
+  ],
+  "filgrastim-hexal": [
+   "Filgrastim Hexal",
+   "filgrastim",
+   true
+  ],
+  "filspari": [
+   "Filspari",
+   "sparsentan",
+   false
+  ],
+  "filsuvez": [
+   "Filsuvez",
+   "birch bark extract",
+   false
+  ],
+  "fingolimod-accord": [
+   "Fingolimod Accord",
+   "fingolimod",
+   false
+  ],
+  "fingolimod-mylan": [
+   "Fingolimod Mylan",
+   "fingolimod",
+   false
+  ],
+  "finlee": [
+   "Finlee",
+   "dabrafenib",
+   false
+  ],
+  "fintepla": [
+   "Fintepla",
+   "fenfluramine",
+   false
+  ],
+  "firazyr": [
+   "Firazyr",
+   "icatibant",
+   false
+  ],
+  "firdapse": [
+   "Firdapse (previously Zenas)",
+   "amifampridine",
+   false
+  ],
+  "firmagon": [
+   "Firmagon",
+   "degarelix",
+   false
+  ],
+  "flebogamma-dif": [
+   "Flebogamma DIF (previously Flebogammadif)",
+   "human normal immunoglobulin",
+   false
+  ],
+  "flixabi": [
+   "Flixabi",
+   "infliximab",
+   true
+  ],
+  "fluad": [
+   "Fluad",
+   "influenza vaccine (surface antigen, inactivated, adjuvanted)",
+   false
+  ],
+  "flucelvax": [
+   "Flucelvax",
+   "influenza vaccine (surface antigen, inactivated, prepared in cell cultures)",
+   false
+  ],
+  "fluenz": [
+   "Fluenz",
+   "influenza vaccine (live attenuated, nasal)",
+   false
+  ],
+  "foclivia": [
+   "Foclivia",
+   "pandemic influenza vaccine (H5N1) (surface antigen, inactivated, adjuvanted)",
+   false
+  ],
+  "forsteo": [
+   "Forsteo",
+   "teriparatide",
+   false
+  ],
+  "fortacin": [
+   "Fortacin",
+   "lidocaine;prilocaine",
+   false
+  ],
+  "forxiga": [
+   "Forxiga",
+   "dapagliflozin",
+   false
+  ],
+  "fosavance": [
+   "Fosavance",
+   "alendronic acid;colecalciferol",
+   false
+  ],
+  "foscan": [
+   "Foscan",
+   "temoporfin",
+   false
+  ],
+  "fotivda": [
+   "Fotivda",
+   "tivozanib hydrochloride monohydrate",
+   false
+  ],
+  "fovlussea": [
+   "Fovlussea",
+   "ranibizumab",
+   true
+  ],
+  "frehemgo": [
+   "Frehemgo",
+   "denecimig",
+   false
+  ],
+  "fruzaqla": [
+   "Fruzaqla",
+   "fruquintinib",
+   false
+  ],
+  "fubelv": [
+   "Fubelv",
+   "etanercept",
+   true
+  ],
+  "fulphila": [
+   "Fulphila",
+   "pegfilgrastim",
+   true
+  ],
+  "fulvestrant-mylan": [
+   "Fulvestrant Mylan",
+   "fulvestrant",
+   false
+  ],
+  "fuzeon": [
+   "Fuzeon",
+   "enfuvirtide",
+   false
+  ],
+  "fycompa": [
+   "Fycompa",
+   "perampanel",
+   false
+  ],
+  "fylrevy": [
+   "Fylrevy",
+   "estetrol",
+   false
+  ],
+  "fymskina": [
+   "Fymskina",
+   "ustekinumab",
+   true
+  ],
+  "galafold": [
+   "Galafold",
+   "migalastat",
+   false
+  ],
+  "galenvita": [
+   "GalenVita",
+   "germanium (68Ge) chloride;gallium (68Ga) chloride",
+   false
+  ],
+  "galliapharm": [
+   "GalliaPharm",
+   "gallium (68Ga) chloride;germanium (68Ge) chloride",
+   false
+  ],
+  "galvus": [
+   "Galvus",
+   "vildagliptin",
+   false
+  ],
+  "ganfort": [
+   "Ganfort",
+   "bimatoprost;timolol",
+   false
+  ],
+  "ganirelix-gedeon-richter": [
+   "Ganirelix Gedeon Richter",
+   "ganirelix",
+   false
+  ],
+  "gardasil": [
+   "Gardasil",
+   "human papillomavirus vaccine [types 6, 11, 16, 18] (recombinant, adsorbed)",
+   false
+  ],
+  "gardasil-9": [
+   "Gardasil 9",
+   "human papillomavirus 9-valent vaccine (recombinant, adsorbed)",
+   false
+  ],
+  "gazyvaro": [
+   "Gazyvaro",
+   "obinutuzumab",
+   false
+  ],
+  "gencebok": [
+   "Gencebok",
+   "caffeine citrate",
+   false
+  ],
+  "genvoya": [
+   "Genvoya",
+   "elvitegravir;cobicistat;emtricitabine;tenofovir alafenamide",
+   false
+  ],
+  "gevalka": [
+   "Gevalka",
+   "ensartinib",
+   false
+  ],
+  "ghryvelin": [
+   "Ghryvelin (previously Macimorelin Aeterna Zentaris)",
+   "macimorelin",
+   false
+  ],
+  "giapreza": [
+   "Giapreza",
+   "angiotensin II",
+   false
+  ],
+  "gilenya": [
+   "Gilenya",
+   "fingolimod",
+   false
+  ],
+  "giotrif": [
+   "Giotrif",
+   "afatinib",
+   false
+  ],
+  "givlaari": [
+   "Givlaari",
+   "givosiran",
+   false
+  ],
+  "gliolan": [
+   "Gliolan",
+   "5-aminolevulinic acid hydrochloride",
+   false
+  ],
+  "glivec": [
+   "Glivec",
+   "imatinib",
+   false
+  ],
+  "glyxambi": [
+   "Glyxambi",
+   "empagliflozin;linagliptin",
+   false
+  ],
+  "gobivaz": [
+   "Gobivaz",
+   "golimumab",
+   true
+  ],
+  "gohibic": [
+   "Gohibic",
+   "vilobelimab",
+   false
+  ],
+  "gonal-f": [
+   "GONAL-f",
+   "follitropin alfa",
+   false
+  ],
+  "goresp-digihaler": [
+   "GoResp Digihaler (previously Budesonide/Formoterol Teva Pharma B.V.)",
+   "budesonide;formoterol fumarate dihydrate",
+   false
+  ],
+  "gotenfia": [
+   "Gotenfia",
+   "golimumab",
+   true
+  ],
+  "granpidam": [
+   "Granpidam",
+   "sildenafil",
+   false
+  ],
+  "grasustek": [
+   "Grasustek",
+   "pegfilgrastim",
+   true
+  ],
+  "grepid": [
+   "Grepid",
+   "clopidogrel",
+   false
+  ],
+  "halaven": [
+   "Halaven",
+   "eribulin",
+   false
+  ],
+  "harvoni": [
+   "Harvoni",
+   "ledispavir;sofosbuvir",
+   false
+  ],
+  "hbvaxpro": [
+   "HBVaxPro",
+   "hepatitis B vaccine (recombinant DNA)",
+   false
+  ],
+  "hefiya": [
+   "Hefiya",
+   "adalimumab",
+   true
+  ],
+  "helicobacter-test-infai": [
+   "Helicobacter Test INFAI",
+   "13C-urea",
+   false
+  ],
+  "hemangiol": [
+   "Hemangiol",
+   "propranolol",
+   false
+  ],
+  "hemgenix": [
+   "Hemgenix",
+   "etranacogene dezaparvovec",
+   false
+  ],
+  "hemlibra": [
+   "Hemlibra",
+   "emicizumab",
+   false
+  ],
+  "hepcludex": [
+   "Hepcludex",
+   "bulevirtide",
+   false
+  ],
+  "heplisav-b": [
+   "Heplisav B",
+   "hepatitis B surface antigen",
+   false
+  ],
+  "herceptin": [
+   "Herceptin",
+   "trastuzumab",
+   false
+  ],
+  "herwenda": [
+   "Herwenda",
+   "trastuzumab",
+   true
+  ],
+  "herzuma": [
+   "Herzuma",
+   "trastuzumab",
+   true
+  ],
+  "hetlioz": [
+   "Hetlioz",
+   "tasimelteon",
+   false
+  ],
+  "hetronifly": [
+   "Hetronifly",
+   "serplulimab",
+   false
+  ],
+  "hexacima": [
+   "Hexacima",
+   "diphtheria, tetanus, pertussis (acellular, component), hepatitis B (rDNA), poliomyelitis (inactivated) and Haemophilus influenzae type b conjugate vaccine (adsorbed)",
+   false
+  ],
+  "hexyon": [
+   "Hexyon",
+   "diphtheria, tetanus, pertussis (acellular, component), hepatitis B (rDNA), poliomyelitis (inactivated) and Haemophilus influenzae type b conjugate vaccine (adsorbed)",
+   false
+  ],
+  "hizentra": [
+   "Hizentra",
+   "human normal immunoglobulin (SCIg)",
+   false
+  ],
+  "holoclar": [
+   "Holoclar",
+   "ex vivo expanded autologous human corneal epithelial cells containing stem cells",
+   false
+  ],
+  "hopledo": [
+   "Hopledo",
+   "levodopa;carbidopa",
+   false
+  ],
+  "hukyndra": [
+   "Hukyndra",
+   "adalimumab",
+   true
+  ],
+  "hulio": [
+   "Hulio",
+   "adalimumab",
+   true
+  ],
+  "humalog": [
+   "Humalog",
+   "insulin lispro",
+   false
+  ],
+  "humira": [
+   "Humira",
+   "adalimumab",
+   false
+  ],
+  "hycamtin": [
+   "Hycamtin",
+   "topotecan",
+   false
+  ],
+  "hyftor": [
+   "Hyftor",
+   "sirolimus",
+   false
+  ],
+  "hympavzi": [
+   "Hympavzi",
+   "marstacimab",
+   false
+  ],
+  "hyqvia": [
+   "HyQvia",
+   "human normal immunoglobulin",
+   false
+  ],
+  "hyrimoz": [
+   "Hyrimoz",
+   "adalimumab",
+   true
+  ],
+  "iasibon": [
+   "Iasibon",
+   "ibandronic acid",
+   false
+  ],
+  "ibandronic-acid-accord": [
+   "Ibandronic acid Accord",
+   "ibandronic acid",
+   false
+  ],
+  "ibandronic-acid-teva": [
+   "Ibandronic Acid Teva",
+   "ibandronic acid",
+   false
+  ],
+  "ibrance": [
+   "Ibrance",
+   "palbociclib",
+   false
+  ],
+  "icandra": [
+   "Icandra (previously Vildagliptin / metformin hydrochloride Novartis)",
+   "vildagliptin;metformin",
+   false
+  ],
+  "icatibant-accord": [
+   "Icatibant Accord",
+   "icatibant",
+   false
+  ],
+  "iclusig": [
+   "Iclusig",
+   "ponatinib",
+   false
+  ],
+  "icotyde": [
+   "Icotyde",
+   "icotrokinra hydrochloride",
+   false
+  ],
+  "idacio": [
+   "Idacio",
+   "adalimumab",
+   true
+  ],
+  "idefirix": [
+   "Idefirix",
+   "imlifidase",
+   false
+  ],
+  "idelvion": [
+   "Idelvion",
+   "albutrepenonacog alfa",
+   false
+  ],
+  "ifirmacombi": [
+   "Ifirmacombi",
+   "irbesartan;hydrochlorothiazide",
+   false
+  ],
+  "ifirmasta": [
+   "Ifirmasta (previously Irbesartan Krka)",
+   "irbesartan",
+   false
+  ],
+  "ikervis": [
+   "Ikervis",
+   "ciclosporin",
+   false
+  ],
+  "ilaris": [
+   "Ilaris",
+   "canakinumab",
+   false
+  ],
+  "ilumetri": [
+   "Ilumetri",
+   "tildrakizumab",
+   false
+  ],
+  "ilumira": [
+   "Ilumira",
+   "lutetium (177Lu) chloride",
+   false
+  ],
+  "imaavy": [
+   "Imaavy",
+   "nipocalimab",
+   false
+  ],
+  "imatinib-accord": [
+   "Imatinib Accord",
+   "imatinib",
+   false
+  ],
+  "imatinib-teva": [
+   "Imatinib Teva",
+   "imatinib",
+   false
+  ],
+  "imbruvica": [
+   "Imbruvica",
+   "ibrutinib",
+   false
+  ],
+  "imcivree": [
+   "Imcivree",
+   "setmelanotide",
+   false
+  ],
+  "imdylltra": [
+   "Imdylltra",
+   "tarlatamab",
+   false
+  ],
+  "imfinzi": [
+   "Imfinzi",
+   "durvalumab",
+   false
+  ],
+  "imjudo": [
+   "Imjudo",
+   "tremelimumab",
+   false
+  ],
+  "imlygic": [
+   "Imlygic",
+   "talimogene laherparepvec",
+   false
+  ],
+  "imnovid": [
+   "Imnovid (previously Pomalidomide Celgene)",
+   "pomalidomide",
+   false
+  ],
+  "imraldi": [
+   "Imraldi",
+   "adalimumab",
+   true
+  ],
+  "imreplys": [
+   "Imreplys",
+   "sargramostim",
+   false
+  ],
+  "imuldosa": [
+   "Imuldosa",
+   "ustekinumab",
+   true
+  ],
+  "imvanex": [
+   "Imvanex",
+   "smallpox and monkeypox vaccine (Live Modified Vaccinia Virus Ankara)",
+   false
+  ],
+  "inaqovi": [
+   "Inaqovi",
+   "cedazuridine;decitabine",
+   false
+  ],
+  "inbrija": [
+   "Inbrija",
+   "levodopa",
+   false
+  ],
+  "incellipan": [
+   "Incellipan",
+   "pandemic influenza vaccine (H5N1) (surface antigen, inactivated, adjuvanted, prepared in cell cultures)",
+   false
+  ],
+  "increlex": [
+   "Increlex",
+   "mecasermin",
+   false
+  ],
+  "incresync": [
+   "Incresync",
+   "alogliptin;pioglitazone",
+   false
+  ],
+  "incruse-ellipta": [
+   "Incruse Ellipta (previously Incruse)",
+   "umeclidinium bromide",
+   false
+  ],
+  "inductos": [
+   "Inductos",
+   "dibotermin alfa",
+   false
+  ],
+  "infanrix-hexa": [
+   "Infanrix Hexa",
+   "diphtheria (D), tetanus (T), pertussis (acellular, component) (Pa), hepatitis B (rDNA) (HBV), poliomyelitis (inactivated) (IPV) and Haemophilus influenzae type-b (Hib) conjugate vaccine (adsorbed)",
+   false
+  ],
+  "inhixa": [
+   "Inhixa",
+   "enoxaparin sodium",
+   true
+  ],
+  "inijaq": [
+   "Inijaq",
+   "tofacitinib",
+   false
+  ],
+  "inluriyo": [
+   "Inluriyo",
+   "imlunestrant",
+   false
+  ],
+  "inlyta": [
+   "Inlyta",
+   "axitinib",
+   false
+  ],
+  "inomax": [
+   "INOmax",
+   "nitric oxide",
+   false
+  ],
+  "inovelon": [
+   "Inovelon",
+   "rufinamide",
+   false
+  ],
+  "inrebic": [
+   "Inrebic",
+   "fedratinib",
+   false
+  ],
+  "instanyl": [
+   "Instanyl",
+   "fentanyl",
+   false
+  ],
+  "insulatard": [
+   "Insulatard",
+   "insulin human (rDNA)",
+   false
+  ],
+  "insulin-aspart-sanofi": [
+   "Insulin aspart Sanofi",
+   "insulin aspart",
+   true
+  ],
+  "insulin-lispro-sanofi": [
+   "Insulin lispro Sanofi",
+   "insulin lispro",
+   true
+  ],
+  "insuman": [
+   "Insuman",
+   "insulin human",
+   false
+  ],
+  "intelence": [
+   "Intelence",
+   "etravirine",
+   false
+  ],
+  "intrarosa": [
+   "Intrarosa",
+   "prasterone",
+   false
+  ],
+  "intuniv": [
+   "Intuniv",
+   "guanfacine",
+   false
+  ],
+  "invanz": [
+   "Invanz",
+   "ertapenem",
+   false
+  ],
+  "invega": [
+   "Invega",
+   "paliperidone",
+   false
+  ],
+  "invokana": [
+   "Invokana",
+   "canagliflozin",
+   false
+  ],
+  "iqirvo": [
+   "Iqirvo",
+   "elafibranor",
+   false
+  ],
+  "irbesartan-hydrochlorothiazide-teva": [
+   "Irbesartan/Hydrochlorothiazide Teva",
+   "irbesartan;hydrochlorothiazide",
+   false
+  ],
+  "irbesartan-hydrochlorothiazide-zentiva": [
+   "Irbesartan Hydrochlorothiazide Zentiva (previously Irbesartan Hydrochlorothiazide Winthrop)",
+   "irbesartan;hydrochlorothiazide",
+   false
+  ],
+  "irbesartan-teva": [
+   "Irbesartan Teva",
+   "irbesartan",
+   false
+  ],
+  "irbesartan-zentiva": [
+   "Irbesartan Zentiva (previously Irbesartan Winthrop)",
+   "irbesartan",
+   false
+  ],
+  "iressa": [
+   "Iressa",
+   "gefitinib",
+   false
+  ],
+  "iscover": [
+   "Iscover",
+   "clopidogrel",
+   false
+  ],
+  "isentress": [
+   "Isentress",
+   "raltegravir",
+   false
+  ],
+  "isturisa": [
+   "Isturisa",
+   "osilodrostat",
+   false
+  ],
+  "itovebi": [
+   "Itovebi",
+   "inavolisib",
+   false
+  ],
+  "ituxredi": [
+   "Ituxredi",
+   "rituximab",
+   true
+  ],
+  "itvisma": [
+   "Itvisma",
+   "onasemnogene abeparvovec",
+   false
+  ],
+  "ivabradine-accord": [
+   "Ivabradine Accord",
+   "ivabradine",
+   false
+  ],
+  "ivabradine-anpharm": [
+   "Ivabradine Anpharm",
+   "ivabradine",
+   false
+  ],
+  "ivabradine-zentiva": [
+   "Ivabradine Zentiva",
+   "ivabradine",
+   false
+  ],
+  "ivemend": [
+   "Ivemend",
+   "fosaprepitant",
+   false
+  ],
+  "ixchiq": [
+   "Ixchiq",
+   "Chikungunya vaccine (live)",
+   false
+  ],
+  "ixiaro": [
+   "Ixiaro",
+   "Japanese encephalitis vaccine (inactivated, adsorbed)",
+   false
+  ],
+  "izamby": [
+   "Izamby",
+   "denosumab",
+   true
+  ],
+  "izba": [
+   "Izba",
+   "travoprost",
+   false
+  ],
+  "jakavi": [
+   "Jakavi",
+   "ruxolitinib",
+   false
+  ],
+  "jalra": [
+   "Jalra",
+   "vildagliptin",
+   false
+  ],
+  "janumet": [
+   "Janumet",
+   "sitagliptin;metformin",
+   false
+  ],
+  "januvia": [
+   "Januvia",
+   "sitagliptin",
+   false
+  ],
+  "jardiance": [
+   "Jardiance",
+   "empagliflozin",
+   false
+  ],
+  "jascayd": [
+   "Jascayd",
+   "nerandomilast",
+   false
+  ],
+  "javlor": [
+   "Javlor",
+   "vinflunine",
+   false
+  ],
+  "jayempi": [
+   "Jayempi",
+   "azathioprine",
+   false
+  ],
+  "jaypirca": [
+   "Jaypirca",
+   "pirtobrutinib",
+   false
+  ],
+  "jemperli": [
+   "Jemperli",
+   "dostarlimab",
+   false
+  ],
+  "jentadueto": [
+   "Jentadueto",
+   "linagliptin;metformin hydrochloride",
+   false
+  ],
+  "jeraygo": [
+   "Jeraygo",
+   "aprocitentan",
+   false
+  ],
+  "jevtana": [
+   "Jevtana",
+   "cabazitaxel",
+   false
+  ],
+  "jinarc": [
+   "Jinarc",
+   "tolvaptan",
+   false
+  ],
+  "jivi": [
+   "Jivi",
+   "damoctocog alfa pegol",
+   false
+  ],
+  "joenja": [
+   "Joenja",
+   "leniolisib",
+   false
+  ],
+  "jorveza": [
+   "Jorveza",
+   "budesonide",
+   false
+  ],
+  "jubbonti": [
+   "Jubbonti",
+   "denosumab",
+   true
+  ],
+  "jubereq": [
+   "Jubereq",
+   "denosumab",
+   true
+  ],
+  "juluca": [
+   "Juluca",
+   "dolutegravir;rilpivirine",
+   false
+  ],
+  "junod": [
+   "Junod",
+   "denosumab",
+   true
+  ],
+  "jylamvo": [
+   "Jylamvo",
+   "methotrexate",
+   false
+  ],
+  "jyseleca": [
+   "Jyseleca",
+   "filgotinib",
+   false
+  ],
+  "kadcyla": [
+   "Kadcyla",
+   "trastuzumab emtansine",
+   false
+  ],
+  "kaftrio": [
+   "Kaftrio",
+   "ivacaftor;tezacaftor;elexacaftor",
+   false
+  ],
+  "kaletra": [
+   "Kaletra",
+   "lopinavir;ritonavir",
+   false
+  ],
+  "kalydeco": [
+   "Kalydeco",
+   "ivacaftor",
+   false
+  ],
+  "kanjinti": [
+   "Kanjinti",
+   "trastuzumab",
+   true
+  ],
+  "kanuma": [
+   "Kanuma",
+   "sebelipase alfa",
+   false
+  ],
+  "kapruvia": [
+   "Kapruvia",
+   "difelikefalin",
+   false
+  ],
+  "karvea": [
+   "Karvea",
+   "irbesartan",
+   false
+  ],
+  "karvezide": [
+   "Karvezide",
+   "irbesartan;hydrochlorothiazide",
+   false
+  ],
+  "kauliv": [
+   "Kauliv",
+   "teriparatide",
+   true
+  ],
+  "kavigale": [
+   "Kavigale",
+   "sipavibart",
+   false
+  ],
+  "kayfanda": [
+   "Kayfanda",
+   "odevixibat",
+   false
+  ],
+  "kayshild": [
+   "Kayshild",
+   "semaglutide",
+   false
+  ],
+  "kefdensis": [
+   "Kefdensis",
+   "denosumab",
+   true
+  ],
+  "kengrexal": [
+   "Kengrexal",
+   "cangrelor",
+   false
+  ],
+  "kentera": [
+   "Kentera (previously Oxybutynin Nicobrand)",
+   "oxybutynin",
+   false
+  ],
+  "keppra": [
+   "Keppra",
+   "levetiracetam",
+   false
+  ],
+  "kerendia": [
+   "Kerendia",
+   "finerenone",
+   false
+  ],
+  "kesimpta": [
+   "Kesimpta",
+   "ofatumumab",
+   false
+  ],
+  "ketoconazole-esteve": [
+   "Ketoconazole Esteve (previously Ketoconazole HRA)",
+   "ketoconazole",
+   false
+  ],
+  "kevzara": [
+   "Kevzara",
+   "sarilumab",
+   false
+  ],
+  "keytruda": [
+   "Keytruda",
+   "pembrolizumab",
+   false
+  ],
+  "kigabeq": [
+   "Kigabeq",
+   "vigabatrin",
+   false
+  ],
+  "kimmtrak": [
+   "Kimmtrak",
+   "tebentafusp",
+   false
+  ],
+  "kineret": [
+   "Kineret",
+   "anakinra",
+   false
+  ],
+  "kinpeygo": [
+   "Kinpeygo",
+   "budesonide",
+   false
+  ],
+  "kiovig": [
+   "Kiovig",
+   "human normal immunoglobulin",
+   false
+  ],
+  "kirsty": [
+   "Kirsty (previously Kixelle)",
+   "insulin aspart",
+   true
+  ],
+  "kisplyx": [
+   "Kisplyx",
+   "lenvatinib",
+   false
+  ],
+  "kisqali": [
+   "Kisqali",
+   "ribociclib",
+   false
+  ],
+  "kisunla": [
+   "Kisunla",
+   "donanemab",
+   false
+  ],
+  "kivexa": [
+   "Kivexa",
+   "abacavir;lamivudine",
+   false
+  ],
+  "klisyri": [
+   "Klisyri",
+   "tirbanibulin",
+   false
+  ],
+  "klygefa": [
+   "Klygefa",
+   "gefurulimab",
+   false
+  ],
+  "komboglyze": [
+   "Komboglyze",
+   "saxagliptin;metformin hydrochloride",
+   false
+  ],
+  "korjuny": [
+   "Korjuny",
+   "catumaxomab",
+   false
+  ],
+  "koselugo": [
+   "Koselugo",
+   "selumetinib",
+   false
+  ],
+  "kostaive": [
+   "Kostaive",
+   "zapomeran",
+   false
+  ],
+  "kovaltry": [
+   "Kovaltry",
+   "octocog alfa",
+   false
+  ],
+  "krazati": [
+   "Krazati",
+   "adagrasib",
+   false
+  ],
+  "kuvan": [
+   "Kuvan",
+   "sapropterin",
+   false
+  ],
+  "kygevvi": [
+   "Kygevvi",
+   "doxecitine;doxribtimine",
+   false
+  ],
+  "kyinsu": [
+   "Kyinsu",
+   "insulin icodec;semaglutide",
+   false
+  ],
+  "kymriah": [
+   "Kymriah",
+   "tisagenlecleucel",
+   false
+  ],
+  "kyntheum": [
+   "Kyntheum",
+   "brodalumab",
+   false
+  ],
+  "kyprolis": [
+   "Kyprolis",
+   "carfilzomib",
+   false
+  ],
+  "lacosamide-accord": [
+   "Lacosamide Accord",
+   "lacosamide",
+   false
+  ],
+  "lacosamide-adroiq": [
+   "Lacosamide Adroiq",
+   "lacosamide",
+   false
+  ],
+  "lacosamide-ucb": [
+   "Lacosamide UCB",
+   "lacosamide",
+   false
+  ],
+  "lamivudine-teva": [
+   "Lamivudine Teva",
+   "lamivudine",
+   false
+  ],
+  "lamivudine-teva-pharma-bv": [
+   "Lamivudine Teva Pharma B.V.",
+   "lamivudine",
+   false
+  ],
+  "lamzede": [
+   "Lamzede",
+   "velmanase alfa",
+   false
+  ],
+  "lantus": [
+   "Lantus",
+   "insulin glargine",
+   false
+  ],
+  "latuda": [
+   "Latuda",
+   "lurasidone",
+   false
+  ],
+  "laventair-ellipta": [
+   "Laventair Ellipta (previously Laventair)",
+   "umeclidinium bromide;vilanterol",
+   false
+  ],
+  "lazcluze": [
+   "Lazcluze",
+   "lazertinib",
+   false
+  ],
+  "ledaga": [
+   "Ledaga",
+   "chlormethine",
+   false
+  ],
+  "leflunomide-medac": [
+   "Leflunomide medac",
+   "leflunomide",
+   false
+  ],
+  "leflunomide-ratiopharm": [
+   "Leflunomide ratiopharm",
+   "leflunomide",
+   false
+  ],
+  "leflunomide-zentiva": [
+   "Leflunomide Zentiva (previously Leflunomide Winthrop)",
+   "leflunomide",
+   false
+  ],
+  "lemtrada": [
+   "Lemtrada",
+   "alemtuzumab",
+   false
+  ],
+  "lenalidomide-accord": [
+   "Lenalidomide Accord",
+   "lenalidomide",
+   false
+  ],
+  "lenalidomide-krka": [
+   "Lenalidomide Krka (previously Lenalidomide Krka d.d. Novo mesto)",
+   "lenalidomide",
+   false
+  ],
+  "lenalidomide-krka-dd-novo-mesto": [
+   "Lenalidomide Krka d.d. Novo mesto (previously Lenalidomide Krka)",
+   "lenalidomide",
+   false
+  ],
+  "lenalidomide-mylan": [
+   "Lenalidomide Mylan",
+   "lenalidomide",
+   false
+  ],
+  "lenvima": [
+   "Lenvima",
+   "lenvatinib",
+   false
+  ],
+  "leqembi": [
+   "Leqembi",
+   "lecanemab",
+   false
+  ],
+  "leqvio": [
+   "Leqvio",
+   "inclisiran",
+   false
+  ],
+  "levemir": [
+   "Levemir",
+   "insulin detemir",
+   false
+  ],
+  "levetiracetam-accord": [
+   "Levetiracetam Accord",
+   "levetiracetam",
+   false
+  ],
+  "levetiracetam-actavis": [
+   "Levetiracetam Actavis",
+   "levetiracetam",
+   false
+  ],
+  "levetiracetam-actavis-group": [
+   "Levetiracetam Actavis Group",
+   "levetiracetam",
+   false
+  ],
+  "levetiracetam-hospira": [
+   "Levetiracetam Hospira",
+   "levetiracetam",
+   false
+  ],
+  "levetiracetam-ratiopharm": [
+   "Levetiracetam ratiopharm",
+   "levetiracetam",
+   false
+  ],
+  "levetiracetam-sun": [
+   "Levetiracetam Sun",
+   "levetiracetam",
+   false
+  ],
+  "levetiracetam-teva": [
+   "Levetiracetam Teva",
+   "levetiracetam",
+   false
+  ],
+  "levitra": [
+   "Levitra",
+   "vardenafil",
+   false
+  ],
+  "levodopa-carbidopa-entacapone-orion": [
+   "Levodopa/Carbidopa/Entacapone Orion",
+   "levodopa;carbidopa;entacapone",
+   false
+  ],
+  "libmeldy": [
+   "Libmeldy",
+   "autologous CD34+ cells encoding ARSA gene",
+   false
+  ],
+  "libmyris": [
+   "Libmyris",
+   "adalimumab",
+   true
+  ],
+  "libtayo": [
+   "Libtayo",
+   "cemiplimab",
+   false
+  ],
+  "liprolog": [
+   "Liprolog",
+   "insulin lispro",
+   false
+  ],
+  "liraglutide-stada": [
+   "Liraglutide STADA",
+   "liraglutide",
+   false
+  ],
+  "litak": [
+   "Litak",
+   "cladribine",
+   false
+  ],
+  "litfulo": [
+   "Litfulo",
+   "ritlecitinib",
+   false
+  ],
+  "livmarli": [
+   "Livmarli",
+   "maralixibat chloride",
+   false
+  ],
+  "livogiva": [
+   "Livogiva",
+   "teriparatide",
+   true
+  ],
+  "livtencity": [
+   "Livtencity",
+   "maribavir",
+   false
+  ],
+  "lixiana": [
+   "Lixiana",
+   "edoxaban",
+   false
+  ],
+  "loargys": [
+   "Loargys",
+   "pegzilarginase",
+   false
+  ],
+  "locametz": [
+   "Locametz",
+   "gozetotide",
+   false
+  ],
+  "lojuxta": [
+   "Lojuxta",
+   "lomitapide",
+   false
+  ],
+  "lokelma": [
+   "Lokelma",
+   "sodium zirconium cyclosilicate",
+   false
+  ],
+  "lonquex": [
+   "Lonquex",
+   "lipegfilgrastim",
+   false
+  ],
+  "lonsurf": [
+   "Lonsurf",
+   "trifluridine;tipiracil",
+   false
+  ],
+  "lopinavir-ritonavir-viatris": [
+   "Lopinavir/Ritonavir Viatris (previously Ritonavir Mylan)",
+   "lopinavir;ritonavir",
+   false
+  ],
+  "loqtorzi": [
+   "Loqtorzi",
+   "toripalimab",
+   false
+  ],
+  "lorviqua": [
+   "Lorviqua",
+   "lorlatinib",
+   false
+  ],
+  "lucentis": [
+   "Lucentis",
+   "ranibizumab",
+   false
+  ],
+  "lumeblue": [
+   "Lumeblue (previously Methylthioninium chloride Cosmo)",
+   "methylthioninium chloride",
+   false
+  ],
+  "lumigan": [
+   "Lumigan",
+   "bimatoprost",
+   false
+  ],
+  "luminity": [
+   "Luminity",
+   "perflutren",
+   false
+  ],
+  "lumykras": [
+   "Lumykras",
+   "sotorasib",
+   false
+  ],
+  "lunsumio": [
+   "Lunsumio",
+   "mosunetuzumab",
+   false
+  ],
+  "lupkynis": [
+   "Lupkynis",
+   "voclosporin",
+   false
+  ],
+  "lutathera": [
+   "Lutathera",
+   "lutetium (177Lu) oxodotreotide",
+   false
+  ],
+  "lutetium-177lu-chloride-billev": [
+   "Lutetium (177Lu) chloride Billev (previously Illuzyce)",
+   "lutetium (177Lu) chloride",
+   false
+  ],
+  "luveris": [
+   "Luveris",
+   "lutropin alfa",
+   false
+  ],
+  "luxturna": [
+   "Luxturna",
+   "voretigene neparvovec",
+   false
+  ],
+  "lydisilka": [
+   "Lydisilka",
+   "estetrol;drospirenone",
+   false
+  ],
+  "lyfnua": [
+   "Lyfnua",
+   "gefapixant",
+   false
+  ],
+  "lynavoy": [
+   "Lynavoy",
+   "Linerixibat",
+   false
+  ],
+  "lynkuet": [
+   "Lynkuet",
+   "elinzanetant",
+   false
+  ],
+  "lynozyfic": [
+   "Lynozyfic",
+   "linvoseltamab",
+   false
+  ],
+  "lynparza": [
+   "Lynparza",
+   "olaparib",
+   false
+  ],
+  "lyrica": [
+   "Lyrica",
+   "pregabalin",
+   false
+  ],
+  "lyrokaul": [
+   "Lyrokaul",
+   "lerodalcibep",
+   false
+  ],
+  "lysakare": [
+   "LysaKare",
+   "arginine;lysine",
+   false
+  ],
+  "lysodren": [
+   "Lysodren",
+   "mitotane",
+   false
+  ],
+  "lytenava": [
+   "Lytenava",
+   "bevacizumab",
+   false
+  ],
+  "lytgobi": [
+   "Lytgobi",
+   "futibatinib",
+   false
+  ],
+  "lyumjev": [
+   "Lyumjev (previously Liumjev)",
+   "insulin lispro",
+   false
+  ],
+  "lyvdelzi": [
+   "Lyvdelzi (previously Seladelpar Gilead)",
+   "seladelpar lysine dihydrate",
+   false
+  ],
+  "m-m-rvaxpro": [
+   "M-M-RVaxPro",
+   "measles, mumps and rubella vaccine (live)",
+   false
+  ],
+  "maapliv": [
+   "Maapliv",
+   "amino acids",
+   false
+  ],
+  "mabthera": [
+   "MabThera",
+   "rituximab",
+   false
+  ],
+  "macitentan-accord": [
+   "Macitentan Accord",
+   "macitentan",
+   false
+  ],
+  "macitentan-accordpharma": [
+   "Macitentan AccordPharma",
+   "macitentan",
+   false
+  ],
+  "marixino": [
+   "Marixino (previously Maruxa)",
+   "memantine",
+   false
+  ],
+  "matever": [
+   "Matever",
+   "levetiracetam",
+   false
+  ],
+  "mavenclad": [
+   "Mavenclad",
+   "cladribine",
+   false
+  ],
+  "maviret": [
+   "Maviret",
+   "glecaprevir;pibrentasvir",
+   false
+  ],
+  "mayzent": [
+   "Mayzent",
+   "siponimod",
+   false
+  ],
+  "mcombriax": [
+   "mCombriax",
+   "influenza mRNA vaccine;COVID-19 mRNA vaccine",
+   false
+  ],
+  "mekinist": [
+   "Mekinist",
+   "trametinib",
+   false
+  ],
+  "mektovi": [
+   "Mektovi",
+   "binimetinib",
+   false
+  ],
+  "melatonin-neurim": [
+   "Melatonin Neurim",
+   "melatonin",
+   false
+  ],
+  "memantine-accord": [
+   "Memantine Accord",
+   "memantine",
+   false
+  ],
+  "memantine-merz": [
+   "Memantine Merz",
+   "memantine hydrochloride",
+   false
+  ],
+  "memantine-mylan": [
+   "Memantine Mylan",
+   "memantine",
+   false
+  ],
+  "memantine-ratiopharm": [
+   "Memantine ratiopharm",
+   "memantine",
+   false
+  ],
+  "menquadfi": [
+   "MenQuadfi",
+   "meningococcal group A, C, W-135 and Y conjugate vaccine",
+   false
+  ],
+  "menveo": [
+   "Menveo",
+   "meningococcal group A, C, W-135 and Y conjugate vaccine",
+   false
+  ],
+  "mepact": [
+   "Mepact",
+   "mifamurtide",
+   false
+  ],
+  "mepsevii": [
+   "Mepsevii",
+   "vestronidase alfa",
+   false
+  ],
+  "metalyse": [
+   "Metalyse",
+   "tenecteplase",
+   false
+  ],
+  "methylthioninium-chloride-proveblue": [
+   "Methylthioninium chloride Proveblue",
+   "methylthioninium chloride",
+   false
+  ],
+  "mevlyq": [
+   "Mevlyq",
+   "eribulin",
+   false
+  ],
+  "micardis": [
+   "Micardis",
+   "telmisartan",
+   false
+  ],
+  "micardisplus": [
+   "MicardisPlus",
+   "telmisartan;hydrochlorothiazide",
+   false
+  ],
+  "miglustat-dipharma": [
+   "Miglustat Dipharma",
+   "miglustat",
+   false
+  ],
+  "minjuvi": [
+   "Minjuvi",
+   "tafasitamab",
+   false
+  ],
+  "mirapexin": [
+   "Mirapexin",
+   "pramipexole",
+   false
+  ],
+  "mircera": [
+   "Mircera",
+   "methoxy polyethylene glycol-epoetin beta",
+   false
+  ],
+  "mirvaso": [
+   "Mirvaso",
+   "brimonidine",
+   false
+  ],
+  "mixtard": [
+   "Mixtard",
+   "insulin human (rDNA)",
+   false
+  ],
+  "mnexspike": [
+   "mNexspike",
+   "COVID-19 mRNA vaccine",
+   false
+  ],
+  "modigraf": [
+   "Modigraf",
+   "tacrolimus",
+   false
+  ],
+  "mounjaro": [
+   "Mounjaro",
+   "tirzepatide",
+   false
+  ],
+  "moventig": [
+   "Moventig",
+   "naloxegol",
+   false
+  ],
+  "movymia": [
+   "Movymia",
+   "teriparatide",
+   true
+  ],
+  "mozobil": [
+   "Mozobil",
+   "plerixafor",
+   false
+  ],
+  "mresvia": [
+   "mResvia",
+   "respiratory syncytial virus mRNA vaccine",
+   false
+  ],
+  "multaq": [
+   "Multaq",
+   "dronedarone",
+   false
+  ],
+  "mvasi": [
+   "Mvasi",
+   "bevacizumab",
+   true
+  ],
+  "myalepta": [
+   "Myalepta",
+   "metreleptin",
+   false
+  ],
+  "mycamine": [
+   "Mycamine",
+   "micafungin",
+   false
+  ],
+  "myclausen": [
+   "Myclausen",
+   "mycophenolate mofetil",
+   false
+  ],
+  "mycophenolate-mofetil-teva": [
+   "Mycophenolate mofetil Teva",
+   "mycophenolate mofetil",
+   false
+  ],
+  "myfenax": [
+   "Myfenax",
+   "mycophenolate mofetil",
+   false
+  ],
+  "mylotarg": [
+   "Mylotarg",
+   "gemtuzumab ozogamicin",
+   false
+  ],
+  "mynzepli": [
+   "Mynzepli",
+   "aflibercept",
+   true
+  ],
+  "myocet-liposomal": [
+   "Myocet liposomal (previously Myocet)",
+   "doxorubicin",
+   false
+  ],
+  "myozyme": [
+   "Myozyme",
+   "alglucosidase alfa",
+   false
+  ],
+  "myqorzo": [
+   "Myqorzo",
+   "aficamten",
+   false
+  ],
+  "mysildecard": [
+   "Mysildecard",
+   "sildenafil",
+   false
+  ],
+  "mysimba": [
+   "Mysimba",
+   "naltrexone;bupropion",
+   false
+  ],
+  "naglazyme": [
+   "Naglazyme",
+   "galsulfase",
+   false
+  ],
+  "namuscla": [
+   "Namuscla",
+   "Mexiletine",
+   false
+  ],
+  "naveruclif": [
+   "Naveruclif",
+   "paclitaxel",
+   false
+  ],
+  "nemdatine": [
+   "Nemdatine",
+   "memantine",
+   false
+  ],
+  "nemluvio": [
+   "Nemluvio",
+   "nemolizumab",
+   false
+  ],
+  "neoatricon": [
+   "Neoatricon",
+   "dopamine hydrochloride",
+   false
+  ],
+  "neoclarityn": [
+   "Neoclarityn",
+   "desloratadine",
+   false
+  ],
+  "neofordex": [
+   "Neofordex",
+   "dexamethasone",
+   false
+  ],
+  "neorecormon": [
+   "NeoRecormon",
+   "epoetin beta",
+   false
+  ],
+  "neparvis": [
+   "Neparvis",
+   "sacubitril;valsartan",
+   false
+  ],
+  "nepexto": [
+   "Nepexto",
+   "etanercept",
+   true
+  ],
+  "nerlynx": [
+   "Nerlynx",
+   "neratinib",
+   false
+  ],
+  "neulasta": [
+   "Neulasta",
+   "pegfilgrastim",
+   false
+  ],
+  "neupro": [
+   "Neupro",
+   "rotigotine",
+   false
+  ],
+  "neuraceq": [
+   "Neuraceq",
+   "florbetaben (18F)",
+   false
+  ],
+  "nevanac": [
+   "Nevanac",
+   "nepafenac",
+   false
+  ],
+  "nexavar": [
+   "Nexavar",
+   "sorafenib",
+   false
+  ],
+  "nexium-control": [
+   "Nexium Control",
+   "esomeprazole",
+   false
+  ],
+  "nexobrid": [
+   "NexoBrid",
+   "concentrate of proteolytic enzymes enriched in bromelain",
+   false
+  ],
+  "nexpovio": [
+   "Nexpovio",
+   "selinexor",
+   false
+  ],
+  "nexviadyme": [
+   "Nexviadyme",
+   "avalglucosidase alfa",
+   false
+  ],
+  "nezglyal": [
+   "Nezglyal",
+   "leriglitazone",
+   false
+  ],
+  "ngenla": [
+   "Ngenla",
+   "somatrogon",
+   false
+  ],
+  "niapelf": [
+   "Niapelf",
+   "paliperidone",
+   false
+  ],
+  "nilemdo": [
+   "Nilemdo",
+   "bempedoic acid",
+   false
+  ],
+  "nilotinib-accord": [
+   "Nilotinib Accord",
+   "nilotinib",
+   false
+  ],
+  "nimenrix": [
+   "Nimenrix",
+   "meningococcal groups A, C, W-135 and Y conjugate vaccine",
+   false
+  ],
+  "nimvastid": [
+   "Nimvastid",
+   "rivastigmine",
+   false
+  ],
+  "ninlaro": [
+   "Ninlaro",
+   "ixazomib",
+   false
+  ],
+  "nintedanib-accord": [
+   "Nintedanib Accord",
+   "nintedanib",
+   false
+  ],
+  "nintedanib-viatris": [
+   "Nintedanib Viatris",
+   "nintedanib",
+   false
+  ],
+  "nityr": [
+   "Nityr",
+   "nitisinone",
+   false
+  ],
+  "nivestim": [
+   "Nivestim",
+   "filgrastim",
+   true
+  ],
+  "nordimet": [
+   "Nordimet",
+   "methotrexate",
+   false
+  ],
+  "norvir": [
+   "Norvir",
+   "ritonavir",
+   false
+  ],
+  "novoeight": [
+   "NovoEight",
+   "turoctocog alfa",
+   false
+  ],
+  "novomix": [
+   "NovoMix",
+   "insulin aspart",
+   false
+  ],
+  "novonorm": [
+   "NovoNorm",
+   "repaglinide",
+   false
+  ],
+  "novorapid": [
+   "NovoRapid",
+   "insulin aspart",
+   false
+  ],
+  "novoseven": [
+   "NovoSeven",
+   "eptacog alfa (activated)",
+   false
+  ],
+  "novothirteen": [
+   "NovoThirteen",
+   "catridecacog",
+   false
+  ],
+  "noxafil": [
+   "Noxafil",
+   "posaconazole",
+   false
+  ],
+  "nplate": [
+   "Nplate",
+   "romiplostim",
+   false
+  ],
+  "nubeqa": [
+   "Nubeqa",
+   "darolutamide",
+   false
+  ],
+  "nucala": [
+   "Nucala",
+   "mepolizumab",
+   false
+  ],
+  "nuceiva": [
+   "Nuceiva",
+   "botulinum toxin type a",
+   false
+  ],
+  "nulibry": [
+   "Nulibry",
+   "fosdenopterin",
+   false
+  ],
+  "nulojix": [
+   "Nulojix",
+   "belatacept",
+   false
+  ],
+  "nustendi": [
+   "Nustendi",
+   "bempedoic acid;ezetimibe",
+   false
+  ],
+  "nutropinaq": [
+   "NutropinAq",
+   "somatropin",
+   false
+  ],
+  "nuvaxovid": [
+   "Nuvaxovid",
+   "COVID-19 Vaccine (recombinant, adjuvanted)",
+   false
+  ],
+  "nuwiq": [
+   "Nuwiq",
+   "simoctocog alfa",
+   false
+  ],
+  "nylaspeg": [
+   "Nylaspeg",
+   "pegfilgrastim",
+   true
+  ],
+  "nyvepria": [
+   "Nyvepria",
+   "pegfilgrastim",
+   true
+  ],
+  "nyxoid": [
+   "Nyxoid",
+   "naloxone",
+   false
+  ],
+  "obgemsa": [
+   "Obgemsa",
+   "vibegron",
+   false
+  ],
+  "obizur": [
+   "Obizur",
+   "susoctocog alfa",
+   false
+  ],
+  "obodence": [
+   "Obodence",
+   "denosumab",
+   true
+  ],
+  "ocrevus": [
+   "Ocrevus",
+   "ocrelizumab",
+   false
+  ],
+  "oczyesa": [
+   "Oczyesa",
+   "octreotide",
+   false
+  ],
+  "odefsey": [
+   "Odefsey",
+   "emtricitabine;rilpivirine;tenofovir alafenamide",
+   false
+  ],
+  "odomzo": [
+   "Odomzo",
+   "sonidegib",
+   false
+  ],
+  "ofev": [
+   "Ofev",
+   "nintedanib",
+   false
+  ],
+  "ogivri": [
+   "Ogivri",
+   "trastuzumab",
+   true
+  ],
+  "ogluo": [
+   "Ogluo",
+   "glucagon",
+   false
+  ],
+  "ogsiveo": [
+   "Ogsiveo",
+   "nirogacestat",
+   false
+  ],
+  "ojemda": [
+   "Ojemda",
+   "tovorafenib",
+   false
+  ],
+  "okedi": [
+   "Okedi",
+   "risperidone",
+   false
+  ],
+  "olanzapine-glenmark": [
+   "Olanzapine Glenmark",
+   "olanzapine",
+   false
+  ],
+  "olanzapine-glenmark-europe": [
+   "Olanzapine Glenmark Europe",
+   "olanzapine",
+   false
+  ],
+  "olanzapine-teva": [
+   "Olanzapine Teva",
+   "olanzapine",
+   false
+  ],
+  "olanzapine-viatris": [
+   "Olanzapine Viatris (previously Olanzapine Mylan)",
+   "olanzapine",
+   false
+  ],
+  "olazax": [
+   "Olazax",
+   "olanzapine",
+   false
+  ],
+  "olazax-disperzi": [
+   "Olazax Disperzi",
+   "olanzapine",
+   false
+  ],
+  "olumiant": [
+   "Olumiant",
+   "baricitinib",
+   false
+  ],
+  "omidria": [
+   "Omidria",
+   "phenylephrine;ketorolac",
+   false
+  ],
+  "omjjara": [
+   "Omjjara",
+   "momelotinib",
+   false
+  ],
+  "omlyclo": [
+   "Omlyclo",
+   "omalizumab",
+   true
+  ],
+  "omnitrope": [
+   "Omnitrope",
+   "somatropin",
+   true
+  ],
+  "omvoh": [
+   "Omvoh",
+   "mirikizumab",
+   false
+  ],
+  "onbrez-breezhaler": [
+   "Onbrez Breezhaler",
+   "indacaterol",
+   false
+  ],
+  "oncaspar": [
+   "Oncaspar",
+   "pegaspargase",
+   false
+  ],
+  "ondexxya": [
+   "Ondexxya",
+   "andexanet alfa",
+   false
+  ],
+  "ondibta": [
+   "Ondibta",
+   "insulin glargine",
+   true
+  ],
+  "onerji": [
+   "Onerji",
+   "levodopa;carbidopa",
+   false
+  ],
+  "ongentys": [
+   "Ongentys",
+   "opicapone",
+   false
+  ],
+  "onglyza": [
+   "Onglyza",
+   "saxagliptin",
+   false
+  ],
+  "onivyde-pegylated-liposomal": [
+   "Onivyde pegylated liposomal (previously Onivyde)",
+   "irinotecan hydrochloride trihydrate",
+   false
+  ],
+  "onpattro": [
+   "Onpattro",
+   "patisiran",
+   false
+  ],
+  "ontozry": [
+   "Ontozry",
+   "cenobamate",
+   false
+  ],
+  "ontruzant": [
+   "Ontruzant",
+   "trastuzumab",
+   true
+  ],
+  "onureg": [
+   "Onureg",
+   "azacitidine",
+   false
+  ],
+  "opatanol": [
+   "Opatanol",
+   "olopatadine",
+   false
+  ],
+  "opdivo": [
+   "Opdivo",
+   "nivolumab",
+   false
+  ],
+  "opdualag": [
+   "Opdualag",
+   "relatlimab;nivolumab",
+   false
+  ],
+  "opfolda": [
+   "Opfolda",
+   "miglustat",
+   false
+  ],
+  "oprymea": [
+   "Oprymea",
+   "pramipexole",
+   false
+  ],
+  "opsumit": [
+   "Opsumit",
+   "macitentan",
+   false
+  ],
+  "optison": [
+   "Optison",
+   "perflutren",
+   false
+  ],
+  "opuviz": [
+   "Opuviz",
+   "aflibercept",
+   true
+  ],
+  "opzelura": [
+   "Opzelura",
+   "ruxolitinib",
+   false
+  ],
+  "ordspono": [
+   "Ordspono",
+   "odronextamab",
+   false
+  ],
+  "orencia": [
+   "Orencia",
+   "abatacept",
+   false
+  ],
+  "orfadin": [
+   "Orfadin",
+   "nitisinone",
+   false
+  ],
+  "orgalutran": [
+   "Orgalutran",
+   "ganirelix",
+   false
+  ],
+  "orgovyx": [
+   "Orgovyx",
+   "relugolix",
+   false
+  ],
+  "orkambi": [
+   "Orkambi",
+   "lumacaftor;ivacaftor",
+   false
+  ],
+  "orladeyo": [
+   "Orladeyo",
+   "berotralstat",
+   false
+  ],
+  "orphacol": [
+   "Orphacol",
+   "cholic acid",
+   false
+  ],
+  "orserdu": [
+   "Orserdu",
+   "elacestrant",
+   false
+  ],
+  "osenvelt": [
+   "Osenvelt",
+   "denosumab",
+   true
+  ],
+  "osqay": [
+   "Osqay",
+   "denosumab",
+   true
+  ],
+  "osvyrti": [
+   "Osvyrti",
+   "denosumab",
+   true
+  ],
+  "otezla": [
+   "Otezla",
+   "apremilast",
+   false
+  ],
+  "otulfi": [
+   "Otulfi",
+   "ustekinumab",
+   true
+  ],
+  "ovaleap": [
+   "Ovaleap",
+   "follitropin alfa",
+   true
+  ],
+  "ovitrelle": [
+   "Ovitrelle",
+   "choriogonadotropin alfa",
+   false
+  ],
+  "oxervate": [
+   "Oxervate",
+   "cenegermin",
+   false
+  ],
+  "oxlumo": [
+   "Oxlumo",
+   "lumasiran",
+   false
+  ],
+  "oyavas": [
+   "Oyavas",
+   "bevacizumab",
+   true
+  ],
+  "ozawade": [
+   "Ozawade",
+   "pitolisant",
+   false
+  ],
+  "ozempic": [
+   "Ozempic",
+   "semaglutide",
+   false
+  ],
+  "ozurdex": [
+   "Ozurdex",
+   "dexamethasone",
+   false
+  ],
+  "padcev": [
+   "Padcev",
+   "enfortumab vedotin",
+   false
+  ],
+  "palbociclib-viatris": [
+   "Palbociclib Viatris",
+   "palbociclib",
+   false
+  ],
+  "palforzia": [
+   "Palforzia",
+   "defatted powder of Arachis hypogaea L., semen (peanuts)",
+   false
+  ],
+  "palonosetron-accord": [
+   "Palonosetron Accord",
+   "palonosetron",
+   false
+  ],
+  "palsonify": [
+   "Palsonify",
+   "paltusotine",
+   false
+  ],
+  "palynziq": [
+   "Palynziq",
+   "pegvaliase",
+   false
+  ],
+  "pandemic-influenza-vaccine-h5n1-astrazeneca": [
+   "Pandemic influenza vaccine H5N1 AstraZeneca (previously Pandemic influenza vaccine H5N1 Medimmune)",
+   "pandemic influenza vaccine (H5N1) (live attenuated, nasal)",
+   false
+  ],
+  "pantozol-control": [
+   "Pantozol Control",
+   "pantoprazole",
+   false
+  ],
+  "parsabiv": [
+   "Parsabiv",
+   "etelcalcetide",
+   false
+  ],
+  "pavblu": [
+   "Pavblu",
+   "aflibercept",
+   true
+  ],
+  "paxlovid": [
+   "Paxlovid",
+   "nirmatrelvir;ritonavir",
+   false
+  ],
+  "paxneury": [
+   "Paxneury",
+   "guanfacine",
+   false
+  ],
+  "pazenir": [
+   "Pazenir",
+   "paclitaxel",
+   false
+  ],
+  "pebrilzo": [
+   "Pebrilzo",
+   "pertuzumab",
+   true
+  ],
+  "pecfent": [
+   "PecFent",
+   "fentanyl",
+   false
+  ],
+  "pedea": [
+   "Pedea",
+   "ibuprofen",
+   false
+  ],
+  "pedmarqsi": [
+   "Pedmarqsi",
+   "sodium thiosulfate",
+   false
+  ],
+  "pegasys": [
+   "Pegasys",
+   "peginterferon alfa-2a",
+   false
+  ],
+  "pelgraz": [
+   "Pelgraz",
+   "pegfilgrastim",
+   true
+  ],
+  "pelmeg": [
+   "Pelmeg",
+   "pegfilgrastim",
+   true
+  ],
+  "pemazyre": [
+   "Pemazyre",
+   "pemigatinib",
+   false
+  ],
+  "pemetrexed-accord": [
+   "Pemetrexed Accord",
+   "pemetrexed",
+   false
+  ],
+  "pemetrexed-fresenius-kabi": [
+   "Pemetrexed Fresenius Kabi",
+   "pemetrexed",
+   false
+  ],
+  "pemetrexed-pfizer": [
+   "Pemetrexed Pfizer (previously Pemetrexed Hospira)",
+   "pemetrexed",
+   false
+  ],
+  "pepaxti": [
+   "Pepaxti",
+   "melphalan flufenamide",
+   false
+  ],
+  "pergoveris": [
+   "Pergoveris",
+   "follitropin alfa;lutropin alfa",
+   false
+  ],
+  "perjeta": [
+   "Perjeta",
+   "pertuzumab",
+   false
+  ],
+  "peyona": [
+   "Peyona (previously Nymusa)",
+   "caffeine",
+   false
+  ],
+  "pheburane": [
+   "Pheburane",
+   "sodium phenylbutyrate",
+   false
+  ],
+  "phelinun": [
+   "Phelinun",
+   "melphalan",
+   false
+  ],
+  "phesgo": [
+   "Phesgo",
+   "pertuzumab;trastuzumab",
+   false
+  ],
+  "piasky": [
+   "Piasky",
+   "crovalimab",
+   false
+  ],
+  "pifeltro": [
+   "Pifeltro",
+   "doravirine",
+   false
+  ],
+  "pioglitazone-accord": [
+   "Pioglitazone Accord",
+   "pioglitazone",
+   false
+  ],
+  "pioglitazone-actavis": [
+   "Pioglitazone Actavis",
+   "pioglitazone",
+   false
+  ],
+  "piqray": [
+   "Piqray",
+   "alpelisib",
+   false
+  ],
+  "pirfenidone-axunio": [
+   "Pirfenidone axunio (previously Pirfenidone AET)",
+   "pirfenidone",
+   false
+  ],
+  "pirfenidone-viatris": [
+   "Pirfenidone Viatris",
+   "pirfenidone",
+   false
+  ],
+  "plavix": [
+   "Plavix",
+   "clopidogrel",
+   false
+  ],
+  "plegridy": [
+   "Plegridy",
+   "peginterferon beta-1a",
+   false
+  ],
+  "plenadren": [
+   "Plenadren",
+   "hydrocortisone",
+   false
+  ],
+  "plerixafor-accord": [
+   "Plerixafor Accord",
+   "plerixafor",
+   false
+  ],
+  "pluvicto": [
+   "Pluvicto",
+   "lutetium (177Lu) vipivotide tetraxetan",
+   false
+  ],
+  "poherdy": [
+   "Poherdy",
+   "pertuzumab",
+   true
+  ],
+  "polivy": [
+   "Polivy",
+   "polatuzumab vedotin",
+   false
+  ],
+  "pomalidomide-accord": [
+   "Pomalidomide Accord",
+   "pomalidomide",
+   false
+  ],
+  "pomalidomide-krka": [
+   "Pomalidomide Krka",
+   "pomalidomide",
+   false
+  ],
+  "pomalidomide-teva": [
+   "Pomalidomide Teva",
+   "pomalidomide",
+   false
+  ],
+  "pomalidomide-viatris": [
+   "Pomalidomide Viatris",
+   "pomalidomide",
+   false
+  ],
+  "pomalidomide-zentiva": [
+   "Pomalidomide Zentiva",
+   "pomalidomide",
+   false
+  ],
+  "pombiliti": [
+   "Pombiliti",
+   "cipaglucosidase alfa",
+   false
+  ],
+  "ponlimsi": [
+   "Ponlimsi",
+   "denosumab",
+   true
+  ],
+  "ponvory": [
+   "Ponvory",
+   "ponesimod",
+   false
+  ],
+  "posaconazole-accord": [
+   "Posaconazole Accord",
+   "posaconazole",
+   false
+  ],
+  "posaconazole-ahcl": [
+   "Posaconazole AHCL",
+   "posaconazole",
+   false
+  ],
+  "potactasol": [
+   "Potactasol",
+   "topotecan",
+   false
+  ],
+  "poteligeo": [
+   "Poteligeo",
+   "mogamulizumab",
+   false
+  ],
+  "povofortay": [
+   "Povofortay",
+   "povorcitinib",
+   false
+  ],
+  "pradaxa": [
+   "Pradaxa",
+   "dabigatran etexilate",
+   false
+  ],
+  "praluent": [
+   "Praluent",
+   "alirocumab",
+   false
+  ],
+  "pramipexole-teva": [
+   "Pramipexole Teva",
+   "pramipexole",
+   false
+  ],
+  "prandin": [
+   "Prandin",
+   "repaglinide",
+   false
+  ],
+  "prasugrel-viatris": [
+   "Prasugrel Viatris (previously Prasugrel Mylan)",
+   "prasugrel",
+   false
+  ],
+  "pravafenix": [
+   "Pravafenix",
+   "fenofibrate;pravastatin",
+   false
+  ],
+  "praxbind": [
+   "Praxbind",
+   "idarucizumab",
+   false
+  ],
+  "pregabalin-accord": [
+   "Pregabalin Accord",
+   "pregabalin",
+   false
+  ],
+  "pregabalin-sandoz": [
+   "Pregabalin Sandoz",
+   "pregabalin",
+   false
+  ],
+  "pregabalin-viatris": [
+   "Pregabalin Viatris (previously Pregabalin Mylan)",
+   "pregabalin",
+   false
+  ],
+  "pregabalin-viatris-pharma": [
+   "Pregabalin Viatris Pharma (previously Pregabalin Pfizer)",
+   "pregabalin",
+   false
+  ],
+  "pregabalin-zentiva": [
+   "Pregabalin Zentiva",
+   "pregabalin",
+   false
+  ],
+  "prevenar-13": [
+   "Prevenar 13",
+   "pneumococcal polysaccharide conjugate vaccine (13-valent, adsorbed)",
+   false
+  ],
+  "prevenar-20": [
+   "Prevenar 20 (previously Apexxnar)",
+   "pneumococcal polysaccharide conjugate vaccine (20-valent, adsorbed)",
+   false
+  ],
+  "prevymis": [
+   "Prevymis",
+   "letermovir",
+   false
+  ],
+  "prezista": [
+   "Prezista",
+   "darunavir",
+   false
+  ],
+  "prialt": [
+   "Prialt",
+   "ziconotide",
+   false
+  ],
+  "privigen": [
+   "Privigen",
+   "human normal immunoglobulin (IVIg)",
+   false
+  ],
+  "procoralan": [
+   "Procoralan",
+   "ivabradine",
+   false
+  ],
+  "procysbi": [
+   "Procysbi",
+   "mercaptamine",
+   false
+  ],
+  "prolia": [
+   "Prolia",
+   "denosumab",
+   false
+  ],
+  "prometax": [
+   "Prometax",
+   "rivastigmine",
+   false
+  ],
+  "proquad": [
+   "ProQuad",
+   "measles, mumps, rubella and varicella vaccine (live)",
+   false
+  ],
+  "protaphane": [
+   "Protaphane",
+   "insulin human (rDNA)",
+   false
+  ],
+  "protopic": [
+   "Protopic",
+   "tacrolimus",
+   false
+  ],
+  "puregon": [
+   "Puregon",
+   "follitropin beta",
+   false
+  ],
+  "pylclari": [
+   "Pylclari",
+   "piflufolastat (18F)",
+   false
+  ],
+  "pylobactell": [
+   "Pylobactell",
+   "13C-urea",
+   false
+  ],
+  "pyrukynd": [
+   "Pyrukynd",
+   "mitapivat",
+   false
+  ],
+  "pyzchiva": [
+   "Pyzchiva",
+   "ustekinumab",
+   true
+  ],
+  "qaialdo": [
+   "Qaialdo",
+   "spironolactone",
+   false
+  ],
+  "qalsody": [
+   "Qalsody",
+   "tofersen",
+   false
+  ],
+  "qarziba": [
+   "Qarziba (previously Dinutuximab beta EUSA and Dinutuximab beta Apeiron)",
+   "dinutuximab beta",
+   false
+  ],
+  "qdenga": [
+   "Qdenga",
+   "dengue tetravalent vaccine (live, attenuated)",
+   false
+  ],
+  "qinlock": [
+   "Qinlock",
+   "ripretinib",
+   false
+  ],
+  "qtern": [
+   "Qtern",
+   "saxagliptin;dapagliflozin",
+   false
+  ],
+  "quadramet": [
+   "Quadramet",
+   "samarium [153Sm] lexidronam pentasodium",
+   false
+  ],
+  "quinsair": [
+   "Quinsair",
+   "levofloxacin",
+   false
+  ],
+  "quofenix": [
+   "Quofenix",
+   "delafloxacin",
+   false
+  ],
+  "qutenza": [
+   "Qutenza",
+   "capsaicin",
+   false
+  ],
+  "quviviq": [
+   "Quviviq",
+   "daridorexant",
+   false
+  ],
+  "raloxifene-teva": [
+   "Raloxifene Teva",
+   "raloxifene",
+   false
+  ],
+  "ranexa": [
+   "Ranexa (previously Latixa)",
+   "ranolazine",
+   false
+  ],
+  "ranivisio": [
+   "Ranivisio",
+   "ranibizumab",
+   true
+  ],
+  "ranluspec": [
+   "Ranluspec",
+   "ranibizumab",
+   true
+  ],
+  "rapamune": [
+   "Rapamune",
+   "sirolimus",
+   false
+  ],
+  "rapiscan": [
+   "Rapiscan",
+   "regadenoson",
+   false
+  ],
+  "rasagiline-ratiopharm": [
+   "Rasagiline ratiopharm",
+   "rasagiline",
+   false
+  ],
+  "rasagiline-viatris": [
+   "Rasagiline Viatris (previously Rasagiline Mylan)",
+   "rasagiline",
+   false
+  ],
+  "rasilez": [
+   "Rasilez",
+   "aliskiren",
+   false
+  ],
+  "rasonque": [
+   "Rasonque",
+   "Daraxonrasib",
+   false
+  ],
+  "ratiograstim": [
+   "Ratiograstim",
+   "filgrastim",
+   true
+  ],
+  "ravicti": [
+   "Ravicti",
+   "glycerol phenylbutyrate",
+   false
+  ],
+  "raxone": [
+   "Raxone",
+   "idebenone",
+   false
+  ],
+  "rayvow": [
+   "Rayvow",
+   "lasmiditan",
+   false
+  ],
+  "reagila": [
+   "Reagila",
+   "cariprazine",
+   false
+  ],
+  "rebif": [
+   "Rebif",
+   "interferon beta-1a",
+   false
+  ],
+  "reblozyl": [
+   "Reblozyl",
+   "luspatercept",
+   false
+  ],
+  "recarbrio": [
+   "Recarbrio",
+   "imipenem;cilastatin;relebactam",
+   false
+  ],
+  "redemplo": [
+   "Redemplo",
+   "plozasiran",
+   false
+  ],
+  "refacto-af": [
+   "ReFacto AF",
+   "moroctocog alfa",
+   false
+  ],
+  "refixia": [
+   "Refixia",
+   "nonacog beta pegol",
+   false
+  ],
+  "rekambys": [
+   "Rekambys",
+   "rilpivirine",
+   false
+  ],
+  "rekovelle": [
+   "Rekovelle",
+   "follitropin delta",
+   false
+  ],
+  "relistor": [
+   "Relistor",
+   "methylnaltrexone bromide",
+   false
+  ],
+  "relvar-ellipta": [
+   "Relvar Ellipta",
+   "fluticasone furoate;vilanterol",
+   false
+  ],
+  "remicade": [
+   "Remicade",
+   "infliximab",
+   false
+  ],
+  "remsima": [
+   "Remsima",
+   "infliximab",
+   true
+  ],
+  "renagel": [
+   "Renagel",
+   "sevelamer",
+   false
+  ],
+  "renvela": [
+   "Renvela",
+   "sevelamer carbonate",
+   false
+  ],
+  "repaglinide-krka": [
+   "Repaglinide Krka",
+   "repaglinide",
+   false
+  ],
+  "repaglinide-teva": [
+   "Repaglinide Teva",
+   "repaglinide",
+   false
+  ],
+  "repatha": [
+   "Repatha",
+   "evolocumab",
+   false
+  ],
+  "replagal": [
+   "Replagal",
+   "agalsidase alfa",
+   false
+  ],
+  "resolor": [
+   "Resolor",
+   "prucalopride",
+   false
+  ],
+  "respreeza": [
+   "Respreeza",
+   "alpha1-proteinase inhibitor (human)",
+   false
+  ],
+  "retacrit": [
+   "Retacrit",
+   "epoetin zeta",
+   true
+  ],
+  "retsevmo": [
+   "Retsevmo",
+   "selpercatinib",
+   false
+  ],
+  "revatio": [
+   "Revatio",
+   "sildenafil",
+   false
+  ],
+  "revestive": [
+   "Revestive",
+   "teduglutide",
+   false
+  ],
+  "revinty-ellipta": [
+   "Revinty Ellipta",
+   "fluticasone furoate;vilanterol",
+   false
+  ],
+  "revlimid": [
+   "Revlimid",
+   "lenalidomide",
+   false
+  ],
+  "revolade": [
+   "Revolade",
+   "eltrombopag",
+   false
+  ],
+  "rexatilux": [
+   "Rexatilux",
+   "ranibizumab",
+   true
+  ],
+  "reyataz": [
+   "Reyataz",
+   "atazanavir sulfate",
+   false
+  ],
+  "rezdiffra": [
+   "Rezdiffra",
+   "resmetirom",
+   false
+  ],
+  "rezolsta": [
+   "Rezolsta",
+   "darunavir;cobicistat",
+   false
+  ],
+  "rezurock": [
+   "Rezurock",
+   "belumosudil",
+   false
+  ],
+  "rezzayo": [
+   "Rezzayo",
+   "rezafungin",
+   false
+  ],
+  "rhapsido": [
+   "Rhapsido",
+   "remibrutinib",
+   false
+  ],
+  "rhokiinsa": [
+   "Rhokiinsa",
+   "netarsudil",
+   false
+  ],
+  "riltrava-aerosphere": [
+   "Riltrava Aerosphere",
+   "formoterol fumarate dihydrate;glycopyrronium;budesonide",
+   false
+  ],
+  "rilutek": [
+   "Rilutek",
+   "riluzole",
+   false
+  ],
+  "riluzole-zentiva": [
+   "Riluzole Zentiva",
+   "riluzole",
+   false
+  ],
+  "rimmyrah": [
+   "Rimmyrah",
+   "ranibizumab",
+   true
+  ],
+  "rinvoq": [
+   "Rinvoq",
+   "upadacitinib",
+   false
+  ],
+  "ristaben": [
+   "Ristaben",
+   "sitagliptin",
+   false
+  ],
+  "ristfor": [
+   "Ristfor",
+   "sitagliptin;metformin hydrochloride",
+   false
+  ],
+  "ritonavir-viatris": [
+   "Ritonavir Viatris (previously Ritonavir Mylan)",
+   "ritonavir",
+   false
+  ],
+  "riulvy": [
+   "Riulvy",
+   "tegomil fumarate",
+   false
+  ],
+  "rivaroxaban-accord": [
+   "Rivaroxaban Accord",
+   "rivaroxaban",
+   false
+  ],
+  "rivaroxaban-viatris": [
+   "Rivaroxaban Viatris (previously Rivaroxaban Mylan)",
+   "rivaroxaban",
+   false
+  ],
+  "rivastigmine-1-pharma": [
+   "Rivastigmine 1 A Pharma",
+   "rivastigmine",
+   false
+  ],
+  "rivastigmine-actavis": [
+   "Rivastigmine Actavis",
+   "rivastigmine",
+   false
+  ],
+  "rivastigmine-hexal": [
+   "Rivastigmine Hexal",
+   "rivastigmine",
+   false
+  ],
+  "rivastigmine-sandoz": [
+   "Rivastigmine Sandoz",
+   "rivastigmine",
+   false
+  ],
+  "rixathon": [
+   "Rixathon",
+   "rituximab",
+   true
+  ],
+  "riximyo": [
+   "Riximyo",
+   "rituximab",
+   true
+  ],
+  "rixubis": [
+   "Rixubis",
+   "nonacog gamma",
+   false
+  ],
+  "rizmoic": [
+   "Rizmoic",
+   "naldemedine",
+   false
+  ],
+  "roactemra": [
+   "RoActemra",
+   "tocilizumab",
+   false
+  ],
+  "roclanda": [
+   "Roclanda",
+   "latanoprost / netarsudil",
+   false
+  ],
+  "roctavian": [
+   "Roctavian",
+   "valoctocogene roxaparvovec",
+   false
+  ],
+  "rolcya": [
+   "Rolcya",
+   "denosumab",
+   true
+  ],
+  "rolufta-ellipta": [
+   "Rolufta Ellipta (previously Rolufta)",
+   "umeclidinium",
+   false
+  ],
+  "romvimza": [
+   "Romvimza",
+   "vimseltinib",
+   false
+  ],
+  "rotarix": [
+   "Rotarix",
+   "rotavirus vaccine, live",
+   false
+  ],
+  "rotateq": [
+   "RotaTeq",
+   "rotavirus vaccine, live",
+   false
+  ],
+  "roteas": [
+   "Roteas",
+   "edoxaban",
+   false
+  ],
+  "rozlytrek": [
+   "Rozlytrek",
+   "entrectinib",
+   false
+  ],
+  "rubraca": [
+   "Rubraca",
+   "rucaparib",
+   false
+  ],
+  "ruconest": [
+   "Ruconest",
+   "conestat alfa",
+   false
+  ],
+  "rukobia": [
+   "Rukobia",
+   "fostemsavir",
+   false
+  ],
+  "ruxience": [
+   "Ruxience",
+   "rituximab",
+   true
+  ],
+  "ruxolitinib-viatris": [
+   "Ruxolitinib Viatris",
+   "ruxolitinib hemifumarate",
+   false
+  ],
+  "ruxolitinib-zentiva": [
+   "Ruxolitinib Zentiva",
+   "ruxolitinib",
+   false
+  ],
+  "rxulti": [
+   "Rxulti",
+   "brexpiprazole",
+   false
+  ],
+  "rybelsus": [
+   "Rybelsus",
+   "semaglutide",
+   false
+  ],
+  "rybrevant": [
+   "Rybrevant",
+   "amivantamab",
+   false
+  ],
+  "rydapt": [
+   "Rydapt",
+   "midostaurin",
+   false
+  ],
+  "ryeqo": [
+   "Ryeqo",
+   "relugolix;estradiol;norethisterone acetate",
+   false
+  ],
+  "ryjunea": [
+   "Ryjunea",
+   "atropine sulfate",
+   false
+  ],
+  "rystiggo": [
+   "Rystiggo",
+   "rozanolixizumab",
+   false
+  ],
+  "rytelo": [
+   "Rytelo",
+   "imetelstat",
+   false
+  ],
+  "ryzneuta": [
+   "Ryzneuta",
+   "efbemalenograstim alfa",
+   false
+  ],
+  "ryzodeg": [
+   "Ryzodeg",
+   "insulin degludec;insulin aspart",
+   false
+  ],
+  "samsca": [
+   "Samsca",
+   "tolvaptan",
+   false
+  ],
+  "sancuso": [
+   "Sancuso",
+   "granisetron",
+   false
+  ],
+  "saphnelo": [
+   "Saphnelo",
+   "anifrolumab",
+   false
+  ],
+  "sapropterin-dipharma": [
+   "Sapropterin Dipharma",
+   "sapropterin",
+   false
+  ],
+  "sarclisa": [
+   "Sarclisa",
+   "isatuximab",
+   false
+  ],
+  "savene": [
+   "Savene",
+   "dexrazoxane",
+   false
+  ],
+  "saxenda": [
+   "Saxenda",
+   "liraglutide",
+   false
+  ],
+  "scemblix": [
+   "Scemblix",
+   "asciminib",
+   false
+  ],
+  "scenesse": [
+   "Scenesse",
+   "afamelanotide",
+   false
+  ],
+  "scintimun": [
+   "Scintimun",
+   "besilesomab",
+   false
+  ],
+  "seebri-breezhaler": [
+   "Seebri Breezhaler",
+   "glycopyrronium bromide",
+   false
+  ],
+  "seffalair-spiromax": [
+   "Seffalair Spiromax",
+   "salmeterol;fluticasone propionate",
+   false
+  ],
+  "segluromet": [
+   "Segluromet",
+   "ertugliflozin;metformin hydrochloride",
+   false
+  ],
+  "selincro": [
+   "Selincro",
+   "nalmefene",
+   false
+  ],
+  "semglee": [
+   "Semglee",
+   "insulin glargine",
+   true
+  ],
+  "senshio": [
+   "Senshio",
+   "ospemifene",
+   false
+  ],
+  "sepalna": [
+   "Sepalna",
+   "senaparib",
+   false
+  ],
+  "sephience": [
+   "Sephience",
+   "sepiapterin",
+   false
+  ],
+  "sevelamer-carbonate-winthrop": [
+   "Sevelamer carbonate Winthrop (previously Sevelamer carbonate Zentiva)",
+   "sevelamer carbonate",
+   false
+  ],
+  "shingrix": [
+   "Shingrix",
+   "herpes zoster vaccine (recombinant, adjuvanted)",
+   false
+  ],
+  "sialanar": [
+   "Sialanar",
+   "glycopyrronium bromide",
+   false
+  ],
+  "sibnayal": [
+   "Sibnayal",
+   "potassium citrate;potassium hydrogen carbonate",
+   false
+  ],
+  "sifrol": [
+   "Sifrol",
+   "pramipexole",
+   false
+  ],
+  "signifor": [
+   "Signifor",
+   "pasireotide",
+   false
+  ],
+  "siiltibcy": [
+   "Siiltibcy",
+   "Mycobacterium tuberculosis derived antigens (rdESAT-6 / rCFP-10)",
+   false
+  ],
+  "siklos": [
+   "Siklos",
+   "hydroxycarbamide",
+   false
+  ],
+  "silapo": [
+   "Silapo",
+   "epoetin zeta",
+   true
+  ],
+  "sildenafil-actavis": [
+   "Sildenafil Actavis",
+   "sildenafil",
+   false
+  ],
+  "sildenafil-ratiopharm": [
+   "Sildenafil ratiopharm",
+   "sildenafil",
+   false
+  ],
+  "sildenafil-teva": [
+   "Sildenafil Teva",
+   "sildenafil",
+   false
+  ],
+  "silodosin-recordati": [
+   "Silodosin Recordati",
+   "silodosin",
+   false
+  ],
+  "silodyx": [
+   "Silodyx",
+   "silodosin",
+   false
+  ],
+  "simbrinza": [
+   "Simbrinza",
+   "brinzolamide;brimonidine tartrate",
+   false
+  ],
+  "simponi": [
+   "Simponi",
+   "golimumab",
+   false
+  ],
+  "simulect": [
+   "Simulect",
+   "basiliximab",
+   false
+  ],
+  "sirturo": [
+   "Sirturo",
+   "bedaquiline",
+   false
+  ],
+  "sitagliptin-accord": [
+   "Sitagliptin Accord",
+   "sitagliptin",
+   false
+  ],
+  "sitagliptin-metformin-hydrochloride-mylan": [
+   "Sitagliptin / Metformin hydrochloride Mylan",
+   "sitagliptin hydrochloride monohydrate;metformin hydrochloride",
+   false
+  ],
+  "sitagliptin-metformin-hydrochloride-sun": [
+   "Sitagliptin / Metformin hydrochloride Sun",
+   "sitagliptin;metformin hydrochloride",
+   false
+  ],
+  "sitagliptin-sun": [
+   "Sitagliptin SUN",
+   "sitagliptin fumarate",
+   false
+  ],
+  "sivextro": [
+   "Sivextro",
+   "tedizolid phosphate",
+   false
+  ],
+  "skilarence": [
+   "Skilarence",
+   "dimethyl fumarate",
+   false
+  ],
+  "skyclarys": [
+   "Skyclarys",
+   "omaveloxolone",
+   false
+  ],
+  "skyrizi": [
+   "Skyrizi",
+   "risankizumab",
+   false
+  ],
+  "skytrofa": [
+   "Skytrofa (previously Lonapegsomatropin Ascendis Pharma)",
+   "lonapegsomatropin",
+   false
+  ],
+  "slenyto": [
+   "Slenyto",
+   "melatonin",
+   false
+  ],
+  "sogroya": [
+   "Sogroya",
+   "somapacitan",
+   false
+  ],
+  "soliris": [
+   "Soliris",
+   "eculizumab",
+   false
+  ],
+  "somac-control": [
+   "Somac Control",
+   "pantoprazole",
+   false
+  ],
+  "somakit-toc": [
+   "SomaKit TOC",
+   "edotreotide",
+   false
+  ],
+  "somavert": [
+   "Somavert",
+   "pegvisomant",
+   false
+  ],
+  "sondelbay": [
+   "Sondelbay",
+   "teriparatide",
+   true
+  ],
+  "sonovue": [
+   "SonoVue",
+   "sulphur hexafluoride",
+   false
+  ],
+  "sorafenib-accord": [
+   "Sorafenib Accord",
+   "sorafenib",
+   false
+  ],
+  "sotyktu": [
+   "Sotyktu",
+   "deucravacitinib",
+   false
+  ],
+  "sovaldi": [
+   "Sovaldi",
+   "sofosbuvir",
+   false
+  ],
+  "spectrila": [
+   "Spectrila",
+   "asparaginase",
+   false
+  ],
+  "spedra": [
+   "Spedra",
+   "avanafil",
+   false
+  ],
+  "spevigo": [
+   "Spevigo",
+   "spesolimab",
+   false
+  ],
+  "spexotras": [
+   "Spexotras",
+   "trametinib",
+   false
+  ],
+  "spherox": [
+   "Spherox",
+   "spheroids of human autologous matrix-associated chondrocytes",
+   false
+  ],
+  "spikevax": [
+   "Spikevax (previously COVID-19 Vaccine Moderna)",
+   "COVID-19 mRNA vaccine",
+   false
+  ],
+  "spinraza": [
+   "Spinraza",
+   "nusinersen",
+   false
+  ],
+  "spravato": [
+   "Spravato",
+   "esketamine",
+   false
+  ],
+  "sprycel": [
+   "Sprycel",
+   "dasatinib (anhydrous)",
+   false
+  ],
+  "stalevo": [
+   "Stalevo",
+   "levodopa;carbidopa;entacapone",
+   false
+  ],
+  "stayveer": [
+   "Stayveer",
+   "bosentan monohydrate",
+   false
+  ],
+  "steglatro": [
+   "Steglatro",
+   "ertugliflozin",
+   false
+  ],
+  "steglujan": [
+   "Steglujan",
+   "ertugliflozin;sitagliptin",
+   false
+  ],
+  "stelara": [
+   "Stelara",
+   "ustekinumab",
+   false
+  ],
+  "steqeyma": [
+   "Steqeyma",
+   "ustekinumab",
+   true
+  ],
+  "stimufend": [
+   "Stimufend",
+   "pegfilgrastim",
+   true
+  ],
+  "stivarga": [
+   "Stivarga",
+   "regorafenib",
+   false
+  ],
+  "stoboclo": [
+   "Stoboclo",
+   "denosumab",
+   true
+  ],
+  "strensiq": [
+   "Strensiq",
+   "asfotase alfa",
+   false
+  ],
+  "striascan": [
+   "Striascan",
+   "ioflupane (123l)",
+   false
+  ],
+  "stribild": [
+   "Stribild",
+   "elvitegravir;cobicistat;emtricitabine;tenofovir disoproxil",
+   false
+  ],
+  "strimvelis": [
+   "Strimvelis",
+   "autologous CD34+ enriched cell fraction that contains CD34+ cells transduced with retroviral vector that encodes for the human ADA cDNA sequence",
+   false
+  ],
+  "sugammadex-adroiq": [
+   "Sugammadex Adroiq",
+   "sugammadex",
+   false
+  ],
+  "sugammadex-amomed": [
+   "Sugammadex Amomed",
+   "sugammadex",
+   false
+  ],
+  "sugammadex-fresenius-kabi": [
+   "Sugammadex Fresenius Kabi",
+   "sugammadex",
+   false
+  ],
+  "sugammadex-mylan": [
+   "Sugammadex Mylan",
+   "sugammadex",
+   false
+  ],
+  "sugammadex-piramal": [
+   "Sugammadex Piramal",
+   "sugammadex",
+   false
+  ],
+  "suliqua": [
+   "Suliqua",
+   "insulin glargine;lixisenatide",
+   false
+  ],
+  "sunitinib-accord": [
+   "Sunitinib Accord",
+   "sunitinib",
+   false
+  ],
+  "sunlenca": [
+   "Sunlenca",
+   "lenacapavir",
+   false
+  ],
+  "sunosi": [
+   "Sunosi",
+   "solriamfetol",
+   false
+  ],
+  "supemtek": [
+   "Supemtek",
+   "trivalent influenza vaccine (recombinant, prepared in cell culture)",
+   false
+  ],
+  "supemtek-tetra": [
+   "Supemtek Tetra (previously Supemtek)",
+   "quadrivalent influenza vaccine (recombinant, prepared in cell culture)",
+   false
+  ],
+  "susvimo": [
+   "Susvimo",
+   "ranibizumab",
+   false
+  ],
+  "sutent": [
+   "Sutent",
+   "sunitinib",
+   false
+  ],
+  "svariya": [
+   "Svariya (previously Rivaroxaban Koanaa)",
+   "rivaroxaban",
+   false
+  ],
+  "sycrest": [
+   "Sycrest",
+   "asenapine",
+   false
+  ],
+  "sylvant": [
+   "Sylvant",
+   "siltuximab",
+   false
+  ],
+  "symkevi": [
+   "Symkevi",
+   "tezacaftor;ivacaftor",
+   false
+  ],
+  "symtuza": [
+   "Symtuza",
+   "darunavir;cobicistat;emtricitabine;tenofovir alafenamide",
+   false
+  ],
+  "synagis": [
+   "Synagis",
+   "palivizumab",
+   false
+  ],
+  "synflorix": [
+   "Synflorix",
+   "pneumococcal polysaccharide conjugate vaccine (adsorbed)",
+   false
+  ],
+  "synjardy": [
+   "Synjardy",
+   "empagliflozin;metformin",
+   false
+  ],
+  "tabrecta": [
+   "Tabrecta",
+   "capmatinib",
+   false
+  ],
+  "tacforius": [
+   "Tacforius",
+   "tacrolimus",
+   false
+  ],
+  "tachosil": [
+   "TachoSil",
+   "human fibrinogen;human thrombin",
+   false
+  ],
+  "tadalafil-lilly": [
+   "Tadalafil Lilly",
+   "tadalafil",
+   false
+  ],
+  "tadalafil-mylan": [
+   "Tadalafil Mylan",
+   "tadalafil",
+   false
+  ],
+  "tafamidis-accord": [
+   "Tafamidis Accord",
+   "tafamidis",
+   false
+  ],
+  "tafinlar": [
+   "Tafinlar",
+   "dabrafenib",
+   false
+  ],
+  "tagrisso": [
+   "Tagrisso",
+   "osimertinib",
+   false
+  ],
+  "takhzyro": [
+   "Takhzyro",
+   "lanadelumab",
+   false
+  ],
+  "talmanco": [
+   "Talmanco (previously Tadalafil Generics)",
+   "tadalafil",
+   false
+  ],
+  "taltz": [
+   "Taltz",
+   "ixekizumab",
+   false
+  ],
+  "talvey": [
+   "Talvey",
+   "talquetamab",
+   false
+  ],
+  "talzenna": [
+   "Talzenna",
+   "talazoparib",
+   false
+  ],
+  "tamiflu": [
+   "Tamiflu",
+   "oseltamivir",
+   false
+  ],
+  "tandemact": [
+   "Tandemact",
+   "pioglitazone;glimepiride",
+   false
+  ],
+  "tarceva": [
+   "Tarceva",
+   "erlotinib",
+   false
+  ],
+  "targretin": [
+   "Targretin",
+   "bexarotene",
+   false
+  ],
+  "tasigna": [
+   "Tasigna",
+   "nilotinib",
+   false
+  ],
+  "tasmar": [
+   "Tasmar",
+   "tolcapone",
+   false
+  ],
+  "tauvid": [
+   "Tauvid",
+   "flortaucipir (18F)",
+   false
+  ],
+  "tavlesse": [
+   "Tavlesse",
+   "fostamatinib",
+   false
+  ],
+  "taxotere": [
+   "Taxotere",
+   "docetaxel",
+   false
+  ],
+  "tecartus": [
+   "Tecartus",
+   "brexucabtagene autoleucel",
+   false
+  ],
+  "tecentriq": [
+   "Tecentriq",
+   "atezolizumab",
+   false
+  ],
+  "tecfidera": [
+   "Tecfidera",
+   "dimethyl fumarate",
+   false
+  ],
+  "tecovirimat-siga": [
+   "Tecovirimat SIGA",
+   "tecovirimat monohydrate",
+   false
+  ],
+  "tecvayli": [
+   "Tecvayli",
+   "teclistamab",
+   false
+  ],
+  "teduglutide-viatris": [
+   "Teduglutide Viatris",
+   "teduglutide",
+   false
+  ],
+  "tegsedi": [
+   "Tegsedi",
+   "inotersen",
+   false
+  ],
+  "teizeild": [
+   "Teizeild",
+   "teplizumab",
+   false
+  ],
+  "telmisartan-actavis": [
+   "Telmisartan Actavis",
+   "telmisartan",
+   false
+  ],
+  "telmisartan-teva-pharma": [
+   "Telmisartan Teva Pharma",
+   "telmisartan",
+   false
+  ],
+  "temodal": [
+   "Temodal",
+   "temozolomide",
+   false
+  ],
+  "temomedac": [
+   "Temomedac",
+   "temozolomide",
+   false
+  ],
+  "temozolomide-accord": [
+   "Temozolomide Accord",
+   "temozolomide",
+   false
+  ],
+  "temozolomide-sun": [
+   "Temozolomide Sun",
+   "temozolomide",
+   false
+  ],
+  "temozolomide-teva": [
+   "Temozolomide Teva",
+   "temozolomide",
+   false
+  ],
+  "tenkasi": [
+   "Tenkasi (previously Orbactiv)",
+   "oritavancin",
+   false
+  ],
+  "tenofovir-disoproxil-viatris": [
+   "Tenofovir disoproxil Viatris (previously Tenofovir disoproxil Mylan)",
+   "tenofovir disoproxil",
+   false
+  ],
+  "tenofovir-disoproxil-zentiva": [
+   "Tenofovir disoproxil Zentiva",
+   "tenofovir disoproxil",
+   false
+  ],
+  "tepadina": [
+   "Tepadina",
+   "thiotepa",
+   false
+  ],
+  "tepezza": [
+   "Tepezza",
+   "teprotumumab",
+   false
+  ],
+  "tepkinly": [
+   "Tepkinly",
+   "epcoritamab",
+   false
+  ],
+  "tepmetko": [
+   "Tepmetko",
+   "tepotinib",
+   false
+  ],
+  "teriflunomide-accord": [
+   "Teriflunomide Accord",
+   "teriflunomide",
+   false
+  ],
+  "teriflunomide-viatris": [
+   "Teriflunomide Viatris (previously Teriflunomide Mylan)",
+   "teriflunomide",
+   false
+  ],
+  "teriparatide-sun": [
+   "Teriparatide Sun",
+   "teriparatide",
+   false
+  ],
+  "terrosa": [
+   "Terrosa",
+   "teriparatide",
+   true
+  ],
+  "tesavel": [
+   "Tesavel",
+   "sitagliptin",
+   false
+  ],
+  "tevagrastim": [
+   "Tevagrastim",
+   "filgrastim",
+   true
+  ],
+  "tevimbra": [
+   "Tevimbra",
+   "tislelizumab",
+   false
+  ],
+  "teysuno": [
+   "Teysuno",
+   "tegafur;gimeracil;oteracil",
+   false
+  ],
+  "tezspire": [
+   "Tezspire",
+   "tezepelumab",
+   false
+  ],
+  "thalidomide-bms": [
+   "Thalidomide BMS (previously Thalidomide Celgene)",
+   "thalidomide",
+   false
+  ],
+  "thalidomide-lipomed": [
+   "Thalidomide Lipomed",
+   "thalidomide",
+   false
+  ],
+  "theralugand": [
+   "Theralugand",
+   "lutetium (177Lu) chloride",
+   false
+  ],
+  "thiotepa-riemser": [
+   "Thiotepa Riemser",
+   "thiotepa",
+   false
+  ],
+  "thyrogen": [
+   "Thyrogen",
+   "thyrotropin alfa",
+   false
+  ],
+  "tibsovo": [
+   "Tibsovo",
+   "ivosidenib",
+   false
+  ],
+  "tigecycline-accord": [
+   "Tigecycline Accord",
+   "tigecycline",
+   false
+  ],
+  "tivdak": [
+   "Tivdak",
+   "tisotumab vedotin",
+   false
+  ],
+  "tivicay": [
+   "Tivicay",
+   "dolutegravir",
+   false
+  ],
+  "tobi-podhaler": [
+   "Tobi Podhaler",
+   "tobramycin",
+   false
+  ],
+  "tolucombi": [
+   "Tolucombi",
+   "telmisartan;hydrochlorothiazide",
+   false
+  ],
+  "tolura": [
+   "Tolura",
+   "telmisartan",
+   false
+  ],
+  "tolvaptan-accord": [
+   "Tolvaptan Accord",
+   "tolvaptan",
+   false
+  ],
+  "tookad": [
+   "Tookad",
+   "padeliporfin",
+   false
+  ],
+  "topotecan-hospira": [
+   "Topotecan Hospira",
+   "topotecan",
+   false
+  ],
+  "torisel": [
+   "Torisel",
+   "temsirolimus",
+   false
+  ],
+  "tosmova": [
+   "Tosmova (previously Tocilizumab STADA and Tofidence)",
+   "tocilizumab",
+   true
+  ],
+  "toujeo": [
+   "Toujeo (previously Optisulin)",
+   "insulin glargine",
+   false
+  ],
+  "tovanor-breezhaler": [
+   "Tovanor Breezhaler",
+   "glycopyrronium bromide",
+   false
+  ],
+  "toviaz": [
+   "Toviaz",
+   "fesoterodine",
+   false
+  ],
+  "trabectedin-accord": [
+   "Trabectedin Accord",
+   "trabectedin",
+   false
+  ],
+  "tracleer": [
+   "Tracleer",
+   "bosentan",
+   false
+  ],
+  "tractocile": [
+   "Tractocile",
+   "atosiban",
+   false
+  ],
+  "trajenta": [
+   "Trajenta",
+   "linagliptin",
+   false
+  ],
+  "travatan": [
+   "Travatan",
+   "travoprost",
+   false
+  ],
+  "trazimera": [
+   "Trazimera",
+   "trastuzumab",
+   true
+  ],
+  "trecondi": [
+   "Trecondi",
+   "treosulfan",
+   false
+  ],
+  "trelegy-ellipta": [
+   "Trelegy Ellipta",
+   "fluticasone furoate;umeclidinium;vilanterol",
+   false
+  ],
+  "tremfya": [
+   "Tremfya",
+   "guselkumab",
+   false
+  ],
+  "trepulmix": [
+   "Trepulmix",
+   "treprostinil",
+   false
+  ],
+  "tresiba": [
+   "Tresiba",
+   "insulin degludec",
+   false
+  ],
+  "trevicta": [
+   "Trevicta (previously Paliperidone Janssen)",
+   "paliperidone",
+   false
+  ],
+  "trimbow": [
+   "Trimbow",
+   "beclometasone;formoterol;glycopyrronium bromide",
+   false
+  ],
+  "trisenox": [
+   "Trisenox",
+   "arsenic trioxide",
+   false
+  ],
+  "triumeq": [
+   "Triumeq",
+   "abacavir;dolutegravir;lamivudine",
+   false
+  ],
+  "trixeo-aerosphere": [
+   "Trixeo Aerosphere",
+   "formoterol;glycopyrronium bromide;budesonide",
+   false
+  ],
+  "trodelvy": [
+   "Trodelvy",
+   "sacituzumab govitecan",
+   false
+  ],
+  "trulicity": [
+   "Trulicity",
+   "dulaglutide",
+   false
+  ],
+  "trumenba": [
+   "Trumenba",
+   "meningococcal group b vaccine (recombinant, adsorbed)",
+   false
+  ],
+  "truqap": [
+   "Truqap",
+   "capivasertib",
+   false
+  ],
+  "truvada": [
+   "Truvada",
+   "emtricitabine;tenofovir disoproxil",
+   false
+  ],
+  "truxima": [
+   "Truxima",
+   "rituximab",
+   true
+  ],
+  "trydonis": [
+   "Trydonis",
+   "beclometasone;formoterol;glycopyrronium bromide",
+   false
+  ],
+  "tryngolza": [
+   "Tryngolza",
+   "olezarsen",
+   false
+  ],
+  "tukysa": [
+   "Tukysa",
+   "tucatinib",
+   false
+  ],
+  "tuyory": [
+   "Tuyory",
+   "tocilizumab",
+   true
+  ],
+  "tuznue": [
+   "Tuznue",
+   "trastuzumab",
+   false
+  ],
+  "tuzulby": [
+   "Tuzulby",
+   "methylphenidate hydrochloride",
+   false
+  ],
+  "twinrix-adult": [
+   "Twinrix Adult",
+   "hepatitis A (inactivated) and hepatitis B (rDNA) (HAB) vaccine (adsorbed)",
+   false
+  ],
+  "twinrix-paediatric": [
+   "Twinrix Paediatric",
+   "hepatitis A (inactivated) and hepatitis B (rDNA) (HAB) vaccine (adsorbed)",
+   false
+  ],
+  "twynsta": [
+   "Twynsta",
+   "telmisartan;amlodipine",
+   false
+  ],
+  "tybost": [
+   "Tybost",
+   "cobicistat",
+   false
+  ],
+  "tyenne": [
+   "Tyenne",
+   "tocilizumab",
+   true
+  ],
+  "tygacil": [
+   "Tygacil",
+   "tigecycline",
+   false
+  ],
+  "tyruko": [
+   "Tyruko",
+   "natalizumab",
+   true
+  ],
+  "tysabri": [
+   "Tysabri",
+   "natalizumab",
+   false
+  ],
+  "tyverb": [
+   "Tyverb",
+   "lapatinib",
+   false
+  ],
+  "ubeslo": [
+   "Ubeslo",
+   "obicetrapib",
+   false
+  ],
+  "ucedane": [
+   "Ucedane",
+   "carglumic acid",
+   false
+  ],
+  "ultibro-breezhaler": [
+   "Ultibro Breezhaler",
+   "indacaterol;glycopyrronium bromide",
+   false
+  ],
+  "ultomiris": [
+   "Ultomiris",
+   "ravulizumab",
+   false
+  ],
+  "ulunar-breezhaler": [
+   "Ulunar Breezhaler",
+   "indacaterol;glycopyrronium bromide",
+   false
+  ],
+  "uplizna": [
+   "Uplizna",
+   "inebilizumab",
+   false
+  ],
+  "upstaza": [
+   "Upstaza",
+   "eladocagene exuparvovec",
+   false
+  ],
+  "uptravi": [
+   "Uptravi",
+   "selexipag",
+   false
+  ],
+  "urorec": [
+   "Urorec",
+   "silodosin",
+   false
+  ],
+  "usgena": [
+   "Usgena",
+   "ustekinumab",
+   true
+  ],
+  "usrenty": [
+   "Usrenty",
+   "ustekinumab",
+   true
+  ],
+  "usymro": [
+   "Usymro",
+   "ustekinumab",
+   true
+  ],
+  "uzpruvo": [
+   "Uzpruvo",
+   "ustekinumab",
+   true
+  ],
+  "vaborem": [
+   "Vaborem",
+   "meropenem;vaborbactam",
+   false
+  ],
+  "vabysmo": [
+   "Vabysmo",
+   "faricimab",
+   false
+  ],
+  "vacpertagen": [
+   "VacPertagen",
+   "pertussis vaccine (recombinant, acellular, component, adsorbed)",
+   false
+  ],
+  "vafseo": [
+   "Vafseo",
+   "vadadustat",
+   false
+  ],
+  "valdoxan": [
+   "Valdoxan",
+   "agomelatine",
+   false
+  ],
+  "vanflyta": [
+   "Vanflyta",
+   "quizartinib",
+   false
+  ],
+  "vaniqa": [
+   "Vaniqa",
+   "eflornithine",
+   false
+  ],
+  "vantavo": [
+   "Vantavo (previously Alendronate sodium and colecalciferol, MSD)",
+   "alendronic acid;colecalciferol",
+   false
+  ],
+  "vantobra": [
+   "Vantobra (previously Tobramycin PARI)",
+   "tobramycin",
+   false
+  ],
+  "vargatef": [
+   "Vargatef",
+   "nintedanib",
+   false
+  ],
+  "vaxchora": [
+   "Vaxchora",
+   "cholera vaccine, oral, live",
+   false
+  ],
+  "vaxelis": [
+   "Vaxelis",
+   "diphtheria, tetanus, pertussis (acellular, component), hepatitis B (rDNA), poliomyelitis (inactivated) and Haemophilus type b conjugate vaccine (adsorbed)",
+   false
+  ],
+  "vaxneuvance": [
+   "Vaxneuvance",
+   "pneumococcal polysaccharide conjugate vaccine (adsorbed)",
+   false
+  ],
+  "vaxrabeo": [
+   "VaxRabeo",
+   "rabies vaccine (inactivated) for human",
+   false
+  ],
+  "vazkepa": [
+   "Vazkepa",
+   "icosapent ethyl",
+   false
+  ],
+  "veanibek": [
+   "Veanibek (previously Miglustat Gen.Orph)",
+   "miglustat",
+   false
+  ],
+  "vectibix": [
+   "Vectibix",
+   "panitumumab",
+   false
+  ],
+  "vedrop": [
+   "Vedrop",
+   "tocofersolan",
+   false
+  ],
+  "vegzelma": [
+   "Vegzelma",
+   "bevacizumab",
+   true
+  ],
+  "veklury": [
+   "Veklury",
+   "remdesivir",
+   false
+  ],
+  "velcade": [
+   "Velcade",
+   "bortezomib",
+   false
+  ],
+  "velmetia": [
+   "Velmetia",
+   "sitagliptin;metformin",
+   false
+  ],
+  "velphoro": [
+   "Velphoro",
+   "sucroferric oxyhydroxide",
+   false
+  ],
+  "velsipity": [
+   "Velsipity",
+   "etrasimod",
+   false
+  ],
+  "veltassa": [
+   "Veltassa",
+   "patiromer",
+   false
+  ],
+  "vemlidy": [
+   "Vemlidy",
+   "tenofovir alafenamide",
+   false
+  ],
+  "venclyxto": [
+   "Venclyxto",
+   "venetoclax",
+   false
+  ],
+  "ventavis": [
+   "Ventavis",
+   "iloprost",
+   false
+  ],
+  "veoza": [
+   "Veoza",
+   "fezolinetant",
+   false
+  ],
+  "veraseal": [
+   "VeraSeal",
+   "human fibrinogen;human thrombin",
+   false
+  ],
+  "verkazia": [
+   "Verkazia",
+   "ciclosporin",
+   false
+  ],
+  "verquvo": [
+   "Verquvo",
+   "vericiguat",
+   false
+  ],
+  "verzenios": [
+   "Verzenios",
+   "abemaciclib",
+   false
+  ],
+  "vevizye": [
+   "Vevizye",
+   "ciclosporin",
+   false
+  ],
+  "vevzuo": [
+   "Vevzuo",
+   "denosumab",
+   true
+  ],
+  "veyvondi": [
+   "Veyvondi",
+   "vonicog alfa",
+   false
+  ],
+  "vfend": [
+   "Vfend",
+   "voriconazole",
+   false
+  ],
+  "vgenfli": [
+   "Vgenfli",
+   "aflibercept",
+   true
+  ],
+  "viagra": [
+   "Viagra",
+   "sildenafil",
+   false
+  ],
+  "victoza": [
+   "Victoza",
+   "liraglutide",
+   false
+  ],
+  "vidaza": [
+   "Vidaza",
+   "azacitidine",
+   false
+  ],
+  "vihuma": [
+   "Vihuma",
+   "simoctocog alfa",
+   false
+  ],
+  "vijoice": [
+   "Vijoice",
+   "alpelisib",
+   false
+  ],
+  "vildagliptin-metformin-hydrochloride-accord": [
+   "Vildagliptin / Metformin hydrochloride Accord",
+   "vildagliptin;metformin hydrochloride",
+   false
+  ],
+  "vimizim": [
+   "Vimizim",
+   "elosulfase alfa",
+   false
+  ],
+  "vimkunya": [
+   "Vimkunya",
+   "Chikungunya vaccine (recombinant, adsorbed)",
+   false
+  ],
+  "vimpat": [
+   "Vimpat",
+   "lacosamide",
+   false
+  ],
+  "vipdomet": [
+   "Vipdomet",
+   "alogliptin;metformin",
+   false
+  ],
+  "vipidia": [
+   "Vipidia",
+   "alogliptin benzoate",
+   false
+  ],
+  "viramune": [
+   "Viramune",
+   "nevirapine",
+   false
+  ],
+  "viread": [
+   "Viread",
+   "tenofovir disoproxil",
+   false
+  ],
+  "vislyfa": [
+   "Vislyfa",
+   "ranibizumab",
+   true
+  ],
+  "visudyne": [
+   "Visudyne",
+   "verteporfin",
+   false
+  ],
+  "vitrakvi": [
+   "Vitrakvi",
+   "larotrectinib",
+   false
+  ],
+  "vivlipeg": [
+   "Vivlipeg",
+   "pegfilgrastim",
+   true
+  ],
+  "vizamyl": [
+   "Vizamyl",
+   "flutemetamol (18F)",
+   false
+  ],
+  "vizarsin": [
+   "Vizarsin",
+   "sildenafil",
+   false
+  ],
+  "vizimpro": [
+   "Vizimpro",
+   "dacomitinib",
+   false
+  ],
+  "vlustozik": [
+   "Vlustozik (previously Ibuprofen Gen.Orph)",
+   "ibuprofen",
+   false
+  ],
+  "vocabria": [
+   "Vocabria",
+   "cabotegravir",
+   false
+  ],
+  "vokanamet": [
+   "Vokanamet",
+   "canagliflozin;metformin",
+   false
+  ],
+  "volibris": [
+   "Volibris",
+   "ambrisentan",
+   false
+  ],
+  "voncento": [
+   "Voncento",
+   "human coagulation factor VIII / human von willebrand factor",
+   false
+  ],
+  "voranigo": [
+   "Voranigo",
+   "vorasidenib",
+   false
+  ],
+  "voraxaze": [
+   "Voraxaze",
+   "glucarpidase",
+   false
+  ],
+  "voriconazole-accord": [
+   "Voriconazole Accord",
+   "voriconazole",
+   false
+  ],
+  "voriconazole-hikma": [
+   "Voriconazole Hikma (previously Voriconazole Hospira)",
+   "voriconazole",
+   false
+  ],
+  "vosevi": [
+   "Vosevi",
+   "sofosbuvir;velpatasvir;voxilaprevi",
+   false
+  ],
+  "votrient": [
+   "Votrient",
+   "pazopanib",
+   false
+  ],
+  "votubia": [
+   "Votubia",
+   "everolimus",
+   false
+  ],
+  "voxzogo": [
+   "Voxzogo",
+   "vosoritide",
+   false
+  ],
+  "voydeya": [
+   "Voydeya",
+   "danicopan",
+   false
+  ],
+  "vpriv": [
+   "Vpriv",
+   "velaglucerase alfa",
+   false
+  ],
+  "vueway": [
+   "Vueway",
+   "gadopiclenol",
+   false
+  ],
+  "vumerity": [
+   "Vumerity",
+   "diroximel fumarate",
+   false
+  ],
+  "vydura": [
+   "Vydura",
+   "rimegepant",
+   false
+  ],
+  "vyepti": [
+   "Vyepti",
+   "eptinezumab",
+   false
+  ],
+  "vyjuvek": [
+   "Vyjuvek",
+   "beremagene geperpavec",
+   false
+  ],
+  "vyloy": [
+   "Vyloy",
+   "zolbetuximab",
+   false
+  ],
+  "vyndaqel": [
+   "Vyndaqel",
+   "tafamidis",
+   false
+  ],
+  "vysribli": [
+   "Vysribli (previously Denosumab Intas)",
+   "Vysribli",
+   true
+  ],
+  "vyvgart": [
+   "Vyvgart",
+   "efgartigimod alfa",
+   false
+  ],
+  "vyxeos-liposomal": [
+   "Vyxeos liposomal (previously Vyxeos)",
+   "daunorubicin;cytarabine",
+   false
+  ],
+  "wainzua": [
+   "Wainzua",
+   "eplontersen",
+   false
+  ],
+  "wakix": [
+   "Wakix",
+   "pitolisant",
+   false
+  ],
+  "waskyra": [
+   "Waskyra",
+   "etuvetidigene autotemcel",
+   false
+  ],
+  "waylivra": [
+   "Waylivra",
+   "volanesorsen",
+   false
+  ],
+  "wayrilz": [
+   "Wayrilz",
+   "rilzabrutinib",
+   false
+  ],
+  "wegovy": [
+   "Wegovy",
+   "semaglutide",
+   false
+  ],
+  "welireg": [
+   "Welireg",
+   "belzutifan",
+   false
+  ],
+  "wezenla": [
+   "Wezenla",
+   "ustekinumab",
+   true
+  ],
+  "wilzin": [
+   "Wilzin",
+   "zinc",
+   false
+  ],
+  "winlevi": [
+   "Winlevi",
+   "clascoterone",
+   false
+  ],
+  "winrevair": [
+   "Winrevair",
+   "sotatercept",
+   false
+  ],
+  "wyost": [
+   "Wyost",
+   "denosumab",
+   true
+  ],
+  "xadago": [
+   "Xadago",
+   "safinamide",
+   false
+  ],
+  "xagrid": [
+   "Xagrid",
+   "anagrelide",
+   false
+  ],
+  "xalkori": [
+   "Xalkori",
+   "crizotinib",
+   false
+  ],
+  "xaluprine": [
+   "Xaluprine (previously Mercaptopurine Nova Laboratories)",
+   "mercaptopurine",
+   false
+  ],
+  "xarelto": [
+   "Xarelto",
+   "rivaroxaban",
+   false
+  ],
+  "xbonzy": [
+   "Xbonzy",
+   "denosumab",
+   true
+  ],
+  "xbryk": [
+   "Xbryk",
+   "denosumab",
+   true
+  ],
+  "xelevia": [
+   "Xelevia",
+   "sitagliptin",
+   false
+  ],
+  "xeljanz": [
+   "Xeljanz",
+   "tofacitinib",
+   false
+  ],
+  "xeloda": [
+   "Xeloda",
+   "capecitabine",
+   false
+  ],
+  "xenical": [
+   "Xenical",
+   "orlistat",
+   false
+  ],
+  "xenleta": [
+   "Xenleta",
+   "lefamulin",
+   false
+  ],
+  "xenpozyme": [
+   "Xenpozyme",
+   "olipudase alfa",
+   false
+  ],
+  "xeplion": [
+   "Xeplion",
+   "paliperidone",
+   false
+  ],
+  "xerava": [
+   "Xerava",
+   "eravacycline",
+   false
+  ],
+  "xermelo": [
+   "Xermelo",
+   "telotristat ethyl",
+   false
+  ],
+  "xgeva": [
+   "Xgeva",
+   "denosumab",
+   false
+  ],
+  "xigduo": [
+   "Xigduo",
+   "dapagliflozin;metformin",
+   false
+  ],
+  "xiliarx": [
+   "Xiliarx",
+   "vildagliptin",
+   false
+  ],
+  "ximluci": [
+   "Ximluci",
+   "ranibizumab",
+   true
+  ],
+  "xoanacyl": [
+   "Xoanacyl",
+   "ferric citrate coordination complex",
+   false
+  ],
+  "xofigo": [
+   "Xofigo",
+   "radium Ra223 dichloride",
+   false
+  ],
+  "xofluza": [
+   "Xofluza",
+   "baloxavir marboxil",
+   false
+  ],
+  "xolair": [
+   "Xolair",
+   "omalizumab",
+   false
+  ],
+  "xolremdi": [
+   "Xolremdi",
+   "mavorixafor",
+   false
+  ],
+  "xospata": [
+   "Xospata",
+   "gilteritinib",
+   false
+  ],
+  "xoterna-breezhaler": [
+   "Xoterna Breezhaler",
+   "indacaterol;glycopyrronium bromide",
+   false
+  ],
+  "xromi": [
+   "Xromi",
+   "hydroxycarbamide",
+   false
+  ],
+  "xtandi": [
+   "Xtandi",
+   "enzalutamide",
+   false
+  ],
+  "xultophy": [
+   "Xultophy",
+   "insulin degludec;liraglutide",
+   false
+  ],
+  "xydalba": [
+   "Xydalba",
+   "dalbavancin",
+   false
+  ],
+  "yargesa": [
+   "Yargesa",
+   "miglustat",
+   false
+  ],
+  "yaxwer": [
+   "Yaxwer",
+   "denosumab",
+   true
+  ],
+  "yellox": [
+   "Yellox",
+   "bromfenac",
+   false
+  ],
+  "yentreve": [
+   "Yentreve",
+   "duloxetine",
+   false
+  ],
+  "yervoy": [
+   "Yervoy",
+   "ipilimumab",
+   false
+  ],
+  "yesafili": [
+   "Yesafili",
+   "aflibercept",
+   true
+  ],
+  "yescarta": [
+   "Yescarta",
+   "axicabtagene ciloleucel",
+   false
+  ],
+  "yesintek": [
+   "Yesintek",
+   "ustekinumab",
+   true
+  ],
+  "yeytuo": [
+   "Yeytuo",
+   "lenacapavir",
+   false
+  ],
+  "yondelis": [
+   "Yondelis",
+   "trabectedin",
+   false
+  ],
+  "yorvipath": [
+   "Yorvipath",
+   "palopegteriparatide",
+   false
+  ],
+  "yselty": [
+   "Yselty",
+   "linzagolix choline",
+   false
+  ],
+  "yttriga": [
+   "Yttriga",
+   "yttrium [90Y] chloride",
+   false
+  ],
+  "yuflyma": [
+   "Yuflyma",
+   "adalimumab",
+   true
+  ],
+  "yuvanci": [
+   "Yuvanci",
+   "macitentan;tadalafil",
+   false
+  ],
+  "zadenvi": [
+   "Zadenvi",
+   "denosumab",
+   true
+  ],
+  "zalasta": [
+   "Zalasta",
+   "olanzapine",
+   false
+  ],
+  "zaltrap": [
+   "Zaltrap",
+   "aflibercept",
+   false
+  ],
+  "zandoriah": [
+   "Zandoriah",
+   "teriparatide",
+   true
+  ],
+  "zarzio": [
+   "Zarzio",
+   "filgrastim",
+   true
+  ],
+  "zavesca": [
+   "Zavesca",
+   "miglustat",
+   false
+  ],
+  "zavicefta": [
+   "Zavicefta",
+   "ceftazidime;avibactam",
+   false
+  ],
+  "zebinix": [
+   "Zebinix",
+   "eslicarbazepine acetate",
+   false
+  ],
+  "zeffix": [
+   "Zeffix",
+   "lamivudine",
+   false
+  ],
+  "zefylti": [
+   "Zefylti",
+   "filgrastim",
+   true
+  ],
+  "zegalogue": [
+   "Zegalogue",
+   "dasiglucagon",
+   false
+  ],
+  "zejula": [
+   "Zejula",
+   "niraparib",
+   false
+  ],
+  "zelboraf": [
+   "Zelboraf",
+   "vemurafenib",
+   false
+  ],
+  "zemcelpro": [
+   "Zemcelpro",
+   "allogeneic umbilical cord-derived CD34- cells, non-expanded;dorocubicel",
+   false
+  ],
+  "zepatier": [
+   "Zepatier",
+   "elbasvir;grazoprevir",
+   false
+  ],
+  "zeposia": [
+   "Zeposia",
+   "ozanimod",
+   false
+  ],
+  "zepzelca": [
+   "Zepzelca",
+   "lurbinectedin",
+   false
+  ],
+  "zerbaxa": [
+   "Zerbaxa",
+   "ceftolozane;tazobactam",
+   false
+  ],
+  "zercepac": [
+   "Zercepac",
+   "trastuzumab",
+   true
+  ],
+  "zessly": [
+   "Zessly",
+   "infliximab",
+   true
+  ],
+  "zeydovio": [
+   "Zeydovio",
+   "glepaglutide",
+   false
+  ],
+  "ziagen": [
+   "Ziagen",
+   "abacavir",
+   false
+  ],
+  "ziextenzo": [
+   "Ziextenzo",
+   "pegfilgrastim",
+   true
+  ],
+  "ziihera": [
+   "Ziihera",
+   "zanidatamab",
+   false
+  ],
+  "zilbrysq": [
+   "Zilbrysq",
+   "zilucoplan",
+   false
+  ],
+  "zimbus-breezhaler": [
+   "Zimbus Breezhaler",
+   "indacaterol;glycopyrronium;mometasone furoate",
+   false
+  ],
+  "zinforo": [
+   "Zinforo",
+   "ceftaroline fosamil",
+   false
+  ],
+  "zirabev": [
+   "Zirabev",
+   "bevacizumab",
+   true
+  ],
+  "zoely": [
+   "Zoely",
+   "nomegestrol;estradiol",
+   false
+  ],
+  "zokinvy": [
+   "Zokinvy",
+   "lonafarnib",
+   false
+  ],
+  "zokovea": [
+   "Zokovea",
+   "ensitrelvir",
+   false
+  ],
+  "zoledronic-acid-accord": [
+   "Zoledronic Acid Accord",
+   "zoledronic acid",
+   false
+  ],
+  "zoledronic-acid-mylan": [
+   "Zoledronic acid Mylan",
+   "zoledronic acid",
+   false
+  ],
+  "zoledronic-acid-teva": [
+   "Zoledronic acid Teva",
+   "zoledronic acid",
+   false
+  ],
+  "zolgensma": [
+   "Zolgensma",
+   "onasemnogene abeparvovec",
+   false
+  ],
+  "zolsketil-pegylated-liposomal": [
+   "Zolsketil pegylated liposomal",
+   "doxorubicin",
+   false
+  ],
+  "zomarist": [
+   "Zomarist",
+   "vildagliptin;metformin",
+   false
+  ],
+  "zometa": [
+   "Zometa",
+   "zoledronic acid",
+   false
+  ],
+  "zonegran": [
+   "Zonegran",
+   "zonisamide",
+   false
+  ],
+  "zonisamide-viatris": [
+   "Zonisamide Viatris (previously Zonisamide Mylan)",
+   "zonisamide",
+   false
+  ],
+  "zoonotic-influenza-vaccine-seqirus": [
+   "Zoonotic Influenza Vaccine Seqirus",
+   "zoonotic influenza vaccine (H5N8) (surface antigen, inactivated, adjuvanted)",
+   false
+  ],
+  "ztalmy": [
+   "Ztalmy",
+   "ganaxolone",
+   false
+  ],
+  "zubsolv": [
+   "Zubsolv",
+   "buprenorphine;naloxone",
+   false
+  ],
+  "zurzuvae": [
+   "Zurzuvae",
+   "zuranolone",
+   false
+  ],
+  "zutectra": [
+   "Zutectra",
+   "human hepatitis B immunoglobulin",
+   false
+  ],
+  "zvogra": [
+   "Zvogra",
+   "denosumab",
+   true
+  ],
+  "zyclara": [
+   "Zyclara",
+   "imiquimod",
+   false
+  ],
+  "zydelig": [
+   "Zydelig",
+   "idelalisib",
+   false
+  ],
+  "zykadia": [
+   "Zykadia",
+   "ceritinib",
+   false
+  ],
+  "zyllt": [
+   "Zyllt",
+   "clopidogrel",
+   false
+  ],
+  "zynlonta": [
+   "Zynlonta",
+   "loncastuximab tesirine",
+   false
+  ],
+  "zynyz": [
+   "Zynyz",
+   "retifanlimab",
+   false
+  ],
+  "zypadhera": [
+   "Zypadhera",
+   "olanzapine",
+   false
+  ],
+  "zyprexa": [
+   "Zyprexa",
+   "olanzapine",
+   false
+  ],
+  "zyprexa-velotab": [
+   "Zyprexa Velotab",
+   "olanzapine",
+   false
+  ],
+  "zytiga": [
+   "Zytiga",
+   "abiraterone",
+   false
+  ]
+ },
+ "retrieved_at": "2027-01-01T11:05:36Z",
  "source_id": "ema_medicines"
 }

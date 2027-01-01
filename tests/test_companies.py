@@ -47,9 +47,10 @@ class CompanyNames(unittest.TestCase):
 
 class ByCountry(unittest.TestCase):
     def test_grouped_sorted_and_counted_once_per_product(self):
-        got = companies.by_country([
+        records = [
             ("CHE", "Lonza AG", "adc", "commercial_ds", "official", "s", ("B", "uB")), ("CHE", "LONZA AG", "adc", "commercial_ds", "official", "s", ("B", "uB")),
-            ("CHE", "Lonza Ltd.", "adc", "commercial_ds", "official", "s", ("A", "uA")), ("CHE", "Acme AG", "vaccine", "commercial_dp", "proxy", "s", ("C", "uC"))], NAMES)
+            ("CHE", "Lonza Ltd.", "adc", "commercial_ds", "official", "s", ("A", "uA")), ("CHE", "Acme AG", "vaccine", "commercial_dp", "proxy", "s", ("C", "uC"))]
+        got = companies.by_country(records, companies.spellings((r[1] for r in records), NAMES))
         self.assertEqual([c["name"] for c in got["CHE"]], ["Acme", "Lonza"])
         self.assertEqual(got["CHE"][1]["makes"], [{"item": "adc", "axis": "commercial_ds", "evidence_class": "official", "source_id": "s", "products": 2, "examples": [["A", "uA"], ["B", "uB"]]}])
 

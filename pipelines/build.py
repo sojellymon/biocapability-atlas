@@ -23,6 +23,7 @@ import eurostat
 import fda_biologics
 import fda_labels
 import insight
+import medicines
 import modalities
 import national_approvals
 import oecd
@@ -492,7 +493,7 @@ def heading_sources(countries: dict) -> dict[str, list[str]]:
 
 
 def shelf(name: str) -> str:
-    """The file a company is in: its first letter, or 0 for a digit. `shelf` in web/src/search.js must agree."""
+    """The file a company or medicine is in: its first letter, or 0 for a digit. `shelf` in web/src/search.js must agree."""
     first = re.search(r"[a-z0-9]", "".join(ch for ch in unicodedata.normalize("NFD", name) if not unicodedata.combining(ch)).lower())
     return first[0].upper() if first and first[0].isalpha() else "0"
 
@@ -507,14 +508,22 @@ def by_company(countries: dict[str, dict]) -> dict[str, dict]:
     return out
 
 
+def by_shelf(named: dict[str, dict]) -> dict[str, dict]:
+    out: dict[str, dict] = defaultdict(dict)
+    for name, x in named.items():
+        out[shelf(name)][name] = x
+    return dict(out)
+
+
 def files(atlas: dict) -> dict[str, dict]:
     """Every file to publish, by path."""
-    shared = {k: v for k, v in atlas.items() if k != "indexes"} | {
+    shared = {k: v for k, v in atlas.items() if k not in ("indexes", "medicines")} | {
         "countries": {iso3: summary(c) for iso3, c in atlas["countries"].items()},
         "heading_sources": heading_sources(atlas["countries"]),
     }
     return {"atlas.json": shared} | {f"country/{k}.json": c for k, c in atlas["countries"].items()} | {f"index/{k}.json": x for k, x in atlas["indexes"].items()} \
-        | {f"company/{k}.json": x for k, x in by_company(atlas["countries"]).items()}
+        | {f"company/{k}.json": x for k, x in by_company(atlas["countries"]).items()} \
+        | {f"medicine/{k}.json": x for k, x in by_shelf(atlas["medicines"]).items()}
 
 
 def maker_records() -> Iterator[tuple]:
@@ -660,7 +669,14 @@ def build(today: date) -> dict:
     licensed = [r for r in rows("licensed_makers.csv") if not lapsed({**r, "evidence_class": "announcement"}, today, tax["shelf_life_months"])]
     for r in licensed:
         as_of[r["source_id"]] = max(as_of.get(r["source_id"], ""), r["record_date"])
-    makers = companies.by_country([*maker_records(), *companies.licensed_records(licensed, tax, set(countries), sources)], companies.Names(rows("company_names.csv")))
+    records = [*maker_records(), *companies.licensed_records(licensed, tax, set(countries), sources)]
+    shown = companies.spellings((r[1] for r in records), companies.Names(rows("company_names.csv")))
+    makers = companies.by_country(records, shown)
+    naming = {k: snapshots[k] for k in ("ema_sites", "us_labels") if snapshots.get(k)}
+    if (path := REFRESHED / "who_makers.json").exists():
+        naming["who_makers"] = json.loads(path.read_text(encoding="utf-8"))
+    listed = medicines.ema_products(snapshots.get("ema") or {})
+    made = medicines.by_medicine(medicines.named(naming, listed), medicines.Names(rows("medicine_names.csv")), shown, countries, listed)
     for iso3, found in companies.stated_capacity(rows("capacity.csv"), tax, set(countries), sources).items():
         in_date = [r for r in found if not lapsed({**r, "evidence_class": "proxy"}, today, tax["shelf_life_months"])]
         if in_date:
@@ -685,10 +701,12 @@ def build(today: date) -> dict:
         "trade": trade and {k: trade[k] for k in ("years", "released", "other_places")},
         "highlights": insight.highlights(out, avg, tax, years, modalities.findings(refreshed["trends"], trade, out, tax)),
         "countries": out,
+        "medicines": made,
         # Shared look-ups by name, each published as index/NAME.json. The trial tag rules also let the search box place a product or disease.
         "indexes": {"topics": {f"{dimension}/{k}": v["match"] for dimension, group in (("modality", "modalities"), ("treatment", "areas"))
                                for k, v in tax[group].items() if v.get("match")},
                     "companies": dict(sorted(named.items())),
+                    "medicines": {name: [len(m["made"]), *m["also"], *m["brands"]] for name, m in made.items()},  # how many countries, then its other names
                     "modalities": modalities.analyse(out, refreshed["trends"], trade, tax)},
     }
 
@@ -699,7 +717,7 @@ if __name__ == "__main__":
         for v in atlas["taxonomy"][group].values():
             v["tracked"] = bool(v.pop("match", None))
             v.pop("papers", None)
-    for folder in ("country", "index", "company"):  # all generated, so a country or look-up that has gone leaves nothing behind
+    for folder in ("country", "index", "company", "medicine"):  # all generated, so a country or look-up that has gone leaves nothing behind
         for old in (OUT / folder).glob("*.json"):
             old.unlink()
     written = files(atlas)
