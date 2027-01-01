@@ -34,11 +34,13 @@ main { position: relative; flex: 1; min-height: 0; overflow: hidden; }
 #legend i { width: 14px; height: 14px; border-radius: 3px; flex: none; box-shadow: 0 0 0 1px #8f8478; }
 #legend .hatch { background-image: repeating-linear-gradient(135deg, #8a7f74 0 2px, transparent 2px 6px); }
 #miss { font-size: 13px; }
-.find input { width: 200px; }
+.find input { width: 250px; }
 .unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 #miss:empty { display: none; }
 thead th span { display: block; font-weight: 400; font-size: 11px; }
 #legend p { margin: 8px 0 0; color: var(--muted); }
+#legend p.ask { margin: 0 0 6px; color: var(--text); font-weight: 700; }
+.open #legend p.ask { display: none; }
 #tip { position: absolute; pointer-events: none; padding: 6px 10px; background: var(--raised); border: 1px solid var(--line); font-size: 14px; max-width: 240px; z-index: 3; }
 #panel { position: absolute; top: 0; right: 0; bottom: 0; width: min(500px, 100%); overflow-y: auto; padding: 18px 22px 30px; background: var(--surface); border-left: 1px solid var(--ink); z-index: 2; }
 #panel header { padding: 0; border: 0; flex-wrap: nowrap; justify-content: space-between; }
@@ -109,6 +111,7 @@ summary { cursor: pointer; padding: 6px 0; }
 #page h2 { font-size: 44px; font-weight: 700; line-height: 1.08; letter-spacing: -.01em; margin: 16px 0 8px; }
 #page h3 { font-size: 24px; font-weight: 700; font-style: italic; color: var(--green); margin: 32px 0 6px; padding-top: 18px; border-top: 1px solid var(--line); }
 #page p { margin: 10px 0; }
+#page select { max-width: 100%; margin-left: 0; }
 #page th.n { text-align: right; }
 .cite { display: block; color: var(--muted); font-size: 12px; }
 #page td, #page tbody th { vertical-align: top; }
@@ -165,7 +168,7 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
   #legend { left: 10px; right: 10px; bottom: 10px; width: auto; padding: 8px 12px; }
   #legend ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 10px; }
   .hello #legend, #legend p, .maplibregl-ctrl-group { display: none; }
-  #legend p.date { display: block; }
+  #legend p:is(.date, .ask) { display: block; }
   #welcome { top: 34%; left: 0; right: 0; bottom: 0; width: auto; max-height: none; border-width: 3px 0 0; padding: 14px 12px; }
   .hello #map { bottom: 66%; }
   .bar { grid-template-columns: 130px 1fr 48px; }
@@ -186,7 +189,7 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
   .compare td { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 10px; }
   .compare td::before { content: attr(data-c); font-weight: 700; }
 }
-.band { padding: 12px 0 14px; border-top: 1px solid var(--line); }
+.band { margin-top: 12px; padding: 12px 0 14px; border-top: 1px solid var(--line); }
 .band dl { margin: 8px 0 0; }
 .band dl div { display: grid; grid-template-columns: 128px 1fr; gap: 0 14px; padding: 3px 0; font-size: 15px; }
 .band dt { font-style: italic; }

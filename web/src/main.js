@@ -59,6 +59,7 @@ let selected = null;
 let page = ''; // the reading page on show: profile, compare, modality, methods or none
 let modality = Object.keys(atlas.taxonomy.modalities)[0]; // the one on the modality page
 let others = []; // countries compared with the selected one
+if (matchMedia('(max-width: 720px)').matches) $('search').placeholder = 'Search the atlas'; // the full prompt does not fit
 let drawn = false; // the globe accepts changes only once it has loaded
 
 // Three menus: what to show, then for which modality or area, then at which stage. The last two hide when unused.
@@ -246,9 +247,10 @@ function turnTo(iso3) {
   if (b) {
     const wide = innerWidth > 720;
     map.setFilter('selected', ['==', ['get', 'iso3'], iso3]);
+    // Stops short of zoom 4, where MapLibre 6.23 leaves out part of the map around Ireland.
     map.easeTo({
       center: [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2],
-      zoom: layer.theme === 'trade' ? (wide ? 1.7 : 0.6) : Math.min(4, Math.max(wide ? 1.6 : 0.6, Math.log2((wide ? 300 : 60) / Math.max(b[2] - b[0], b[3] - b[1], 1)))),
+      zoom: layer.theme === 'trade' ? (wide ? 1.7 : 0.6) : Math.min(3.9, Math.max(wide ? 1.6 : 0.6, Math.log2((wide ? 300 : 60) / Math.max(b[2] - b[0], b[3] - b[1], 1)))),
       padding: { right: wide ? 500 : 0 },
       duration: matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 900,
     });
@@ -395,7 +397,7 @@ function sortBy(id) {
 const topic = () => (layer.item?.startsWith('modality/') ? layer.item.split('/')[1] : null);
 
 function draw() {
-  $('legend').innerHTML = `<h2>${layer.label}</h2><ul>${layer.key ?? layer.legend.map(([b, t]) => `<li><i class="${b === -2 ? 'hatch' : ''}" style="background-color:${colour(b, layer.ramp)}"></i>${t}</li>`).join('')}</ul><p class="date">Data as of ${esc(layer.asOf)}.</p><p>${layer.note}</p>${topic() ? '<button id="both">Research next to manufacturing</button>' : ''}`;
+  $('legend').innerHTML = `<h2>${layer.label}</h2>${layer.ask ? `<p class="ask">${layer.ask}</p>` : ''}<ul>${layer.key ?? layer.legend.map(([b, t]) => `<li><i class="${b === -2 ? 'hatch' : ''}" style="background-color:${colour(b, layer.ramp)}"></i>${t}</li>`).join('')}</ul><p class="date">Data as of ${esc(layer.asOf)}.</p><p>${layer.note}</p>${topic() ? '<button id="both">Research next to manufacturing</button>' : ''}`;
   $('both')?.addEventListener('click', () => { modality = topic(); showPage('modality'); });
   if (!$('table').hidden) fillTable();
   if (drawn) {
@@ -423,6 +425,7 @@ function welcome(on) {
 
 function go(to) {
   welcome(false);
+  if (to === 'modality' && !page) modality = topic() ?? modality; // opens on the modality already on the map
   if (['compare', 'modality', 'methods'].includes(to)) return showPage(to);
   if (page) showPage('');
   if (map) showTable(to === 'table');
