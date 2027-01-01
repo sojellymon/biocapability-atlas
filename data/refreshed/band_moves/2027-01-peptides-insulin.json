@@ -1,0 +1,296 @@
+{
+ "countries": {
+  "ARE": {
+   "band": [
+    2,
+    2
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 2,
+      "sites": 6,
+      "step": 2
+     },
+     {
+      "modalities": 3,
+      "sites": 6,
+      "step": 2
+     }
+    ]
+   }
+  },
+  "ARG": {
+   "band": [
+    3,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 7,
+      "sites": 13,
+      "step": 4
+     },
+     {
+      "modalities": 8,
+      "sites": 13,
+      "step": 4
+     }
+    ]
+   }
+  },
+  "BGD": {
+   "band": [
+    1,
+    1
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 2,
+      "sites": 12,
+      "step": 2
+     },
+     {
+      "modalities": 3,
+      "sites": 12,
+      "step": 2
+     }
+    ]
+   }
+  },
+  "BLR": {
+   "band": [
+    2,
+    2
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 4,
+      "sites": 0,
+      "step": 3
+     },
+     {
+      "modalities": 5,
+      "sites": 0,
+      "step": 3
+     }
+    ]
+   }
+  },
+  "DZA": {
+   "band": [
+    null,
+    null
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 2,
+      "sites": 0,
+      "step": 1
+     },
+     {
+      "modalities": 3,
+      "sites": 0,
+      "step": 2
+     }
+    ]
+   }
+  },
+  "IDN": {
+   "band": [
+    2,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 5,
+      "sites": 5,
+      "step": 3
+     },
+     {
+      "modalities": 6,
+      "sites": 5,
+      "step": 4
+     }
+    ]
+   }
+  },
+  "MAR": {
+   "band": [
+    2,
+    2
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 4,
+      "sites": 0,
+      "step": 3
+     },
+     {
+      "modalities": 5,
+      "sites": 0,
+      "step": 3
+     }
+    ]
+   }
+  },
+  "MEX": {
+   "band": [
+    3,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 6,
+      "sites": 75,
+      "step": 4
+     },
+     {
+      "modalities": 7,
+      "sites": 75,
+      "step": 4
+     }
+    ]
+   }
+  },
+  "PAK": {
+   "band": [
+    2,
+    2
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 2,
+      "sites": 7,
+      "step": 2
+     },
+     {
+      "modalities": 4,
+      "sites": 7,
+      "step": 2
+     }
+    ]
+   }
+  },
+  "RUS": {
+   "band": [
+    3,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 7,
+      "sites": 0,
+      "step": 4
+     },
+     {
+      "modalities": 9,
+      "sites": 0,
+      "step": 4
+     }
+    ]
+   }
+  },
+  "TUN": {
+   "band": [
+    1,
+    1
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 3,
+      "sites": 0,
+      "step": 2
+     },
+     {
+      "modalities": 4,
+      "sites": 0,
+      "step": 2
+     }
+    ]
+   }
+  },
+  "TUR": {
+   "band": [
+    3,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 3,
+      "sites": 32,
+      "step": 3
+     },
+     {
+      "modalities": 4,
+      "sites": 32,
+      "step": 3
+     }
+    ]
+   }
+  },
+  "VNM": {
+   "band": [
+    2,
+    2
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 4,
+      "sites": 7,
+      "step": 3
+     },
+     {
+      "modalities": 5,
+      "sites": 7,
+      "step": 3
+     }
+    ]
+   }
+  },
+  "ZAF": {
+   "band": [
+    2,
+    2
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 5,
+      "sites": 9,
+      "step": 3
+     },
+     {
+      "modalities": 6,
+      "sites": 9,
+      "step": 3
+     }
+    ]
+   }
+  }
+ },
+ "moves": [
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 5 to 6"
+   ],
+   "from": 2,
+   "iso3": "IDN",
+   "kind": "evidence",
+   "to": 3
+  }
+ ]
+}
