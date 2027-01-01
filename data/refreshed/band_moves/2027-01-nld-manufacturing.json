@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "NLD": {
+   "band": [
+    4,
+    4
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 10,
+      "sites": 40,
+      "step": 4
+     },
+     {
+      "modalities": 11,
+      "sites": 40,
+      "step": 4
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
