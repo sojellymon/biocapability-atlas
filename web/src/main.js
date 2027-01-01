@@ -25,7 +25,12 @@ const load = async (f) => {
   return r.json();
 };
 
-const [atlas, shapes] = await Promise.all([load('atlas.json'), load('countries.geojson')]);
+const [atlas, shapes] = await Promise.all([load('atlas.json'), load('shapes.json')]).catch((e) => {
+  $('loading').innerHTML = 'The atlas did not load. Check your connection. <button>Try again</button>';
+  $('loading').querySelector('button').onclick = () => location.reload();
+  throw e;
+});
+$('loading').remove();
 // Records and full answers load country by country, when a reader opens one. They are merged into `atlas.countries`.
 const loading = {}, whole = new Set();
 const detail = (iso3) => (loading[iso3] ??= load(`country/${iso3}.json`)
@@ -139,7 +144,7 @@ function address() {
   if (page === 'compare' && selected && others.length) p.set('with', others.join());
   if (table) {
     for (const id of Object.keys(FILTERS)) if ($(id).value && (id !== 'least' || $('makes').value)) p.set(id, $(id).value);
-    if ($('known').checked) p.set('known', '1');
+    if (!$('known').checked) p.set('known', '0');
     if (sort.by !== 'name' || sort.down) p.set('sort', `${sort.down ? '-' : ''}${sort.by}`);
   }
   return `${location.pathname}${location.search}${p.size ? `#${p}` : ''}`;
@@ -371,7 +376,7 @@ function fillTable() {
   const head = (x) => `<th scope="col" class="${off(x)}" aria-sort="${state(x)}"><button data-sort="${esc(x.id)}">${esc(x.label)}<i aria-hidden="true">${arrow(x)}</i></button>${x.sub ? `<span>${esc(x.sub)}</span>` : ''}</th>`;
   const value = (x, c) => `<td class="${off(x)} ${x.quiet?.(c) ? 'quiet' : ''}">${x.profile ? esc(x.words(c)) : x.words(c)}</td>`;
   $('rows').innerHTML = `${layer.theme === 'trade' ? '<p>Choose a country to list its trade partners.</p>' : ''}<table><thead><tr>${cols.map(head).join('')}</tr></thead><tbody>${rows.map(([k, c]) => `<tr><td><button data-iso="${k}">${esc(c.name)}</button></td>${cols.slice(1).map((x) => value(x, c)).join('')}</tr>`).join('')}</tbody></table>`;
-  $('shown').textContent = `Showing ${rows.length} of ${list.length} countries and territories.${['manufacturing', 'treatment', 'certainty', 'coverage', 'overview'].includes(sort.by) ? ' More entries can mean more searching, not more capability.' : ''}${filtered ? ' A country can be missing because this site lacks evidence, not because it lacks the capability.' : ''}`;
+  $('shown').textContent = `Showing ${rows.length} of ${list.length} countries and territories.${$('known').checked && !filtered ? ' The rest have no data yet.' : ''}${['manufacturing', 'treatment', 'certainty', 'coverage', 'overview'].includes(sort.by) ? ' More entries can mean more searching, not more capability.' : ''}${filtered ? ' A country can be missing because this site lacks evidence, not because it lacks the capability.' : ''}`;
 }
 
 function sortBy(id) {
@@ -384,8 +389,10 @@ function sortBy(id) {
 // The modality the current layer is about, if any.
 const topic = () => (layer.item?.startsWith('modality/') ? layer.item.split('/')[1] : null);
 
+let unfolded = false; // whether the reader opened the map's notes; kept from one map to the next
 function draw() {
-  $('legend').innerHTML = `<h2>${layer.label}</h2>${layer.ask ? `<p class="ask">${layer.ask}</p>` : ''}<ul>${layer.key ?? layer.legend.map(([b, t]) => `<li><i class="${b === -2 ? 'hatch' : ''}" style="background-color:${colour(b, layer.ramp)}"></i>${t}</li>`).join('')}</ul><p class="date">Data as of ${esc(layer.asOf)}.</p><p>${layer.note}</p>${topic() ? '<button id="both">Research next to manufacturing</button>' : ''}`;
+  $('legend').innerHTML = `<h2>${layer.label}</h2>${layer.ask ? `<p class="ask">${layer.ask}</p>` : ''}<ul>${layer.key ?? layer.legend.map(([b, t]) => `<li><i class="${b === -2 ? 'hatch' : ''}" style="background-color:${colour(b, layer.ramp)}"></i>${t}</li>`).join('')}</ul><p class="date">Data as of ${esc(layer.asOf)}.</p><details${unfolded ? ' open' : ''}><summary>About this map</summary><p>${layer.note}</p></details>${topic() ? '<button id="both">Research next to manufacturing</button>' : ''}`;
+  $('legend').querySelector('details').ontoggle = (e) => { unfolded = e.target.open; };
   $('both')?.addEventListener('click', () => { modality = topic(); showPage('modality'); });
   if (!$('table').hidden) fillTable();
   if (drawn) {
@@ -438,7 +445,7 @@ addEventListener('keydown', (e) => e.key === 'Escape' && (page ? leave() : selec
 function settings(asked) {
   layer = layers.find((l) => l.ready && l.id === asked.get('layer')) ?? layers[0];
   for (const [id, choices] of Object.entries(FILTERS)) $(id).value = choices.some(([v]) => v === asked.get(id)) ? asked.get(id) : '';
-  $('known').checked = asked.get('known') === '1';
+  $('known').checked = asked.get('known') !== '0';
   const by = (asked.get('sort') ?? 'name').replace(/^-/, '');
   sort = { by: OLD[by] ?? by, down: (asked.get('sort') ?? '').startsWith('-') };
   if (atlas.taxonomy.modalities[asked.get('modality')]) modality = asked.get('modality');
@@ -492,6 +499,11 @@ function stripes() {
   g.stroke();
   return g.getImageData(0, 0, n, n);
 }
+// The opening zoom shows the whole globe between the key and the welcome card. At zoom 2.3 and this latitude it is 690 pixels wide.
+function fitted() {
+  const size = Math.min($('map').clientHeight, $('map').clientWidth - 560) * 0.88;
+  return Math.min(3, Math.max(1.2, 2.3 + Math.log2(size / 690)));
+}
 try {
   map = new GlobeMap({
     container: 'map',
@@ -501,13 +513,13 @@ try {
         { id: 'sea', type: 'background', paint: { 'background-color': '#fdfaf6' } },
         { id: 'land', type: 'fill', source: 'c', paint: { 'fill-color': paint(), 'fill-antialias': false } },
         { id: 'searched', type: 'fill', source: 'c', filter: searched(), paint: { 'fill-pattern': 'stripes' } },
-        { id: 'borders', type: 'line', source: 'c', paint: { 'line-color': '#8f8478', 'line-width': 0.7 } },
+        { id: 'borders', type: 'line', source: 'c', paint: { 'line-color': '#9a8e80', 'line-width': 0.8 } },
         { id: 'selected', type: 'line', source: 'c', filter: ['==', ['get', 'iso3'], '-'], paint: { 'line-color': '#b00518', 'line-width': 3 } },
         { id: 'flows', type: 'line', source: 'flows', filter: ['==', ['get', 'kind'], 'line'], layout: { 'line-cap': 'round' }, paint: { 'line-color': '#1c1a18', 'line-width': ['get', 'width'], 'line-opacity': 0.75 } },
         { id: 'heads', type: 'symbol', source: 'flows', filter: ['==', ['get', 'kind'], 'head'], layout: { 'symbol-placement': 'line-center', 'icon-image': 'arrow', 'icon-allow-overlap': true, 'icon-size': ['+', 0.8, ['/', ['get', 'width'], 10]] } },
       ],
     },
-    center: [30, 28], zoom: innerWidth > 720 ? 2.3 : 0.9, minZoom: 0.3, maxZoom: 6, attributionControl: false,
+    center: [30, 28], zoom: innerWidth > 720 ? fitted() : 0.9, minZoom: 0.3, maxZoom: 6, attributionControl: false,
     locale: { 'Map.Title': 'Globe. To open a country without a mouse, use the Find box or the table.' },
   });
   map.addControl(new NavigationControl({ showCompass: false }), 'top-left');

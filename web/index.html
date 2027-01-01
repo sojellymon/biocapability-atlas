@@ -21,12 +21,13 @@
     <div class="find"><label for="search">Find</label><span class="pick"><input id="search" placeholder="Country, product or company" aria-describedby="miss"></span></div>
     <span id="miss" role="status"></span>
     <div id="show">
-      <label>Show <select id="theme"></select></label>
+      <label>Show <select id="theme"><option>Overview</option></select></label>
       <label hidden>For <select id="item"></select></label>
       <label hidden><span id="axisname">Stage</span> <select id="axis"></select></label>
     </div>
   </header>
   <main>
+    <p id="loading" role="status">Loading the atlas…</p>
     <div id="map"></div>
     <div id="table" hidden>
       <div id="filters">
@@ -36,7 +37,7 @@
         <label>Manufacturing evidence for <select id="makes"></select></label>
         <label hidden>Strength <select id="least"></select></label>
         <label>Open trials <select id="open"></select></label>
-        <label><input type="checkbox" id="known"> Only places with data</label>
+        <label><input type="checkbox" id="known" checked> Only places with data</label>
         <button id="unfilter" hidden>Clear filters</button>
         <a id="download" download>Download the data</a>
         <span id="shown" role="status"></span>
