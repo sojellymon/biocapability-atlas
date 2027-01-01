@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "BEL": {
+   "band": [
+    4,
+    4
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 12,
+      "sites": 34,
+      "step": 4
+     },
+     {
+      "modalities": 13,
+      "sites": 34,
+      "step": 4
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
