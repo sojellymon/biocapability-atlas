@@ -193,3 +193,11 @@ def add_eu(made: dict[str, dict], products: list[dict]) -> None:
     for name, mine in grouped.items():
         if name in made:
             made[name]["eu"] = {"products": len(mine), "single": single(mine), "biosimilars": sum(p["biosimilar"] for p in mine), "countries": len({k for p in mine for k in p["countries"]})}
+
+
+def add_shortages(made: dict[str, dict], lists: list[dict], names: Names) -> None:
+    """On each medicine: the shortages that regulators report for it now. Those of medicines with no page here are left out."""
+    for snap in lists:
+        for x in snap["shortages"]:
+            if (name := names.medicine(x["name"])) in made:
+                made[name].setdefault("shortages", []).append(x | {"source_id": snap["source_id"]})

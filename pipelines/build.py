@@ -544,6 +544,7 @@ SNAPSHOTS = (
     "income",
     "openalex",
     "population",
+    "shortages_fda",
     "trends",
     "trials",
     "uhc",
@@ -686,6 +687,7 @@ def build(today: date) -> dict:
     made = medicines.by_medicine(medicines.named(naming, listed), called, shown, countries, listed)
     products = medicines.authorised(naming.get("ema_sites") or {}, listed, called)
     medicines.add_eu(made, products)
+    medicines.add_shortages(made, [snapshots[k] for k in SNAPSHOTS if k.startswith("shortages_") and snapshots[k]], called)
     for iso3, found in companies.stated_capacity(rows("capacity.csv"), tax, set(countries), sources).items():
         in_date = [r for r in found if not lapsed({**r, "evidence_class": "proxy"}, today, tax["shelf_life_months"])]
         if in_date:
@@ -702,6 +704,7 @@ def build(today: date) -> dict:
         "changes": sorted(rows("changes.csv"), key=lambda r: r["date"], reverse=True),  # newest first, whichever file each is in
         "sources": {k: {"name": v["name"], "url": v["url"], "cadence": v["cadence"], "data_as_of": as_of.get(k, "")}
                     for k, v in sources.items() if v["status"] == "live"},
+        "shortage_lists": [snapshots[k]["source_id"] for k in SNAPSHOTS if k.startswith("shortages_") and snapshots[k]],
         "scans": {"sources": scans(), "not_covered": {"openfda_labels": sorted(fda_labels.SKIP)}},
         "average": avg,
         "typical": typ,
