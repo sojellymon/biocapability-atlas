@@ -891,9 +891,9 @@
      "value": 71
     },
     "manufacturing": {
-     "modalities": 5,
+     "modalities": 6,
      "sites": 4,
-     "step": 3
+     "step": 4
     },
     "regulator": {
      "step": 3
@@ -1703,7 +1703,7 @@
      "value": 88
     },
     "manufacturing": {
-     "modalities": 11,
+     "modalities": 12,
      "sites": 160,
      "step": 4
     },
