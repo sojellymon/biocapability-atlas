@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "SAU": {
+   "band": [
+    3,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 5,
+      "sites": 1,
+      "step": 3
+     },
+     {
+      "modalities": 6,
+      "sites": 1,
+      "step": 3
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
