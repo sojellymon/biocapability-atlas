@@ -40,6 +40,7 @@ UNCLEAR = {
     "alkaloid", "bm_ge", "ca_light", "caliber_az", "cyprus_mail", "eciks", "icosagen", "kg24", "moldpres", "uzdaily",
     "eju_tv", "eldinero_do", "la_prensa_hn", "le_nouvelliste", "north38", "pajhwok", "revista_mercado",
     "allafrica", "bw_dailynews", "dawan_africa", "gabon_media_time", "lexpress_mg", "republic_togo", "sidwaya", "sudan_tribune",
+    "ansn_br", "daily_mirror_lk", "gub_uy", "rri_id",
     "annahar", "enca", "expreso_pe", "giz", "nafdac_gmp", "spyur", "vreme", "wuxi_xdc",
     "beone", "biospectrum_india", "bioprocess_intl", "china_daily", "dd_india", "novartis", "sedaily", "syngene", "wuxi_apptec",
     # Journals with no open licence found, or a conflicting one

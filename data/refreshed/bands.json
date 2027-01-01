@@ -392,7 +392,7 @@
     "manufacturing": {
      "modalities": 2,
      "sites": 1,
-     "step": 1
+     "step": 2
     }
    }
   },
@@ -404,7 +404,7 @@
      "value": 84
     },
     "manufacturing": {
-     "modalities": 6,
+     "modalities": 7,
      "sites": 18,
      "step": 4
     },
@@ -1379,7 +1379,7 @@
      "value": 67
     },
     "manufacturing": {
-     "modalities": 4,
+     "modalities": 5,
      "sites": 5,
      "step": 3
     },
@@ -1453,7 +1453,7 @@
      "value": 81
     },
     "manufacturing": {
-     "modalities": 7,
+     "modalities": 8,
      "sites": 0,
      "step": 4
     },
@@ -1608,9 +1608,9 @@
      "value": 83
     },
     "manufacturing": {
-     "modalities": 3,
+     "modalities": 4,
      "sites": 0,
-     "step": 2
+     "step": 3
     },
     "regulator": {
      "step": 3
@@ -1817,7 +1817,7 @@
      "value": 72
     },
     "manufacturing": {
-     "modalities": 1,
+     "modalities": 2,
      "sites": 0,
      "step": 1
     },
@@ -2404,16 +2404,16 @@
    }
   },
   "PAK": {
-   "band": 1,
+   "band": 2,
    "themes": {
     "health": {
      "step": 2,
      "value": 56
     },
     "manufacturing": {
-     "modalities": 1,
+     "modalities": 2,
      "sites": 7,
-     "step": 1
+     "step": 2
     },
     "research": {
      "articles": 454,
@@ -2700,7 +2700,7 @@
      "value": 83
     },
     "manufacturing": {
-     "modalities": 3,
+     "modalities": 4,
      "sites": 1,
      "step": 2
     },
@@ -3039,7 +3039,7 @@
      "value": 82
     },
     "manufacturing": {
-     "modalities": 5,
+     "modalities": 6,
      "sites": 12,
      "step": 3
     },
@@ -3254,9 +3254,9 @@
      "value": 85
     },
     "manufacturing": {
-     "modalities": 3,
+     "modalities": 4,
      "sites": 1,
-     "step": 2
+     "step": 3
     }
    }
   },
@@ -3469,6 +3469,16 @@
   }
  },
  "moves": [
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 1 to 2"
+   ],
+   "from": 1,
+   "iso3": "PAK",
+   "kind": "evidence",
+   "to": 2
+  },
   {
    "date": "2027-01-01",
    "figures": [
