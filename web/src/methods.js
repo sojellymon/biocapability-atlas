@@ -104,11 +104,11 @@ export function renderMethods(el, atlas, onBack) {
       <li>Some regions have been searched in more depth than others, so more evidence can mean more searching.</li>
     </ul>
 
-    ${atlas.changes?.length ? `<h3>What changed</h3>${table(['Date', 'Change to the method'], atlas.changes.map((x) => [esc(day(x.date)), esc(x.change)]))}` : ''}
+    ${atlas.changes?.length ? `<h3>What changed</h3><p>The latest change was on ${esc(day(atlas.changes[0].date))}.</p><details><summary>All ${atlas.changes.length} changes to the method</summary>${table(['Date', 'Change to the method'], atlas.changes.map((x) => [esc(day(x.date)), esc(x.change)]))}</details>` : ''}
 
     <h3>Sources in use</h3>
     <p>Automated sources refresh monthly. Curated records are reviewed quarterly.</p>
-    ${table(['Source', 'Data as of'], live.map((s) => [`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`, esc(day(s.data_as_of))]))}
+    <details><summary>All ${live.length} sources, with dates</summary>${table(['Source', 'Data as of'], live.map((s) => [`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`, esc(day(s.data_as_of))]))}</details>
   </div>`;
   el.querySelector('#back').onclick = onBack;
 }

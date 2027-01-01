@@ -102,6 +102,10 @@ summary { cursor: pointer; padding: 6px 0; }
 .bar { display: grid; grid-template-columns: 190px 1fr 56px; gap: 8px; align-items: center; font-size: 13px; padding: 2px 0; }
 .bar b { height: 11px; background: var(--green); border-radius: 999px; min-width: 4px; }
 .bar span:last-child { text-align: right; }
+.bar.money { grid-template-columns: 40px 1fr 96px; }
+.gauge { display: block; position: relative; height: 9px; margin: 5px 2px 2px 0; }
+.gauge b { display: block; height: 100%; background: var(--green); border-radius: 0 4px 4px 0; }
+.gauge i { position: absolute; top: -3px; bottom: -3px; width: 2px; margin-left: -1px; background: var(--ink); outline: 1px solid var(--peach); }
 #table { position: absolute; inset: 0; overflow: auto; padding: 0 18px 30px; }
 #table thead th { position: sticky; top: 0; }
 #table table { margin-top: 12px; font-size: 15px; }
@@ -223,13 +227,18 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
   #table { padding: 0 12px 24px; }
   #table .off { display: none; }
   #rows td:first-child { width: 42%; }
-  /* Comparisons stack: each row becomes a block with one line per country. */
-  .compare { min-width: 0; table-layout: auto; }
-  .compare thead { position: absolute; clip-path: inset(50%); }
-  .compare :is(tbody, tr, th, td) { display: block; width: auto; }
-  .compare tbody th:first-child { width: auto; background: var(--green); color: #fff; }
-  .compare td { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 10px; }
-  .compare td::before { content: attr(data-c); font-weight: 700; }
+  /* Comparisons keep their columns. Each row's name runs across the top, and the countries' names stay in sight. */
+  #page .scroll:has(> .compare) { overflow: visible; }
+  .compare { display: block; min-width: 0; font-size: 13px; }
+  .compare :is(thead, tbody, th, td) { display: block; width: auto; }
+  .compare tr { display: grid; grid-template-columns: repeat(var(--n, 2), minmax(0, 1fr)); }
+  .compare tr:has(> :nth-child(4)) { --n: 3; }
+  .compare tr:has(> :nth-child(5)) { --n: 4; }
+  .compare thead { position: sticky; top: -14px; z-index: 1; }
+  .compare thead th:first-child { display: none; }
+  .compare tbody th:first-child { width: auto; grid-column: 1 / -1; padding-block: 4px; }
+  .compare tbody td { padding: 6px 8px; }
+  .compare td + td { border-left: 1px dotted #a89a8b; }
 }
 .band { margin-top: 12px; padding: 12px 0 14px; border-top: 1px solid var(--line); }
 .band dl { margin: 8px 0 0; }
@@ -251,3 +260,13 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
 .made th[scope=row] { width: 34%; }
 .made th small { display: block; font-size: 13px; font-weight: 400; }
 #page h3 button.link { font: inherit; color: inherit; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.contents { margin: 18px 0 0; font-size: 15px; }
+.contents summary { font-weight: 700; }
+#page .contents ul { list-style: none; margin: 6px 0 0; padding: 0; columns: 2; column-gap: 28px; }
+#page .contents li { margin: 0; padding: 3px 0; break-inside: avoid; }
+#page h3:focus { outline: none; }
+@media (min-width: 1240px) {
+  /* Beside the text and always in sight, where there is room. */
+  #page > :not(.wide) > .contents { float: left; position: sticky; top: 0; width: 200px; max-height: calc(100dvh - 160px); overflow-y: auto; margin: 18px 0 0 -240px; font-size: 14px; }
+  #page > :not(.wide) > .contents ul { columns: auto; }
+}

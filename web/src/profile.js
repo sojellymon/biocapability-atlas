@@ -25,8 +25,11 @@ function shares(atlas, c) {
     .sort((a, b) => b.share / b.usual - a.share / a.usual);
   if (!rows.length) return '';
   const pc = (x) => `${(100 * x).toFixed(1)}%`;
-  return `<details><summary>All ${rows.length} areas and modalities with at least ${rules.standout_trials} trials</summary><div class="scroll"><table><thead><tr><th scope="col">Area or modality</th><th scope="col" class="n">Trials</th><th scope="col" class="n">Share here</th><th scope="col" class="n">All trials</th><th scope="col">Stands out</th></tr></thead><tbody>${rows.map((r) => `<tr><th scope="row">${esc(r.label)}</th><td class="n">${r.n.toLocaleString('en-GB')}</td><td class="n">${pc(r.share)}</td><td class="n">${pc(r.usual)}</td><td>${r.out ? 'Yes' : 'No'}</td></tr>`).join('')}</tbody></table></div>
-    <p class="muted">A trial can count under several areas and modalities, or none. Tags are keyword matches and miss some trials.</p></details>`;
+  const top = Math.max(...rows.flatMap((r) => [r.share, r.usual]));
+  // The same two shares as the columns beside it: the bar is this country, the mark is all trials.
+  const gauge = (r) => `<span class="gauge" aria-hidden="true"><b style="width:${(100 * r.share) / top}%"></b><i style="left:${(100 * r.usual) / top}%"></i></span>`;
+  return `<details><summary>All ${rows.length} areas and modalities with at least ${rules.standout_trials} trials</summary><div class="scroll"><table><thead><tr><th scope="col">Area or modality</th><th scope="col" class="n">Trials</th><th scope="col" class="n">Share here</th><th scope="col" class="n">All trials</th><th scope="col">Stands out</th></tr></thead><tbody>${rows.map((r) => `<tr><th scope="row">${esc(r.label)}${gauge(r)}</th><td class="n">${r.n.toLocaleString('en-GB')}</td><td class="n">${pc(r.share)}</td><td class="n">${pc(r.usual)}</td><td>${r.out ? 'Yes' : 'No'}</td></tr>`).join('')}</tbody></table></div>
+    <p class="muted">Each bar is the share here, and the black mark is the share of all trials. A trial can count under several areas and modalities, or none. Tags are keyword matches and miss some trials.</p></details>`;
 }
 
 // Trials started in each of the last ten full years.
