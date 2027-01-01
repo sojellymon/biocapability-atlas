@@ -108,6 +108,8 @@ summary { cursor: pointer; padding: 6px 0; }
 .gauge { display: block; position: relative; height: 9px; margin: 5px 2px 2px 0; }
 .gauge b { display: block; height: 100%; background: var(--green); border-radius: 0 4px 4px 0; }
 .gauge i { position: absolute; top: -3px; bottom: -3px; width: 2px; margin-left: -1px; background: var(--ink); outline: 1px solid var(--peach); }
+.bar.years { grid-template-columns: 44px 1fr 150px; }
+.bar.years b { background: linear-gradient(to right, var(--green) var(--home, 100%), color-mix(in srgb, var(--green) 45%, white) var(--home, 100%)); }
 #table { position: absolute; inset: 0; overflow: auto; padding: 0 18px 30px; }
 #table thead th { position: sticky; top: 0; }
 #table table { margin-top: 12px; font-size: var(--s15); }
@@ -219,6 +221,7 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
 @media (max-width: 720px) {
   .fact { grid-template-columns: 108px 1fr; }
   .bar { grid-template-columns: 130px 1fr 48px; }
+  .bar.years { grid-template-columns: 40px 1fr 128px; }
   #page { padding: 14px 14px 40px; }
   #page h2 { font-size: var(--s36); }
   .maplibregl-ctrl-group { display: none; }

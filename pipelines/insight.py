@@ -51,6 +51,8 @@ def rates(c: dict, rules: dict) -> dict:
     t, started, out = c.get("trials") or {"total": 0}, c.get("trends", {}).get("started") or [], {}
     if t["total"] >= rules["min_trials"]:
         out = {"industry": t["industry"] / t["total"], "early": early(t["phase"]) / t["total"], "phase3": t["phase"].get("PHASE3", 0) / t["total"]}
+        if "home" in t:
+            out["home"] = t["home"] / t["total"]
         if rate := per_million(c):
             out["per_million"] = rate
     if sum(started[:3]) >= rules["min_trials"]:
@@ -67,7 +69,7 @@ def typical(countries: dict, rules: dict) -> dict:
             groups.setdefault(name, []).append(r)
     out = {}
     for name, members in groups.items():
-        for metric in ("industry", "early", "phase3", "per_million", "trend"):
+        for metric in ("industry", "early", "phase3", "home", "per_million", "trend"):
             values = [r[metric] for r in members if metric in r]
             if len(values) >= (1 if name == "" else rules["region_countries"]):
                 out.setdefault(name, {})[metric] = {"value": round(median(values), 4), "countries": len(values)}
@@ -103,6 +105,23 @@ def clear(started: list[int]) -> bool:
     return a > 0 and (b == 0 or abs(log(b / a)) >= 1.96 * sqrt(1 / a + 1 / b))
 
 
+def split(c: dict, rules: dict) -> list[tuple[str, int, int, str]]:
+    """Trials run only here and trials shared with other countries: starts in the first and last three years, and what changed.
+
+    One pooled figure can hide two different stories, so each part is tested on its own.
+    """
+    started, home = c.get("trends", {}).get("started") or [], c.get("trends", {}).get("home")
+    out = []
+    for label, counts in (("only here", home), ("shared", [a - b for a, b in zip(started, home)])) if home else ():
+        a, b = sum(counts[:3]), sum(counts[-3:])
+        out.append((label, a, b, "too few to compare" if a < rules["min_trials"] else signed(b / a) if clear(counts) else "no clear change"))
+    return out
+
+
+def signed(ratio: float) -> str:
+    return "no change" if abs(ratio - 1) < 0.005 else f"{ratio - 1:+.0%}".replace("-", "\u2212")
+
+
 def trend_line(c: dict, typ: dict | None, years: list[int], rules: dict) -> list[tuple[str, list[str]]]:
     started = c.get("trends", {}).get("started")
     if not started or not years:
@@ -115,7 +134,11 @@ def trend_line(c: dict, typ: dict | None, years: list[int], rules: dict) -> list
         text += " With this few trials, chance alone could explain that difference."
     if ref := usual(typ, c, "trend"):
         text += f" For the typical country {ref[1]} the same comparison gives {change(ref[0])[0]}."
-    return [(text, ["ctgov"])]
+    lines = [(text, ["ctgov"])]
+    if parts := split(c, rules):
+        (_, a, b, own_change), (_, x, y, shared_change) = parts
+        lines.append((f"Trials with sites only here went from {a:,} to {b:,} between those periods ({own_change}). Trials shared with other countries went from {x:,} to {y:,} ({shared_change}).", ["ctgov"]))
+    return lines
 
 
 def peer_shares(typ: dict | None, c: dict) -> tuple[dict, str]:
@@ -203,6 +226,8 @@ def research(c: dict, typ: dict | None, rules: dict) -> dict:
         lines.append((f"{leads}: {pct(share)} are industry-led{against('industry', pct)}.", ["ctgov"]))
         lines.append((f"{pct(early(t['phase']) / n)} are in phase 1 or earlier{against('early', pct)} and "
                       f"{pct(t['phase'].get('PHASE3', 0) / n)} are in phase 3{against('phase3', pct)}.", ["ctgov"]))
+        if "home" in t:
+            lines.append((f"{pct(t['home'] / n)} have sites only here{against('home', pct)}. The rest also run in other countries, so they show that sponsors include this country, not that they are led from it.", ["ctgov"]))
         if ref:
             lines.append((f"The typical country is the middle one of the {ref[2]} {ref[1]} with at least {rules['min_trials']} open trials.", ["ctgov"]))
     if c.get("openalex", {}).get("total"):
@@ -217,10 +242,13 @@ def direction(c: dict, typ: dict | None, rules: dict, years: list[int]) -> dict:
             ("No drug or biologic trial with a site here started in the years covered.", ["ctgov"])]}
     if sum(started[:3]) < rules["min_trials"]:
         return {"status": "thin", "headline": "Too few trials", "note": f"{plural(sum(started), 'trial')} started in ten years.", "lines": lines}
-    signed = lambda r: "no change" if abs(r - 1) < 0.005 else f"{r - 1:+.0%}".replace("-", "\u2212")  # noqa: E731
-    sure = clear(started)
+    sure, parts = clear(started), split(c, rules)
+    if parts:
+        tail = f" Sites only here: {parts[0][3]}. Shared with other countries: {parts[1][3]}."
+    else:
+        tail = f" Typical country {ref[1]}: {signed(ref[0])}." if (ref := usual(typ, c, "trend")) else ""
     return {"status": "ok", "headline": f"{signed(trend(started))} trial starts" if sure else "No clear change", "lines": lines,
-            "note": ("" if sure else f"{signed(trend(started)).capitalize()}, which chance could explain. ") + f"{years[-3]} to {years[-1]} against {years[0]} to {years[2]}." + (f" Typical country {ref[1]}: {signed(ref[0])}." if (ref := usual(typ, c, "trend")) else "")}
+            "note": ("" if sure else f"{signed(trend(started)).capitalize()}, which chance could explain. ") + f"{years[-3]} to {years[-1]} against {years[0]} to {years[2]}." + tail}
 
 
 def focus(c: dict, avg: dict, tax: dict, rules: dict, typ: dict | None = None) -> dict:

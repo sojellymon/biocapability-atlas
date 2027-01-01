@@ -34,11 +34,11 @@ function shares(atlas, c) {
 
 // Trials started in each of the last ten full years.
 function byYear(atlas, c) {
-  const years = atlas.trend_years, started = c.trends?.started;
+  const years = atlas.trend_years, started = c.trends?.started, home = c.trends?.home;
   if (!years?.length || !started) return '';
   const top = Math.max(...started);
-  return `<details open><summary>Drug and biologic trials started each year</summary>${years.map((y, i) => `<div class="bar"><span>${y}</span><b style="width:${(100 * started[i]) / top}%"></b><span>${started[i].toLocaleString('en-GB')}</span></div>`).join('')}
-    <p class="muted">All trials with a site here except withdrawn ones, whether or not still open. Late registration can still raise the latest years, and changes in registration habits can look like changes in research.</p></details>`;
+  return `<details open><summary>Drug and biologic trials started each year</summary>${years.map((y, i) => `<div class="bar years"><span>${y}</span><b style="width:${(100 * started[i]) / top}%${home ? `;--home:${(100 * home[i]) / (started[i] || 1)}%` : ''}"></b><span>${started[i].toLocaleString('en-GB')}${home ? ` (${home[i].toLocaleString('en-GB')} only here)` : ''}</span></div>`).join('')}
+    <p class="muted">${home ? 'The darker part of each bar is trials with sites only here. The lighter part also runs in other countries. ' : ''}All trials with a site here except withdrawn ones, whether or not still open. Late registration can still raise the latest years, and changes in registration habits can look like changes in research.</p></details>`;
 }
 
 // The counts and records behind each answer, folded away.
