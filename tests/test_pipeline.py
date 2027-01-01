@@ -565,6 +565,22 @@ class WhoPrequalification(unittest.TestCase):
         self.assertIsNone(who_pq.item("fpp", fpp | {"Product Type": "Biotherapeutic Product"}))
         self.assertIsNone(who_pq.item("vaccine", {"Commercial Name": "Comirnaty"}))
 
+    def test_certificates_count_only_while_in_date(self):
+        snap = {"source_id": "anvisa_gmp", "data_as_of": "2026-12-31", "certificates": [
+            ["A Pharma Ltd", "THA", "sm_api", "commercial_ds", "1", "2027-05-01"], ["A Pharma Limited", "THA", "sm_api", "commercial_ds", "2", "2027-06-01"],
+            ["B", "URY", "fillfinish", "commercial_dp", "3", "2027-01-31"]]}
+        api, sterile = build.anvisa_evidence(snap, date(2027, 1, 31))
+        self.assertEqual((api["iso3"], api["evidence_class"], api["record_date"]), ("THA", "official", "2026-12-31"))
+        self.assertIn("1 company has", api["summary"])
+        self.assertEqual(sterile["record_date"], "2025-06-30")
+        self.assertEqual([r["iso3"] for r in build.anvisa_evidence(snap, date(2027, 2, 1))], ["THA"])
+
+    def test_who_api_sites_fill_only_what_the_api_list_does_not(self):
+        page = {"kind": "fpp", "items": {"commercial_ds": "sm_api", "commercial_dp": "sm_dp"}, "product": "X", "sites": [
+            ["commercial_ds", "A", "IND"], ["commercial_ds", "B", "THA"], ["commercial_ds", "C (Suspended)", "MYS"], ["commercial_dp", "D", "LVA"]]}
+        got = build.who_api_site_evidence({"source_id": "who_pq", "data_as_of": "2026-12-31", "products": {"p": page}}, {"countries": {"IND": {"api/sm_api/commercial_ds": 1}}})
+        self.assertEqual([(r["iso3"], r["item"], r["axis"]) for r in got], [("THA", "sm_api", "commercial_ds")])
+
     def test_vaccine_makers_are_proxies(self):
         rows_ = build.who_pq_evidence({"source_id": "who_pq", "data_as_of": "2026-12-31", "countries": {
             "IND": {"vaccine/vaccine/commercial_dp": 2, "api/sm_api/commercial_ds": 1}}})

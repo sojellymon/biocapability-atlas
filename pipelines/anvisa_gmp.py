@@ -19,6 +19,7 @@ from common import fetch, now, save_refreshed
 
 FOLDER = "https://dados.anvisa.gov.br/dados/CONSULTAS/EMPRESA_FISCALIZACAO_PRODUTO/"
 FILES = {"commercial_ds": "TA_CONSULTA_CBPF.CSV", "commercial_dp": "TA_CONSULTA_CBPF_MEDICAMENTO_DETALHE.CSV"}
+FINISHED_UNTIL = "2025-06-30"  # the month the finished-medicine file last gained a certificate; move it if the file starts again
 CHEMICAL = re.compile(r"INSUMOS FARMACÊUTICOS - .*(?:síntese|semissíntese|fermentação|extração)", re.I)
 # Plant codes, units and remarks printed after the name.
 AFTER = re.compile(r"\s*(?:-\s*[A-Z][. ]*\d{3,6}|[-–][^-–]*\b(?:site|plant|unit)\b.*|\([^()]*\)|\[[^\]]*\])\s*$", re.I)

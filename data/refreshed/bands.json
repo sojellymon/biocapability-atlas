@@ -86,9 +86,9 @@
      "value": 80
     },
     "manufacturing": {
-     "modalities": 4,
+     "modalities": 6,
      "sites": 13,
-     "step": 3
+     "step": 4
     },
     "research": {
      "articles": 194,
@@ -287,7 +287,7 @@
     "manufacturing": {
      "modalities": 2,
      "sites": 5,
-     "step": 1.5
+     "step": 2
     },
     "regulator": {
      "step": 4
@@ -624,7 +624,7 @@
    }
   },
   "COL": {
-   "band": 1,
+   "band": 2,
    "themes": {
     "health": {
      "step": 4,
@@ -633,7 +633,7 @@
     "manufacturing": {
      "modalities": 2,
      "sites": 9,
-     "step": 1
+     "step": 2
     },
     "research": {
      "articles": 126,
@@ -1290,16 +1290,16 @@
    }
   },
   "HUN": {
-   "band": 3,
+   "band": 4,
    "themes": {
     "health": {
      "step": 4,
      "value": 80
     },
     "manufacturing": {
-     "modalities": 4,
+     "modalities": 5,
      "sites": 10,
-     "step": 3
+     "step": 4
     },
     "regulator": {
      "step": 4
@@ -1431,7 +1431,7 @@
      "value": 90
     },
     "manufacturing": {
-     "modalities": 1,
+     "modalities": 2,
      "sites": 2,
      "step": 2.5
     },
@@ -1794,9 +1794,9 @@
      "value": 77
     },
     "manufacturing": {
-     "modalities": 1,
+     "modalities": 3,
      "sites": 2,
-     "step": 1.5
+     "step": 3
     },
     "regulator": {
      "step": 4
@@ -2081,9 +2081,9 @@
      "value": 80
     },
     "manufacturing": {
-     "modalities": 4,
+     "modalities": 5,
      "sites": 13,
-     "step": 2
+     "step": 3
     },
     "research": {
      "articles": 173,
@@ -2376,7 +2376,7 @@
    }
   },
   "POL": {
-   "band": 3,
+   "band": 4,
    "themes": {
     "health": {
      "step": 4,
@@ -2385,7 +2385,7 @@
     "manufacturing": {
      "modalities": 6,
      "sites": 15,
-     "step": 3
+     "step": 4
     },
     "regulator": {
      "step": 4
@@ -2401,9 +2401,9 @@
    "band": null,
    "themes": {
     "manufacturing": {
-     "modalities": 3,
+     "modalities": 5,
      "sites": 0,
-     "step": 2
+     "step": 4
     },
     "research": {
      "articles": 13,
@@ -2456,9 +2456,9 @@
      "value": 79
     },
     "manufacturing": {
-     "modalities": 1,
+     "modalities": 2,
      "sites": 1,
-     "step": 1
+     "step": 2
     }
    }
   },
@@ -2610,7 +2610,7 @@
    }
   },
   "SGP": {
-   "band": 3,
+   "band": 4,
    "themes": {
     "health": {
      "step": 4,
@@ -2619,7 +2619,7 @@
     "manufacturing": {
      "modalities": 6,
      "sites": 27,
-     "step": 3
+     "step": 4
     },
     "regulator": {
      "step": 4
@@ -2681,6 +2681,11 @@
     "health": {
      "step": 3,
      "value": 74
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
     }
    }
   },
@@ -2752,16 +2757,16 @@
    }
   },
   "SVK": {
-   "band": 2,
+   "band": 3,
    "themes": {
     "health": {
      "step": 3,
      "value": 78
     },
     "manufacturing": {
-     "modalities": 2,
+     "modalities": 3,
      "sites": 5,
-     "step": 2
+     "step": 3
     },
     "regulator": {
      "step": 4
@@ -2774,16 +2779,16 @@
    }
   },
   "SVN": {
-   "band": 2,
+   "band": 3,
    "themes": {
     "health": {
      "step": 4,
      "value": 84
     },
     "manufacturing": {
-     "modalities": 3,
+     "modalities": 4,
      "sites": 5,
-     "step": 2
+     "step": 3
     },
     "regulator": {
      "step": 4
@@ -2881,16 +2886,16 @@
    }
   },
   "THA": {
-   "band": 2,
+   "band": 3,
    "themes": {
     "health": {
      "step": 4,
      "value": 82
     },
     "manufacturing": {
-     "modalities": 3,
+     "modalities": 5,
      "sites": 12,
-     "step": 2
+     "step": 3
     },
     "regulator": {
      "step": 3
@@ -2986,16 +2991,16 @@
    }
   },
   "TUR": {
-   "band": 2,
+   "band": 3,
    "themes": {
     "health": {
      "step": 3,
      "value": 77
     },
     "manufacturing": {
-     "modalities": 2,
+     "modalities": 3,
      "sites": 32,
-     "step": 2
+     "step": 3
     },
     "regulator": {
      "step": 3
@@ -3017,12 +3022,12 @@
    }
   },
   "TWN": {
-   "band": 3,
+   "band": 4,
    "themes": {
     "manufacturing": {
      "modalities": 7,
      "sites": 56,
-     "step": 3
+     "step": 4
     },
     "research": {
      "articles": 500,
@@ -3103,9 +3108,9 @@
      "value": 85
     },
     "manufacturing": {
-     "modalities": 1,
+     "modalities": 3,
      "sites": 1,
-     "step": 1
+     "step": 2
     }
    }
   },
@@ -3303,6 +3308,96 @@
   }
  },
  "moves": [
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "stronger manufacturing records"
+   ],
+   "from": 1,
+   "iso3": "COL",
+   "kind": "evidence",
+   "to": 2
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 4 to 5"
+   ],
+   "from": 3,
+   "iso3": "HUN",
+   "kind": "evidence",
+   "to": 4
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "stronger manufacturing records"
+   ],
+   "from": 3,
+   "iso3": "POL",
+   "kind": "evidence",
+   "to": 4
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "stronger manufacturing records"
+   ],
+   "from": 3,
+   "iso3": "SGP",
+   "kind": "evidence",
+   "to": 4
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 2 to 3"
+   ],
+   "from": 2,
+   "iso3": "SVK",
+   "kind": "evidence",
+   "to": 3
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 3 to 4"
+   ],
+   "from": 2,
+   "iso3": "SVN",
+   "kind": "evidence",
+   "to": 3
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 3 to 5"
+   ],
+   "from": 2,
+   "iso3": "THA",
+   "kind": "evidence",
+   "to": 3
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 2 to 3"
+   ],
+   "from": 2,
+   "iso3": "TUR",
+   "kind": "evidence",
+   "to": 3
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "stronger manufacturing records"
+   ],
+   "from": 3,
+   "iso3": "TWN",
+   "kind": "evidence",
+   "to": 4
+  },
   {
    "date": "2027-01-01",
    "figures": [
