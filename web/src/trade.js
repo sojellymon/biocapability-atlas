@@ -46,7 +46,11 @@ export function partnerTable(atlas, c, group, way) {
     ${row('Total', f.value, weight(f.tonnes), '')}</tbody></table></div>`;
 }
 
-const yearly = (atlas, f) => atlas.trade.years.map((y) => `${y}: ${f.years[y] ? money(f.years[y].value) : 'none recorded'}`).join('; ');
+// One bar a year, each with its figure. Bars start at nothing and share one scale within the chart.
+const yearly = (atlas, f) => {
+  const top = Math.max(...atlas.trade.years.map((y) => f.years[y]?.value ?? 0));
+  return `<p><strong>Value by year</strong></p>${atlas.trade.years.map((y) => `<div class="bar money"><span>${y}</span>${f.years[y] ? `<b style="width:${(100 * f.years[y].value) / top}%"></b><span>${money(f.years[y].value)}</span>` : '<i></i><span>None recorded</span>'}</div>`).join('')}`;
+};
 
 // The sidebar when Trade is chosen under Show.
 export function tradeDetail(atlas, c, layer) {
@@ -57,7 +61,7 @@ export function tradeDetail(atlas, c, layer) {
   return `<p class="headline">${f ? `${money(f.value)} in ${atlas.trade.years.at(-1)}` : `None recorded in ${atlas.trade.years.at(-1)}`}</p>
     <p>${CAUTION}${way === 'exports' ? ' Exports can include goods made elsewhere and passed through.' : ' Imports do not show that patients can get a medicine.'}</p>
     ${partnerTable(atlas, c, group, way)}
-    ${c.trade[group]?.[way] ? `<p>By year: ${yearly(atlas, c.trade[group][way])}.</p>` : ''}
+    ${c.trade[group]?.[way] ? yearly(atlas, c.trade[group][way]) : ''}
     <p class="muted">${esc(groups[group].note)} Values are in US dollars, not adjusted for inflation. Tonnes are not doses.</p>
     ${source(atlas)}
     <h3>Alongside</h3><ul class="picks"><li><button class="link" data-axis="${other}">${WAYS[other]} in this group</button> <span>${back ? money(back.value) : 'None recorded'}</span></li></ul>
@@ -73,7 +77,7 @@ export function tradeProfile(atlas, c) {
   const fold = (title, inner) => `<details><summary>${title}</summary>${inner}</details>`;
   return `<section><h3>What crosses the border?</h3>${!c.trade ? '<p>No trade data in this source. That is a gap in the data, not a finding of no trade.</p>' : `${sentence(atlas, c, 'imports')}${sentence(atlas, c, 'exports')}<p>${CAUTION} Exports can include goods made elsewhere and passed through.</p>${source(atlas)}
     ${fold(`Product groups, ${year}`, `<div class="scroll"><table class="traded"><thead><tr><th scope="col">Group</th><th scope="col" class="n">Imports</th><th scope="col" class="n">Exports</th></tr></thead><tbody>${held.map(([g, x]) => `<tr><th scope="row">${esc(x.label)}<div class="muted">${esc(x.note)}</div></th>${cell(g, 'imports')}${cell(g, 'exports')}</tr>`).join('')}</tbody></table></div>`)}
-    ${Object.keys(WAYS).map((way) => (flow(atlas, c, 'all', way) ? fold(`${WAYS[way]} by partner, all pharmaceutical products`, `${partnerTable(atlas, c, 'all', way)}<p class="muted">By year: ${yearly(atlas, c.trade.all[way])}. Tonnes are not doses.</p>`) : '')).join('')}`}</section>`;
+    ${Object.keys(WAYS).map((way) => (flow(atlas, c, 'all', way) ? fold(`${WAYS[way]} by partner, all pharmaceutical products`, `${partnerTable(atlas, c, 'all', way)}${yearly(atlas, c.trade.all[way])}<p class="muted">US dollars, not adjusted for inflation. Tonnes are not doses.</p>`) : '')).join('')}`}</section>`;
 }
 
 // Great-circle lines between the chosen country and its named partners, in the direction the goods move.

@@ -7,6 +7,7 @@ import './style.css';
 import { Map as GlobeMap, NavigationControl, setWorkerUrl } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { MOST, renderCompare } from './compare.js';
+import { contents } from './contents.js';
 import { firmLayer, renderFirm } from './firm.js';
 import { colour, GLOBE, HATCH, makeLayers } from './layers.js';
 import { renderMethods } from './methods.js';
@@ -339,11 +340,11 @@ function showPage(kind) {
   const closing = page && !kind;
   page = kind;
   const back = leave;
-  if (kind === 'profile') withDetail($('page'), [selected], () => renderProfile($('page'), atlas, selected, back, { onTrade: seeTrade, onCountry: select }));
+  if (kind === 'profile') withDetail($('page'), [selected], () => { renderProfile($('page'), atlas, selected, back, { onTrade: seeTrade, onCountry: select }); contents($('page')); });
   if (kind === 'compare') {
     others = others.filter((k) => k !== selected);
     const picked = selected ? [selected, ...others] : [];
-    withDetail($('page'), picked, () => renderCompare($('page'), atlas, picked, { search, onBack: back, onChange: ([first, ...rest]) => { others = rest; if (first !== selected) select(first); else showPage('compare'); } }));
+    withDetail($('page'), picked, () => { renderCompare($('page'), atlas, picked, { search, onBack: back, onChange: ([first, ...rest]) => { others = rest; if (first !== selected) select(first); else showPage('compare'); } }); contents($('page')); });
   }
   if (['modality', 'methods', 'company'].includes(kind) || !kind) latest.delete($('page'));
   if (kind === 'modality') {
@@ -357,6 +358,7 @@ function showPage(kind) {
     renderFirm($('page'), atlas, firm, { onBack: back, onMap: map && (() => company(firm.name)), onCountry: (k) => { page = ''; $('page').hidden = true; select(k); } });
   }
   if (kind === 'methods') renderMethods($('page'), atlas, back);
+  if (['company', 'methods'].includes(kind)) contents($('page'));
   $('page').hidden = !kind;
   if (kind) { $('page').scrollTop = 0; $('page').focus({ preventScroll: true }); } else map?.resize();
   if (closing) refocus(from.page);
