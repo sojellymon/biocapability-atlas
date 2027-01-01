@@ -1,0 +1,103 @@
+{
+ "basis": "ATC code",
+ "countries": {
+  "UKR": {
+   "area": {
+    "cardio": 146,
+    "gastro": 73,
+    "haem_onc": 33,
+    "immuno": 49,
+    "infect": 236,
+    "maternal": 9,
+    "mental": 67,
+    "metabolic": 67,
+    "neuro": 59,
+    "ophth": 56,
+    "rare": 33,
+    "renal": 8,
+    "resp": 37,
+    "solid_onc": 68
+   },
+   "examples": {
+    "cardio": [
+     "valsartan and diuretics",
+     "ramipril",
+     "valsartan"
+    ],
+    "gastro": [
+     "pantoprazole",
+     "omeprazole",
+     "esomeprazole"
+    ],
+    "haem_onc": [
+     "lenalidomide",
+     "pomalidomide",
+     "imatinib"
+    ],
+    "immuno": [
+     "desloratadine",
+     "levocetirizine",
+     "mesalazine"
+    ],
+    "infect": [
+     "levofloxacin",
+     "ceftriaxone",
+     "azithromycin"
+    ],
+    "maternal": [
+     "anti-d (rh) immunoglobulin",
+     "oxytocin",
+     "carbetocin"
+    ],
+    "mental": [
+     "escitalopram",
+     "quetiapine",
+     "aripiprazole"
+    ],
+    "metabolic": [
+     "rosuvastatin",
+     "atorvastatin",
+     "metformin"
+    ],
+    "neuro": [
+     "pregabalin",
+     "pramipexole",
+     "levetiracetam"
+    ],
+    "ophth": [
+     "latanoprost",
+     "dexamethasone",
+     "travoprost"
+    ],
+    "rare": [
+     "coagulation factor viii",
+     "coagulation factor ix",
+     "ademetionine"
+    ],
+    "renal": [
+     "erythropoietin",
+     "cinacalcet",
+     "roxadustat"
+    ],
+    "resp": [
+     "montelukast",
+     "budesonide",
+     "salmeterol and fluticasone"
+    ],
+    "solid_onc": [
+     "capecitabine",
+     "temozolomide",
+     "bicalutamide"
+    ]
+   },
+   "placed": 932,
+   "total": 1493
+  }
+ },
+ "data_as_of": "2026-01-21",
+ "language": "",
+ "page": "https://data.gov.ua/dataset/reestr_likarskyh_zasobiv_moz",
+ "regulator": "Ukraine's Ministry of Health",
+ "retrieved_at": "2027-01-01T12:06:25Z",
+ "source_id": "ukraine_register"
+}
