@@ -204,7 +204,7 @@ A country with no data on any of the four themes gets one sentence saying the si
 
 ### Largest suppliers
 
-For a chosen country, `insight.reliance` gives the largest supplier's share of import value in each product group, and the share of the largest three, in the latest year. Groups with under $1 million of imports are left out (`reliance_imports`). A supplier whose own imports in the group are at least half its exports is marked as one that may pass on goods made elsewhere (`passes_on`). These are patterns in one year of customs records. They are not a measure of risk, feed no tier or band, and stay out of the shared file so no map or table can order countries by them.
+For a chosen country, `insight.reliance` gives the largest supplier's share of import value in each product group, and the share of the largest three, in the latest year. Groups with under $1 million of imports are left out (`reliance_imports`). A supplier whose own imports in the group are at least half its exports is marked as one that may pass on goods made elsewhere (`passes_on`). These are patterns in one year of customs records. They are not a measure of risk, feed no tier or band, and stay out of the shared file so no map or table can order countries by them. `insight.dependents` gives the same figures from the supplier's side: the countries that take at least half of a group's imports from the chosen one, in order of name. They show on that country's own page only and are never totalled or compared across suppliers.
 
 ### Published reasons
 

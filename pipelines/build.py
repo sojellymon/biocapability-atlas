@@ -640,6 +640,10 @@ def build(today: date) -> dict:
         c["coverage"] = coverage(c, tax["coverage_min_trials"])
         out[iso3] = c
 
+    for iso3, found in insight.dependents(out, tax["profile_rules"]["reliance_half"]).items():
+        if iso3 in out:
+            out[iso3]["dependents"] = found
+
     path = REFRESHED / "bands.json"
     moves = json.loads(path.read_text(encoding="utf-8"))["moves"] if path.exists() else []
     automated = {k for k, s in sources.items() if s["refresh_mode"] == "monthly automated"} | READ_WHOLE

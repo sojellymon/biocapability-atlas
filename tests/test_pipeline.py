@@ -379,6 +379,12 @@ class Trends(unittest.TestCase):
         self.assertEqual(got, {"vaccine": {"supplier": "HUB", "share": 0.6, "three": 0.95, "suppliers": 4, "passes": True},
                                "packed": {"supplier": "MKR", "share": 1.0, "three": 1.0, "suppliers": 1, "passes": False}})
         self.assertEqual(insight.reliance("ZZZ", trade, common.taxonomy()["profile_rules"]), {})
+
+    def test_dependents_are_the_same_figures_from_the_suppliers_side(self):
+        r = lambda supplier, share: {"vaccine": {"supplier": supplier, "share": share, "passes": True}}  # noqa: E731
+        countries = {"A": {"name": "Zed", "reliance": r("S", 0.5)}, "B": {"name": "Abe", "reliance": r("S", 0.9)}, "C": {"name": "Cob", "reliance": r("S", 0.49)}, "S": {"name": "Sup"}}
+        self.assertEqual(insight.dependents(countries, 0.5), {"S": {"vaccine": {"passes": True, "on": [["B", 0.9], ["A", 0.5]], "of": 3}}})
+        self.assertNotIn("dependents", build.summary({"dependents": {}, "overview": {}, "profile": {}}))
         self.assertNotIn("reliance", build.SHARED_KEYS)
 
     def test_conclusion_keeps_its_order_and_says_when_it_cannot_conclude(self):
