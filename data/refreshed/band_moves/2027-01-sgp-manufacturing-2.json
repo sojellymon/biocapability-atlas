@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "SGP": {
+   "band": [
+    4,
+    4
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 9,
+      "sites": 27,
+      "step": 4
+     },
+     {
+      "modalities": 10,
+      "sites": 27,
+      "step": 4
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
