@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+swissmedic_ogd,Swissmedic: data relating to human and veterinary medicines (opendata.swiss),https://opendata.swiss/en/dataset/daten-von-human-und-tierarzneimitteln/resource/179244d3-b03c-49ed-8746-006aa8dd5692,daily,monthly automated,live,Listed as open use on opendata.swiss. Use only this open data file; the swissmedic.ch website bars reproduction and automated reading,

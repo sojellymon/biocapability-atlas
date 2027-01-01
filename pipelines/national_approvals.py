@@ -11,6 +11,8 @@ import io
 import json
 import re
 import sys
+import xml.etree.ElementTree as ET
+import zipfile
 from collections.abc import Callable
 from datetime import datetime, timezone
 from urllib.parse import urlencode
@@ -108,11 +110,34 @@ def azerbaijan_list() -> Tally:
     return as_of, atc.tally(azerbaijan.approved(listed))
 
 
+SWITZERLAND = "https://ogd.swissmedic.cloud/ogd-arzneimittel/Daten/OGD.zip"  # the address opendata.swiss gives; never read swissmedic.ch itself
+SWITZERLAND_PAGE = "https://opendata.swiss/en/dataset/daten-von-human-und-tierarzneimitteln/resource/179244d3-b03c-49ed-8746-006aa8dd5692"
+# Swissmedic's product types for herbal, homeopathic and other complementary medicines
+COMPLEMENTARY = {"A", "AKA", "AY", "BON", "GE", "H", "HOS", "KAO", "P", "SCH", "SP", "TC", "TI"}
+
+
+def switzerland_products(medicines: list[dict], sequences: list[dict], names: dict[str, str]) -> list[tuple[str, str]]:
+    """(ATC code, its English name) for each human medicine authorised for the Swiss market. Z is authorised and B authorised for a limited time."""
+    in_force = {"Z", "B"}
+    home = {s["ZULASSUNGSNUMMER"] for s in sequences if s["ZULASSUNGSSTATUS"] in in_force and s["ZULASSUNGSART"] != "E"}  # E is for export only
+    return [(m["ATC_CODE"], names.get(m["ATC_CODE"], "")) for m in medicines
+            if m["VERWENDUNG"] == "HAM" and m["ZULASSUNGSSTATUS"] in in_force and m["ZULASSUNGSNUMMER"] in home and m["HEILMITTEL_CODE"] not in COMPLEMENTARY]
+
+
+def switzerland() -> Tally:
+    with zipfile.ZipFile(io.BytesIO(fetch(SWITZERLAND, "application/zip"))) as z:
+        def rows(name: str) -> list[dict]:
+            return [{c.tag: c.text or "" for c in e} for e in ET.fromstring(z.read(f"OGD-{name}.XML"))]
+        names = {r["ATC_CODE"]: r["ATC_INDIKATIONS_BESCHREIBUNG"] for r in rows("ATC-Codes")}
+        return rows("Export-Datum")[0]["EXPORT_DATUM"], atc.tally(switzerland_products(rows("Praeparate"), rows("Sequenzen"), names))
+
+
 # iso3: reader, source id, regulator, page a reader can open, language of the medicine names, what the area is read from
 COUNTRIES: dict[str, tuple[Callable[[], Tally], str, str, str, str, str]] = {
     "AZE": (azerbaijan_list, "azerbaijan_register", "Azerbaijan's Ministry of Health", azerbaijan.PAGE, "", "ATC code"),
     "BRA": (brazil, "anvisa_medicines", "Anvisa", "https://dados.gov.br/dados/conjuntos-dados/medicamentos-registrados-no-brasil", "Portuguese", "drug class"),
     "CAN": (canada, "health_canada_dpd", "Health Canada", "https://health-products.canada.ca/dpd-bdpp/", "", "ATC code"),
+    "CHE": (switzerland, "swissmedic_ogd", "Swissmedic", SWITZERLAND_PAGE, "", "ATC code"),
     "COL": (colombia, "invima_cum", "INVIMA", f"{COLOMBIA}d/i7cb-raxc", "Spanish", "ATC code"),
     "MDA": (moldova_list, "moldova_register", "Moldova's medicines agency", moldova.PAGE, "Latin or Romanian", "ATC code"),
     "SGP": (singapore, "hsa_products", "Singapore's Health Sciences Authority", SINGAPORE_PAGE, "", "ATC code"),

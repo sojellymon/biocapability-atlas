@@ -36,6 +36,13 @@ class NationalApprovals(unittest.TestCase):
         classes = [{"drug_code": i, "tc_atc_number": f"A10BA0{i}", "tc_atc": "X"} for i in (1, 2, 3, 4, 5)]
         self.assertEqual(national_approvals.canada_products(products, classes), ("2026-03-01", [("A10BA01", "X"), ("A10BA03", "X")]))
 
+    def test_switzerland_keeps_human_medicines_for_the_swiss_market(self):
+        def medicine(n, use="HAM", state="Z", kind="S"):
+            return {"ZULASSUNGSNUMMER": n, "VERWENDUNG": use, "ZULASSUNGSSTATUS": state, "HEILMITTEL_CODE": kind, "ATC_CODE": f"A10BA0{n}"}
+        medicines = [medicine("1"), medicine("2", use="TAM"), medicine("3", state="D"), medicine("4", kind="H"), medicine("5"), medicine("6", state="B"), medicine("7")]
+        sequences = [{"ZULASSUNGSNUMMER": str(n), "ZULASSUNGSSTATUS": "Z", "ZULASSUNGSART": "E" if n == 5 else "H"} for n in range(1, 7)]
+        self.assertEqual(national_approvals.switzerland_products(medicines, sequences, {"A10BA01": "METFORMIN"}), [("A10BA01", "METFORMIN"), ("A10BA06", "")])
+
     def test_records_are_official_approved_only_and_say_the_area_is_read_from_the_code(self):
         snap = {"source_id": "s", "regulator": "Agency", "page": "https://example.org", "basis": "ATC code", "data_as_of": "2026-12-30",
                 "countries": {"CAN": {"area": {"renal": 1}, "examples": {"renal": ["sevelamer"]}}}}
