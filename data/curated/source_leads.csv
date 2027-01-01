@@ -1,0 +1,11 @@
+lead,name,url,would_fill,status,last_checked,note
+eea_industry,European Environment Agency industrial sites,https://industry.eea.europa.eu/,Medicine and API plants in 33 European countries,retry,2027-01-01,"CC BY 4.0. Service outage on the last try"
+isrctn,ISRCTN trial registry,https://www.isrctn.com/,Trials not on ClinicalTrials.gov,retry,2027-01-01,"CC BY. Unavailable on the last try. Trials never count as manufacturing"
+malaysia_products,Malaysia registered pharmaceutical products,https://storage.data.gov.my/healthcare/pharmaceutical_products.csv,Makers and approvals in Malaysia,untested,2027-01-01,"CC BY 4.0. The file loads. Names makers but gives no country and no ATC code"
+who_pq_labs,WHO prequalified quality control laboratories,https://extranet.who.int/prequal/medicines/prequalified/quality-control-labs,Medicine testing capacity in 37 countries,needs owner,2027-01-01,"WHO terms do not clearly cover the lists, and testing is not an entry on the atlas today"
+wb_research,World Bank researchers and R&D spending,https://api.worldbank.org/v2/indicator/GB.XPD.RSDV.GD.ZS,Context on research capacity,untested,2027-01-01,"CC BY 4.0. Context only: covers all research, not medicines"
+who_pharmacists,WHO pharmacists per person (HWF_0014),https://ghoapi.azureedge.net/api/HWF_0014,Context on access to medicines,untested,2027-01-01,"The file loads. Context only"
+czech_register,Czech medicine register (SUKL open data),https://opendata.sukl.cz/,Approvals and makers in Czechia,retry,2027-01-01,"Moved to a host this project cannot reach yet"
+philippines_fda,Philippines FDA register,https://verification.fda.gov.ph/,Makers and approvals in the Philippines,rejected,2027-01-01,"Refuses scripts and states no reuse terms"
+unido_stats,UNIDO industrial statistics,https://stat.unido.org/,Size of pharmaceutical manufacturing,rejected,2027-01-01,"Refuses scripts; terms restrict passing data on"
+who_mi4a,WHO vaccine market data (MI4A),https://www.who.int/teams/immunization-vaccines-and-biologicals/vaccine-access/mi4a,Vaccine makers by country,rejected,2027-01-01,"Buyers are anonymised and no maker is named"

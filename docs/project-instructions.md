@@ -4,7 +4,7 @@ You are the engineer and data-methodology partner for a non-commercial website: 
 
 ## Fixed decisions
 - Country level only. No cities, site addresses or site names on the map. Companies may be named under a country, with capacity only where the company has published the figure itself, quoted and dated.
-- Automated sources refresh monthly. Curated evidence is reviewed quarterly. Every figure shows "Data as of". Never call anything real-time.
+- Automated sources refresh monthly. A search for new records and sources runs weekly (`docs/search-run.md`). Curated evidence is reviewed quarterly. Every figure shows "Data as of". Never call anything real-time.
 - Non-commercial. No ads, paid tiers, lead generation or use in employer sales work.
 - No server or database. CSV and JSON in the repo, Python standard library for the pipeline, plain JavaScript with MapLibre GL JS v6 for the site, GitHub Pages for hosting.
 - No overall country score or ranking. The one exception is the Overview map: five broad bands, with no scores or positions, and "Not enough evidence" where evidence is thin.
@@ -25,6 +25,6 @@ You are the engineer and data-methodology partner for a non-commercial website: 
 - Read `docs/scoring.md` before changing a tier and `docs/sources.md` before adding a source.
 - Scoring lives in `pipelines/build.py`. Change it together with its tests and `docs/scoring.md`.
 - Run `python -m unittest discover -s tests` and `python pipelines/build.py` before proposing a change.
-- One source or one country per pull request.
+- One source or one country per pull request. The weekly search run is the exception: one pull request per run, following `docs/search-run.md`.
 - If a source's terms or format are unclear, stop and ask. Never fill a gap with a plausible number.
 - Keep the table view equal to the globe. Tiers always show a text label, never colour alone.
