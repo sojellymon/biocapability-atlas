@@ -13,6 +13,7 @@ import unicodedata
 from collections import defaultdict
 from collections.abc import Iterator
 from datetime import date
+from functools import partial
 from statistics import median
 from urllib.parse import urlencode
 
@@ -103,7 +104,7 @@ def scans() -> dict[str, list[str]]:
     for key in ("sm_api/commercial_ds", "sm_dp/commercial_dp", "fillfinish/commercial_dp", "radio/commercial_dp"):
         out[f"modality/{key}"].append("anvisa_gmp")
     for item in (*fda_labels.NAMES, "plasma", "vaccine", "mrna", "radio", "sm_dp", "fillfinish"):
-        out[f"modality/{item}/commercial_dp"] += ["ukraine_register", "moldova_register"]
+        out[f"modality/{item}/commercial_dp"] += ["ukraine_register", "moldova_register", "hsa_products"]
     out["modality/sm_api/commercial_ds"].append("ukraine_register")
     return dict(sorted(out.items()))
 
@@ -378,6 +379,29 @@ def moldova_evidence(snap: dict) -> list[dict]:
     } for iso3, cells in snap["countries"].items() for cell, x in cells.items()]
 
 
+# Registers read with kinds.py: what to call each, and the page a reader can open.
+REGISTERS = {
+    "singapore_makers": ("Singapore's list of registered medicines", national_approvals.SINGAPORE_PAGE),
+}
+
+
+def register_evidence(key: str, snap: dict) -> list[dict]:
+    """Manufacturing records from a medicine register: official where it states a production step, proxy where it only names the maker."""
+    out = []
+    for iso3, cells in snap["countries"].items():
+        for cell, x in cells.items():
+            item, axis = cell.split("/")
+            n, named = x["medicines"], x["examples"]
+            eg = f"{', such as' if n > len(named) else ':'} {insight.join(named)}" if named else ""
+            out.append({
+                "iso3": iso3, "dimension": "modality", "item": item, "axis": axis, "evidence_class": "official" if x["stated"] else "proxy",
+                "source_id": snap["source_id"], "record_url": REGISTERS[key][1], "record_date": snap["data_as_of"], "reviewed_on": "",
+                "summary": f"{REGISTERS[key][0]} names a maker here for {n} medicine{'s' * (n != 1)} of this type{eg}. "
+                           f"{'It says production is done here.' if x['stated'] else 'It does not say what the maker does, which may be only releasing batches.'} It does not show current output.",
+            })
+    return out
+
+
 def who_api_site_evidence(makers: dict, lists: dict) -> list[dict]:
     """Official drug-substance records from WHO's medicine pages, which name the API sites of each finished product.
 
@@ -620,7 +644,8 @@ def build(today: date) -> dict:
         refreshed[key] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
     snapshots = dict(refreshed)
-    for name, to_evidence in (("ema", ema_evidence), ("who_pq", who_pq_evidence), ("who_ncd", who_ncd_evidence), ("who_stats", who_stats_evidence), ("eurostat", eurostat_evidence), ("fda_labels", fda_label_evidence), ("ema_sites", ema_site_evidence), ("ukraine_makers", ukraine_evidence), ("moldova_makers", moldova_evidence)):
+    for name, to_evidence in (("ema", ema_evidence), ("who_pq", who_pq_evidence), ("who_ncd", who_ncd_evidence), ("who_stats", who_stats_evidence), ("eurostat", eurostat_evidence), ("fda_labels", fda_label_evidence), ("ema_sites", ema_site_evidence), ("ukraine_makers", ukraine_evidence), ("moldova_makers", moldova_evidence),
+                              *((key, partial(register_evidence, key)) for key in REGISTERS)):
         path = REFRESHED / f"{name}.json"
         if path.exists():
             snapshots[name] = json.loads(path.read_text(encoding="utf-8"))

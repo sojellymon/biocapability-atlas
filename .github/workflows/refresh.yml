@@ -54,6 +54,9 @@ jobs:
       - id: moldova
         continue-on-error: true
         run: python pipelines/moldova.py
+      - id: singapore_makers
+        continue-on-error: true
+        run: python pipelines/singapore_makers.py
       - id: who_ncd
         continue-on-error: true
         run: python pipelines/who_ncd.py
