@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+who_insulin,WHO: Global mapping of insulin manufacturers,https://iris.who.int/server/api/core/bitstreams/1d20b518-2823-49f0-950a-dbe1772e0f8c/content,ad hoc,quarterly manual,live,CC BY-NC-SA 3.0 IGO. Non-commercial use with credit to WHO. Facts in our own words with a link; the mapping says it is not exhaustive,
