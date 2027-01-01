@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "AUT": {
+   "band": [
+    4,
+    4
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 10,
+      "sites": 24,
+      "step": 4
+     },
+     {
+      "modalities": 11,
+      "sites": 24,
+      "step": 4
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
