@@ -40,6 +40,7 @@
 | PMDA list of approved products (Japan) | New medicines and new uses approved since April 2004, by area read from the use the list states | Whether the approval still stands, generics, older approvals, availability or manufacturing |
 | Ukraine's State Register of Medicines | Where the medicines sold in Ukraine are made, local or imported, when it states the production step | Scale, current output, makers that do not supply Ukraine, or who makes a biologic's active substance |
 | Moldova's State Nomenclature of Medicines | That a firm in the country is the only maker listed for a medicine sold in Moldova | Which step the firm does (it may only release batches), scale, current output, or makers that do not supply Moldova |
+| Singapore's list of registered therapeutic products | Where the medicines sold in Singapore are made, and that production is done there when the list says so | Scale, current output, makers that do not supply Singapore, or who makes a biologic's active substance |
 | National approvals lists (Health Canada, Singapore's HSA, INVIMA in Colombia, Anvisa in Brazil, Ukraine's Ministry of Health, Moldova's AMDM) | Medicines approved in that country, by area read from the ATC code, or from the drug class for Brazil | Availability, supply or manufacturing; every use a medicine is approved for |
 | EFPIA W.A.I.T. | Availability of new medicines in Europe | Anything outside Europe |
 | Medicines regulators' review reports (Japan's PMDA) | Where an approved product is made, when the report says so | Scale or current output |

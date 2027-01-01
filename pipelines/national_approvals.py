@@ -50,7 +50,8 @@ def singapore_name(ingredients: str | None) -> str:
     return " and ".join(re.split(r"\s*\d|\s+(?:eqv|eq|equivalent)\b|\s*[(\[]", part.strip(), flags=re.I)[0] for part in (ingredients or "").split("&&"))
 
 
-def singapore() -> Tally:
+def singapore_register() -> tuple[str, list[dict]]:
+    """Every entry, with the date HSA last changed the list."""
     records: dict[int, dict] = {}
     total = 1
     while len(records) < total:
@@ -63,7 +64,12 @@ def singapore() -> Tally:
     changed = re.search(r'dateModified\W+(\d{4}-\d\d-\d\d)', get_text(SINGAPORE_PAGE))  # the records carry no date of their own
     if not changed:
         raise ValueError("no date on the dataset page")
-    return changed[1], atc.tally(((r["ATCCode"] or "").replace(" ", ""), singapore_name(r["Activeingredients"])) for r in records.values())
+    return changed[1], list(records.values())
+
+
+def singapore() -> Tally:
+    as_of, listed = singapore_register()
+    return as_of, atc.tally(((r["ATCCode"] or "").replace(" ", ""), singapore_name(r["Activeingredients"])) for r in listed)
 
 
 COLOMBIA = "https://www.datos.gov.co/"
