@@ -1,4 +1,4 @@
-The monthly refresh publishes itself. A source that fails, or whose countries or trials fall by more than 20%, keeps its previous snapshot, and GitHub emails you about the failed run. Nothing here is needed for the site to keep working.
+The monthly refresh publishes itself. A source that fails, or whose countries or trials fall by more than 20%, keeps its previous snapshot, and GitHub emails you about the failed run. Nothing here is needed for the site to keep working. The search for new records and sources is separate: see `docs/search-run.md`.
 
 **Worth doing each quarter (January, April, July and October)**
 - [ ] Reopen both WHO lists; update `regulatory.csv` and its `data_as_of`.
