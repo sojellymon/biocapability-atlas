@@ -87,6 +87,15 @@ def tally(studies: Iterable[dict]) -> tuple[dict[str, dict], Counter]:
     return out, unknown
 
 
+def spellings(values: Iterable[dict]) -> dict[str, str]:
+    """How the registry itself writes each country, for links to its search. The commonest spelling, if it has several."""
+    lookup, best = country_lookup(), {}
+    for v in sorted(values, key=lambda v: -v["studiesCount"]):
+        if iso3 := lookup.get(v["value"].lower()):
+            best.setdefault(iso3, v["value"])
+    return best
+
+
 def main() -> None:
     version = get_json(f"{BASE}/version")
     countries, unknown = tally(fetch())
@@ -97,6 +106,7 @@ def main() -> None:
         "data_as_of": version["dataTimestamp"][:10],
         "retrieved_at": now(),
         "countries": countries,
+        "names": spellings(get_json(f"{BASE}/stats/field/values?fields=LocationCountry")[0]["topValues"]),
     }, size=lambda cs: sum(c["total"] + c.get("other", 0) for c in cs.values()))
 
 

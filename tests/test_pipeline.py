@@ -98,6 +98,9 @@ def study(countries, drug="Drug X", condition="Asthma", phases=("PHASE2",), stat
 
 
 class Trials(unittest.TestCase):
+    def test_registry_spelling_is_the_commonest_one(self):
+        self.assertEqual(ctgov.spellings([{"value": "Turkey", "studiesCount": 2}, {"value": "Turkey (Türkiye)", "studiesCount": 9}, {"value": "Atlantis", "studiesCount": 50}]), {"TUR": "Turkey (Türkiye)"})
+
     def test_tally(self):
         out, unknown = ctgov.tally([
             study(["United Kingdom", "United Kingdom", "South Korea"], "tisagenlecleucel", "B-cell Lymphoma"),

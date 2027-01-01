@@ -5,6 +5,7 @@ import { answer, asOf, conclusion, headline, headlineSources, supported } from '
 import { OVERVIEW } from './layers.js';
 import { chip, openRecords, recordList, terms } from './records.js';
 import { day, esc, moveText, reportLink, stagesOf } from './text.js';
+import { someTrials } from './registry.js';
 import { tradeCard, tradeDetail } from './trade.js';
 
 const n = (x) => x.toLocaleString('en-GB');
@@ -67,7 +68,7 @@ function research(atlas, c, layer) {
   const others = Object.entries(c.trials?.[group] ?? {}).filter(([k]) => k !== item).sort((a, b) => b[1] - a[1]).slice(0, 5);
   const items = dim === 'modality' ? tax.modalities : tax.areas;
   return `<p class="headline">${found ? trials(found.trials) : 'No open trials listed'}</p>
-    ${found ? `<p>${esc(tax.activity_bands[found.band].label)} research activity.${enough && average?.[group]?.[item] ? ` That is ${pc(found.trials / all)} of the ${n(all)} drug and biologic trials here, against ${pc(average[group][item])} of all trials worldwide.` : ''}</p>` : `<p>No open trial with a site here carries this tag. Tags miss some trials, so this is not proof of absence.</p>`}
+    ${found ? `<p>${esc(tax.activity_bands[found.band].label)} research activity.${enough && average?.[group]?.[item] ? ` That is ${pc(found.trials / all)} of the ${n(all)} drug and biologic trials here, against ${pc(average[group][item])} of all trials worldwide.` : ''}</p>` : `<p>No open trial with a site here carries this tag. Tags miss some trials, so this is not proof of absence.</p>`}${found ? someTrials(c, `${group}/${item}`) : ''}
     ${others.length ? `<h3>Largest other ${dim === 'modality' ? 'modalities' : 'areas'} here</h3><ul class="picks">${others.map(([k, v]) => `<li><button class="link" data-pick="${dim}/${esc(k)}">${esc(items[k].label)}</button> <span>${n(v)}</span></li>`).join('')}</ul>` : ''}
     <p class="cite">ClinicalTrials.gov, data as of ${esc(layer.asOf)}. A trial can count under several areas and modalities. Trials show research, not manufacturing or access to treatment.</p>`;
 }
@@ -102,7 +103,7 @@ function evidence(atlas, c, layer, iso3) {
     ${dates.length ? `<p class="cite">Data as of ${esc(day(dates[0]))}${dates[0] === dates.at(-1) ? '' : ` to ${esc(day(dates.at(-1)))}`}, by record.</p>` : `<p class="cite">Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}.</p>`}
     ${terms(tax, dim)}
     <h3>Alongside</h3>
-    <p>${active ? `${trials(active.trials)} here in this ${made ? 'modality' : 'area'}. Trials show research, not ${made ? 'manufacturing' : 'access to treatment'}.` : made && !items[item].tracked ? 'Trials are not tagged for this modality.' : `No open trial listed here in this ${made ? 'modality' : 'area'}.`}<span class="cite">ClinicalTrials.gov, data as of ${esc(asOf(atlas, ['ctgov']))}</span></p>
+    <p>${active ? `${trials(active.trials)} here in this ${made ? 'modality' : 'area'}. Trials show research, not ${made ? 'manufacturing' : 'access to treatment'}.` : made && !items[item].tracked ? 'Trials are not tagged for this modality.' : `No open trial listed here in this ${made ? 'modality' : 'area'}.`}<span class="cite">ClinicalTrials.gov, data as of ${esc(asOf(atlas, ['ctgov']))}</span></p>${active ? someTrials(c, `${made ? 'modality' : 'area'}/${item}`) : ''}
     ${made && c.decrs ? `<p>${n(c.decrs.sites)} site${c.decrs.sites === 1 ? '' : 's'} registered with FDA to supply the US. Registration names no modality and is not approval.<span class="cite">FDA registration, data as of ${esc(asOf(atlas, ['fda_decrs']))}</span></p>` : ''}
     ${known.length ? `<h3>${made ? 'Other modalities' : 'Other areas'} with records here</h3><ul class="picks side">${known.map((i) => `<li><button class="link" data-pick="${dim}/${esc(i)}">${esc(items[i].label)}</button></li>`).join('')}</ul>` : ''}`;
 }

@@ -1,6 +1,7 @@
 // The country profile: the same questions for every country. The sentences come from pipelines/insight.py.
 import { bars, chip, matrix, missed, openRecords, PHASES, terms } from './records.js';
 import { companyList } from './companies.js';
+import { allTrials } from './registry.js';
 import { day, esc } from './text.js';
 import { tradeProfile } from './trade.js';
 
@@ -47,7 +48,7 @@ function behind(atlas, c, q) {
   const t = c.trials;
   const fold = (title, inner) => `<details><summary>${title}</summary>${inner}</details>`;
   if (q === 'research' && t?.total) {
-    return fold('Trials by phase, area and modality', `<h4>Phase</h4>${bars(t.phase, (k) => PHASES[k] ?? k, t.total, Object.keys(PHASES))}
+    return allTrials(c) + fold('Trials by phase, area and modality', `<h4>Phase</h4>${bars(t.phase, (k) => PHASES[k] ?? k, t.total, Object.keys(PHASES))}
       <h4>Area</h4>${bars(t.area, (k) => tax.areas[k].label, t.total)}<h4>Modality</h4>${bars(t.modality, (k) => tax.modalities[k].label, t.total)}
       <p class="muted">Area and modality are keyword matches: a trial can fall in several or none.${missed(tax.tag_check)}${t.other ? ` Not counted: ${t.other.toLocaleString('en-GB')} open trials of devices, surgery, behaviour and other non-drug interventions.` : ''}</p>`);
   }
