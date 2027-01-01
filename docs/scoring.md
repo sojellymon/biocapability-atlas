@@ -230,6 +230,13 @@ Trade appears in sentences only, never as a map or a ranking of countries. The s
 
 A country's short conclusion also names the modality whose trials rose most there, beside the worldwide rise. It needs 10 trials in the first three years, 20 in the last three and a change larger than chance.
 
+## Charts
+
+The Charts page answers two questions by fixed rules, and neither orders countries.
+
+- **What if one country stopped making?** One square for each EU-authorised biologic whose EMA document names its active substance makers (`medicines.places`, published as `index/products.json`). A product counts as having no maker left when every maker named is in the chosen country. It says nothing about stock, volume or likelihood, so never word it as a risk score.
+- **Ten years of trials.** Trial starts by year from `trends.json`. The two countries with the most starts in the latest year are always drawn, the reader picks a third, and the small charts show every country with at least 500 starts in the first three years, A to Z, each on its own scale.
+
 ## Opening view
 
 A first visit shows four findings, one per theme. `insight.highlights` picks each by a fixed rule and prints the rule beside it, with its source and date.

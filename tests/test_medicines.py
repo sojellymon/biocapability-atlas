@@ -69,6 +69,7 @@ class ByMedicine(unittest.TestCase):
     def test_products_that_rest_on_one_country(self):
         sites = {"medicines": {"humira": {"items": ["mab_mamm"], "countries": ["AUT", "USA"]}, "copy": {"items": ["mab_mamm"], "countries": ["AUT"]}, "gone": {"items": ["mab_mamm"], "countries": ["AUT"]}}}
         products = medicines.authorised(sites, self.LISTED | {"copy": ("Copy", "adalimumab", True)}, NAMES)
+        self.assertEqual(medicines.places(products, ["mab_mamm"]), [["Copy", "mab_mamm", ["AUT"]], ["Humira", "mab_mamm", ["AUT", "USA"]]])
         made = {"Adalimumab": {}}
         medicines.add_eu(made, products)
         self.assertEqual(made["Adalimumab"]["eu"], {"products": 2, "single": 1, "biosimilars": 1, "countries": 2})

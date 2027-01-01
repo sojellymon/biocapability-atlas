@@ -6,6 +6,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import './style.css';
 import { Map as GlobeMap, NavigationControl, setWorkerUrl } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
+import { renderCharts } from './charts.js';
 import { addCite } from './cite.js';
 import { MOST, renderCompare } from './compare.js';
 import { contents } from './contents.js';
@@ -67,6 +68,7 @@ let map = null;
 let selected = null;
 let page = ''; // the reading page on show: profile, compare, modality, methods or none
 let modality = Object.keys(atlas.taxonomy.modalities)[0]; // the one on the modality page
+let charts = { off: '', line: '' }; // the countries picked on the charts page
 let others = []; // countries compared with the selected one
 if (matchMedia('(max-width: 720px)').matches) $('search').placeholder = 'Search the atlas'; // the full prompt does not fit
 let drawn = false; // the globe accepts changes only once it has loaded
@@ -183,6 +185,7 @@ function address() {
   if (view() && (map || view() !== 'table')) p.set('view', view());
   if (page === 'modality') p.set('modality', modality);
   if (page === 'compare' && selected && others.length) p.set('with', others.join());
+  if (page === 'charts') for (const [k, v] of Object.entries(charts)) if (v) p.set(k, v);
   if (table || narrowed || page === 'grid') for (const id of Object.keys(FILTERS)) if ($(id).value && (id !== 'least' || $('makes').value)) p.set(id, $(id).value);
   if (narrowed) p.set('only', '1');
   if (table) {
@@ -192,7 +195,7 @@ function address() {
   return `${location.pathname}${location.search}${p.size ? `#${p}` : ''}`;
 }
 
-const NAMES = { table: 'Table', compare: 'Compare countries', modality: 'Modalities', grid: 'Evidence grid', methods: 'Methods and sources' };
+const NAMES = { table: 'Table', compare: 'Compare countries', modality: 'Modalities', charts: 'Charts', grid: 'Evidence grid', methods: 'Methods and sources' };
 const view = () => page || (asking?.asPage ? asking.kind : '') || ($('table').hidden ? '' : 'table');
 let shown = null; // the country and view last written to the address
 let depth = 0; // steps taken since arriving
@@ -355,7 +358,7 @@ function showPage(kind) {
     const picked = selected ? [selected, ...others] : [];
     withDetail($('page'), picked, () => { renderCompare($('page'), atlas, picked, { search, onBack: back, onChange: ([first, ...rest]) => { others = rest; if (first !== selected) select(first); else showPage('compare'); } }); contents($('page')); if (picked.length > 1) addCite($('page'), atlas, `${picked.map((k) => atlas.countries[k].name).join(', ')}: side by side`); });
   }
-  if (['modality', 'grid', 'methods', ...Object.keys(KINDS)].includes(kind) || !kind) latest.delete($('page'));
+  if (['modality', 'charts', 'grid', 'methods', ...Object.keys(KINDS)].includes(kind) || !kind) latest.delete($('page'));
   if (kind === 'modality') {
     renderModality($('page'), atlas, modality, {
       analysis: () => load('index/modalities.json'),
@@ -376,9 +379,15 @@ function showPage(kind) {
       onCell: (k, m) => { choose('manufacturing', `modality/${m}`, 'any'); open(k); },
     });
   }
+  if (kind === 'charts') {
+    renderCharts($('page'), atlas, { off: charts.off || selected, line: charts.line || selected }, {
+      products: () => load('index/products.json'), onBack: back,
+      onOff: (k) => { charts.off = k; share(); }, onLine: (k) => { charts.line = k; share(); },
+    });
+  }
   if (kind === 'methods') renderMethods($('page'), atlas, back);
   if ([...Object.keys(KINDS), 'methods'].includes(kind)) contents($('page'));
-  if (KINDS[kind] || ['modality', 'grid', 'methods'].includes(kind)) addCite($('page'), atlas, KINDS[kind] ? `${firm.name}: makers on record` : kind === 'modality' ? `${atlas.taxonomy.modalities[modality].label}: modality` : NAMES[kind]);
+  if (KINDS[kind] || ['modality', 'charts', 'grid', 'methods'].includes(kind)) addCite($('page'), atlas, KINDS[kind] ? `${firm.name}: makers on record` : kind === 'modality' ? `${atlas.taxonomy.modalities[modality].label}: modality` : NAMES[kind]);
   $('page').hidden = !kind;
   if (kind) { $('page').scrollTop = 0; $('page').focus({ preventScroll: true }); } else map?.resize();
   if (closing) refocus(from.page);
@@ -552,7 +561,7 @@ function welcome(on) {
 function go(to) {
   welcome(false);
   if (to === 'modality' && !page) modality = topic() ?? modality; // opens on the modality already on the map
-  if (['compare', 'modality', 'grid', 'methods'].includes(to)) return showPage(to);
+  if (['compare', 'modality', 'charts', 'grid', 'methods'].includes(to)) return showPage(to);
   if (page) showPage('');
   if (map) showTable(to === 'table');
   $(to ? 'to-table' : 'to-globe').focus();
@@ -584,6 +593,7 @@ function settings(asked) {
   $('known').checked = asked.get('known') !== '0';
   const by = (asked.get('sort') ?? 'name').replace(/^-/, '');
   sort = { by: OLD[by] ?? by, down: (asked.get('sort') ?? '').startsWith('-') };
+  for (const k of Object.keys(charts)) charts[k] = atlas.countries[asked.get(k)] ? asked.get(k) : '';
   if (atlas.taxonomy.modalities[asked.get('modality')]) modality = asked.get('modality');
   others = [...new Set((asked.get('with') ?? '').toUpperCase().split(','))].filter((k) => atlas.countries[k]).slice(0, MOST - 1);
   const kind = Object.keys(KINDS).find((k) => asked.get(k)), name = asked.get(kind);
@@ -596,7 +606,7 @@ function settings(asked) {
 function restore(asked) {
   const country = (asked.get('country') ?? '').toUpperCase(), to = asked.get('view') ?? '';
   const known = atlas.countries[country];
-  const next = ['modality', 'grid', 'methods', 'compare'].includes(to) || (to === 'profile' && known) || (KINDS[to] && firm) ? to : '';
+  const next = ['modality', 'charts', 'grid', 'methods', 'compare'].includes(to) || (to === 'profile' && known) || (KINDS[to] && firm) ? to : '';
   if (map && !next) showTable(to === 'table'); // a page leaves whatever is underneath it alone
   if (!next && page) showPage('');
   if (known && country !== selected) select(country);
