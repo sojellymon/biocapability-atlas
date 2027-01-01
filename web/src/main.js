@@ -13,7 +13,7 @@ import { contents } from './contents.js';
 import { fileName, filteredRows, narrowKey, narrowNote, OUTSIDE, renderUse, save, toCsv } from './filtered.js';
 import { firmLayer, renderFirm } from './firm.js';
 import { renderGrid } from './grid.js';
-import { colour, GLOBE, HATCH, makeLayers } from './layers.js';
+import { colour, GLOBE, makeLayers, PAPER, SPOT } from './layers.js';
 import { medicineLayer, renderMedicine } from './medicine.js';
 import { renderMethods } from './methods.js';
 import { renderModality } from './modality.js';
@@ -86,7 +86,7 @@ function menus() {
   $('item').innerHTML = groups.map((g) => (g ? `<optgroup label="${g}">${list(g)}</optgroup>` : list(g))).join('');
   $('axis').innerHTML = options(axes.map((l) => [l.axis, l.axisLabel]), layer.axis);
   $('item').parentElement.hidden = Boolean(firm) || !items.length;
-  $('axisname').textContent = { treatment: 'Question', trade: 'Direction' }[layer.theme] ?? 'Stage';
+  $('axisname').textContent = layer.years ? 'Year' : { treatment: 'Question', trade: 'Direction' }[layer.theme] ?? 'Stage';
   $('axis').parentElement.hidden = Boolean(firm) || axes.length < 2;
 }
 
@@ -244,7 +244,7 @@ function sidebar() {
   flows(); // clears the last country's lines while this one loads
   withDetail($('panel'), [selected], () => { flows(); if (layer.theme === 'trade' && !$('table').hidden) fillTable(); renderPanel($('panel'), atlas, selected, layer, {
     onClose: close, onProfile: () => showPage('profile'), onCompare: () => showPage('compare'),
-    onItem: (item) => { choose(layer.theme, item, layer.axis); $('panel').focus({ preventScroll: true }); },
+    onItem: (item) => { choose(layers.some((l) => l.theme === layer.theme && l.item === item) ? layer.theme : 'manufacturing', item, layer.axis); $('panel').focus({ preventScroll: true }); },
     onAxis: (axis) => { choose(layer.theme, layer.item, axis); $('panel').focus({ preventScroll: true }); },
     onTrade: seeTrade, onCountry: select,
   }); });
@@ -348,7 +348,7 @@ function turnTo(iso3) {
 // Reading pages (a country's profile, or the methods) cover the globe or table; going back shows them as they were.
 function showPage(kind) {
   if (kind && !page) from.page = mark();
-  if (kind) welcome(false);
+  if (kind) { welcome(false); play(false); }
   const closing = page && !kind;
   page = kind;
   const back = leave;
@@ -421,6 +421,7 @@ let narrowed = false;
 const filtersOn = () => Object.keys(FILTERS).filter((id) => id !== 'least' && $(id).value);
 const limited = () => narrowed && !firm && layer.theme !== 'trade' && filtersOn().length > 0;
 const searched = () => ['in', ['get', 'iso3'], ['literal', list.filter(([, c]) => onMap().bin(c) === -2 && !(limited() && !passes(c))).map(([k]) => k)]];
+const unsure = () => ['in', ['get', 'iso3'], ['literal', list.filter(([, c]) => onMap().unsure?.(c) && !(limited() && !passes(c))).map(([k]) => k)]];
 const paint = () => { const l = onMap(), some = limited(); return ['match', ['get', 'iso3'], ...list.flatMap(([k, c]) => [k, some && !passes(c) ? OUTSIDE : colour(l.bin(c), l.ramp)]), some ? OUTSIDE : colour(-1)]; };
 function widen() { narrowed = false; draw(); share(); }
 
@@ -526,8 +527,11 @@ const topic = () => (layer.item?.startsWith('modality/') ? layer.item.split('/')
 let unfolded = false; // whether the reader opened the map's notes; kept from one map to the next
 function draw() {
   const layer = onMap();
-  $('legend').innerHTML = `<h2>${layer.label}</h2>${layer.ask ? `<p class="ask">${layer.ask}</p>` : ''}<ul>${layer.key ?? layer.legend.map(([b, t]) => `<li><i class="${b === -2 ? 'hatch' : ''}" style="background-color:${colour(b, layer.ramp)}"></i>${t}</li>`).join('')}${limited() ? narrowKey(list.filter(([, c]) => !passes(c)).length) : ''}</ul>${limited() ? narrowNote(list.filter(([, c]) => passes(c)).length, filtersOn().map(chosen)) : ''}${layer.places ?? ''}<p class="date">Data as of ${esc(layer.asOf)}.</p><details${unfolded ? ' open' : ''}><summary>About this map</summary><p>${layer.note}</p></details>${firm ? `<p class="actions"><button id="detail">${firm.kind === 'medicine' ? 'See the companies' : 'See what it makes'}</button> <button id="drop">Clear</button></p>` : topic() ? '<button id="both">Research next to manufacturing</button>' : ''}`;
+  if (!layer.years) play(false);
+  $('legend').innerHTML = `<h2>${layer.label}</h2>${layer.ask ? `<p class="ask">${layer.ask}</p>` : ''}<ul>${layer.key ?? layer.legend.map(([b, t]) => `<li>${b === 'unsure' ? `<i class="unsure" style="background-color:${colour(2, layer.ramp)}"></i>` : `<i class="${b === -2 ? 'spotted' : ''}" style="background-color:${colour(b, layer.ramp)}"></i>`}${t}</li>`).join('')}${limited() ? narrowKey(list.filter(([, c]) => !passes(c)).length) : ''}</ul>${limited() ? narrowNote(list.filter(([, c]) => passes(c)).length, filtersOn().map(chosen)) : ''}${layer.years ? yearControl(layer) : ''}${layer.places ?? ''}<p class="date">Data as of ${esc(layer.asOf)}.</p><details${unfolded ? ' open' : ''}><summary>About this map</summary><p>${layer.note}</p></details>${firm ? `<p class="actions"><button id="detail">${firm.kind === 'medicine' ? 'See the companies' : 'See what it makes'}</button> <button id="drop">Clear</button></p>` : topic() ? '<button id="both">Research next to manufacturing</button>' : ''}`;
   $('legend').querySelector('details').ontoggle = (e) => { unfolded = e.target.open; };
+  $('year')?.addEventListener('input', (e) => { play(false); toYear(layer.years[e.target.value]); });
+  $('play')?.addEventListener('click', () => play(!playing));
   $('detail')?.addEventListener('click', () => showPage(firm.kind));
   $('drop')?.addEventListener('click', dropCompany);
   $('widen')?.addEventListener('click', () => { widen(); $('theme').focus(); });
@@ -537,12 +541,37 @@ function draw() {
   if (drawn) {
     map.setPaintProperty('land', 'fill-color', paint());
     map.setFilter('searched', searched());
+    map.setFilter('unsure', unsure());
   }
+}
+
+// The year slider, in the key of the yearly trial map. Moving it changes only what differs, so the slider keeps the reader's hold on it.
+let playing = null;
+const yearControl = ({ years, axis }) => `<div class="year"><label for="year">Year <output id="yearnow">${axis}</output></label><input id="year" type="range" min="0" max="${years.length - 1}" value="${years.indexOf(Number(axis))}" aria-valuetext="${axis}"><button id="play">${playing ? 'Pause' : 'Play'}</button></div>`;
+function toYear(year) {
+  layer = layers.find((l) => l.id === `starts/${year}`) ?? layer;
+  $('legend').querySelector('h2').textContent = layer.label;
+  $('yearnow').textContent = $('axis').value = layer.axis;
+  $('year').value = layer.years.indexOf(Number(year));
+  $('year').setAttribute('aria-valuetext', layer.axis);
+  if (drawn) map.setPaintProperty('land', 'fill-color', paint());
+  share();
+}
+function play(on) {
+  clearInterval(playing);
+  playing = null;
+  if (on) {
+    const { years } = layer;
+    if (Number(layer.axis) === years.at(-1)) toYear(years[0]);
+    playing = setInterval(() => { const i = years.indexOf(Number(layer.axis)) + 1; toYear(years[i]); if (i >= years.length - 1) play(false); }, 900);
+  }
+  if ($('play')) $('play').textContent = on ? 'Pause' : 'Play';
 }
 
 function showTable(on) {
   $('table').hidden = !on;
   $('map').hidden = $('legend').hidden = on;
+  if (on) play(false);
   if (on) fillTable();
   else { map?.resize(); if (selected) turnTo(selected); }
   share();
@@ -639,11 +668,19 @@ function arrowhead() {
   return g.getImageData(0, 0, n, n);
 }
 
-// Diagonal stripes, so "searched, nothing found" does not rest on colour alone.
+// Dots, so "searched, nothing found" does not rest on colour alone.
+function spots() {
+  const n = 8, g = Object.assign(document.createElement('canvas'), { width: n, height: n }).getContext('2d');
+  g.fillStyle = SPOT;
+  for (const [x, y] of [[2, 2], [6, 6]]) { g.beginPath(); g.arc(x, y, 1.2, 0, 7); g.fill(); }
+  return g.getImageData(0, 0, n, n);
+}
+
+// Pale diagonal stripes over a band's colour: the band is provisional.
 function stripes() {
-  const n = 8, c = Object.assign(document.createElement('canvas'), { width: n, height: n }), g = c.getContext('2d');
-  g.strokeStyle = HATCH;
-  g.lineWidth = 2;
+  const n = 16, g = Object.assign(document.createElement('canvas'), { width: n, height: n }).getContext('2d');
+  g.strokeStyle = PAPER;
+  g.lineWidth = 4;
   for (const x of [-n, 0, n]) { g.moveTo(x, n); g.lineTo(x + n, 0); }
   g.stroke();
   return g.getImageData(0, 0, n, n);
@@ -656,7 +693,6 @@ try {
       layers: [
         { id: 'sea', type: 'background', paint: { 'background-color': '#fdfaf6' } },
         { id: 'land', type: 'fill', source: 'c', paint: { 'fill-color': paint(), 'fill-antialias': false } },
-        { id: 'searched', type: 'fill', source: 'c', filter: searched(), paint: { 'fill-pattern': 'stripes' } },
         { id: 'borders', type: 'line', source: 'c', paint: { 'line-color': '#9a8e80', 'line-width': 0.8 } },
         { id: 'selected', type: 'line', source: 'c', filter: ['==', ['get', 'iso3'], '-'], paint: { 'line-color': '#b00518', 'line-width': 3 } },
         { id: 'flows', type: 'line', source: 'flows', filter: ['==', ['get', 'kind'], 'line'], layout: { 'line-cap': 'round' }, paint: { 'line-color': '#1c1a18', 'line-width': ['get', 'width'], 'line-opacity': 0.75 } },
@@ -667,11 +703,15 @@ try {
     locale: { 'Map.Title': 'Globe. To open a country without a mouse, use the Find box or the table.' },
   });
   map.addControl(new NavigationControl({ showCompass: false }), 'top-left');
-  map.on('styleimagemissing', (e) => e.id === 'stripes' && !map.hasImage('stripes') && map.addImage('stripes', stripes()));
   map.on('styleimagemissing', (e) => e.id === 'arrow' && !map.hasImage('arrow') && map.addImage('arrow', arrowhead(), { pixelRatio: 2 }));
   for (const e of ['dragstart', 'zoomstart']) map.on(e, (x) => { if (x.originalEvent) moved = true; });
   frame();
   map.on('load', () => {
+    // The patterns are added before the layers that use them. Asked for later, they reach only some of the map's tiles.
+    map.addImage('spots', spots());
+    map.addImage('stripes', stripes(), { pixelRatio: 2 });
+    map.addLayer({ id: 'searched', type: 'fill', source: 'c', filter: searched(), paint: { 'fill-pattern': 'spots' } }, 'borders');
+    map.addLayer({ id: 'unsure', type: 'fill', source: 'c', filter: unsure(), paint: { 'fill-pattern': 'stripes' } }, 'borders');
     drawn = true;
     flows();
     draw(); // the layer may have changed while loading

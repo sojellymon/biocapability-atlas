@@ -230,6 +230,12 @@ Trade appears in sentences only, never as a map or a ranking of countries. The s
 
 A country's short conclusion also names the modality whose trials rose most there, beside the worldwide rise. It needs 10 trials in the first three years, 20 in the last three and a change larger than chance.
 
+## Maps that combine or animate
+
+- **Provisional bands** are striped on the Overview map, so the doubt shows without reading the legend. Dots, not stripes, now mark "searched, nothing found".
+- **Trials started, year by year** uses the same four steps every year (1, 10, 100 and 1,000), so colours can be compared as the slider moves.
+- **Tested against made** sets at least 10 open trials (`standout_trials`) beside any manufacturing record, for one modality. The two stay separate facts: trials feed no grade. "No evidence held" covers both "Not assessed" and "No public evidence", so the pointer, sidebar and table always say which.
+
 ## Charts
 
 The Charts page answers two questions by fixed rules, and neither orders countries.

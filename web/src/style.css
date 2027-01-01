@@ -38,7 +38,12 @@ main { position: relative; flex: 1; min-height: 0; overflow: hidden; }
 #legend ul { list-style: none; margin: 0; padding: 0; }
 #legend li { display: flex; align-items: center; gap: 8px; padding: 2px 0; }
 #legend i { width: 14px; height: 14px; border-radius: 3px; flex: none; box-shadow: 0 0 0 1px #8f8478; }
-#legend .hatch { background-image: repeating-linear-gradient(135deg, #8a7f74 0 2px, transparent 2px 6px); }
+#legend .spotted { background-image: radial-gradient(#8a7f74 1.2px, transparent 1.4px); background-size: 5px 5px; }
+#legend .unsure { background-image: repeating-linear-gradient(135deg, var(--bg) 0 2px, transparent 2px 5px); }
+.year { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2px 10px; margin-top: 8px; }
+.year label { grid-column: 1 / -1; color: var(--text); }
+.year output { font-weight: 700; }
+.year input { width: 100%; margin: 0; padding: 0; accent-color: var(--green); min-height: 32px; }
 #miss { font-size: var(--s13); }
 .pick { position: relative; display: inline-block; }
 .hits { position: absolute; z-index: 9; top: calc(100% + 4px); right: 0; width: max-content; min-width: 100%; max-width: 340px; max-height: min(420px, 60dvh); overflow-y: auto; padding: 6px 0; background: var(--raised); border: 1px solid #8f8478; border-top: 3px solid var(--ink); font-size: var(--s15); }
@@ -92,7 +97,7 @@ button.chip { text-decoration: underline; text-decoration-color: var(--muted); t
 .T1 i { --b: var(--on); --c: var(--on); }
 .T2 i { --b: var(--on); --c: var(--off); }
 .T3 i { --b: var(--off); --c: var(--off); }
-.T0 i { background: repeating-linear-gradient(135deg, var(--muted) 0 1px, transparent 1px 4px); outline: 1px solid var(--muted); outline-offset: -1px; }
+.T0 i { background: radial-gradient(var(--muted) 1px, transparent 1.2px) 0 0 / 4px 4px; outline: 1px solid var(--muted); outline-offset: -1px; }
 .NA { color: var(--muted); }
 .NA i { border: 0; height: 2px; width: 10px; border-radius: 0; background: var(--muted); }
 .key { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 8px 0; }
@@ -211,8 +216,8 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
   .find .hits { left: 12px; right: 12px; top: 46px; max-width: none; }
   .find input { width: 100%; margin: 0; padding: 5px 12px; }
   #miss, nav, #show { grid-column: 1 / -1; }
-  nav { order: 1; margin: 0 -8px; overflow-x: auto; justify-content: space-between; }
-  nav button { padding: 5px 5px; font-size: var(--s15); }
+  nav { order: 1; gap: 0; margin: 0 -8px; overflow-x: auto; justify-content: space-between; }
+  nav button { padding: 5px 4.5px; font-size: var(--s15); }
   #show { order: 2; flex-wrap: nowrap; gap: 6px; }
   #show label { flex: 1 1 0; min-width: 0; font-size: 0; }
   #show select { width: 100%; margin: 0; padding: 5px 10px; text-overflow: ellipsis; }
