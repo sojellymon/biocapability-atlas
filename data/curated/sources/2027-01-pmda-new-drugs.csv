@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+pmda_new_drugs,"List of Approved Products since April 2004, PMDA (Japan), processed by this site",https://www.pmda.go.jp/english/review-services/reviews/approved-information/drugs/0002.html,about monthly,quarterly manual,live,"Public Data License 1.0: any use, with credit and a note that the data was processed. Automated downloads are not allowed, so a person saves the file",

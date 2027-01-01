@@ -1,0 +1,119 @@
+{
+ "countries": {
+  "JPN": {
+   "area": {
+    "cardio": 100,
+    "gastro": 52,
+    "haem_onc": 100,
+    "immuno": 101,
+    "infect": 218,
+    "maternal": 23,
+    "mental": 27,
+    "metabolic": 93,
+    "neuro": 100,
+    "ophth": 47,
+    "rare": 57,
+    "renal": 35,
+    "resp": 48,
+    "solid_onc": 181
+   },
+   "examples": {
+    "cardio": [
+     "Macitentan",
+     "Finerenone",
+     "Vutrisiran sodium"
+    ],
+    "gastro": [
+     "Semaglutide",
+     "Metronidazole",
+     "Magnesium oxide"
+    ],
+    "haem_onc": [
+     "Teclistamab",
+     "Talquetamab",
+     "Tafasitamab"
+    ],
+    "immuno": [
+     "Remibrutinib",
+     "Human immunoglobulin G",
+     "Baricitinib"
+    ],
+    "infect": [
+     "Ensitrelvir fumaric acid",
+     "Clesrovimab",
+     "Tocilizumab"
+    ],
+    "maternal": [
+     "Clesrovimab",
+     "Palivizumab",
+     "Nirsevimab"
+    ],
+    "mental": [
+     "Venlafaxine hydrochloride",
+     "Zuranolone",
+     "Brexpiprazole"
+    ],
+    "metabolic": [
+     "Semaglutide",
+     "Lomitapide mesilate",
+     "Tirzepatide"
+    ],
+    "neuro": [
+     "Diroximel fumarate",
+     "Botulinum toxin type A",
+     "Atogepant hydrate"
+    ],
+    "ophth": [
+     "Netarsudil mesilate",
+     "Incobotulinumtoxin A",
+     "Aflibercept"
+    ],
+    "rare": [
+     "Eliglustat tartrate",
+     "Sepiapterin",
+     "Sebetralstat"
+    ],
+    "renal": [
+     "Rituximab",
+     "Basiliximab",
+     "Mycophenolate mofetil"
+    ],
+    "resp": [
+     "Nerandomilast",
+     "Omalizumab",
+     "Dupilumab"
+    ],
+    "solid_onc": [
+     "Tislelizumab",
+     "Selpercatinib",
+     "Ivosidenib"
+    ]
+   },
+   "newest": {
+    "cardio": "2025-12-22",
+    "gastro": "2026-06-19",
+    "haem_onc": "2026-06-19",
+    "immuno": "2026-06-19",
+    "infect": "2026-06-19",
+    "maternal": "2026-06-19",
+    "mental": "2026-03-23",
+    "metabolic": "2026-06-19",
+    "neuro": "2026-06-19",
+    "ophth": "2026-06-19",
+    "rare": "2026-06-19",
+    "renal": "2026-06-19",
+    "resp": "2026-05-18",
+    "solid_onc": "2026-06-19"
+   },
+   "placed": 992,
+   "total": 1272,
+   "unnamed": 25
+  }
+ },
+ "data_as_of": "2026-06-19",
+ "page": "https://www.pmda.go.jp/english/review-services/reviews/approved-information/drugs/0002.html",
+ "regulator": "Japan's PMDA",
+ "retrieved_at": "2027-01-01T00:33:33Z",
+ "source_id": "pmda_new_drugs",
+ "stated_use": true
+}

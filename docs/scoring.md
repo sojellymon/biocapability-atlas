@@ -72,6 +72,18 @@ MHRA's lists of licences granted name the ingredient but no disease, class or co
 - **Coverage on 31 December 2026:** the lines of 206 lists were read, 98% of them successfully.
 - Run by hand each quarter, because reading the PDFs needs `pdftotext`.
 
+### Japan's approvals, from the use PMDA states
+
+PMDA publishes one PDF of new drugs approved since April 2004, with a sentence on what each approval is for. `pipelines/japan_approvals.py` reads the table and looks for each area's words in that sentence, as the US count does with labels.
+
+- **Class:** `official`. The regulator's own list names the disease. Matching it to an area is ours, and the summary says so.
+- **What counts:** new medicines and changes to approved ones, such as a new use or dose. Each active ingredient or combination counts once, with every use in the list. Fluids listed without their ingredients are left out.
+- **Left out of the match:** brackets and sentences that only limit who may have the medicine, and a few phrases that name the setting, such as heart transplantation for a drug against rejection.
+- **Missing:** generics, and uses approved only before April 2004. So a count is a floor.
+- **May be out of date:** the list does not show later withdrawals. A record carries the date of the latest approval in its area.
+- **Accuracy, checked 1 January 2027:** Claude read 100 placements drawn at random. Two were wrong because of a flaw in the eye-disease keywords, since fixed; one was wrong for another reason (filgrastim, counted under infection because its use mentions HIV). The opposite error is commoner: some uses are worded in ways the keywords miss, such as factor VIII deficiency for haemophilia. No person has checked the rules.
+- Run by hand each quarter: PMDA bars automated downloads, so a person saves the PDF first. Never script pmda.go.jp.
+
 ## Evidence coverage
 
 The globe's evidence coverage layer counts how many of four themes have data for a country. It measures how much is known, not how capable the country is, and it never feeds a tier.
