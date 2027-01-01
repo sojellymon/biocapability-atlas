@@ -29,7 +29,7 @@ function sideBySide(atlas, { years, all, items }) {
     <p class="muted">A trial can count under several modalities, or none. Countries and companies are those on record here, so a low number can be a gap in this site.</p></details>`;
 }
 
-export function renderModality(el, atlas, item, { analysis, onPick, onCountry, onBack }) {
+export function renderModality(el, atlas, item, { analysis, onPick, onCountry, onBack, onGrid }) {
   const { taxonomy: tax } = atlas;
   const items = tax.modalities, axes = tax.modality_axes;
   const least = tax.profile_rules?.standout_trials ?? 10;
@@ -55,7 +55,7 @@ export function renderModality(el, atlas, item, { analysis, onPick, onCountry, o
   const sources = [...new Set(rows.flatMap((r) => r.ids))];
 
   el.innerHTML = `<div><button id="back">Back</button><h2>${esc(label)}</h2>
-    <p><label>Modality <select id="pick">${Object.entries(items).map(([k, v]) => `<option value="${esc(k)}" ${k === item ? 'selected' : ''}>${esc(v.label)}</option>`).join('')}</select></label></p>
+    <p><label>Modality <select id="pick">${Object.entries(items).map(([k, v]) => `<option value="${esc(k)}" ${k === item ? 'selected' : ''}>${esc(v.label)}</option>`).join('')}</select></label> <button id="togrid">See all countries and modalities on one grid</button></p>
     <p class="muted">Trials show where products are tested, never where they are made. Trade shows goods crossing a border, not who made them.</p>
     <div id="analysis"><p role="status">Loading…</p></div>
     <h3>Country by country</h3><p class="muted">Research and manufacturing evidence side by side, to show where evidence is missing. Countries are listed by name.</p>
@@ -66,6 +66,7 @@ export function renderModality(el, atlas, item, { analysis, onPick, onCountry, o
     : `<p>Trials are not tagged for this modality, so only manufacturing evidence is shown.</p>${group('Manufacturing evidence', 'At least one manufacturing record.', made)}`}
     <p class="cite">${tracked ? `Trials: ClinicalTrials.gov, data as of ${esc(asOf(atlas, ['ctgov']))}. Tags are keyword matches and miss some trials. ` : ''}${sources.length ? `Manufacturing records: data as of ${esc(asOf(atlas, sources))}. Open a country to read them.` : 'No manufacturing record for this modality yet.'}</p></div>`;
   el.querySelector('#back').onclick = onBack;
+  el.querySelector('#togrid').onclick = onGrid;
   el.querySelector('#pick').onchange = (e) => onPick(e.target.value);
   const box = el.querySelector('#analysis');
   analysis().then((found) => {

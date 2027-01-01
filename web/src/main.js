@@ -10,6 +10,7 @@ import { MOST, renderCompare } from './compare.js';
 import { contents } from './contents.js';
 import { fileName, filteredRows, narrowKey, narrowNote, OUTSIDE, renderUse, save, toCsv } from './filtered.js';
 import { firmLayer, renderFirm } from './firm.js';
+import { renderGrid } from './grid.js';
 import { colour, GLOBE, HATCH, makeLayers } from './layers.js';
 import { medicineLayer, renderMedicine } from './medicine.js';
 import { renderMethods } from './methods.js';
@@ -181,7 +182,7 @@ function address() {
   if (view() && (map || view() !== 'table')) p.set('view', view());
   if (page === 'modality') p.set('modality', modality);
   if (page === 'compare' && selected && others.length) p.set('with', others.join());
-  if (table || narrowed) for (const id of Object.keys(FILTERS)) if ($(id).value && (id !== 'least' || $('makes').value)) p.set(id, $(id).value);
+  if (table || narrowed || page === 'grid') for (const id of Object.keys(FILTERS)) if ($(id).value && (id !== 'least' || $('makes').value)) p.set(id, $(id).value);
   if (narrowed) p.set('only', '1');
   if (table) {
     if (!$('known').checked) p.set('known', '0');
@@ -190,7 +191,7 @@ function address() {
   return `${location.pathname}${location.search}${p.size ? `#${p}` : ''}`;
 }
 
-const NAMES = { table: 'Table', compare: 'Compare countries', modality: 'Modalities', methods: 'Methods and sources' };
+const NAMES = { table: 'Table', compare: 'Compare countries', modality: 'Modalities', grid: 'Evidence grid', methods: 'Methods and sources' };
 const view = () => page || (asking?.asPage ? asking.kind : '') || ($('table').hidden ? '' : 'table');
 let shown = null; // the country and view last written to the address
 let depth = 0; // steps taken since arriving
@@ -353,17 +354,26 @@ function showPage(kind) {
     const picked = selected ? [selected, ...others] : [];
     withDetail($('page'), picked, () => { renderCompare($('page'), atlas, picked, { search, onBack: back, onChange: ([first, ...rest]) => { others = rest; if (first !== selected) select(first); else showPage('compare'); } }); contents($('page')); });
   }
-  if (['modality', 'methods', ...Object.keys(KINDS)].includes(kind) || !kind) latest.delete($('page'));
+  if (['modality', 'grid', 'methods', ...Object.keys(KINDS)].includes(kind) || !kind) latest.delete($('page'));
   if (kind === 'modality') {
     renderModality($('page'), atlas, modality, {
       analysis: () => load('index/modalities.json'),
       onBack: back,
       onPick: (m) => { modality = m; showPage('modality'); $('pick').focus(); },
       onCountry: (k) => { page = ''; $('page').hidden = true; select(k); },
+      onGrid: () => showPage('grid'),
     });
   }
   if (KINDS[kind]) {
     (kind === 'medicine' ? renderMedicine : renderFirm)($('page'), atlas, firm, { onBack: back, onMap: map && (() => company(firm.name, false, false, kind)), onCountry: (k) => { page = ''; $('page').hidden = true; select(k); } });
+  }
+  if (kind === 'grid') {
+    const open = (k) => { page = ''; $('page').hidden = true; select(k); };
+    renderGrid($('page'), atlas, { region: $('region').value, regions }, {
+      onBack: back, onCountry: open, onModality: (m) => { modality = m; showPage('modality'); },
+      onRegion: (r) => { $('region').value = r; if (!$('table').hidden) fillTable(); showPage('grid'); $('gridregion').focus(); },
+      onCell: (k, m) => { choose('manufacturing', `modality/${m}`, 'any'); open(k); },
+    });
   }
   if (kind === 'methods') renderMethods($('page'), atlas, back);
   if ([...Object.keys(KINDS), 'methods'].includes(kind)) contents($('page'));
@@ -540,7 +550,7 @@ function welcome(on) {
 function go(to) {
   welcome(false);
   if (to === 'modality' && !page) modality = topic() ?? modality; // opens on the modality already on the map
-  if (['compare', 'modality', 'methods'].includes(to)) return showPage(to);
+  if (['compare', 'modality', 'grid', 'methods'].includes(to)) return showPage(to);
   if (page) showPage('');
   if (map) showTable(to === 'table');
   $(to ? 'to-table' : 'to-globe').focus();
@@ -557,6 +567,7 @@ $('rows').onclick = (e) => {
 };
 for (const id of ['col', 'known', ...Object.keys(FILTERS)]) $(id).onchange = () => { fillTable(); share(); };
 $('download').href = DOWNLOAD;
+$('to-grid').onclick = () => showPage('grid');
 $('fold').onclick = () => $('fold').setAttribute('aria-expanded', String($('filters').classList.toggle('unfolded')));
 $('unfilter').onclick = () => { for (const id of Object.keys(FILTERS)) $(id).value = ''; fillTable(); share(); $('region').focus(); };
 // A company's name opens its page, wherever it is listed.
@@ -583,7 +594,7 @@ function settings(asked) {
 function restore(asked) {
   const country = (asked.get('country') ?? '').toUpperCase(), to = asked.get('view') ?? '';
   const known = atlas.countries[country];
-  const next = ['modality', 'methods', 'compare'].includes(to) || (to === 'profile' && known) || (KINDS[to] && firm) ? to : '';
+  const next = ['modality', 'grid', 'methods', 'compare'].includes(to) || (to === 'profile' && known) || (KINDS[to] && firm) ? to : '';
   if (map && !next) showTable(to === 'table'); // a page leaves whatever is underneath it alone
   if (!next && page) showPage('');
   if (known && country !== selected) select(country);
