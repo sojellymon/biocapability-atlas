@@ -97,7 +97,8 @@ function trade(atlas) {
     id: `trade/${group}/${way}`, theme: 'trade', item: `trade/${group}`, itemLabel: label, axis: way, axisLabel: WAYS[way],
     label: `${WAYS[way]}: ${esc(label)}`, asOf: atlas.sources.baci.data_as_of, ready: true,
     bin: () => -1, order: () => 0, text: () => '', legend: [], key,
-    note: `Choose a country to draw its ten largest partners. Lines run from seller to buyer, and wider means a larger share of that country’s ${way}. Trade does not show where goods were made.`,
+    ask: 'Choose a country to draw its ten largest partners.',
+    note: `Lines run from seller to buyer, and wider means a larger share of that country’s ${way}. Trade does not show where goods were made.`,
   })));
 }
 
