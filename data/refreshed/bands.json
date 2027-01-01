@@ -145,7 +145,7 @@
      "value": 89
     },
     "manufacturing": {
-     "modalities": 8,
+     "modalities": 10,
      "sites": 30,
      "step": 4
     },
@@ -513,7 +513,7 @@
      "value": 87
     },
     "manufacturing": {
-     "modalities": 10,
+     "modalities": 11,
      "sites": 85,
      "step": 4
     },
@@ -554,7 +554,7 @@
      "value": 85
     },
     "manufacturing": {
-     "modalities": 14,
+     "modalities": 15,
      "sites": 1137,
      "step": 4
     },
@@ -1032,7 +1032,7 @@
      "value": 82
     },
     "manufacturing": {
-     "modalities": 11,
+     "modalities": 12,
      "sites": 145,
      "step": 4
     },
@@ -1703,7 +1703,7 @@
      "value": 88
     },
     "manufacturing": {
-     "modalities": 10,
+     "modalities": 11,
      "sites": 160,
      "step": 4
     },
@@ -1845,7 +1845,7 @@
      "value": 78
     },
     "manufacturing": {
-     "modalities": 2,
+     "modalities": 3,
      "sites": 5,
      "step": 2
     },
@@ -3039,9 +3039,9 @@
      "value": 82
     },
     "manufacturing": {
-     "modalities": 6,
+     "modalities": 7,
      "sites": 12,
-     "step": 3
+     "step": 4
     },
     "regulator": {
      "step": 3
