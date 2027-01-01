@@ -12,7 +12,7 @@ import { renderMethods } from './methods.js';
 import { renderModality } from './modality.js';
 import { renderPanel } from './panel.js';
 import { asOf, renderProfile } from './profile.js';
-import { makeCompanies, makeSearch, makeTopics } from './search.js';
+import { attach, makeSearch } from './search.js';
 import { day, DOWNLOAD, esc } from './text.js';
 import { lines, partnerTable, tip as tradeTip } from './trade.js';
 import { renderWelcome } from './welcome.js';
@@ -45,9 +45,7 @@ function withDetail(el, iso3s, render) {
 }
 const layers = makeLayers(atlas);
 const list = Object.entries(atlas.countries).sort((a, b) => a[1].name.localeCompare(b[1].name));
-const find = makeSearch(atlas.countries);
-const findTopic = makeTopics(atlas.taxonomy, () => load('index/topics.json'));
-const findCompany = makeCompanies(() => load('index/companies.json'));
+const search = makeSearch(atlas, { rules: () => load('index/topics.json'), companies: () => load('index/companies.json') });
 // Links look like #country=EGY&layer=trials&view=table. The older #EGY still works.
 const read = () => {
   const hash = location.hash.slice(1);
@@ -93,36 +91,26 @@ function choose(theme, item, axis) {
   if (reframe) turnTo(selected);
   share();
 }
-$('names').innerHTML = list.map(([, c]) => `<option value="${esc(c.name)}">`).join('');
-$('topics').innerHTML = $('names').innerHTML + ['modalities', 'areas'].flatMap((g) => Object.values(atlas.taxonomy[g])).map((x) => `<option value="${esc(x.label)}">`).join('');
-
 // A country opens its card. A product or disease shows its map, with the manufacturing or treatment evidence for it.
 // A company is not a place, so its name lists the countries where records name it as a maker.
-function sayCompanies(firms) {
-  const shown = firms.slice(0, 5);
-  $('miss').innerHTML = `${shown.map(([name, places]) => `<strong>${esc(name)}</strong> is named as a maker in ${places.map((k) => `<button class="link" data-goto="${k}">${esc(atlas.countries[k].name)}</button>`).join(', ')}.`).join(' ')}${firms.length > 5 ? ` ${firms.length - 5} more match: type more of the name.` : ''}`;
+function sayCompany({ label, where }) {
+  $('miss').innerHTML = `<strong>${esc(label)}</strong> is named as a maker in ${where.map((k) => `<button class="link" data-goto="${k}">${esc(atlas.countries[k].name)}</button>`).join(', ')}.`;
   for (const b of $('miss').querySelectorAll('[data-goto]')) b.onclick = () => select(b.dataset.goto);
 }
-let asked = 0;
-async function lookup(typed) {
-  const mine = ++asked, say = (t) => { $('miss').textContent = t; };
-  const k = find(typed);
-  say('');
-  if (k || !typed) return k && select(k);
-  let item = null, firms = [];
-  try { item = await findTopic(typed); if (!item) firms = await findCompany(typed); } catch { if (mine === asked) say('The search did not load. Check your connection and try again.'); return; }
-  if (mine !== asked) return;
-  if (firms.length) return sayCompanies(firms);
-  if (!item) return say(`Nothing matches “${typed}”. Try a country, a type of product such as mAbs, a disease or a company.`);
+function showTopic({ id: item, label, kind }) {
   if (page) showPage('');
-  const [dim, key] = item.split('/'), made = dim === 'modality';
+  const made = kind === 'product';
   const ways = layers.filter((l) => l.item === item && l.ready && l.theme !== 'trials');
   const best = made ? ways[0] : ways.reduce((a, b) => (b.reach > (a?.reach ?? -1) ? b : a), null);
   if (best) choose(best.theme, item, best.axis);
   else choose('trials', item);
-  const what = atlas.taxonomy[made ? 'modalities' : 'areas'][key].label;
-  say(`Showing ${best ? (made ? 'manufacturing' : 'treatment') : 'trials'}${best ? ' evidence' : ''}: ${what}.`);
+  $('miss').textContent = `Showing ${best ? `${made ? 'manufacturing' : 'treatment'} evidence` : 'trials'}: ${label}.`;
 }
+attach($('search'), { search,
+  onPick: (e) => { $('miss').textContent = ''; if (e.kind === 'country') select(e.id); else if (e.kind === 'company') sayCompany(e); else showTopic(e); },
+  onMiss: (typed) => { $('miss').textContent = `Nothing matches “${typed}”. Try a country, a type of product such as mAbs, a disease or a company.`; },
+});
+$('search').addEventListener('input', () => { $('miss').textContent = ''; });
 $('asof').textContent = `Each layer and source shows its own date. Site built ${day(atlas.built_at.slice(0, 10))}.`;
 
 function bounds(iso3) {
@@ -268,7 +256,7 @@ function showPage(kind) {
   if (kind === 'compare') {
     others = others.filter((k) => k !== selected);
     const picked = selected ? [selected, ...others] : [];
-    withDetail($('page'), picked, () => renderCompare($('page'), atlas, picked, { find, onBack: back, onChange: ([first, ...rest]) => { others = rest; if (first !== selected) select(first); else showPage('compare'); } }));
+    withDetail($('page'), picked, () => renderCompare($('page'), atlas, picked, { search, onBack: back, onChange: ([first, ...rest]) => { others = rest; if (first !== selected) select(first); else showPage('compare'); } }));
   }
   if (kind === 'modality' || kind === 'methods' || !kind) latest.delete($('page'));
   if (kind === 'modality') {
@@ -435,7 +423,6 @@ function go(to) {
 $('theme').onchange = (e) => choose(e.target.value, layer.item, layer.axis);
 $('item').onchange = (e) => choose(layer.theme, e.target.value, layer.axis);
 $('axis').onchange = (e) => choose(layer.theme, layer.item, e.target.value);
-$('search').onchange = (e) => lookup(e.target.value.trim());
 for (const x of document.querySelectorAll('nav [data-view]')) x.onclick = () => go(x.dataset.view);
 $('rows').onclick = (e) => {
   const b = e.target.closest('button');
