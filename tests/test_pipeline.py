@@ -345,13 +345,23 @@ class Overview(unittest.TestCase):
 
     def test_a_band_resting_on_searches_by_hand_is_marked(self):
         def both(source, sites):
-            cell = build.score([ev()], False, TODAY, SHELF) | {"evidence": [ev(src=source)]}
+            papers = [ev("proxy", source), ev("proxy", source + "2")]  # two that agree: as strong as a hand search gets without a regulator
+            cell = build.score(papers, False, TODAY, SHELF) | {"evidence": papers}
             c = self.make(500, sites, {f"modality/{m}/x": cell for m in "abcde"})
-            return overview.rests_on_searching(self.band(c), self.band(build.evenly_gathered(c, {"auto"}, TODAY, SHELF)))
+            return overview.rests_on_searching(self.band(c), self.band(build.evenly_gathered(c, {"auto", "auto2"}, TODAY, SHELF)))
         self.assertNotIn("without_searches", both("auto", 0))
         self.assertIsNone(both("hand", 0)["without_searches"])
         self.assertLess(both("hand", 1)["without_searches"], both("hand", 1)["band"])
         self.assertNotIn("without_searches", both("hand", 999), "sites alone give the same band")
+
+    def test_an_official_record_in_date_counts_however_it_was_found(self):
+        def kept(cls, day):
+            c = {"cells": {"modality/a/x": {"tier": "T1", "evidence": [ev(cls, "hand", day)]}}}
+            return build.evenly_gathered(c, {"auto"}, TODAY, SHELF)["cells"]["modality/a/x"]
+        fresh = TODAY.isoformat()
+        self.assertEqual((kept("official", fresh)["tier"], len(kept("official", fresh)["evidence"])), ("T1", 1))
+        for cls, day in (("official", "2015-01-01"), ("official", ""), ("proxy", fresh), ("announcement", fresh)):
+            self.assertEqual(kept(cls, day)["evidence"], [], (cls, day))
 
     def test_every_band_can_be_reached_and_no_total_is_published(self):
         low = self.make(20, 1, uhc={"value": 30, "year": 2023})
@@ -359,13 +369,17 @@ class Overview(unittest.TestCase):
         self.assertEqual((self.band(low)["band"], self.band(top)["band"]), (0, 4))
         self.assertEqual(set(self.band(top)), {"band", "themes"})
 
-    def test_a_band_near_a_cut_off_is_provisional(self):
+    def test_a_band_near_a_cut_off_is_borderline_unless_it_is_provisional(self):
         # Research and manufacturing weigh the same, so steps 3 and 3 give 3.0: clear of 2.8 and 3.4.
         clear = self.make(500, 50, openalex={"modality": {"a": 400}})
-        self.assertNotIn("provisional", overview.rests_on_searching(self.band(clear), self.band(clear)))
+        self.assertFalse({"provisional", "borderline"} & set(overview.rests_on_searching(self.band(clear), self.band(clear))))
         edge = self.make(20, 10, openalex={"modality": {"a": 20}})  # steps 1 and 2 give 1.5, on the cut-off
         found = overview.rests_on_searching(self.band(edge), self.band(edge))
-        self.assertEqual((found["band"], found["near"], found["provisional"]), (1, 0, True))
+        self.assertEqual((found["band"], found["near"], found["borderline"]), (1, 0, True))
+        self.assertNotIn("provisional", found)
+        both = overview.rests_on_searching(self.band(edge), {"band": 0})
+        self.assertEqual((both["near"], both["provisional"]), (0, True))
+        self.assertNotIn("borderline", both, "one label, and provisional comes first")
 
     def test_band_moves_name_their_cause(self):
         at = lambda band, step, **figures: {"band": band, "themes": {"manufacturing": {"step": step, **figures}}}  # noqa: E731

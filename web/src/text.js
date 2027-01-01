@@ -1,3 +1,6 @@
+// The doubt over a band, in the words shown beside it. Provisional outranks borderline.
+export const doubt = (o) => (o?.provisional ? ', provisional' : o?.borderline ? ', borderline' : '');
+
 // Opens a filled-in issue on GitHub. Nothing is sent until the reader submits it there, and issues are public.
 export const report = (subject, about = []) => `https://github.com/sojellymon/biocapability-atlas/issues/new?${new URLSearchParams({
   title: `Problem: ${subject}`,

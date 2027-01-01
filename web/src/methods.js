@@ -24,7 +24,7 @@ function bands({ taxonomy: tax, countries, band_moves }) {
   const o = tax.overview;
   if (!o) return '';
   const held = Object.values(countries).map((c) => c.overview).filter((x) => x && x.band !== null);
-  const banded = held.length, unsure = held.filter((x) => x.provisional).length, relies = held.filter((x) => x.relies || x.without_searches !== undefined).length;
+  const banded = held.length, unsure = held.filter((x) => x.provisional).length, edge = held.filter((x) => x.borderline).length, relies = held.filter((x) => x.relies || x.without_searches !== undefined).length;
   const from = (list, unit = '') => list.map((x) => `${x.toLocaleString('en-GB')}${unit}`).join(', ');
   const s = o.steps;
   return `<h3>How the overview bands work</h3>
@@ -38,8 +38,9 @@ function bands({ taxonomy: tax, countries, band_moves }) {
     <ul>
       <li>A country needs at least ${tax.coverage_min_trials} open trials, or ${o.started_trials} started in the last ten full years, and some manufacturing evidence. Trials started only let a country qualify: its step still rests on trials open now. Without both it shows as “Not enough evidence”, never as weak.</li>
       ${o.per_million ? `<li>Counts favour large countries, so trials, articles and US-registered sites are also marked per million people (trials from ${from(o.per_million.trials)}; articles from ${from(o.per_million.articles)}; sites from ${from(o.per_million.sites)}). Where that is higher, the step rises halfway towards it. It never lowers a step. Small countries that join many international trials gain most, and Taiwan gains nothing because the World Bank gives no population for it.</li>
-      <li>Some countries have been searched by hand more than others. The band is worked out again using only manufacturing records from sources that refresh automatically and cover every country by the same rule. ${relies} of the ${banded} banded countries would change band. Their records are kept, because they are genuine. The automated sources have a slant of their own: they favour makers that supply the US or global health programmes.</li>` : '<li>The steps measure size, so large countries tend to sit higher.</li>'}
-      <li><strong>Provisional bands.</strong> ${unsure} of the ${banded} bands are labelled provisional. The band would change without the extra searching, or the country has too few open trials and qualifies on trials started over ten years, or the band sits so close to a cut-off that a small change in the rules would move it. The weights and cut-offs are judgements, so read these as one band either side.</li>
+      <li>Some countries have been searched by hand more than others. The band is worked out again using only manufacturing records from sources read the same way each time, and regulators’ own records still in date. A regulator’s record counts however it was found. ${relies} of the ${banded} banded countries would change band. Their records are kept, because they are genuine. The automated sources have a slant of their own: they favour makers that supply the US or global health programmes.</li>` : '<li>The steps measure size, so large countries tend to sit higher.</li>'}
+      <li><strong>Provisional bands.</strong> ${unsure} of the ${banded} bands are labelled provisional. The band would change without the extra searching, or the country has too few open trials and qualifies on trials started over ten years.</li>
+      <li><strong>Borderline bands.</strong> ${edge} more are labelled borderline. Their evidence is not in doubt for those reasons, but they sit so close to a cut-off that a small change in the figures or rules would move them. The weights and cut-offs are judgements, so read these as one band either side.</li>
       <li>Countries in one band are not placed in order. The article count can include an article under more than one modality.</li>
     </ul>${moves(o.bands, countries, band_moves)}`;
 }

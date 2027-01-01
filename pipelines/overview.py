@@ -85,10 +85,15 @@ def band(iso3: str, c: dict, rules: dict, min_trials: int) -> dict:
 
 
 def rests_on_searching(found: dict, evenly: dict) -> dict:
-    """Mark a band that changes when only automated sources count. They cover every country by the same rule; searches by hand do not.
+    """Mark a band that changes when only automated sources and official records in date count. Other searches by hand do not cover every country alike.
 
-    A band marked here, near a cut-off, or resting on trials started rather than trials open, is provisional.
+    A band marked here, or resting on trials started rather than trials open, is provisional: its evidence is in doubt.
+    One that is only near a cut-off is borderline: its evidence holds, but a small change would move it.
     """
-    if found["band"] is not None and found["band"] != evenly["band"]:
+    if found["band"] is None:
+        return found
+    if found["band"] != evenly["band"]:
         found = found | {"without_searches": evenly["band"]}
-    return found | {"provisional": True} if found["band"] is not None and ("near" in found or "without_searches" in found or "started" in found["themes"]["research"]) else found
+    if "without_searches" in found or "started" in found["themes"]["research"]:
+        return found | {"provisional": True}
+    return found | {"borderline": True} if "near" in found else found

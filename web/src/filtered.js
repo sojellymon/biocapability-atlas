@@ -11,10 +11,10 @@ export const toCsv = (rows) => `\ufeff${rows.map((r) => r.map(cell).join(',')).j
 export function filteredRows(atlas, rows, modality) {
   const { taxonomy: tax, sources } = atlas, asOf = (id) => sources[id]?.data_as_of ?? '';
   const stages = modality ? Object.entries(tax.modality_axes).filter(([a]) => tax.modalities[modality].stages?.includes(a) ?? true) : [];
-  const head = ['iso3', 'country', 'region', 'overview_band', 'band_is_provisional', 'band_as_of', 'open_trials', 'trials_data_as_of', 'us_registered_sites', 'sites_data_as_of',
+  const head = ['iso3', 'country', 'region', 'overview_band', 'band_is_provisional', 'band_is_borderline', 'band_as_of', 'open_trials', 'trials_data_as_of', 'us_registered_sites', 'sites_data_as_of',
     ...stages.map(([, label]) => `${tax.modalities[modality].label}: ${label}`), 'credit'];
   return [head, ...rows.map(([iso3, c]) => [
-    iso3, c.name, c.region, tax.overview.bands[c.overview?.band] ?? 'Not enough evidence', c.overview?.provisional ? 'yes' : '', atlas.built_at.slice(0, 10), c.trials?.total ?? '', asOf('ctgov'), c.decrs?.sites ?? '', asOf('fda_decrs'),
+    iso3, c.name, c.region, tax.overview.bands[c.overview?.band] ?? 'Not enough evidence', c.overview?.provisional ? 'yes' : '', c.overview?.borderline ? 'yes' : '', atlas.built_at.slice(0, 10), c.trials?.total ?? '', asOf('ctgov'), c.decrs?.sites ?? '', asOf('fda_decrs'),
     ...stages.map(([a]) => tax.tiers[c.cells?.[`modality/${modality}/${a}`]?.tier]?.label ?? 'Not assessed'), 'BioCapability Atlas (CC BY-NC 4.0). Trials: ClinicalTrials.gov. Sites: US FDA',
   ])];
 }
