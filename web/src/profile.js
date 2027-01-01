@@ -83,15 +83,28 @@ function industry(atlas, c, fold) {
     <p class="cite">${cite(atlas, [e && 'eurostat_industry', o && 'oecd_industry'].filter(Boolean))}</p>`);
 }
 
+// Inventions, over two five-year periods. On a country's own page only, and never a ranking.
+function patents(atlas, c, fold) {
+  const p = atlas.sources.oecd_patents && c.patents, y = atlas.patent_years;
+  if (!p || !y) return '';
+  const n = (v) => (v === 0 ? 'None' : v < 1 ? 'Less than 1' : Math.round(v).toLocaleString('en-GB'));
+  const body = [['pharma', 'Pharmaceuticals'], ['biotech', 'Biotechnology']].filter(([k]) => p[k])
+    .map(([k, label]) => `<tr><th scope="row">${label}</th>${p[k].map((v) => `<td class="n">${n(v)}</td>`).join('')}</tr>`).join('');
+  return fold('Patent applications in pharma and biotech', `<div class="scroll"><table><thead><tr><th scope="col">Field</th><th scope="col" class="n">${y[0]} to ${y[1]}</th><th scope="col" class="n">${y[2]} to ${y[3]}</th></tr></thead><tbody>${body}</tbody></table></div>
+    <p class="muted">International (PCT) applications with an inventor living here, counted by the year filed. When inventors live in several countries, each country gets a share. An application can count in both fields, so do not add them. Applications made only to a national office are missing, which can hide much of the work in some countries. Patents show invention, not manufacturing or access to treatment, and count towards no grade or band.</p>
+    <p class="cite">${cite(atlas, ['oecd_patents'])}</p>`);
+}
+
 // The counts and records behind each answer, folded away.
 function behind(atlas, c, q) {
   const { taxonomy: tax } = atlas;
   const t = c.trials;
   const fold = (title, inner) => `<details><summary>${title}</summary>${inner}</details>`;
-  if (q === 'research' && t?.total) {
+  if (q === 'research' && !t?.total) return patents(atlas, c, fold);
+  if (q === 'research') {
     return allTrials(c) + fold('Trials by phase, area and modality', `<h4>Phase</h4>${bars(t.phase, (k) => PHASES[k] ?? k, t.total, Object.keys(PHASES))}
       <h4>Area</h4>${bars(t.area, (k) => tax.areas[k].label, t.total)}<h4>Modality</h4>${bars(t.modality, (k) => tax.modalities[k].label, t.total)}
-      <p class="muted">Area and modality are keyword matches: a trial can fall in several or none.${missed(tax.tag_check)}${t.other ? ` Not counted: ${t.other.toLocaleString('en-GB')} open trials of devices, surgery, behaviour and other non-drug interventions.` : ''}</p>`);
+      <p class="muted">Area and modality are keyword matches: a trial can fall in several or none.${missed(tax.tag_check)}${t.other ? ` Not counted: ${t.other.toLocaleString('en-GB')} open trials of devices, surgery, behaviour and other non-drug interventions.` : ''}</p>`) + patents(atlas, c, fold);
   }
   if (q === 'focus') return shares(atlas, c) + causes(atlas, c);
   if (q === 'trend') return byYear(atlas, c);
