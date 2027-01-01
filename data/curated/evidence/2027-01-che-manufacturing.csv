@@ -1,0 +1,9 @@
+iso3,dimension,item,axis,evidence_class,source_id,record_url,record_date,summary,reviewed_on
+CHE,modality,peptide,clinical_ds,proxy,mdpi,https://doi.org/10.3390/vaccines13101026,2025-09-30,A trial of a mosquito saliva peptide vaccine says Corden Pharma made its peptides in Switzerland.,
+CHE,modality,peptide,clinical_ds,proxy,springer_oa,https://doi.org/10.1007/s00259-026-08122-8,2026-08-12,A 2026 study of a targeted tumour radiotherapy says Bachem of Switzerland made its DOTA-TOC peptide to GMP.,
+CHE,modality,mab_mamm,clinical_ds,proxy,mdpi,https://doi.org/10.3390/vaccines14070575,2026-06-29,A phase 1 vaccine trial says ExcellGene made its recombinant coronavirus spike protein in Switzerland. Mammalian cell culture is inferred.,
+CHE,modality,vaccine,clinical_ds,proxy,mdpi,https://doi.org/10.3390/pharmaceutics18050564,2026-04-30,A 2026 paper on an E. coli conjugate vaccine says Johnson & Johnson made the drug substance in Switzerland. The paper does not state the stage; clinical is inferred.,
+CHE,modality,cell_auto,clinical_ds,proxy,elsevier_oa,https://doi.org/10.1016/j.xcrm.2026.103051,2026-09-15,A melanoma trial says patients' own tumour-fighting cells were made at a Swiss university hospital's GMP facility.,
+CHE,modality,cell_auto,clinical_ds,proxy,sage_oa,https://doi.org/10.1177/20417314261429663,2026-01-01,"A study of skin grafts grown from patients' own cells says they were made in Swiss GMP clean rooms, since 2020 by CUTISS.",
+CHE,modality,sm_dp,clinical_dp,proxy,wiley_oa,https://doi.org/10.1002/cpt.3726,2025-05-26,A Swiss trial comparing forms of LSD says a Swiss pharmacy made the trial solutions to GMP.,
+CHE,modality,sm_dp,clinical_dp,proxy,nature_oa,https://doi.org/10.1038/s41398-025-03657-0,2026-03-09,A memory study says the trial doses of doxycycline were made by a public hospital pharmacy in Switzerland.,
