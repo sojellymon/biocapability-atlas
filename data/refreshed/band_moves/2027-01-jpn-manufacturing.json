@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "JPN": {
+   "band": [
+    4,
+    4
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 11,
+      "sites": 135,
+      "step": 4
+     },
+     {
+      "modalities": 12,
+      "sites": 135,
+      "step": 4
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
