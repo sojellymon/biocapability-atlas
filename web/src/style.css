@@ -109,6 +109,8 @@ summary { cursor: pointer; padding: 6px 0; }
 .gauge b { display: block; height: 100%; background: var(--green); border-radius: 0 4px 4px 0; }
 .gauge i { position: absolute; top: -3px; bottom: -3px; width: 2px; margin-left: -1px; background: var(--ink); outline: 1px solid var(--peach); }
 .bar.years { grid-template-columns: 44px 1fr 150px; }
+.conclusion { margin-bottom: 14px; }
+.conclusion p { margin: 0 0 8px; }
 .bar.years b { background: linear-gradient(to right, var(--green) var(--home, 100%), color-mix(in srgb, var(--green) 45%, white) var(--home, 100%)); }
 #table { position: absolute; inset: 0; overflow: auto; padding: 0 18px 30px; }
 #table thead th { position: sticky; top: 0; }

@@ -385,6 +385,28 @@ def stages(tax: dict, item: str) -> list[str]:
     return tax["modalities"][item].get("stages", list(tax["modality_axes"]))
 
 
+def reliance(iso3: str, trade: dict, rules: dict) -> dict[str, dict]:
+    """How much of each product group's imports comes from the largest supplier, in the latest year.
+
+    `passes` marks a supplier whose own imports in the group are at least half its exports: it may pass on goods made elsewhere.
+    A share describes one year of customs records. It is not a measure of risk, and countries are never ordered by it.
+    """
+    year, out = trade["years"][-1], {}
+
+    def value(k: str, group: str, way: str) -> float:
+        return trade["countries"].get(k, {}).get(group, {}).get(way, {}).get("years", {}).get(year, {"value": 0})["value"]
+
+    for group in trade["countries"].get(iso3, {}):
+        total = value(iso3, group, "imports")
+        if total < rules["reliance_imports"]:
+            continue
+        flow = trade["countries"][iso3][group]["imports"]
+        top, sold = flow["partners"][0], value(flow["partners"][0]["iso3"], group, "exports")
+        out[group] = {"supplier": top["iso3"], "share": round(top["value"] / total, 4), "three": round(sum(p["value"] for p in flow["partners"][:3]) / total, 4),
+                      "suppliers": flow["partner_count"], "passes": value(top["iso3"], group, "imports") >= rules["passes_on"] * sold}
+    return out
+
+
 SUPPORT = {"well": "Well supported", "partly": "Partly supported", "thin": "Thin"}
 
 
@@ -469,6 +491,113 @@ def profile(c: dict, avg: dict, tax: dict, ema: dict | None = None, years: list[
         answers[q] |= {"support": level, "why": why}
     answers["certainty"] = overall(answers["certainty"], rated, tax)
     return {q: a | {"lines": [{"text": text, "sources": s} for text, s in a["lines"]]} for q, a in answers.items()}
+
+
+def the(name: str) -> str:
+    """Country names that take an article inside a sentence."""
+    return f"the {name}" if name.startswith(("United ", "Netherlands", "Philippines", "Bahamas", "Maldives", "Gambia", "Comoros", "Dominican Republic", "Central African")) else name
+
+
+def times(x: float) -> str:
+    return f"{x:,.1f}" if x < 9.95 else f"{x:,.0f}"
+
+
+def some(items: list[str], most: int = 3) -> str:
+    return join(items) if len(items) <= most + 1 else f"{', '.join(items[:most])} and {len(items) - most} more"
+
+
+def makes(c: dict, tax: dict) -> tuple[str, list[str]]:
+    cells = own(c)
+    # Small molecules last: many countries have them, so they say least about this one.
+    order = sorted(tax["modalities"], key=lambda m: m.startswith("sm_"))
+    for axis, words in (("commercial_ds", "commercial drug substance"), ("commercial_dp", "commercial drug product")):
+        held = [m for m in order if cells.get(f"modality/{m}/{axis}", {}).get("tier") == "T1"]
+        if held:
+            sources = {e["source_id"] for m in held for e in cells[f"modality/{m}/{axis}"]["evidence"]}
+            names = [low(tax["modalities"][m]["label"]).removesuffix(" drug product") for m in held]
+            return f"Official records show {words} for {some(['small molecules' if n == 'small-molecule' else n for n in names])}.", sorted(sources)
+    if items := covered(cells, "modality"):
+        sources = {e["source_id"] for k, x in cells.items() if k.startswith("modality/") for e in x["evidence"]}
+        return f"Manufacturing evidence covers {some([low(tax['modalities'][m]['label']) for m in order if m in items])}, with no official commercial record.", sorted(sources)
+    if sites := c.get("decrs", {}).get("sites"):
+        return f"{plural(sites, 'site')} {'is' if sites == 1 else 'are'} registered with FDA to supply the US, but no record here says what {'it makes' if sites == 1 else 'they make'}.", ["fda_decrs"]
+    return "This site holds no manufacturing record for it yet.", []
+
+
+def changes(c: dict, rules: dict, years: list[int]) -> tuple[str, list[str]]:
+    started, home = c.get("trends", {}).get("started") or [], c.get("trends", {}).get("home")
+    if not sum(started):
+        return "No drug or biologic trial with a site here started in the last ten full years.", ["ctgov"]
+    if sum(started[:3]) < rules["min_trials"]:
+        return f"Only {plural(sum(started), 'trial')} started here from {years[0]} to {years[-1]}, too few for a trend." if sum(started) < rules["min_trials"] else f"{plural(sum(started), 'trial')} started here from {years[0]} to {years[-1]}, too few at the start for a trend.", ["ctgov"]
+    spans, moved = f"between {years[0]} to {years[2]} and {years[-3]} to {years[-1]}", lambda r: f"{'rose' if r > 1 else 'fell'} {abs(r - 1):.0%}" if r < 2 else f"rose to {r:.1f} times as many"  # noqa: E731
+    role = ""
+    if home and sum(started[-3:]) >= rules["min_trials"]:
+        alone = sum(home[-3:]) / sum(started[-3:])
+        if alone <= rules["mostly_one_kind"]:
+            role = f" It mainly joins international trials: {1 - alone:.0%} of those started since {years[-3]} also run elsewhere."
+        elif alone >= 1 - rules["mostly_one_kind"]:
+            role = f" Its trials mostly run only here: {'over 99%' if alone > 0.99 else f'{alone:.0%}'} of those started since {years[-3]}."
+    parts = [(name, b / a) for name, a, b, said in split(c, rules) if said not in ("too few to compare", "no clear change")]
+    compared = [p for p in split(c, rules) if p[3] != "too few to compare"]
+    names = {"only here": "trials run only here", "shared": "trials shared with other countries"}
+    if len(compared) == 2 and parts:
+        one, two = ((names[n], dict(parts).get(n)) for n in ("only here", "shared"))
+        say = lambda r: moved(r) if r is not None else "showed no clear change"  # noqa: E731
+        text = f"{one[0].capitalize()} {say(one[1])} {spans}, {'and' if (one[1] or 0) > 1 and (two[1] or 0) > 1 else 'while'} {two[0]} {say(two[1])}."
+    elif clear(started):
+        text = f"Trial starts {moved(trend(started))} {spans}."
+    else:
+        text = f"Trial starts show no clear change {spans}."
+    return text + role, ["ctgov"]
+
+
+def depends(c: dict, trade: dict | None, tax: dict, rules: dict, names: dict[str, str]) -> tuple[str, list[str]]:
+    flows = c.get("trade", {}).get("all")
+    if not trade or not flows:
+        return "No trade data is held for it.", []
+    year = trade["years"][-1]
+    bought, sold = (flows.get(way, {}).get("years", {}).get(year, {"value": 0})["value"] for way in ("imports", "exports"))
+    if bought < rules["reliance_imports"]:
+        return f"Recorded pharma imports in {year} are too small to describe.", ["baci"]
+    ratio = sold / bought
+    if ratio >= 2:
+        text = f"Pharma exports were {times(ratio)} times imports by value in {year}, though exports can include goods made elsewhere."
+    elif ratio >= 0.5:
+        text = f"Pharma exports came to {ratio:.0%} of imports by value in {year}."
+    elif ratio > 0.001:
+        text = f"Pharma imports were {times(1 / ratio)} times exports by value in {year}."
+    else:
+        text = f"It recorded almost no pharma exports in {year} beside its imports."
+    size = lambda g: c["trade"][g]["imports"]["years"][year]["value"]  # noqa: E731
+    # A group worth a sliver of the total would say little about the country.
+    groups = {g: r for g, r in c.get("reliance", {}).items() if g != "all" and r["share"] >= rules["reliance_half"] and size(g) >= rules["reliance_weight"] * bought}
+    if groups:
+        g = max(groups, key=size)
+        r, label = groups[g], tax["trade_groups"][g]["label"]
+        seller = the(names.get(r["supplier"], r["supplier"]))
+        text += f" {seller[0].upper() + seller[1:]} supplied {r['share']:.0%} of its imports of {low(label)}" + (", though it may pass on goods made elsewhere." if r["passes"] else ".")
+    return text, ["baci"]
+
+
+def trust(answers: dict, tax: dict) -> tuple[str, list[str]]:
+    heads = [q for q in tax["profile_headings"] if q != "certainty"]
+    at = lambda level: [low(tax["profile_headings"][q]) for q in heads if answers[q].get("support") == level]  # noqa: E731
+    well, thin = at("well"), at("thin")
+    if well:
+        return f"How far to trust this: well supported on {join(well)}{f'; thin on {join(thin)}' if thin else ''}.", []
+    return f"How far to trust this: no heading is well supported yet{f', and evidence is thin on {join(thin)}' if thin else ''}.", []
+
+
+def conclusion(c: dict, answers: dict, trade: dict | None, tax: dict, years: list[int], names: dict[str, str]) -> list[dict]:
+    """What the headings add up to, in the same order for every country: what it does, what is changing, what it depends on, how far to trust it.
+
+    Fixed rules write each sentence from figures shown further down. No sentence ranks or scores a country.
+    """
+    rules = tax["profile_rules"] | {"min_trials": tax["coverage_min_trials"]}
+    if not c.get("coverage"):
+        return [{"text": "This site holds too little evidence to describe it. That is a gap here, not a finding about the country.", "sources": []}]
+    return [{"text": text, "sources": sources} for text, sources in (makes(c, tax), changes(c, rules, years), depends(c, trade, tax, rules, names), trust(answers, tax))]
 
 
 def highlights(countries: dict, avg: dict, tax: dict, years: list[int]) -> list[dict]:

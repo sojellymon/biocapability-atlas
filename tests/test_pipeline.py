@@ -365,6 +365,36 @@ class Trends(unittest.TestCase):
         every, home = trends.tally([study(["Egypt", "Egypt", "Atlantis"], "x"), study(["Egypt", "Egypt"]), study(["Egypt", "Kenya"])], common.country_lookup())
         self.assertEqual((every, home), ({"EGY": 3, "KEN": 1}, {"EGY": 1}))  # a site in an unknown place is still a site elsewhere
 
+    def test_reliance_names_the_largest_supplier_and_flags_hubs(self):
+        flow = lambda value, *partners: {"years": {"2024": {"value": value}}, "partner_count": len(partners), "partners": [{"iso3": k, "value": v} for k, v in partners]}  # noqa: E731
+        trade = {"years": ["2023", "2024"], "countries": {
+            "AAA": {"vaccine": {"imports": flow(2000, ("HUB", 1200), ("MKR", 500), ("X", 200), ("Y", 100))}, "blood": {"imports": flow(999, ("MKR", 999))}, "packed": {"imports": flow(5000, ("MKR", 5000))}, "cell": {"exports": flow(9999, ("X", 9999))}},
+            "HUB": {"vaccine": {"imports": flow(60, ("MKR", 60)), "exports": flow(100, ("AAA", 100))}},
+            "MKR": {"packed": {"imports": flow(1, ("X", 1)), "exports": flow(5000, ("AAA", 5000))}}}}
+        got = insight.reliance("AAA", trade, common.taxonomy()["profile_rules"])
+        self.assertEqual(got, {"vaccine": {"supplier": "HUB", "share": 0.6, "three": 0.95, "suppliers": 4, "passes": True},
+                               "packed": {"supplier": "MKR", "share": 1.0, "three": 1.0, "suppliers": 1, "passes": False}})
+        self.assertEqual(insight.reliance("ZZZ", trade, common.taxonomy()["profile_rules"]), {})
+        self.assertNotIn("reliance", build.SHARED_KEYS)
+
+    def test_conclusion_keeps_its_order_and_says_when_it_cannot_conclude(self):
+        tax, years = common.taxonomy(), list(range(2016, 2026))
+        none = {"text": "This site holds too little evidence to describe it. That is a gap here, not a finding about the country.", "sources": []}
+        self.assertEqual(insight.conclusion({"coverage": []}, {}, None, tax, years, {}), [none])
+        official = {"tier": "T1", "evidence": [{"source_id": "ema_sites"}]}
+        flow = lambda v, **more: {"years": {"2024": {"value": v}}} | more  # noqa: E731
+        c = {"coverage": ["research"], "cells": {"modality/sm_api/commercial_ds": official, "modality/vaccine/commercial_ds": official},
+             "trends": {"started": [100] * 7 + [90] * 3, "home": [60] * 7 + [20] * 3},
+             "trade": {"all": {"imports": flow(10000), "exports": flow(1000)}, "vaccine": {"imports": flow(5000)}, "cell": {"imports": flow(100)}},
+             "reliance": {"vaccine": {"supplier": "NLD", "share": 0.6, "passes": True}, "cell": {"supplier": "USA", "share": 0.9, "passes": False}}}
+        answers = {q: {"support": "thin" if q == "treatment" else "well" if q == "research" else "partly"} for q in tax["profile_headings"]}
+        got = [x["text"] for x in insight.conclusion(c, answers, {"years": ["2024"]}, tax, years, {"NLD": "Netherlands"})]
+        self.assertEqual(got, [
+            "Official records show commercial drug substance for vaccines (conventional) and small-molecule API.",
+            "Trials run only here fell 67% between 2016 to 2018 and 2023 to 2025, while trials shared with other countries rose 75%.",
+            "Pharma imports were 10 times exports by value in 2024. The Netherlands supplied 60% of its imports of human vaccines, though it may pass on goods made elsewhere.",
+            "How far to trust this: well supported on clinical research; thin on treatment evidence."])
+
     def test_home_and_shared_trials_are_compared_apart(self):
         c = {"trends": {"started": [100] * 7 + [90] * 3, "home": [60] * 7 + [20] * 3}}
         self.assertEqual(insight.split(c, self.RULES), [("only here", 180, 60, "\u221267%"), ("shared", 120, 210, "+75%")])
