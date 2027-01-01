@@ -8,6 +8,7 @@ import { Map as GlobeMap, NavigationControl, setWorkerUrl } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { MOST, renderCompare } from './compare.js';
 import { contents } from './contents.js';
+import { fileName, filteredRows, narrowKey, narrowNote, OUTSIDE, renderUse, save, toCsv } from './filtered.js';
 import { firmLayer, renderFirm } from './firm.js';
 import { colour, GLOBE, HATCH, makeLayers } from './layers.js';
 import { medicineLayer, renderMedicine } from './medicine.js';
@@ -180,8 +181,9 @@ function address() {
   if (view() && (map || view() !== 'table')) p.set('view', view());
   if (page === 'modality') p.set('modality', modality);
   if (page === 'compare' && selected && others.length) p.set('with', others.join());
+  if (table || narrowed) for (const id of Object.keys(FILTERS)) if ($(id).value && (id !== 'least' || $('makes').value)) p.set(id, $(id).value);
+  if (narrowed) p.set('only', '1');
   if (table) {
-    for (const id of Object.keys(FILTERS)) if ($(id).value && (id !== 'least' || $('makes').value)) p.set(id, $(id).value);
     if (!$('known').checked) p.set('known', '0');
     if (sort.by !== 'name' || sort.down) p.set('sort', `${sort.down ? '-' : ''}${sort.by}`);
   }
@@ -327,6 +329,7 @@ function turnTo(iso3) {
   if (b) {
     const cover = covered(), size = Math.min($('map').clientWidth - cover.left - cover.right, $('map').clientHeight - cover.bottom);
     map.setFilter('selected', ['==', ['get', 'iso3'], iso3]);
+    if ($('map').hidden) return; // the table covers it: showTable turns the globe when it comes back
     // Stops short of zoom 4, where MapLibre 6.23 leaves out part of the map around Ireland.
     map.easeTo({
       center: [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2],
@@ -392,8 +395,13 @@ function close() {
 }
 
 const onMap = () => (firm ? firm.layer ??= (firm.kind === 'medicine' ? medicineLayer : firmLayer)(atlas, firm) : layer); // what the globe and its key show
-const searched = () => ['in', ['get', 'iso3'], ['literal', list.filter(([, c]) => onMap().bin(c) === -2).map(([k]) => k)]];
-const paint = () => { const l = onMap(); return ['match', ['get', 'iso3'], ...list.flatMap(([k, c]) => [k, colour(l.bin(c), l.ramp)]), colour(-1)]; };
+// Whether the globe colours only the countries that pass the table's filters. Trade lines and single companies or medicines show everyone.
+let narrowed = false;
+const filtersOn = () => Object.keys(FILTERS).filter((id) => id !== 'least' && $(id).value);
+const limited = () => narrowed && !firm && layer.theme !== 'trade' && filtersOn().length > 0;
+const searched = () => ['in', ['get', 'iso3'], ['literal', list.filter(([, c]) => onMap().bin(c) === -2 && !(limited() && !passes(c))).map(([k]) => k)]];
+const paint = () => { const l = onMap(), some = limited(); return ['match', ['get', 'iso3'], ...list.flatMap(([k, c]) => [k, some && !passes(c) ? OUTSIDE : colour(l.bin(c), l.ramp)]), some ? OUTSIDE : colour(-1)]; };
+function widen() { narrowed = false; draw(); share(); }
 
 // The table has the country card's seven headings, so both tell the same story. Sort keys follow the headline shown.
 const started = (c, from) => (c.trends?.started ?? []).slice(from, from + 3 || undefined).reduce((a, b) => a + b, 0);
@@ -427,6 +435,8 @@ const FILTERS = {
   open: [['', 'Any number'], ...[20, 100, 500].map((k) => [String(k), `${k} or more`])],
 };
 for (const [id, choices] of Object.entries(FILTERS)) $(id).innerHTML = options(choices, '');
+// One filter in words, such as “Region: Africa”.
+const chosen = (id) => `${$(id).parentElement.firstChild.textContent.trim()}${id === 'makes' ? '' : ':'} ${$(id).selectedOptions[0].textContent}${id === 'makes' && $('least').value ? ` (${$('least').selectedOptions[0].textContent.toLowerCase()})` : ''}`;
 const bestTier = (c, item) => ['T1', 'T2', 'T3'].find((t) => Object.entries(c.cells ?? {}).some(([k, x]) => k.startsWith(`modality/${item}/`) && x.tier === t));
 function passes(c) {
   const v = Object.fromEntries(Object.keys(FILTERS).map((id) => [id, $(id).value]));
@@ -448,7 +458,8 @@ function fillTable() {
   // Filtering by a modality shows the evidence for it, unless the map's own column already does.
   const made = $('makes').value && layers.find((l) => l.id === `evidence/modality/${$('makes').value}/any`);
   if (made && made !== layer) extra.push({ ...made, sub: `as of ${made.asOf}`, words: made.text, quiet: (c) => made.bin(c) < 0 });
-  const filtered = Object.keys(FILTERS).filter((id) => id !== 'least' && $(id).value).length;
+  const filtered = filtersOn().length;
+  if (!filtered) narrowed = false;
   $('least').parentElement.hidden = !$('makes').value;
   $('unfilter').hidden = !filtered;
   $('fold').textContent = filtered ? `Filters (${filtered} on)` : 'Filters';
@@ -473,6 +484,11 @@ function fillTable() {
   const head = (x) => `<th scope="col" class="${off(x)}" aria-sort="${state(x)}"><button data-sort="${esc(x.id)}">${esc(x.label)}<i aria-hidden="true">${arrow(x)}</i></button>${x.sub ? `<span>${esc(x.sub)}</span>` : ''}</th>`;
   const value = (x, c) => `<td class="${off(x)} ${x.quiet?.(c) ? 'quiet' : ''}">${x.profile ? esc(x.words(c)) : x.words(c)}</td>`;
   $('rows').innerHTML = `${layer.theme === 'trade' ? '<p>Choose a country to list its trade partners.</p>' : ''}<table><thead><tr>${cols.map(head).join('')}</tr></thead><tbody>${rows.map(([k, c]) => `<tr><td><button data-iso="${k}">${esc(c.name)}</button></td>${cols.slice(1).map((x) => value(x, c)).join('')}</tr>`).join('')}</tbody></table>`;
+  renderUse($('use'), { count: filtered ? rows.length : 0, most: MOST, byRegulator: Boolean($('reg').value), globe: Boolean(map) && layer.theme !== 'trade' }, {
+    onGlobe: () => { narrowed = true; if (firm) dropCompany(); showTable(false); draw(); $('to-globe').focus(); },
+    onCompare: () => { const [first, ...rest] = rows.map(([k]) => k); others = rest; select(first); showPage('compare'); },
+    onSave: () => save(fileName(atlas), toCsv(filteredRows(atlas, rows, $('makes').value))),
+  });
   $('shown').textContent = `Showing ${rows.length} of ${list.length} countries and territories.${$('known').checked && !filtered ? ' The rest have no data yet.' : ''}${['manufacturing', 'treatment', 'certainty', 'coverage', 'overview'].includes(sort.by) ? ' More entries can mean more searching, not more capability.' : ''}${filtered ? ' A country can be missing because this site lacks evidence, not because it lacks the capability.' : ''}`;
 }
 
@@ -489,10 +505,11 @@ const topic = () => (layer.item?.startsWith('modality/') ? layer.item.split('/')
 let unfolded = false; // whether the reader opened the map's notes; kept from one map to the next
 function draw() {
   const layer = onMap();
-  $('legend').innerHTML = `<h2>${layer.label}</h2>${layer.ask ? `<p class="ask">${layer.ask}</p>` : ''}<ul>${layer.key ?? layer.legend.map(([b, t]) => `<li><i class="${b === -2 ? 'hatch' : ''}" style="background-color:${colour(b, layer.ramp)}"></i>${t}</li>`).join('')}</ul>${layer.places ?? ''}<p class="date">Data as of ${esc(layer.asOf)}.</p><details${unfolded ? ' open' : ''}><summary>About this map</summary><p>${layer.note}</p></details>${firm ? `<p class="actions"><button id="detail">${firm.kind === 'medicine' ? 'See the companies' : 'See what it makes'}</button> <button id="drop">Clear</button></p>` : topic() ? '<button id="both">Research next to manufacturing</button>' : ''}`;
+  $('legend').innerHTML = `<h2>${layer.label}</h2>${layer.ask ? `<p class="ask">${layer.ask}</p>` : ''}<ul>${layer.key ?? layer.legend.map(([b, t]) => `<li><i class="${b === -2 ? 'hatch' : ''}" style="background-color:${colour(b, layer.ramp)}"></i>${t}</li>`).join('')}${limited() ? narrowKey(list.filter(([, c]) => !passes(c)).length) : ''}</ul>${limited() ? narrowNote(list.filter(([, c]) => passes(c)).length, filtersOn().map(chosen)) : ''}${layer.places ?? ''}<p class="date">Data as of ${esc(layer.asOf)}.</p><details${unfolded ? ' open' : ''}><summary>About this map</summary><p>${layer.note}</p></details>${firm ? `<p class="actions"><button id="detail">${firm.kind === 'medicine' ? 'See the companies' : 'See what it makes'}</button> <button id="drop">Clear</button></p>` : topic() ? '<button id="both">Research next to manufacturing</button>' : ''}`;
   $('legend').querySelector('details').ontoggle = (e) => { unfolded = e.target.open; };
   $('detail')?.addEventListener('click', () => showPage(firm.kind));
   $('drop')?.addEventListener('click', dropCompany);
+  $('widen')?.addEventListener('click', () => { widen(); $('theme').focus(); });
   for (const b of $('legend').querySelectorAll('[data-iso]')) b.onclick = () => select(b.dataset.iso);
   $('both')?.addEventListener('click', () => { modality = topic(); showPage('modality'); });
   if (!$('table').hidden) fillTable();
@@ -506,7 +523,7 @@ function showTable(on) {
   $('table').hidden = !on;
   $('map').hidden = $('legend').hidden = on;
   if (on) fillTable();
-  else map?.resize();
+  else { map?.resize(); if (selected) turnTo(selected); }
   share();
 }
 
@@ -550,6 +567,7 @@ addEventListener('keydown', (e) => e.key === 'Escape' && (page ? leave() : selec
 function settings(asked) {
   layer = layers.find((l) => l.ready && l.id === asked.get('layer')) ?? layers[0];
   for (const [id, choices] of Object.entries(FILTERS)) $(id).value = choices.some(([v]) => v === asked.get(id)) ? asked.get(id) : '';
+  narrowed = asked.get('only') === '1';
   $('known').checked = asked.get('known') !== '0';
   const by = (asked.get('sort') ?? 'name').replace(/^-/, '');
   sort = { by: OLD[by] ?? by, down: (asked.get('sort') ?? '').startsWith('-') };
@@ -640,7 +658,7 @@ try {
   map.on('mousemove', 'land', (e) => {
     const p = e.features[0].properties, c = atlas.countries[p.iso3], tip = $('tip');
     map.getCanvas().style.cursor = c ? 'pointer' : '';
-    tip.innerHTML = `<strong>${esc(p.name)}</strong><br>${c ? (firm ? onMap().text(c) : layer.theme === 'trade' ? overTrade(p.iso3) : layer.text(c)) : 'Not reported separately by the sources used'}`;
+    tip.innerHTML = `<strong>${esc(p.name)}</strong><br>${c ? (firm ? onMap().text(c) : layer.theme === 'trade' ? overTrade(p.iso3) : `${layer.text(c)}${limited() && !passes(c) ? '<br>Outside your filters' : ''}`) : 'Not reported separately by the sources used'}`;
     tip.style.left = `${Math.min(e.point.x + 14, $('map').clientWidth - 250)}px`;
     tip.style.top = `${e.point.y + 14}px`;
     tip.hidden = false;
