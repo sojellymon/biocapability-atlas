@@ -18,15 +18,13 @@
       <button id="to-modality" data-view="modality">Modalities</button>
       <button id="to-methods" data-view="methods">Methods</button>
     </nav>
-    <label class="find"><span>Find</span> <input id="search" list="topics" placeholder="Country, product or company" autocomplete="off" aria-describedby="miss"></label>
+    <div class="find"><label for="search">Find</label><span class="pick"><input id="search" placeholder="Country, product or company" aria-describedby="miss"></span></div>
     <span id="miss" role="status"></span>
     <div id="show">
       <label>Show <select id="theme"></select></label>
       <label hidden>For <select id="item"></select></label>
       <label hidden><span id="axisname">Stage</span> <select id="axis"></select></label>
     </div>
-    <datalist id="names"></datalist>
-    <datalist id="topics"></datalist>
   </header>
   <main>
     <div id="map"></div>

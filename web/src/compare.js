@@ -1,5 +1,6 @@
 // Two or three countries side by side: the same rows for each, in the order chosen. No score, no winner, no ranking.
 import { asOf, headline, headlineSources } from './profile.js';
+import { attach } from './search.js';
 import { day, esc } from './text.js';
 
 export const MOST = 3;
@@ -7,7 +8,7 @@ const ORDER = ['T1', 'T2', 'T3', 'T0'];
 const n = (x) => x.toLocaleString('en-GB');
 const pc = (x) => (x > 0 && x < 0.1 ? `${(100 * x).toFixed(1)}%` : `${Math.round(100 * x)}%`);
 
-export function renderCompare(el, atlas, picked, { find, onChange, onBack }) {
+export function renderCompare(el, atlas, picked, { search, onChange, onBack }) {
   const { taxonomy: tax, average, sources } = atlas;
   const usual = (k) => atlas.typical?.['']?.[k]?.value; // the middle country worldwide
   const all = picked.map((k) => atlas.countries[k]);
@@ -61,7 +62,7 @@ export function renderCompare(el, atlas, picked, { find, onChange, onBack }) {
   };
 
   el.innerHTML = `<div class="wide"><button id="back">Back</button><h2>${esc(new Intl.ListFormat('en-GB').format(all.map((c) => c.name)) || 'Compare countries')}</h2>
-    <form id="add">${picked.length < MOST ? `<label>${picked.length ? 'Compare with' : 'First country'} <input id="other" list="names" placeholder="Type a name" autocomplete="off"></label> <button>Add</button>` : `<span class="muted">Up to ${MOST} countries.</span>`}
+    <form id="add">${picked.length < MOST ? `<label for="other">${picked.length ? 'Compare with' : 'First country'} </label><span class="pick"><input id="other" placeholder="Type a name"></span> <button>Add</button>` : `<span class="muted">Up to ${MOST} countries.</span>`}
       ${picked.length > 1 ? picked.map((k, i) => `<button type="button" data-drop="${i}">Remove ${esc(all[i].name)}</button>`).join(' ') : ''}<span id="nomatch" role="status"></span></form>
     ${picked.length < 2 ? `<p>Choose ${picked.length ? 'a second country to see both' : `two or ${MOST} countries to see them`} side by side.</p>` : `
     <p class="muted">The same facts for each country, in the order you chose them. More evidence can mean more searching, not more capability, so read a gap as a gap in this site.</p>
@@ -76,12 +77,11 @@ export function renderCompare(el, atlas, picked, { find, onChange, onBack }) {
     <p class="cite">Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}. Open a country to read each record and its date.</p>`}</div>`;
 
   el.querySelector('#back').onclick = onBack;
-  el.querySelector('#add').onsubmit = (e) => {
-    e.preventDefault();
-    const typed = el.querySelector('#other').value.trim(), k = find(typed);
-    if (k && !picked.includes(k)) onChange([...picked, k]);
-    else el.querySelector('#nomatch').textContent = !typed ? '' : k ? ' That country is already here.' : ` No country matches “${typed}”. Try the full name.`;
-  };
-  el.querySelector('#other')?.addEventListener('change', (e) => find(e.target.value) && el.querySelector('#add').requestSubmit());
+  const say = (t) => { el.querySelector('#nomatch').textContent = t; };
+  const other = el.querySelector('#other');
+  const box = other && attach(other, { search, kinds: ['country'],
+    onPick: ({ id }) => (picked.includes(id) ? say('That country is already here.') : onChange([...picked, id])),
+    onMiss: (typed) => say(`No country matches “${typed}”.`) });
+  el.querySelector('#add').onsubmit = (e) => { e.preventDefault(); box?.enter(); };
   for (const b of el.querySelectorAll('[data-drop]')) b.onclick = () => onChange(picked.filter((_, i) => i !== Number(b.dataset.drop)));
 }
