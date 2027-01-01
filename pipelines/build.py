@@ -585,6 +585,7 @@ def build(today: date) -> dict:
                 c["cells"][key] = cell
         if trade and iso3 in trade["countries"]:
             c["trade"] = trade["countries"][iso3]  # beside the evidence, never in it
+            c["reliance"] = insight.reliance(iso3, trade, tax["profile_rules"])
         if iso3 in national:
             c["approvals"] = national[iso3]["countries"][iso3] | {k: national[iso3][k] for k in ("source_id", "regulator", "inferred", "stated_use") if k in national[iso3]}
         if iso3 in interim:
@@ -606,6 +607,7 @@ def build(today: date) -> dict:
             if moved["to"] == c["overview"]["band"]:
                 c["overview"]["moved"] = moved
         c["profile"] = insight.profile(c, avg, tax, ema.get(iso3), years, typ)
+        c["conclusion"] = insight.conclusion(c, c["profile"], trade, tax, years, countries | (trade or {}).get("other_places", {}))
 
     as_of = {r["source_id"]: r["data_as_of"] for r in regulatory}
     as_of |= {r["source_id"]: r["data_as_of"] for r in listed_interim if interim}

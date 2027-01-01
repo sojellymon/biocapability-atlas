@@ -81,6 +81,13 @@ export function answer(atlas, c, q) {
   return `${s.parts?.length ? headline(s) : `<p class="headline">${esc(s.headline)}</p>`}${supported(s)}${s.lines.map((l, i) => `<p>${esc(l.text)}${cites[i] === cites[i + 1] ? '' : `<span class="cite">${cites[i]}</span>`}</p>`).join('')}${behind(atlas, c, q)}`;
 }
 
+// What the headings add up to, in the same order for every country. Written by the pipeline's fixed rules.
+export function conclusion(atlas, c) {
+  if (!c.conclusion?.length) return '';
+  const ids = [...new Set(c.conclusion.flatMap((x) => x.sources))];
+  return `<section class="conclusion"><h3>In short</h3>${c.conclusion.map((x) => `<p>${esc(x.text)}</p>`).join('')}<p class="cite">Written by fixed rules from the sections below. Data as of ${esc(asOf(atlas, ids))}.</p></section>`;
+}
+
 export function renderProfile(el, atlas, iso3, onBack, { onTrade, onCountry }) {
   const c = atlas.countries[iso3];
   const { taxonomy: tax } = atlas;
@@ -88,7 +95,7 @@ export function renderProfile(el, atlas, iso3, onBack, { onTrade, onCountry }) {
   const ids = [...new Set([...Object.values(c.profile ?? {}).flatMap(used), ...Object.values(c.cells ?? {}).flatMap((x) => x.evidence.map((e) => e.source_id)), ...(c.trade ? ['baci'] : [])])];
   const every = ids.length ? `<h3>Sources</h3><details><summary>${ids.length} source${ids.length === 1 ? '' : 's'} used for this country</summary><ul>${ids.map((id) => `<li>${cite(atlas, [id])}</li>`).join('')}</ul></details>` : '';
   el.innerHTML = `<div><button id="back">Back</button><h2>${esc(c.name)}</h2>
-    <p class="muted">Every country gets the same questions, answered by fixed rules from public sources. This is an indicative picture, with no scores or positions. It sharpens as sources are added.</p>${sections}${tradeProfile(atlas, c)}${every}</div>`;
+    <p class="muted">Every country gets the same questions, answered by fixed rules from public sources. This is an indicative picture, with no scores or positions. It sharpens as sources are added.</p>${conclusion(atlas, c)}${sections}${tradeProfile(atlas, c)}${every}</div>`;
   el.querySelector('#back').onclick = onBack;
   for (const b of el.querySelectorAll('[data-trade]')) b.onclick = () => onTrade(b.dataset.trade);
   for (const b of el.querySelectorAll('[data-iso]')) b.onclick = () => onCountry(b.dataset.iso);

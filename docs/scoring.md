@@ -187,6 +187,23 @@ Rates (industry share, phases, share with sites only here, trials per million, t
 
 The same comparison is made twice more: for trials whose sites are all in the country, and for trials shared with other countries. Each needs 20 starts of its own in the first three years and passes the same test. One pooled figure can hide two stories: in the UK, trials run only there fell by more than half while shared trials barely moved. A trial with any site in a place the atlas cannot identify counts as shared. Sites say where a trial runs, not who leads it.
 
+### In short
+
+Each country opens with four points in the same order, written by `insight.conclusion`. They restate figures shown further down and add no score.
+
+| Point | Rule |
+|---|---|
+| What it does | Modalities with an Official commercial drug substance record. Failing that, Official commercial drug product, then any manufacturing evidence, then US-registered sites. At most three are named, small molecules last |
+| What is changing | Trials run only there and shared trials, each tested as under Trends. Otherwise all trials. It also says so when 90% or more are of one kind (`mostly_one_kind`) |
+| What it depends on | Exports against imports by value, and the largest product group where one supplier provides at least half (`reliance_half`), if that group is at least 2% of pharma imports (`reliance_weight`) |
+| How far to trust it | The headings that are well supported, and those that are thin |
+
+A country with no data on any of the four themes gets one sentence saying the site holds too little.
+
+### Largest suppliers
+
+For a chosen country, `insight.reliance` gives the largest supplier's share of import value in each product group, and the share of the largest three, in the latest year. Groups with under $1 million of imports are left out (`reliance_imports`). A supplier whose own imports in the group are at least half its exports is marked as one that may pass on goods made elsewhere (`passes_on`). These are patterns in one year of customs records. They are not a measure of risk, feed no tier or band, and stay out of the shared file so no map or table can order countries by them.
+
 ### Per million people
 
 Open trials are divided by the World Bank's latest mid-year population. The rate needs 20 trials, like any percentage. Small countries that join many multi-country trials will look high. Taiwan has no World Bank figure, so it has no rate.
