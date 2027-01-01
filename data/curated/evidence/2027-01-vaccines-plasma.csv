@@ -1,0 +1,6 @@
+iso3,dimension,item,axis,evidence_class,source_id,record_url,record_date,summary,reviewed_on
+CHN,modality,vaccine,clinical_dp,proxy,mdpi,https://doi.org/10.3390/vaccines13050467,2025-04-26,A 2025 phase 3 trial report says two candidate influenza subunit vaccines given to young children were made by a company in China.,
+MEX,modality,vaccine,clinical_dp,proxy,mdpi,https://doi.org/10.3390/microorganisms14102232,2026-10-03,A 2026 paper on a phase 1 trial describes a COVID-19 vaccine developed and made in Mexico.,
+MEX,modality,vaccine,commercial_dp,proxy,science_advances,https://doi.org/10.1126/sciadv.adq2887,2025-06-27,A 2025 paper reports that a COVID-19 vaccine made in Mexico under GMP is approved there as an adult booster; it gives no output.,
+USA,modality,vaccine,clinical_ds,proxy,mdpi,https://doi.org/10.3390/vaccines14050461,2026-05-21,"A 2026 paper describes cGMP fermentation of a live attenuated bacterial cancer vaccine at a US contract maker, for a planned phase 1 trial.",
+USA,modality,vaccine,clinical_dp,proxy,mdpi,https://doi.org/10.3390/vaccines14050461,2026-05-21,"A 2026 paper describes cGMP formulation and vial filling of a live attenuated bacterial cancer vaccine at a US contract maker, for a planned phase 1 trial.",
