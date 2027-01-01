@@ -27,6 +27,7 @@ import modalities
 import national_approvals
 import oecd
 import overview
+import reasons
 import who_stats
 from common import REFRESHED, ROOT, now, rows, taxonomy
 from fda_labels import PHRASES, URL, naming, search, spellings
@@ -594,6 +595,7 @@ def build(today: date) -> dict:
     for iso3, key in looked:
         cells[iso3][key]  # creates the cell, so a fruitless search shows as T0
 
+    published = reasons.by_country(rows("reasons.csv"), set(countries), sources)
     out = {}
     for iso3, name in countries.items():
         c: dict = {"name": name, "region": region[iso3], "regulatory": [
@@ -624,6 +626,8 @@ def build(today: date) -> dict:
             c["approvals"] = national[iso3]["countries"][iso3] | {k: national[iso3][k] for k in ("source_id", "regulator", "inferred", "stated_use") if k in national[iso3]}
         if iso3 in interim:
             c["transitional"] = interim[iso3]
+        if iso3 in published:
+            c["reasons"] = published[iso3]
         c["coverage"] = coverage(c, tax["coverage_min_trials"])
         out[iso3] = c
 
@@ -650,6 +654,8 @@ def build(today: date) -> dict:
         as_of[trade["source_id"]] = trade["data_as_of"]
     for e in evidence:
         as_of[e["source_id"]] = max(as_of.get(e["source_id"], ""), e["record_date"]) or "undated"
+    for r in (r for found in published.values() for r in found):
+        as_of[r["source_id"]] = max(as_of.get(r["source_id"], ""), r["record_date"])
     # Lists of licence holders age quickly, so one is dropped a year after its date.
     licensed = [r for r in rows("licensed_makers.csv") if not lapsed({**r, "evidence_class": "announcement"}, today, tax["shelf_life_months"])]
     for r in licensed:
