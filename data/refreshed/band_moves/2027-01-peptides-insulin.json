@@ -168,34 +168,14 @@
    "themes": {
     "manufacturing": [
      {
-      "modalities": 2,
+      "modalities": 3,
       "sites": 7,
       "step": 2
      },
      {
-      "modalities": 4,
+      "modalities": 5,
       "sites": 7,
-      "step": 2
-     }
-    ]
-   }
-  },
-  "RUS": {
-   "band": [
-    3,
-    3
-   ],
-   "themes": {
-    "manufacturing": [
-     {
-      "modalities": 7,
-      "sites": 0,
-      "step": 4
-     },
-     {
-      "modalities": 9,
-      "sites": 0,
-      "step": 4
+      "step": 3
      }
     ]
    }
@@ -216,26 +196,6 @@
       "modalities": 4,
       "sites": 0,
       "step": 2
-     }
-    ]
-   }
-  },
-  "TUR": {
-   "band": [
-    3,
-    3
-   ],
-   "themes": {
-    "manufacturing": [
-     {
-      "modalities": 3,
-      "sites": 32,
-      "step": 3
-     },
-     {
-      "modalities": 4,
-      "sites": 32,
-      "step": 3
      }
     ]
    }
