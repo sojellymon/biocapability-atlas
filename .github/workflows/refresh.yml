@@ -57,6 +57,9 @@ jobs:
       - id: singapore_makers
         continue-on-error: true
         run: python pipelines/singapore_makers.py
+      - id: azerbaijan
+        continue-on-error: true
+        run: python pipelines/azerbaijan.py
       - id: who_ncd
         continue-on-error: true
         run: python pipelines/who_ncd.py

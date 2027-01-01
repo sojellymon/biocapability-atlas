@@ -1,0 +1,102 @@
+{
+ "basis": "ATC code",
+ "countries": {
+  "AZE": {
+   "area": {
+    "cardio": 121,
+    "gastro": 70,
+    "haem_onc": 14,
+    "immuno": 33,
+    "infect": 184,
+    "maternal": 4,
+    "mental": 39,
+    "metabolic": 58,
+    "neuro": 40,
+    "ophth": 63,
+    "rare": 17,
+    "renal": 5,
+    "resp": 27,
+    "solid_onc": 41
+   },
+   "examples": {
+    "cardio": [
+     "rivaroxaban",
+     "enoxaparin sodium",
+     "apixaban"
+    ],
+    "gastro": [
+     "pantoprazole sodium sesquihydrate",
+     "omeprazole",
+     "lansoprazole"
+    ],
+    "haem_onc": [
+     "lenalidomide",
+     "nilonitib hydrochloride monohydrate",
+     "bortezomib"
+    ],
+    "immuno": [
+     "desloratadine",
+     "cetirizine dihydrochloride",
+     "mesalazine"
+    ],
+    "infect": [
+     "levofloxacin hemihydrate",
+     "azithromycin dihydrate",
+     "fluconazole"
+    ],
+    "maternal": [
+     "oxytocin",
+     "calfactant"
+    ],
+    "mental": [
+     "escitalopram oxalate",
+     "olanzapine",
+     "aripiprazole"
+    ],
+    "metabolic": [
+     "rosuvastatin calcium",
+     "metformin hydrochloride",
+     "atorvastatin calcium trihydrate"
+    ],
+    "neuro": [
+     "levetiracetam",
+     "choline alfoscerate",
+     "pregabalin"
+    ],
+    "ophth": [
+     "moxifloxacin hydrochloride",
+     "dexamethasone",
+     "tobramycin"
+    ],
+    "rare": [
+     "deferasirox",
+     "eptacog alfa",
+     "human coagulation factor viii"
+    ],
+    "renal": [
+     "darbepoetin alfa",
+     "sevelamer carbonate",
+     "cinacalcet hydrochloride"
+    ],
+    "resp": [
+     "montelukast sodium",
+     "salbutamol sulphate",
+     "budesonide"
+    ],
+    "solid_onc": [
+     "paclitaxel",
+     "letrozole",
+     "carboplatin"
+    ]
+   },
+   "placed": 710,
+   "total": 1183
+  }
+ },
+ "data_as_of": "2025-07-09",
+ "language": "",
+ "page": "https://opendata.az/@azerbaycan-respublikasinin-sehiyye-nazirliyi/derman-vasitelerinin-dovlet-reyestri",
+ "regulator": "Azerbaijan's Ministry of Health",
+ "retrieved_at": "2027-01-01T15:39:07Z",
+ "source_id": "azerbaijan_register"
+}

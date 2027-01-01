@@ -17,6 +17,7 @@ from urllib.parse import urlencode
 
 import anvisa_classes
 import atc
+import azerbaijan
 import moldova
 import ukraine
 from common import REFRESHED, fetch, get_json, get_text, now, save_refreshed
@@ -102,8 +103,14 @@ def moldova_list() -> Tally:
     return as_of, atc.tally(moldova.approved(listed))
 
 
+def azerbaijan_list() -> Tally:
+    as_of, listed = azerbaijan.register()
+    return as_of, atc.tally(azerbaijan.approved(listed))
+
+
 # iso3: reader, source id, regulator, page a reader can open, language of the medicine names, what the area is read from
 COUNTRIES: dict[str, tuple[Callable[[], Tally], str, str, str, str, str]] = {
+    "AZE": (azerbaijan_list, "azerbaijan_register", "Azerbaijan's Ministry of Health", azerbaijan.PAGE, "", "ATC code"),
     "BRA": (brazil, "anvisa_medicines", "Anvisa", "https://dados.gov.br/dados/conjuntos-dados/medicamentos-registrados-no-brasil", "Portuguese", "drug class"),
     "CAN": (canada, "health_canada_dpd", "Health Canada", "https://health-products.canada.ca/dpd-bdpp/", "", "ATC code"),
     "COL": (colombia, "invima_cum", "INVIMA", f"{COLOMBIA}d/i7cb-raxc", "Spanish", "ATC code"),

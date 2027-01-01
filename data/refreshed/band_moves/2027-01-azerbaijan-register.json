@@ -1,0 +1,101 @@
+{
+ "countries": {
+  "ALB": {
+   "band": [
+    null,
+    null
+   ],
+   "themes": {
+    "manufacturing": [
+     null,
+     {
+      "modalities": 1,
+      "sites": 0,
+      "step": 1
+     }
+    ]
+   }
+  },
+  "AZE": {
+   "band": [
+    null,
+    null
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 1,
+      "sites": 0,
+      "step": 1
+     },
+     {
+      "modalities": 2,
+      "sites": 0,
+      "step": 2
+     }
+    ]
+   }
+  },
+  "PAK": {
+   "band": [
+    2,
+    2
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 2,
+      "sites": 7,
+      "step": 2
+     },
+     {
+      "modalities": 3,
+      "sites": 7,
+      "step": 2
+     }
+    ]
+   }
+  },
+  "RUS": {
+   "band": [
+    3,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 7,
+      "sites": 0,
+      "step": 4
+     },
+     {
+      "modalities": 9,
+      "sites": 0,
+      "step": 4
+     }
+    ]
+   }
+  },
+  "TUR": {
+   "band": [
+    3,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 4,
+      "sites": 32,
+      "step": 3
+     },
+     {
+      "modalities": 5,
+      "sites": 32,
+      "step": 3
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
