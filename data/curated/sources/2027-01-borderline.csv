@@ -1,0 +1,5 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+minsalud_cri,Costa Rica Ministry of Health: registered radiopharmaceuticals,https://www.ministeriodesalud.go.cr/,ad hoc,quarterly manual,live,No reuse terms found. Single facts in our own words with a link,
+malaysia_register,Malaysia: registered pharmaceutical products (data.gov.my),https://data.gov.my/,daily,quarterly manual,live,CC BY 4.0. Read for single facts; the register names makers but not their country,
+moh_nz,New Zealand Ministry of Health,https://www.health.govt.nz/,continuous,quarterly manual,live,"CC BY 4.0 unless a page says otherwise; logos, photographs and third-party content excluded; credit the Ministry",
+nku_svk,Supreme Audit Office of the Slovak Republic,https://www.nku.gov.sk/,continuous,quarterly manual,live,No reuse terms found. Single facts in our own words with a link,
