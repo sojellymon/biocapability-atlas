@@ -2,6 +2,7 @@
 import { asOf, headline, headlineSources, supported } from './profile.js';
 import { attach } from './search.js';
 import { day, esc } from './text.js';
+import { tradeRows } from './trade.js';
 
 export const MOST = 3;
 const ORDER = ['T1', 'T2', 'T3', 'T0'];
@@ -69,6 +70,21 @@ export function renderCompare(el, atlas, picked, { search, onChange, onBack }) {
     })]));
   };
 
+  // Companies by modality, A to Z. No totals: how many are named depends on which sources cover the country.
+  const makers = (c, m) => [...new Set((c.companies ?? []).filter((x) => x.makes.some((k) => k.item === m)).map((x) => x.name))];
+  const firms = Object.keys(tax.modalities).filter((m) => all.some((c) => makers(c, m).length));
+  const named = !firms.length ? '<p>No company is named for these countries yet.</p>' : table('Companies named as makers', firms.map((m) => [esc(tax.modalities[m].label), ...all.map((c) => {
+    const list = makers(c, m), shown = list.length > 6 ? 5 : 6;
+    return list.length ? `${esc(list.slice(0, shown).join('; '))}${list.length > shown ? ` ${muted(`and ${list.length - shown} more`)}` : ''}` : muted('None named');
+  })]));
+  const firmSources = [...new Set(all.flatMap((c) => (c.companies ?? []).flatMap((x) => x.makes.map((m) => m.source_id))))];
+
+  // Regulators count differently, so each total keeps the sentence that says how it was counted.
+  const approvals = all.every((c) => c.profile) ? table('Approvals', [['Medicines approved, and how they were counted', ...all.map((c) => {
+    const lines = c.profile.treatment.lines.filter((l) => /^Approved(, EU-wide| in the US| nationally):/.test(l.text));
+    return lines.length ? lines.map((l) => `<div>${esc(l.text)}<span class="cite">${l.sources.map((id) => esc(sources[id].name)).join('; ')}, data as of ${esc(asOf(atlas, l.sources))}</span></div>`).join('') : muted('No approval list collected yet');
+  })]]) : '';
+
   el.innerHTML = `<div class="wide"><button id="back">Back</button><h2>${esc(new Intl.ListFormat('en-GB').format(all.map((c) => c.name)) || 'Compare countries')}</h2>
     <form id="add">${picked.length < MOST ? `<label for="other">${picked.length ? 'Compare with' : 'First country'} </label><span class="pick"><input id="other" placeholder="Type a name"></span> <button>Add</button>` : `<span class="muted">Up to ${MOST} countries.</span>`}
       ${picked.length > 1 ? picked.map((k, i) => `<button type="button" data-drop="${i}">Remove ${esc(all[i].name)}</button>`).join(' ') : ''}<span id="nomatch" role="status"></span></form>
@@ -81,7 +97,11 @@ export function renderCompare(el, atlas, picked, { search, onChange, onBack }) {
     <h3>Manufacturing evidence</h3>${tiers('modality', tax.modalities, tax.modality_axes, 'Modality')}
     ${table('Sites', [['Registered with FDA to supply the US', ...all.map((c) => (c.decrs ? n(c.decrs.sites) : 'None listed'))]])}
     <p class="cite">Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}. FDA registration, data as of ${date('fda_decrs')}; it names no modality and is not approval.</p>
-    <h3>Treatment evidence</h3>${tiers('treatment', tax.areas, tax.treatment_axes, 'Area')}
+    ${named}
+    <p class="cite">${firmSources.length ? `${firmSources.map((id) => esc(sources[id].name)).join('; ')}, data as of ${esc(asOf(atlas, firmSources))}. ` : ''}Names run A to Z. More names can mean better sources, not more makers. Open a country for the products.</p>
+    ${atlas.trade ? `<h3>What crosses the border?</h3>${table(`Pharma trade, ${atlas.trade.years.at(-1)}`, tradeRows(atlas, all))}
+    <p class="cite">${esc(sources.baci.name)}, data as of ${esc(sources.baci.data_as_of)}. Trade shows goods crossing a border. It does not show where they were made, and exports can include goods passed through.</p>` : ''}
+    <h3>Treatment evidence</h3>${approvals}<p class="muted">Do not compare the approval totals with each other. Each regulator’s list covers different years and products.</p>${tiers('treatment', tax.areas, tax.treatment_axes, 'Area')}
     <p class="cite">Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}. Open a country to read each record and its date.</p>`}</div>`;
 
   el.querySelector('#back').onclick = onBack;

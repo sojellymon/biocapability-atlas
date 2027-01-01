@@ -48,6 +48,21 @@ function relianceTable(atlas, c) {
     <p class="muted">Share of import value in ${atlas.trade.years.at(-1)}. Groups with less than ${least} of imports are left out. “May pass on” means the supplier’s own imports in the group are at least half its exports. A large share is one year’s pattern, not a measure of risk, and it says nothing about what the country makes for itself.</p>`;
 }
 
+// Rows for the comparison of chosen countries. Each cell stands on its own: no total across countries and no order.
+export function tradeRows(atlas, all) {
+  const none = (c) => `<span class="muted">${c.trade ? 'None recorded' : 'No trade data'}</span>`;
+  const top = (c, way) => { const f = flow(atlas, c, 'all', way); return f ? esc(new Intl.ListFormat('en-GB').format(f.partners.slice(0, 3).map((p) => `${place(atlas, p.iso3)} (${pc(share(f, p))})`))) : none(c); };
+  const total = (c, way) => { const f = flow(atlas, c, 'all', way); return f ? money(f.value) : none(c); };
+  const balance = (c) => { const [i, e] = ['imports', 'exports'].map((w) => flow(atlas, c, 'all', w)?.value ?? 0); return i ? (e >= 2 * i ? `${few(e / i)} times` : pc(e / i)) : none(c); };
+  const groups = Object.entries(atlas.taxonomy.trade_groups).filter(([g]) => g !== 'all' && all.some((c) => c.reliance?.[g]));
+  return [
+    ['Imports', ...all.map((c) => total(c, 'imports'))], ['Exports', ...all.map((c) => total(c, 'exports'))],
+    ['Exports against imports', ...all.map(balance)],
+    ['Largest suppliers', ...all.map((c) => top(c, 'imports'))], ['Largest buyers', ...all.map((c) => top(c, 'exports'))],
+    ...groups.map(([g, x]) => [`Largest supplier: ${esc(x.label)}`, ...all.map((c) => { const r = c.reliance?.[g]; return r ? `${esc(place(atlas, r.supplier))}, ${pc(r.share)}${r.passes ? '<br><span class="muted">May pass on goods made elsewhere</span>' : ''}` : '<span class="muted">Too little to say</span>'; })]),
+  ];
+}
+
 // The short section on the summary card.
 export function tradeCard(atlas, c) {
   if (!atlas.trade) return '';
