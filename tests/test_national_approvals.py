@@ -6,6 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipelines"))
 import anvisa_classes  # noqa: E402
 import atc  # noqa: E402
 import national_approvals  # noqa: E402
+import uk_approvals  # noqa: E402
 from common import taxonomy  # noqa: E402
 
 
@@ -66,6 +67,26 @@ class NationalApprovals(unittest.TestCase):
                               "HORMONIOS SEXUAIS EXCLUSIVE OCITOCICOS": set(), "OCITOCICOS HORMONAIS": {"maternal"}, "RELAXANTES MUSCULARES": set(), "ANTIFIBRINOLITICOS": set(),
                               "SUBSTITUTOS DO PLASMA E EXPANSORES PLASMATICOS": set(), "IMUNOESTIMULANTES, EXCLUSIVE VACINAS E IMUNOGLOBULINAS": set(), "ANTIBIOTICOS ANTINEOPLASICOS": set()}.items():
             self.assertEqual(anvisa_classes.areas(cls), expected, cls)
+
+    def test_uk_lists_give_one_line_per_ingredient(self):
+        text = """   PL Number     Grant Date     MA Holder      Licensed Name(s)     Active Ingredient   Quantity
+PL 01656/0493   01/12/2026    KRKA, D.D., NOVO MESTO           EMPAGLIFLOZIN KRKA 10 MG TABLETS       EMPAGLIFLOZIN        10         MILLIGRAMS   POM
+PLGB 00057/1711   11/03/2022    PFIZER LIMITED     A LONG NAME THAT RUNS INTO THE NEXT COLUMN"""
+        self.assertEqual(list(uk_approvals.grants(text)), [("PL01656/0493", "2026-12-01", "EMPAGLIFLOZIN")])
+
+    def test_uk_places_an_ingredient_only_where_all_its_codes_agree(self):
+        known = uk_approvals.codes([("A10BK03", "empagliflozin"), ("C07AA06", "TIMOLOL"), ("S01ED01", "TIMOLOL"), ("N02BE01", "PARACETAMOL")])
+        rows = [("PL1", "2020-01-01", "EMPAGLIFLOZIN"), ("PL2", "2026-01-01", "Empagliflozin"), ("PL3", "2026-02-01", "TIMOLOL MALEATE"), ("PL4", "2026-03-01", "UNKNOWN"),
+                ("PL5", "2026-04-01", "EMPAGLIFLOZIN"), ("PL5", "2026-04-01", "METFORMIN HYDROCHLORIDE"), ("PL6", "2026-05-01", "NO ACTIVES PRESENT")]
+        self.assertEqual(uk_approvals.tally(rows, known), {"total": 3, "matched": 2, "placed": 1, "area": {"metabolic": 1}, "newest": {"metabolic": "2026-01-01"}, "examples": {"metabolic": ["empagliflozin"]}})
+        self.assertEqual(uk_approvals.key("SODIUM CHLORIDE"), "sodium chloride")
+
+    def test_uk_records_are_proxies(self):
+        snap = {"source_id": "s", "regulator": "MHRA", "page": "https://example.org", "inferred": True, "data_as_of": "2026-12-14",
+                "countries": {"GBR": {"area": {"renal": 1}, "examples": {"renal": ["cinacalcet"]}, "newest": {"renal": "2025-10-30"}}}}
+        (row,) = national_approvals.evidence({"GBR": snap})
+        self.assertEqual((row["evidence_class"], row["record_date"]), ("proxy", "2025-10-30"))
+        self.assertIn("1 active ingredient in this area since January 2014: cinacalcet. Its lists name no disease", row["summary"])
 
 
 if __name__ == "__main__":

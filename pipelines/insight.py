@@ -280,7 +280,10 @@ def treatment(c: dict, tax: dict, ema: dict | None) -> dict:
     if us := c.get("fda_approvals"):
         lines.append((f"Approved in the US: FDA lists {us['total']:,} prescription medicines, counting each active ingredient or combination once. {us['placed']:,} have a label that mentions one of these disease areas. "
                       "This says nothing about availability.", ["openfda_approvals"]))
-    if home := c.get("approvals"):
+    if (home := c.get("approvals")) and home.get("inferred"):
+        lines.append((f"Approved nationally: {home['regulator']}'s lists since January 2014 cover {home['total']:,} active ingredients in single-ingredient products. {home['placed']:,} could be placed in one of these disease areas, inferred from the ingredient. "
+                      "This says nothing about availability.", [home["source_id"]]))
+    elif home:
         lines.append((f"Approved nationally: {home['regulator']} lists {home['total']:,} medicines, counting each active ingredient or combination once. {home['placed']:,} have a medicine code that points to one of these disease areas. "
                       "This says nothing about availability.", [home["source_id"]]))
     if (jabs := c.get("fda_vaccines")) and (cgt := c.get("fda_cgt")):

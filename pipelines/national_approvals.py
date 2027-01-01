@@ -99,13 +99,27 @@ def snapshots() -> dict[str, dict]:
     return {iso3: snap for snap in found for iso3 in snap["countries"]}
 
 
+def inferred(iso3: str, snap: dict, area: str, n: int, named: list[str]) -> dict:
+    """A proxy record, for a regulator that gives neither code nor class. Only the UK so far; see uk_approvals.py. Dated by the latest licence in the area."""
+    return {
+        "iso3": iso3, "dimension": "treatment", "item": area, "axis": "approved", "evidence_class": "proxy",
+        "source_id": snap["source_id"], "record_url": snap["page"], "record_date": snap["countries"][iso3]["newest"][area], "reviewed_on": "",
+        "summary": f"{snap['regulator']} has licensed products with {n} active ingredient{'s' * (n != 1)} in this area since January 2014{', such as' if n > len(named) else ':'} {join(named)}. "
+                   "Its lists name no disease, so the area is inferred from the ingredient. Older licences, EU-wide ones and combinations are not counted, and some of these may have been withdrawn. "
+                   "Approval does not show availability.",
+    }
+
+
 def evidence(snaps: dict[str, dict]) -> list[dict]:
-    """One official record per country and area for the approved axis."""
+    """One record per country and area for the approved axis: official, unless the area is inferred."""
     out = []
     for iso3, snap in snaps.items():
         c = snap["countries"][iso3]
         for area, n in c["area"].items():
             named = c["examples"][area]
+            if snap.get("inferred"):
+                out.append(inferred(iso3, snap, area, n, named))
+                continue
             tongue = f" ({snap['language']} names)" if snap.get("language") and named else ""
             eg = f"{', such as' if n > len(named) else ':'} {join(named)}{tongue}" if named else ""
             out.append({
