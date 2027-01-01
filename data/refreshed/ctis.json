@@ -21,7 +21,7 @@
    "open": 989
   },
   "DEU": {
-   "extra": 321,
+   "extra": 322,
    "open": 2598
   },
   "DNK": {
@@ -29,7 +29,7 @@
    "open": 1034
   },
   "ESP": {
-   "extra": 380,
+   "extra": 379,
    "open": 3295
   },
   "EST": {
@@ -41,7 +41,7 @@
    "open": 399
   },
   "FRA": {
-   "extra": 237,
+   "extra": 238,
    "open": 3202
   },
   "GRC": {
@@ -81,7 +81,7 @@
    "open": 120
   },
   "NLD": {
-   "extra": 300,
+   "extra": 301,
    "open": 1703
   },
   "NOR": {
@@ -114,6 +114,6 @@
   }
  },
  "data_as_of": "2027-01-01",
- "retrieved_at": "2027-01-01T16:26:16Z",
+ "retrieved_at": "2027-01-01T16:36:41Z",
  "source_id": "ctis"
 }
