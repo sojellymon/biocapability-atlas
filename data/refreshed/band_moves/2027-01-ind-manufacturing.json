@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "IND": {
+   "band": [
+    4,
+    4
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 10,
+      "sites": 906,
+      "step": 4
+     },
+     {
+      "modalities": 13,
+      "sites": 906,
+      "step": 4
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
