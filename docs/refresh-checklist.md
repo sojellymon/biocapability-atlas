@@ -12,5 +12,6 @@ The monthly refresh publishes itself. A source that fails, or whose countries or
 - [ ] Trade data (BACI) comes out each January, and the monthly job picks it up. Read CEPII's release notes: past years can change between releases.
 - [ ] Look for newer licence lists from Ghana and Rwanda, and replace their rows in `licensed_makers.csv`.
 - [ ] Reopen the company reports in `capacity.csv` and replace any figure that has a newer report.
+- [ ] Reopen the three pages in `recognition.csv` (EMA's agreements, the Commission's active-substance list, MHRA's guidance), and update rows and `data_as_of`.
 - [ ] Recheck the links in `evidence.csv` and look for newer records.
 - [ ] Any "Unplaced country names" in the job log? Add them to `ALIASES` in `pipelines/common.py`.
