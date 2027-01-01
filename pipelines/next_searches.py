@@ -6,7 +6,8 @@
 
 The picks are entries to search by hand and one possible new source to test. Ranked gaps in
 search_priorities.csv come first. The rest follow fixed rules, so a run never chooses its own
-targets. The guide is docs/search-run.md.
+targets. Countries in search_elsewhere.csv are being searched in other work, so the fixed rules
+skip them until the date given. The guide is docs/search-run.md.
 """
 from __future__ import annotations
 
@@ -80,14 +81,15 @@ def choose(ranked: list[tuple[str, str, str]], limit: int, taken: list[dict], bu
 
 
 def picks(countries: dict[str, dict], people: dict[str, int], tax: dict, priorities: list[dict], searched: list[dict],
-          log: list[dict], leads: list[dict], today: date) -> list[dict]:
+          log: list[dict], leads: list[dict], today: date, elsewhere: list[dict] = ()) -> list[dict]:
     run, entries, rest = today.isoformat(), possible(tax), resting(searched, log, today)
+    covered = {(r["iso3"], r["dimension"]) for r in elsewhere if r["until"] >= run}  # other work has these; ranked gaps still count
     blank, old = [], []
     for iso3, c in countries.items():
         if people.get(iso3, 0) < SMALL:
             continue
         for entry in entries:
-            if (iso3, entry) in rest:
+            if (iso3, entry) in rest or (iso3, entry.split("/")[0]) in covered:
                 continue
             cell = c.get("cells", {}).get(entry)
             if cell is None or cell["tier"] in ("NA", "T0"):
@@ -118,7 +120,7 @@ def main() -> None:
     today = date.fromisoformat(sys.argv[1])
     people = json.loads((ROOT / "data" / "refreshed" / "population.json").read_text(encoding="utf-8"))["countries"]
     out = picks(build.build(today)["countries"], {k: v["value"] for k, v in people.items()}, taxonomy(), rows("search_priorities.csv"),
-                rows("searched.csv"), rows("search_runs.csv"), rows("source_leads.csv"), today)
+                rows("searched.csv"), rows("search_runs.csv"), rows("source_leads.csv"), today, rows("search_elsewhere.csv"))
     for r in out:
         print(f"{r['kind']:9} {r['target']:45} {r['why']}")
     if "--write" in sys.argv:

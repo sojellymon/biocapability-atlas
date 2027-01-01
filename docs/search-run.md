@@ -15,6 +15,8 @@ Two jobs keep the atlas current. The **monthly refresh** (GitHub Actions) reread
 | Possible source | 1 | The open lead in `data/curated/source_leads.csv` checked longest ago |
 | New leads | one look | See "Finding new sources" |
 
+Countries in `data/curated/search_elsewhere.csv` are being searched in other work, so only their ranked gaps are picked until the date given. If a run meets a strong record for one by chance, add it, with its own line in the log that says so.
+
 No country gets more than three entries a run. An entry that was searched rests for 180 days.
 
 ## Steps
