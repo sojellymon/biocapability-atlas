@@ -3,7 +3,7 @@
 import { companyList } from './companies.js';
 import { answer, asOf, headline, headlineSources } from './profile.js';
 import { OVERVIEW } from './layers.js';
-import { chip, openRecords, recordList } from './records.js';
+import { chip, openRecords, recordList, terms } from './records.js';
 import { day, esc, moveText, reportLink, stagesOf } from './text.js';
 import { tradeCard, tradeDetail } from './trade.js';
 
@@ -100,6 +100,7 @@ function evidence(atlas, c, layer, iso3) {
     ${made ? `<h3>Companies named as makers</h3>${companyList(atlas, c, { item, axes: chosen })}` : ''}
     ${rest.some((a) => cell(a)) ? `<h3>${made ? 'Other stages' : 'Other questions'}</h3><ul class="picks">${rest.filter((a) => cell(a)).map((a) => `<li><button class="link" data-axis="${esc(a)}">${esc(axes[a])}</button> ${chip(tax, cell(a).tier, null, cell(a).shared)}</li>`).join('')}</ul>` : ''}
     ${dates.length ? `<p class="cite">Data as of ${esc(day(dates[0]))}${dates[0] === dates.at(-1) ? '' : ` to ${esc(day(dates.at(-1)))}`}, by record.</p>` : `<p class="cite">Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}.</p>`}
+    ${terms(tax, dim)}
     <h3>Alongside</h3>
     <p>${active ? `${trials(active.trials)} here in this ${made ? 'modality' : 'area'}. Trials show research, not ${made ? 'manufacturing' : 'access to treatment'}.` : made && !items[item].tracked ? 'Trials are not tagged for this modality.' : `No open trial listed here in this ${made ? 'modality' : 'area'}.`}<span class="cite">ClinicalTrials.gov, data as of ${esc(asOf(atlas, ['ctgov']))}</span></p>
     ${made && c.decrs ? `<p>${n(c.decrs.sites)} site${c.decrs.sites === 1 ? '' : 's'} registered with FDA to supply the US. Registration names no modality and is not approval.<span class="cite">FDA registration, data as of ${esc(asOf(atlas, ['fda_decrs']))}</span></p>` : ''}

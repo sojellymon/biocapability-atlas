@@ -1,5 +1,5 @@
 // The country profile: the same questions for every country. The sentences come from pipelines/insight.py.
-import { bars, chip, matrix, missed, openRecords, PHASES } from './records.js';
+import { bars, chip, matrix, missed, openRecords, PHASES, terms } from './records.js';
 import { companyList } from './companies.js';
 import { day, esc } from './text.js';
 import { tradeProfile } from './trade.js';
@@ -25,8 +25,11 @@ function shares(atlas, c) {
     .sort((a, b) => b.share / b.usual - a.share / a.usual);
   if (!rows.length) return '';
   const pc = (x) => `${(100 * x).toFixed(1)}%`;
-  return `<details><summary>All ${rows.length} areas and modalities with at least ${rules.standout_trials} trials</summary><div class="scroll"><table><thead><tr><th scope="col">Area or modality</th><th scope="col" class="n">Trials</th><th scope="col" class="n">Share here</th><th scope="col" class="n">All trials</th><th scope="col">Stands out</th></tr></thead><tbody>${rows.map((r) => `<tr><th scope="row">${esc(r.label)}</th><td class="n">${r.n.toLocaleString('en-GB')}</td><td class="n">${pc(r.share)}</td><td class="n">${pc(r.usual)}</td><td>${r.out ? 'Yes' : 'No'}</td></tr>`).join('')}</tbody></table></div>
-    <p class="muted">A trial can count under several areas and modalities, or none. Tags are keyword matches and miss some trials.</p></details>`;
+  const top = Math.max(...rows.flatMap((r) => [r.share, r.usual]));
+  // The same two shares as the columns beside it: the bar is this country, the mark is all trials.
+  const gauge = (r) => `<span class="gauge" aria-hidden="true"><b style="width:${(100 * r.share) / top}%"></b><i style="left:${(100 * r.usual) / top}%"></i></span>`;
+  return `<details><summary>All ${rows.length} areas and modalities with at least ${rules.standout_trials} trials</summary><div class="scroll"><table><thead><tr><th scope="col">Area or modality</th><th scope="col" class="n">Trials</th><th scope="col" class="n">Share here</th><th scope="col" class="n">All trials</th><th scope="col">Stands out</th></tr></thead><tbody>${rows.map((r) => `<tr><th scope="row">${esc(r.label)}${gauge(r)}</th><td class="n">${r.n.toLocaleString('en-GB')}</td><td class="n">${pc(r.share)}</td><td class="n">${pc(r.usual)}</td><td>${r.out ? 'Yes' : 'No'}</td></tr>`).join('')}</tbody></table></div>
+    <p class="muted">Each bar is the share here, and the black mark is the share of all trials. A trial can count under several areas and modalities, or none. Tags are keyword matches and miss some trials.</p></details>`;
 }
 
 // Trials started in each of the last ten full years.
@@ -53,10 +56,10 @@ function behind(atlas, c, q) {
   const key = `<div class="key">${['T1', 'T2', 'T3', 'T0', 'NA'].map((k) => chip(tax, k)).join('')}</div>`;
   const note = '<p class="muted">Press a tier to read its records. Research activity counts open trials and shows neither manufacturing nor access to treatment.</p>';
   if (q === 'manufacturing') {
-    return fold('Companies named as makers', companyList(atlas, c)) + fold('Records by modality', `${note}${matrix(atlas, c, 'modality', tax.modalities, tax.modality_axes)}${key}
+    return fold('Companies named as makers', companyList(atlas, c)) + fold('Records by modality', `${note}${matrix(atlas, c, 'modality', tax.modalities, tax.modality_axes)}${key}${terms(tax, 'modality')}
       ${c.decrs ? `<p class="muted">Of the US-registered sites, ${c.decrs.api.toLocaleString('en-GB')} list API manufacture and ${c.decrs.other.toLocaleString('en-GB')} list other drug manufacture. A site can list both. Sites serving only other markets are not registered.</p>` : ''}`);
   }
-  if (q === 'treatment') return fold('Records by disease area', `${note}${matrix(atlas, c, 'treatment', tax.areas, tax.treatment_axes)}${key}`);
+  if (q === 'treatment') return fold('Records by disease area', `${note}${matrix(atlas, c, 'treatment', tax.areas, tax.treatment_axes)}${key}${terms(tax, 'treatment')}`);
   if (q === 'regulator' && c.regulatory.length) return `<p class="muted">${c.regulatory.map((r) => `${esc(r.authority)}: announced ${esc(day(r.listed))}.${r.note ? ` ${esc(r.note)}.` : ''}`).join(' ')}</p>`;
   return '';
 }

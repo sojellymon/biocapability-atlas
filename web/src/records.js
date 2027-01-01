@@ -8,6 +8,14 @@ export const chip = (tax, tier, key, shared) => {
   return key ? `<button class="chip ${tier}" data-key="${esc(key)}" aria-expanded="false">${inner}</button>` : `<span class="chip ${tier}">${inner}</span>`;
 };
 
+// The terms of art, folded under whatever uses them.
+export const STAGES = 'DS is drug substance: the active ingredient, in bulk. DP is drug product: the finished, filled medicine. Clinical means made for trials, commercial means made for sale.';
+const QUESTIONS = 'Approved means a regulator has authorised medicines. Available means records show medicines in use or in supply. Deliverable means records show services carried out, such as dialysis or surgery. Evidence for one says nothing about the others.';
+export function terms(tax, dimension) {
+  return `<details class="terms"><summary>What the terms mean</summary>${dimension === 'modality' ? `<p>${STAGES}</p>` : `<p>${QUESTIONS}</p>`}
+    <dl>${Object.values(tax.tiers).map((t) => `<dt>${esc(t.label)}</dt><dd>${esc(t.meaning)}.</dd>`).join('')}</dl></details>`;
+}
+
 // Rows with evidence make the table; trial-only rows and untouched axes fold away but stay named.
 export function matrix(atlas, c, dimension, items, axes) {
   const tax = atlas.taxonomy;

@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import re
+import unicodedata
 from collections import defaultdict
 from collections.abc import Iterator
 from datetime import date
@@ -459,13 +460,30 @@ def heading_sources(countries: dict) -> dict[str, list[str]]:
     return {q: sorted(ids) for q, ids in out.items()}
 
 
+def shelf(name: str) -> str:
+    """The file a company is in: its first letter, or 0 for a digit. `shelf` in web/src/search.js must agree."""
+    first = re.search(r"[a-z0-9]", "".join(ch for ch in unicodedata.normalize("NFD", name) if not unicodedata.combining(ch)).lower())
+    return first[0].upper() if first and first[0].isalpha() else "0"
+
+
+def by_company(countries: dict[str, dict]) -> dict[str, dict]:
+    """What each company is named for, country by country, split by first letter. The same records as in the country files."""
+    out: dict[str, dict] = {}
+    for iso3, c in sorted(countries.items(), key=lambda kv: kv[1]["name"]):
+        for x in c.get("companies", []):
+            said = [r for r in c.get("capacity", []) if r["company"] == x["name"]]
+            out.setdefault(shelf(x["name"]), {}).setdefault(x["name"], []).append({"iso3": iso3, "makes": x["makes"]} | ({"capacity": said} if said else {}))
+    return out
+
+
 def files(atlas: dict) -> dict[str, dict]:
     """Every file to publish, by path."""
     shared = {k: v for k, v in atlas.items() if k != "indexes"} | {
         "countries": {iso3: summary(c) for iso3, c in atlas["countries"].items()},
         "heading_sources": heading_sources(atlas["countries"]),
     }
-    return {"atlas.json": shared} | {f"country/{k}.json": c for k, c in atlas["countries"].items()} | {f"index/{k}.json": x for k, x in atlas["indexes"].items()}
+    return {"atlas.json": shared} | {f"country/{k}.json": c for k, c in atlas["countries"].items()} | {f"index/{k}.json": x for k, x in atlas["indexes"].items()} \
+        | {f"company/{k}.json": x for k, x in by_company(atlas["countries"]).items()}
 
 
 def maker_records() -> Iterator[tuple]:
@@ -638,7 +656,7 @@ if __name__ == "__main__":
         for v in atlas["taxonomy"][group].values():
             v["tracked"] = bool(v.pop("match", None))
             v.pop("papers", None)
-    for folder in ("country", "index"):  # all generated, so a country or look-up that has gone leaves nothing behind
+    for folder in ("country", "index", "company"):  # all generated, so a country or look-up that has gone leaves nothing behind
         for old in (OUT / folder).glob("*.json"):
             old.unlink()
     written = files(atlas)

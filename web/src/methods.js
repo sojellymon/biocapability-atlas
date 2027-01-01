@@ -1,4 +1,5 @@
 // How the atlas works, in plain words. Numbers come from the data file, so this page cannot drift from the rules.
+import { STAGES } from './records.js';
 import { day, DOWNLOAD, esc, moveText, reportLink } from './text.js';
 
 const table = (heads, rows) => `<div class="scroll"><table><thead><tr>${heads.map((h) => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(([first, ...rest]) => `<tr><th scope="row">${first}</th>${rest.map((x) => `<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
@@ -54,6 +55,7 @@ export function renderMethods(el, atlas, onBack) {
     <h3>How evidence is graded</h3>
     <p>Each entry is one country, one modality or disease area, and one stage or question. Its grade is worked out from the records behind it.</p>
     ${table(['Grade', 'Meaning'], Object.values(tax.tiers).map((t) => [esc(t.label), `${esc(t.meaning)}.`]))}
+    <p>${STAGES}</p>
     <p>“Not assessed” and “No public evidence” are different. The first means there is no record and no search by hand is logged, though an automatic scan may have looked and found nothing. The second means a search by hand found nothing, which is not proof of absence.</p>
     ${shelf ? table(['Kind of record', 'What counts', 'Shelf life'], Object.entries(names).filter(([k]) => shelf[k]).map(([k, [n, what]]) => [n, `${what}.`, `${shelf[k]} months`])) : ''}
     <p>Most records have not been checked by a person. Where one has, the record says so.</p>
@@ -78,7 +80,7 @@ export function renderMethods(el, atlas, onBack) {
     <p>Customs codes do not match the modalities on this site. Only human vaccines have a code of their own. Oligonucleotides, viral vectors, gene therapies and fill-finish cannot be separated. Tonnes are left out where flows with a weight cover less than 95% of the value.</p>` : ''}
 
     ${rules ? `<h3>How the country profiles work</h3>
-    <p>Fixed rules write every sentence, so two countries with the same data get the same words. Percentages need at least ${tax.coverage_min_trials} open trials. An area or modality stands out when it has at least ${rules.standout_trials} trials and ${rules.standout_times} times its usual share of trials, which pools every country’s listings.</p>
+    <p>Fixed rules write every sentence, so two countries with the same data get the same words. Percentages need at least ${tax.coverage_min_trials} open trials. An area or modality stands out when it has at least ${rules.standout_trials} trials and ${rules.standout_times} times its usual share of trials, both against every country’s listings pooled and against the typical country in the region. A trend reads “No clear change” when chance alone could explain the difference.</p>
     <p>Rates are compared with the typical country in the region: the middle one when its countries are put in order, so a few very large countries do not set the mark. A region needs at least ${rules.region_countries ?? 5} countries with enough trials. Otherwise the comparison is worldwide.</p>` : ''}
 
     ${bands(atlas)}
@@ -104,11 +106,11 @@ export function renderMethods(el, atlas, onBack) {
       <li>Some regions have been searched in more depth than others, so more evidence can mean more searching.</li>
     </ul>
 
-    ${atlas.changes?.length ? `<h3>What changed</h3>${table(['Date', 'Change to the method'], atlas.changes.map((x) => [esc(day(x.date)), esc(x.change)]))}` : ''}
+    ${atlas.changes?.length ? `<h3>What changed</h3><p>The latest change was on ${esc(day(atlas.changes[0].date))}.</p><details><summary>All ${atlas.changes.length} changes to the method</summary>${table(['Date', 'Change to the method'], atlas.changes.map((x) => [esc(day(x.date)), esc(x.change)]))}</details>` : ''}
 
     <h3>Sources in use</h3>
     <p>Automated sources refresh monthly. Curated records are reviewed quarterly.</p>
-    ${table(['Source', 'Data as of'], live.map((s) => [`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`, esc(day(s.data_as_of))]))}
+    <details><summary>All ${live.length} sources, with dates</summary>${table(['Source', 'Data as of'], live.map((s) => [`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`, esc(day(s.data_as_of))]))}</details>
   </div>`;
   el.querySelector('#back').onclick = onBack;
 }

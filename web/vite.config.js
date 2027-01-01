@@ -14,7 +14,7 @@ const folder = (name) => {
   for (const f of readdirSync(path).sort()) all.update(f).update(readFileSync(new URL(f, path)));
   return all.digest('hex').slice(0, 12);
 };
-const DATA = { ...Object.fromEntries(['atlas.json', 'shapes.json'].map((f) => [f, version(f)])), country: folder('country'), index: folder('index'), download: folder('download') };
+const DATA = { ...Object.fromEntries(['atlas.json', 'shapes.json'].map((f) => [f, version(f)])), country: folder('country'), index: folder('index'), company: folder('company'), download: folder('download') };
 
 // Relative base: works at username.github.io/any-repo-name without editing.
 export default defineConfig({ base: './', define: { __DATA_VERSION__: JSON.stringify(DATA) }, build: { chunkSizeWarningLimit: 1500 } });

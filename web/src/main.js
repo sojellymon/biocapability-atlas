@@ -7,12 +7,14 @@ import './style.css';
 import { Map as GlobeMap, NavigationControl, setWorkerUrl } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { MOST, renderCompare } from './compare.js';
+import { contents } from './contents.js';
+import { firmLayer, renderFirm } from './firm.js';
 import { colour, GLOBE, HATCH, makeLayers } from './layers.js';
 import { renderMethods } from './methods.js';
 import { renderModality } from './modality.js';
 import { renderPanel } from './panel.js';
 import { asOf, renderProfile } from './profile.js';
-import { attach, makeSearch } from './search.js';
+import { attach, makeSearch, shelf } from './search.js';
 import { day, DOWNLOAD, esc } from './text.js';
 import { lines, partnerTable, tip as tradeTip } from './trade.js';
 import { renderWelcome } from './welcome.js';
@@ -73,12 +75,13 @@ function menus() {
   const groups = [...new Set(items.map((l) => l.group))];
   const axes = mine.filter((l) => l.item === layer.item && l.axis);
   const list = (g) => options(items.filter((l) => l.group === g).map((l) => [l.item, l.itemLabel]), layer.item);
-  $('theme').innerHTML = options(Object.entries(GLOBE).filter(([t]) => layers.some((l) => l.theme === t && l.ready)), layer.theme);
+  const themes = Object.entries(GLOBE).filter(([t]) => layers.some((l) => l.theme === t && l.ready));
+  $('theme').innerHTML = firm ? `<option selected disabled>Company</option>${options(themes)}` : options(themes, layer.theme);
   $('item').innerHTML = groups.map((g) => (g ? `<optgroup label="${g}">${list(g)}</optgroup>` : list(g))).join('');
   $('axis').innerHTML = options(axes.map((l) => [l.axis, l.axisLabel]), layer.axis);
-  $('item').parentElement.hidden = !items.length;
+  $('item').parentElement.hidden = Boolean(firm) || !items.length;
   $('axisname').textContent = { treatment: 'Question', trade: 'Direction' }[layer.theme] ?? 'Stage';
-  $('axis').parentElement.hidden = axes.length < 2;
+  $('axis').parentElement.hidden = Boolean(firm) || axes.length < 2;
 }
 
 // Keeps the modality, area or stage where the new choice also has it.
@@ -87,6 +90,7 @@ function choose(theme, item, axis) {
   const same = mine.filter((l) => l.item === item);
   const reframe = selected && (theme === 'trade') !== (layer.theme === 'trade');
   // A new theme opens on its fullest map, not on whichever comes first.
+  firm = asking = null;
   layer = same.find((l) => l.axis === axis) ?? same[0] ?? mine.reduce((a, b) => ((b.reach ?? 0) > (a.reach ?? 0) ? b : a));
   $('miss').textContent = '';
   welcome(false);
@@ -98,10 +102,37 @@ function choose(theme, item, axis) {
   share();
 }
 // A country opens its card. A product or disease shows its map, with the manufacturing or treatment evidence for it.
-// A company is not a place, so its name lists the countries where records name it as a maker.
-function sayCompany({ label, where }) {
-  $('miss').innerHTML = `<strong>${esc(label)}</strong> is named as a maker in ${where.map((k) => `<button class="link" data-goto="${k}">${esc(atlas.countries[k].name)}</button>`).join(', ')}.`;
-  for (const b of $('miss').querySelectorAll('[data-goto]')) b.onclick = () => select(b.dataset.goto);
+// A company colours the countries where records name it as a maker, and has a page with the detail.
+let firm = null; // the company on show: its name, and what each country's records name it for
+let asking = null; // a company still loading, and whether its page was asked for
+// `restoring` is an address being followed: what else it asks for stays open.
+async function company(name, asPage, restoring = false) {
+  const mine = asking = { name, asPage };
+  let held;
+  try { held = (await load(`company/${shelf(name)}.json`))[name]; } catch { held = null; }
+  if (asking !== mine) return;
+  asking = null;
+  mine.asPage ||= !map;
+  if (!held) { $('miss').textContent = `The records for ${name} did not load, or are no longer held.`; return share(); }
+  welcome(false);
+  if (!mine.asPage && !restoring) { if (page) showPage(''); if (selected) close(); }
+  firm = { name, held };
+  menus();
+  draw();
+  if (mine.asPage) showPage('company');
+  else if (!restoring) {
+    if (!$('table').hidden) showTable(false);
+    frame();
+    face(held.map((r) => r.iso3));
+  } else if (!selected) face(held.map((r) => r.iso3));
+  share();
+}
+function dropCompany() {
+  asking = firm = null;
+  menus();
+  draw();
+  share();
+  $('theme').focus();
 }
 function showTopic({ id: item, label, kind }) {
   if (page) showPage('');
@@ -113,7 +144,7 @@ function showTopic({ id: item, label, kind }) {
   $('miss').textContent = `Showing ${best ? `${made ? 'manufacturing' : 'treatment'} evidence` : 'trials'}: ${label}.`;
 }
 attach($('search'), { search,
-  onPick: (e) => { $('miss').textContent = ''; if (e.kind === 'country') select(e.id); else if (e.kind === 'company') sayCompany(e); else showTopic(e); },
+  onPick: (e) => { $('miss').textContent = ''; if (e.kind === 'country') select(e.id); else if (e.kind === 'company') company(e.id, !$('table').hidden); else showTopic(e); },
   onMiss: (typed) => { $('miss').textContent = `Nothing matches “${typed}”. Try a country, a type of product such as mAbs, a disease or a company.`; },
 });
 $('search').addEventListener('input', () => { $('miss').textContent = ''; });
@@ -139,8 +170,10 @@ function address() {
   const p = new URLSearchParams();
   const table = !$('table').hidden;
   if (selected) p.set('country', selected);
+  const named = (asking ?? firm)?.name;
+  if (named) p.set('company', named);
   if (layer !== layers[0]) p.set('layer', layer.id);
-  if (page || (table && map)) p.set('view', page || 'table');
+  if (view() && (map || view() !== 'table')) p.set('view', view());
   if (page === 'modality') p.set('modality', modality);
   if (page === 'compare' && selected && others.length) p.set('with', others.join());
   if (table) {
@@ -152,18 +185,18 @@ function address() {
 }
 
 const NAMES = { table: 'Table', compare: 'Compare countries', modality: 'Modalities', methods: 'Methods and sources' };
-const view = () => page || ($('table').hidden ? '' : 'table');
+const view = () => page || (asking?.asPage ? 'company' : '') || ($('table').hidden ? '' : 'table');
 let shown = null; // the country and view last written to the address
 let depth = 0; // steps taken since arriving
 function write() {
-  const now = `${selected ?? ''}|${view()}`;
+  const now = `${selected ?? ''}|${view()}|${(asking ?? firm)?.name ?? ''}`;
   const at = history.state?.depth ?? 0;
   // A new country or view is a step to go back from. Menus, filters and sorting only update the address.
   const step = shown !== null && now !== shown;
   depth = step ? at + 1 : at;
   history[step ? 'pushState' : 'replaceState']({ depth }, '', address());
   shown = now;
-  const about = [view() === 'modality' ? atlas.taxonomy.modalities[modality].label : null, selected && ['', 'profile', 'table'].includes(view()) ? atlas.countries[selected].name : null, NAMES[view()]].filter(Boolean);
+  const about = [view() === 'modality' ? atlas.taxonomy.modalities[modality].label : null, view() === 'company' || (firm && !view() && !selected) ? (asking ?? firm)?.name : null, selected && ['', 'profile', 'table'].includes(view()) ? atlas.countries[selected].name : null, NAMES[view()]].filter(Boolean);
   document.title = [...about, 'BioCapability Atlas'].join(' · ');
   for (const x of document.querySelectorAll('nav [data-view]')) {
     if (x.dataset.view === view()) x.setAttribute('aria-current', 'page');
@@ -214,7 +247,7 @@ function seeTrade(way) {
 }
 
 const centre = (iso3) => { const b = bounds(iso3); return b && [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2]; };
-const trading = () => layer.theme === 'trade' && selected && atlas.countries[selected].trade;
+const trading = () => !firm && layer.theme === 'trade' && selected && atlas.countries[selected].trade;
 function flows() {
   if (!drawn) return;
   map.getSource('flows').setData(trading() ? lines(atlas, atlas.countries[selected], selected, layer, centre) : { type: 'FeatureCollection', features: [] });
@@ -275,6 +308,15 @@ function stretch(tall) {
 }
 narrow.onchange = () => { map?.resize(); if (selected) turnTo(selected); else frame(); };
 
+// Turns the globe towards these countries without coming closer.
+function face(iso3s) {
+  const rad = Math.PI / 180, at = iso3s.map(centre).filter(Boolean);
+  if (!drawn || !at.length) return;
+  const sum = (f) => at.reduce((a, [x, y]) => a + f(x * rad, y * rad), 0);
+  const x = sum((a, b) => Math.cos(b) * Math.cos(a)), y = sum((a, b) => Math.cos(b) * Math.sin(a)), z = sum((a, b) => Math.sin(b));
+  map.easeTo({ center: [Math.atan2(y, x) / rad, Math.atan2(z, Math.hypot(x, y)) / rad], duration: matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 900 });
+}
+
 // Outlines and centres the country. The panel never waits for this.
 function turnTo(iso3) {
   const b = drawn && bounds(iso3);
@@ -298,13 +340,13 @@ function showPage(kind) {
   const closing = page && !kind;
   page = kind;
   const back = leave;
-  if (kind === 'profile') withDetail($('page'), [selected], () => renderProfile($('page'), atlas, selected, back, { onTrade: seeTrade, onCountry: select }));
+  if (kind === 'profile') withDetail($('page'), [selected], () => { renderProfile($('page'), atlas, selected, back, { onTrade: seeTrade, onCountry: select }); contents($('page')); });
   if (kind === 'compare') {
     others = others.filter((k) => k !== selected);
     const picked = selected ? [selected, ...others] : [];
-    withDetail($('page'), picked, () => renderCompare($('page'), atlas, picked, { search, onBack: back, onChange: ([first, ...rest]) => { others = rest; if (first !== selected) select(first); else showPage('compare'); } }));
+    withDetail($('page'), picked, () => { renderCompare($('page'), atlas, picked, { search, onBack: back, onChange: ([first, ...rest]) => { others = rest; if (first !== selected) select(first); else showPage('compare'); } }); contents($('page')); });
   }
-  if (kind === 'modality' || kind === 'methods' || !kind) latest.delete($('page'));
+  if (['modality', 'methods', 'company'].includes(kind) || !kind) latest.delete($('page'));
   if (kind === 'modality') {
     renderModality($('page'), atlas, modality, {
       onBack: back,
@@ -312,7 +354,11 @@ function showPage(kind) {
       onCountry: (k) => { page = ''; $('page').hidden = true; select(k); },
     });
   }
+  if (kind === 'company') {
+    renderFirm($('page'), atlas, firm, { onBack: back, onMap: map && (() => company(firm.name)), onCountry: (k) => { page = ''; $('page').hidden = true; select(k); } });
+  }
   if (kind === 'methods') renderMethods($('page'), atlas, back);
+  if (['company', 'methods'].includes(kind)) contents($('page'));
   $('page').hidden = !kind;
   if (kind) { $('page').scrollTop = 0; $('page').focus({ preventScroll: true }); } else map?.resize();
   if (closing) refocus(from.page);
@@ -340,8 +386,9 @@ function close() {
   else moved = true; // a wide window keeps the place the reader was looking at
 }
 
-const searched = () => ['in', ['get', 'iso3'], ['literal', list.filter(([, c]) => layer.bin(c) === -2).map(([k]) => k)]];
-const paint = () => ['match', ['get', 'iso3'], ...list.flatMap(([k, c]) => [k, colour(layer.bin(c), layer.ramp)]), colour(-1)];
+const onMap = () => (firm ? firm.layer ??= firmLayer(atlas, firm) : layer); // what the globe and its key show
+const searched = () => ['in', ['get', 'iso3'], ['literal', list.filter(([, c]) => onMap().bin(c) === -2).map(([k]) => k)]];
+const paint = () => { const l = onMap(); return ['match', ['get', 'iso3'], ...list.flatMap(([k, c]) => [k, colour(l.bin(c), l.ramp)]), colour(-1)]; };
 
 // The table has the country card's seven headings, so both tell the same story. Sort keys follow the headline shown.
 const started = (c, from) => (c.trends?.started ?? []).slice(from, from + 3 || undefined).reduce((a, b) => a + b, 0);
@@ -436,8 +483,12 @@ const topic = () => (layer.item?.startsWith('modality/') ? layer.item.split('/')
 
 let unfolded = false; // whether the reader opened the map's notes; kept from one map to the next
 function draw() {
-  $('legend').innerHTML = `<h2>${layer.label}</h2>${layer.ask ? `<p class="ask">${layer.ask}</p>` : ''}<ul>${layer.key ?? layer.legend.map(([b, t]) => `<li><i class="${b === -2 ? 'hatch' : ''}" style="background-color:${colour(b, layer.ramp)}"></i>${t}</li>`).join('')}</ul><p class="date">Data as of ${esc(layer.asOf)}.</p><details${unfolded ? ' open' : ''}><summary>About this map</summary><p>${layer.note}</p></details>${topic() ? '<button id="both">Research next to manufacturing</button>' : ''}`;
+  const layer = onMap();
+  $('legend').innerHTML = `<h2>${layer.label}</h2>${layer.ask ? `<p class="ask">${layer.ask}</p>` : ''}<ul>${layer.key ?? layer.legend.map(([b, t]) => `<li><i class="${b === -2 ? 'hatch' : ''}" style="background-color:${colour(b, layer.ramp)}"></i>${t}</li>`).join('')}</ul>${layer.places ?? ''}<p class="date">Data as of ${esc(layer.asOf)}.</p><details${unfolded ? ' open' : ''}><summary>About this map</summary><p>${layer.note}</p></details>${firm ? '<p class="actions"><button id="detail">See what it makes</button> <button id="drop">Clear</button></p>' : topic() ? '<button id="both">Research next to manufacturing</button>' : ''}`;
   $('legend').querySelector('details').ontoggle = (e) => { unfolded = e.target.open; };
+  $('detail')?.addEventListener('click', () => showPage('company'));
+  $('drop')?.addEventListener('click', dropCompany);
+  for (const b of $('legend').querySelectorAll('[data-iso]')) b.onclick = () => select(b.dataset.iso);
   $('both')?.addEventListener('click', () => { modality = topic(); showPage('modality'); });
   if (!$('table').hidden) fillTable();
   if (drawn) {
@@ -486,6 +537,8 @@ for (const id of ['col', 'known', ...Object.keys(FILTERS)]) $(id).onchange = () 
 $('download').href = DOWNLOAD;
 $('fold').onclick = () => $('fold').setAttribute('aria-expanded', String($('filters').classList.toggle('unfolded')));
 $('unfilter').onclick = () => { for (const id of Object.keys(FILTERS)) $(id).value = ''; fillTable(); share(); $('region').focus(); };
+// A company's name opens its page, wherever it is listed.
+document.querySelector('main').addEventListener('click', (e) => { const b = e.target.closest('[data-firm]'); if (b) company(b.dataset.firm, true); });
 addEventListener('keydown', (e) => e.key === 'Escape' && (page ? leave() : selected && close()));
 
 // Everything in the address except the country and view, which need the globe to be ready.
@@ -497,6 +550,9 @@ function settings(asked) {
   sort = { by: OLD[by] ?? by, down: (asked.get('sort') ?? '').startsWith('-') };
   if (atlas.taxonomy.modalities[asked.get('modality')]) modality = asked.get('modality');
   others = [...new Set((asked.get('with') ?? '').toUpperCase().split(','))].filter((k) => atlas.countries[k]).slice(0, MOST - 1);
+  const name = asked.get('company');
+  if (!name) firm = asking = null;
+  else if (firm?.name !== name) { firm = null; company(name, asked.get('view') === 'company', true); }
   menus();
   draw();
 }
@@ -504,7 +560,7 @@ function settings(asked) {
 function restore(asked) {
   const country = (asked.get('country') ?? '').toUpperCase(), to = asked.get('view') ?? '';
   const known = atlas.countries[country];
-  const next = ['modality', 'methods', 'compare'].includes(to) || (to === 'profile' && known) ? to : '';
+  const next = ['modality', 'methods', 'compare'].includes(to) || (to === 'profile' && known) || (to === 'company' && firm) ? to : '';
   if (map && !next) showTable(to === 'table'); // a page leaves whatever is underneath it alone
   if (!next && page) showPage('');
   if (known && country !== selected) select(country);
@@ -574,11 +630,12 @@ try {
     flows();
     draw(); // the layer may have changed while loading
     if (selected) turnTo(selected);
+    else if (firm) face(firm.held.map((r) => r.iso3));
   });
   map.on('mousemove', 'land', (e) => {
     const p = e.features[0].properties, c = atlas.countries[p.iso3], tip = $('tip');
     map.getCanvas().style.cursor = c ? 'pointer' : '';
-    tip.innerHTML = `<strong>${esc(p.name)}</strong><br>${c ? (layer.theme === 'trade' ? overTrade(p.iso3) : layer.text(c)) : 'Not reported separately by the sources used'}`;
+    tip.innerHTML = `<strong>${esc(p.name)}</strong><br>${c ? (firm ? onMap().text(c) : layer.theme === 'trade' ? overTrade(p.iso3) : layer.text(c)) : 'Not reported separately by the sources used'}`;
     tip.style.left = `${Math.min(e.point.x + 14, $('map').clientWidth - 250)}px`;
     tip.style.top = `${e.point.y + 14}px`;
     tip.hidden = false;

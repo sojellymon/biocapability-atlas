@@ -7,6 +7,7 @@ Nothing here feeds a tier, and a country is compared with the typical one in its
 from __future__ import annotations
 
 from collections import Counter
+from math import log, sqrt
 from statistics import median
 
 TIER_ORDER = ("T1", "T2", "T3")
@@ -70,6 +71,12 @@ def typical(countries: dict, rules: dict) -> dict:
             values = [r[metric] for r in members if metric in r]
             if len(values) >= (1 if name == "" else rules["region_countries"]):
                 out.setdefault(name, {})[metric] = {"value": round(median(values), 4), "countries": len(values)}
+    enough = [c for c in countries.values() if (c.get("trials") or {"total": 0})["total"] >= rules["min_trials"]]
+    for name in out:
+        mine = [c["trials"] for c in enough if name in ("", c.get("region"))]
+        if len(mine) >= (1 if name == "" else rules["region_countries"]):
+            out[name]["shares"] = {f"{g}/{k}": round(median(t[g].get(k, 0) / t["total"] for t in mine), 4)
+                                   for g in ("area", "modality") for k in sorted(set().union(*(t[g] for t in mine)))}
     return out
 
 
@@ -90,6 +97,12 @@ def change(ratio: float) -> tuple[str, str]:
     return f"{abs(ratio - 1):.0%} {'more' if ratio > 1 else 'fewer'}", "than"
 
 
+def clear(started: list[int]) -> bool:
+    """Whether the change between the two windows is larger than chance alone would often give (two-sided, 5%), taking starts as independent counts."""
+    a, b = sum(started[:3]), sum(started[-3:])
+    return a > 0 and (b == 0 or abs(log(b / a)) >= 1.96 * sqrt(1 / a + 1 / b))
+
+
 def trend_line(c: dict, typ: dict | None, years: list[int], rules: dict) -> list[tuple[str, list[str]]]:
     started = c.get("trends", {}).get("started")
     if not started or not years:
@@ -98,13 +111,23 @@ def trend_line(c: dict, typ: dict | None, years: list[int], rules: dict) -> list
         return [(f"{plural(sum(started), 'trial')} started here from {years[0]} to {years[-1]}. A trend needs at least {rules['min_trials']} in the first three years.", ["ctgov"])]
     amount, than = change(trend(started))
     text = f"{plural(started[-1], 'trial')} started here in {years[-1]}. {amount[0].upper() + amount[1:]} started from {years[-3]} to {years[-1]} {than} from {years[0]} to {years[2]}."
+    if not clear(started) and abs(trend(started) - 1) >= 0.05:
+        text += " With this few trials, chance alone could explain that difference."
     if ref := usual(typ, c, "trend"):
         text += f" For the typical country {ref[1]} the same comparison gives {change(ref[0])[0]}."
     return [(text, ["ctgov"])]
 
 
-def standouts(trials: dict, avg: dict, rules: dict) -> list[dict]:
-    """Areas and modalities whose share of a country's trials is well above the average share."""
+def peer_shares(typ: dict | None, c: dict) -> tuple[dict, str]:
+    """The typical country's share of each area and modality, in the region where enough countries have shares, otherwise worldwide."""
+    for name, words in ((c.get("region"), "in this region"), ("", "worldwide")):
+        if name is not None and (found := (typ or {}).get(name, {}).get("shares")):
+            return found, words
+    return {}, ""
+
+
+def standouts(trials: dict, avg: dict, rules: dict, peers: dict | None = None) -> list[dict]:
+    """Areas and modalities whose share of a country's trials is well above both the average share and the typical country's."""
     out = []
     if trials["total"] < rules["min_trials"]:
         return out
@@ -112,7 +135,7 @@ def standouts(trials: dict, avg: dict, rules: dict) -> list[dict]:
         for key, n in trials[group].items():
             usual = avg[group].get(key)
             times = n / trials["total"] / usual if usual else 0
-            if n >= rules["standout_trials"] and times >= rules["standout_times"]:
+            if n >= rules["standout_trials"] and times >= rules["standout_times"] and n / trials["total"] >= rules["standout_times"] * (peers or {}).get(f"{group}/{key}", 0):
                 out.append({"group": group, "key": key, "trials": n, "share": n / trials["total"], "times": round(times, 1)})
     return sorted(out, key=lambda s: -s["times"])
 
@@ -195,21 +218,24 @@ def direction(c: dict, typ: dict | None, rules: dict, years: list[int]) -> dict:
     if sum(started[:3]) < rules["min_trials"]:
         return {"status": "thin", "headline": "Too few trials", "note": f"{plural(sum(started), 'trial')} started in ten years.", "lines": lines}
     signed = lambda r: "no change" if abs(r - 1) < 0.005 else f"{r - 1:+.0%}".replace("-", "\u2212")  # noqa: E731
-    return {"status": "ok", "headline": f"{signed(trend(started))} {'in' if abs(trend(started) - 1) < 0.005 else ''} trial starts".replace("  ", " "), "lines": lines,
-            "note": f"{years[-3]} to {years[-1]} against {years[0]} to {years[2]}." + (f" Typical country {ref[1]}: {signed(ref[0])}." if (ref := usual(typ, c, "trend")) else "")}
+    sure = clear(started)
+    return {"status": "ok", "headline": f"{signed(trend(started))} trial starts" if sure else "No clear change", "lines": lines,
+            "note": ("" if sure else f"{signed(trend(started)).capitalize()}, which chance could explain. ") + f"{years[-3]} to {years[-1]} against {years[0]} to {years[2]}." + (f" Typical country {ref[1]}: {signed(ref[0])}." if (ref := usual(typ, c, "trend")) else "")}
 
 
-def focus(c: dict, avg: dict, tax: dict, rules: dict) -> dict:
+def focus(c: dict, avg: dict, tax: dict, rules: dict, typ: dict | None = None) -> dict:
     t = c.get("trials") or {"total": 0}
     if t["total"] < rules["min_trials"]:
         text = f"Too few trials to say: this needs at least {rules['min_trials']}."
         return {"status": "thin" if t["total"] else "none", "headline": "Too few trials", "note": f"Needs at least {rules['min_trials']}.", "lines": [(text, ["ctgov"])]}
-    found = standouts(t, avg, rules)
+    peers, where = peer_shares(typ, c)
+    found = standouts(t, avg, rules, peers)
     if not found:
-        return {"status": "ok", "headline": "Broad mix", "note": "No area or modality is far above its usual share.", "lines": [
-            (f"No area or modality has {rules['standout_trials']} trials and {rules['standout_times']} times its usual share.", ["ctgov"])]}
+        return {"status": "ok", "headline": "Broad mix", "note": "No area or modality is far above what is usual.", "lines": [
+            (f"No area or modality has {rules['standout_trials']} trials and {rules['standout_times']} times its usual share, both worldwide and against the typical country{f' {where}' if where == 'in this region' else ''}.", ["ctgov"])]}
     name = lambda s: tax["areas" if s["group"] == "area" else "modalities"][s["key"]]["label"]  # noqa: E731
-    lines = [(f"{name(s)}: {s['trials']:,} trials, {pct(s['share'])} of those here against {pct(avg[s['group']][s['key']])} of all trials worldwide. That is {s['times']} times the usual share.", ["ctgov"]) for s in found]
+    against = lambda s: f" The typical country {where}: {pct(peers.get(f'{s["group"]}/{s["key"]}', 0))}." if where else ""  # noqa: E731
+    lines = [(f"{name(s)}: {s['trials']:,} trials, {pct(s['share'])} of those here against {pct(avg[s['group']][s['key']])} of all trials worldwide. That is {s['times']} times the usual share.{against(s)}", ["ctgov"]) for s in found]
     more = f" {len(found) - 1} more stand{'s' if len(found) == 2 else ''} out." if len(found) > 1 else ""
     return {"status": "ok", "headline": name(found[0]), "note": f"{found[0]['times']} times its usual share of trials worldwide.{more}", "lines": lines}
 
@@ -358,11 +384,11 @@ def certainty(c: dict, tax: dict) -> dict:
 def profile(c: dict, avg: dict, tax: dict, ema: dict | None = None, years: list[int] = (), typ: dict | None = None) -> dict:
     rules = tax["profile_rules"] | {"min_trials": tax["coverage_min_trials"]}
     answers = {
-        "regulator": regulator(c), "research": research(c, typ, rules), "focus": focus(c, avg, tax, rules),
+        "regulator": regulator(c), "research": research(c, typ, rules), "focus": focus(c, avg, tax, rules, typ),
         "trend": direction(c, typ, rules, years),
         "manufacturing": manufacturing(c, tax), "treatment": treatment(c, tax, ema), "certainty": certainty(c, tax),
     }
-    answers["focus"]["standouts"] = [f"{s['group']}/{s['key']}" for s in standouts(c["trials"], avg, rules)] if c.get("trials") else []
+    answers["focus"]["standouts"] = [f"{s['group']}/{s['key']}" for s in standouts(c["trials"], avg, rules, peer_shares(typ, c)[0])] if c.get("trials") else []
     return {q: a | {"lines": [{"text": text, "sources": s} for text, s in a["lines"]]} for q, a in answers.items()}
 
 
