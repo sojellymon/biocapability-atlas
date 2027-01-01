@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "CHN": {
+   "band": [
+    4,
+    4
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 15,
+      "sites": 1137,
+      "step": 4
+     },
+     {
+      "modalities": 16,
+      "sites": 1137,
+      "step": 4
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
