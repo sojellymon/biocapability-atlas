@@ -33,6 +33,7 @@ UNCLEAR = {
     "pharmvestnik", "phnom_penh_post", "times_of_oman", "vientiane_times",
     "bidc_batch", "hkpc", "kedrion", "parp_pol", "oecd_health",
     "jamaica_observer", "tt_parliament",
+    "pudong_gov", "qazinform", "rtvi",
     "ahora_eg", "eswatini_moh", "frontpage_africa", "la_nation_dj", "mcspa", "moh_mauritius", "ndjoni_sango", "o_democrata_gb",
     "togo_post",
     "eleven_myanmar", "nbc_png", "pun_hlaing", "the_national_png", "who_timorleste",

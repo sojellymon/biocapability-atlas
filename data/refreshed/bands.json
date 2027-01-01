@@ -1536,7 +1536,7 @@
    }
   },
   "KAZ": {
-   "band": 1,
+   "band": 2,
    "themes": {
     "health": {
      "step": 4,
@@ -1545,7 +1545,7 @@
     "manufacturing": {
      "modalities": 2,
      "sites": 0,
-     "step": 1
+     "step": 2
     },
     "regulator": {
      "step": 3
@@ -3308,6 +3308,16 @@
   }
  },
  "moves": [
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "stronger manufacturing records"
+   ],
+   "from": 1,
+   "iso3": "KAZ",
+   "kind": "evidence",
+   "to": 2
+  },
   {
    "date": "2027-01-01",
    "figures": [
