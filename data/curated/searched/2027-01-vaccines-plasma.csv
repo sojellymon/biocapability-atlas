@@ -1,0 +1,7 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+IDN,modality,plasma,commercial_ds,2027-01-01,"Web search in Indonesian and English, which found contract manufacture in South Korea and a plant not yet in production; OpenAlex paper search"
+IDN,modality,plasma,commercial_dp,2027-01-01,"Web search in Indonesian and English, which found contract manufacture in South Korea and a plant not yet in production; OpenAlex paper search"
+NAM,modality,plasma,commercial_ds,2027-01-01,"WHO blood safety report 2025 (June 2026), which describes plasma exported to South Africa for processing but codes it as processed in the country"
+NAM,modality,plasma,commercial_dp,2027-01-01,"WHO blood safety report 2025 (June 2026), which describes plasma exported to South Africa for processing but codes it as processed in the country"
+PRY,modality,plasma,commercial_dp,2027-01-01,"Rev Peru Med Exp Salud Publica 2026;43(3):390, which reports plasma sent to Argentina for processing; WHO blood safety report 2025 (June 2026)"
+URY,modality,plasma,commercial_dp,2027-01-01,"Rev Peru Med Exp Salud Publica 2026;43(3):390, which reports plasma sent to Argentina for processing; WHO blood safety report 2025 (June 2026)"
