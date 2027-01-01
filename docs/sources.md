@@ -50,6 +50,7 @@
 | WHO NCD Country Capacity Survey | That a government reported a medicine or service as generally available in the public sector, in the survey year | Quality, reach, private provision, or that a "No" means absent |
 | WHO routine statistics (GHO) | That vaccination, treatment for HIV, tuberculosis, malaria or hepatitis, or skilled care at birth was given in the country in the year stated | Quality, reach beyond the figure shown, or access for any one patient. Vaccination figures are WHO and UNICEF estimates; the rest are country reports or national figures WHO compiled |
 | Eurostat operations | That an operation was done in a European country in the year stated, and how many | Waiting times, quality or reach; the disease, which is inferred from the operation. UK figures are not included |
+| OECD health statistics | That a group of medicines was used, or an operation done, in the country in the year stated | Who got them, waiting times or quality; the disease, which is inferred; which products. Operations are left out where Eurostat has the same national return |
 | COFEPRIS factory licence list (Mexico) | Licensed medicine lines in Mexico at the list's date | Which steps a line covers, or current output |
 | Development bank, CHAI and South Centre reports | That a country has local medicine or vaccine makers, as reported | Products, stage or scale unless the summary says so |
 | Transplant activity survey (LABMT, 12 countries) | Blood stem cell transplants done in 2022 | Use for blood cancers alone, or access since |

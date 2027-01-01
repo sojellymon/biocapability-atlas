@@ -19,6 +19,7 @@ import download  # noqa: E402
 import ema  # noqa: E402
 import ema_sites  # noqa: E402
 import eurostat  # noqa: E402
+import oecd  # noqa: E402
 import fda_approvals  # noqa: E402
 import fda_biologics  # noqa: E402
 import fda_labels  # noqa: E402
@@ -804,6 +805,33 @@ class Eurostat(unittest.TestCase):
                          [("ophth", "deliverable", "proxy", "2024-12-31"), ("maternal", "deliverable", "proxy", "2024-12-31")])
         self.assertIn("1,234", found[0]["summary"])
         self.assertIn("geo=EL", found[0]["record_url"])
+
+
+class Oecd(unittest.TestCase):
+    @staticmethod
+    def row(place, code, year, value, mode="_T", unit="PRC", status=""):
+        return {"REF_AREA": place, "MEDICAL_PROCEDURE": code, "TIME_PERIOD": year, "OBS_VALUE": value, "MODE_PROVISION": mode, "UNIT_MEASURE": unit, "OBS_STATUS": status}
+
+    def test_latest_total_wins_and_inpatients_fill_in(self):
+        table = [self.row("GBR", "CM361", "2023", "5"), self.row("GBR", "CM361", "2024", "4", "HBEDT", "CS"), self.row("GBR", "CM361", "2024", "6"),
+                 self.row("USA", "CM361", "2024", "7", "HBEDT", "CS"), self.row("CHL", "CM361", "2024", "0"), self.row("OECD", "CM361", "2024", "9")]
+        for order in (table, table[::-1]):
+            got, strange = oecd.tally("operations", order, {"GBR", "USA", "CHL"})
+            self.assertEqual(got, {"GBR": {"CM361": {"value": 6, "year": 2024}}, "USA": {"CM361": {"value": 7, "year": 2024, "inpatients": True}}})
+            self.assertEqual(strange, {"OECD"})
+
+    def test_figures_in_thousands_are_refused(self):
+        with self.assertRaises(SystemExit):
+            oecd.tally("operations", [self.row("GBR", "CM361", "2024", "5") | {"UNIT_MULT": "3"}], {"GBR"})
+
+    def test_records_and_the_overlap_with_eurostat(self):
+        figures = {"medicines": {"A10": {"value": 104.6, "year": 2024, "differs": True}}, "operations": {"CM361": {"value": 13764, "year": 2024, "inpatients": True}}}
+        found = build.oecd_evidence({"source_id": "oecd_health", "countries": {"GBR": figures, "DEU": figures}}, {"DEU"})
+        self.assertEqual([(r["iso3"], r["item"], r["axis"], r["evidence_class"], r["record_date"]) for r in found],
+                         [("GBR", "metabolic", "available", "proxy", "2024-12-31"), ("GBR", "cardio", "deliverable", "proxy", "2024-12-31"), ("DEU", "metabolic", "available", "proxy", "2024-12-31")])
+        self.assertIn("104.6 daily doses", found[0]["summary"])
+        self.assertIn("counts them differently", found[0]["summary"])
+        self.assertIn("13,764, hospital inpatients only", found[1]["summary"])
 
 
 class Uhc(unittest.TestCase):

@@ -51,6 +51,9 @@ jobs:
       - id: eurostat
         continue-on-error: true
         run: python pipelines/eurostat.py
+      - id: oecd
+        continue-on-error: true
+        run: python pipelines/oecd.py
       - id: fda_labels
         continue-on-error: true
         run: python pipelines/fda_labels.py
