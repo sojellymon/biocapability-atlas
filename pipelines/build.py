@@ -14,6 +14,7 @@ from collections.abc import Iterator
 from datetime import date
 from urllib.parse import urlencode
 
+import anvisa_gmp
 import companies
 import download
 import ema_sites
@@ -88,6 +89,8 @@ def scans() -> dict[str, list[str]]:
         out[f"modality/{item}/commercial_ds"].append("ema_sites")
     for key in ("vaccine/commercial_dp", "sm_api/commercial_ds", "peptide/commercial_ds", "peptide/commercial_dp", "sm_dp/commercial_dp", "fillfinish/commercial_dp"):
         out[f"modality/{key}"].append("who_pq")
+    for key in ("sm_api/commercial_ds", "sm_dp/commercial_dp", "fillfinish/commercial_dp", "radio/commercial_dp"):
+        out[f"modality/{key}"].append("anvisa_gmp")
     return dict(sorted(out.items()))
 
 
@@ -286,6 +289,45 @@ def ema_site_evidence(snap: dict) -> list[dict]:
     } for iso3, items in snap["countries"].items() for item, n in items.items()]
 
 
+ANVISA_WORDS = {
+    "sm_api": "chemical active ingredients", "sm_dp": "non-sterile medicines", "fillfinish": "sterile medicines", "radio": "radiopharmaceuticals",
+}
+
+
+def anvisa_evidence(snap: dict, today: date) -> list[dict]:
+    """Official manufacturing records from Brazil's GMP certificates in date at the build, as counts of companies per country."""
+    held: dict[tuple, set[str]] = defaultdict(set)
+    for name, iso3, item, axis, _, until in snap["certificates"]:
+        if date.fromisoformat(until) >= today:
+            held[iso3, item, axis].add(companies.fold(companies.tidy(name)))
+    return [{
+        "iso3": iso3, "dimension": "modality", "item": item, "axis": axis, "evidence_class": "official",
+        # The finished-medicine file stopped gaining certificates, so its records carry the date it was last current.
+        "source_id": snap["source_id"], "record_url": anvisa_gmp.FOLDER, "record_date": snap["data_as_of"] if axis == "commercial_ds" else anvisa_gmp.FINISHED_UNTIL, "reviewed_on": "",
+        "summary": f"{len(names)} {'companies have' if len(names) != 1 else 'company has'} a plant here with a GMP certificate from Anvisa, Brazil's regulator, for {ANVISA_WORDS[item]}. "
+                   "It does not show current output, and plants that do not supply Brazil are not listed.",
+    } for (iso3, item, axis), names in sorted(held.items())]
+
+
+def who_api_site_evidence(makers: dict, lists: dict) -> list[dict]:
+    """Official drug-substance records from WHO's medicine pages, which name the API sites of each finished product.
+
+    Only for entries that WHO's own API list does not already fill, so a maker is not recorded twice.
+    """
+    held: dict[tuple, set[str]] = defaultdict(set)
+    for p in makers["products"].values():
+        for step, name, iso3 in p["sites"]:
+            item = p["items"].get(step)
+            if p["kind"] != "fpp" or step != "commercial_ds" or companies.NOT_THE_MAKER.search(name) or f"api/{item}/{step}" in lists["countries"].get(iso3, {}):
+                continue
+            held[iso3, item].add(companies.fold(companies.tidy(name)))
+    return [{
+        "iso3": iso3, "dimension": "modality", "item": item, "axis": "commercial_ds", "evidence_class": "official",
+        "source_id": makers["source_id"], "record_url": PQ_PAGE + "medicines/prequalified/finished-pharmaceutical-products", "record_date": makers["data_as_of"], "reviewed_on": "",
+        "summary": f"WHO's pages for prequalified medicines name {len(names)} active-ingredient manufacturer{'s' * (len(names) != 1)} with a site here.",
+    } for (iso3, item), names in sorted(held.items())]
+
+
 # Two readings of the same US labels are one source when counting agreement.
 SAME_ORIGIN = {"dailymed": "us labels", "openfda_labels": "us labels"}
 
@@ -453,6 +495,10 @@ def build(today: date) -> dict:
             evidence = evidence + to_evidence(snapshots[name])
     if refreshed["us_labels"]:
         evidence = evidence + us_label_evidence(refreshed["us_labels"])
+    if refreshed["anvisa_gmp"]:
+        evidence = evidence + anvisa_evidence(refreshed["anvisa_gmp"], today)
+    if (path := REFRESHED / "who_makers.json").exists() and "who_pq" in snapshots:
+        evidence = evidence + who_api_site_evidence(json.loads(path.read_text(encoding="utf-8")), snapshots["who_pq"])
     if refreshed["fda_approvals"]:
         evidence = evidence + fda_approval_evidence(refreshed["fda_approvals"])
     evidence = evidence + fda_biologic_evidence(refreshed["fda_vaccines"], refreshed["fda_cgt"])
