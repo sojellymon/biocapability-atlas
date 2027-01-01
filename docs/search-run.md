@@ -25,7 +25,7 @@ No country gets more than three entries a run. An entry that was searched rests 
 4. Before adding a record, open it. Find the sentence that names the activity and places it in the country. Then read the finished row against that sentence once more. If you cannot open the record, do not add it.
 5. Put results in files of their own, named `YYYY-MM-DD-search.csv`, in `evidence/`, `searched/`, `sources/` and `changes/`.
 6. Give every line of the log an outcome.
-7. Run `python pipelines/bands.py`, the tests and the build. Commit, then run `python pipelines/check_run.py YYYY-MM-DD`.
+7. Run `python pipelines/bands.py YYYY-MM-DD-search`, the tests and the build. Commit, then run `python pipelines/check_run.py YYYY-MM-DD`.
 8. Open one pull request. For each record, quote the sentence it rests on. List new sources with the phrase that allows their use. List separately every source that states no reuse terms, as `check_run.py` prints them, and repeat that list in the weekly report.
 
 ## Outcomes

@@ -1,17 +1,22 @@
 """Keep a log of Overview bands that move, with the cause read off the figures behind them.
 
-Compares today's bands with the last ones saved in data/refreshed/bands.json. The monthly refresh runs it before the build,
-so the site can say whether a move came from new evidence, newer figures or a change of rule.
+A pull request writes what it changed to a file of its own in data/refreshed/band_moves/, so two never edit the same lines:
+    python pipelines/bands.py 2027-01-saudi-reports
+The monthly refresh alone writes data/refreshed/bands.json. It folds those files in (--fold) before it reads any source and again
+after, so the site can say whether a move came from new evidence, newer figures or a change of rule.
 """
 from __future__ import annotations
 
 import hashlib
 import json
+import re
+import sys
 from datetime import date
+from pathlib import Path
 
 from common import REFRESHED, taxonomy
 
-PATH = REFRESHED / "bands.json"
+PATH, FOLDER = REFRESHED / "bands.json", REFRESHED / "band_moves"
 KEEP = 24  # months of moves kept
 WORDS = {"trials": "open trials", "articles": "articles on the modalities tracked", "modalities": "modalities with a manufacturing record",
          "sites": "US-registered sites", "value": "WHO health service index"}
@@ -64,15 +69,77 @@ def recent(moves: list[dict], today: date) -> list[dict]:
     return [m for m in moves if m["date"] >= first]
 
 
+def difference(old: dict, new: dict) -> dict:
+    """What changed in one country, with the value it changed from: {"band": [1, 2], "themes": {"manufacturing": [{...}, {...}]}}."""
+    a, b = old["themes"], new["themes"]
+    return {"band": [old["band"], new["band"]], "themes": {t: [a.get(t), b.get(t)] for t in sorted(a | b) if a.get(t) != b.get(t)}}
+
+
+def fits(at: dict | None, d: dict) -> bool:
+    return at is not None and at["band"] == d["band"][0] and all(at["themes"].get(t) == old for t, (old, _) in d["themes"].items())
+
+
+def replay(saved: dict, files: list[dict]) -> dict:
+    """The saved state with each pull request's changes on top.
+
+    A change applies only where the country still stands as that pull request found it, whatever order the files are in. Where two
+    changed the same country side by side, the second is left out, and the next run logs what is still missing from the real figures.
+    """
+    countries, moves, rules = dict(saved["countries"]), list(saved["moves"]), saved["rules"]
+    for f in files:
+        rules = f.get("rules", rules)
+    waiting = [(f, iso3) for f in files for iso3 in f["countries"]]
+    while ready := next((x for x in waiting if fits(countries.get(x[1]), x[0]["countries"][x[1]])), None):
+        waiting.remove(ready)
+        f, iso3 = ready
+        d = f["countries"][iso3]
+        themes = countries[iso3]["themes"] | {t: new for t, (_, new) in d["themes"].items()}
+        countries[iso3] = {"band": d["band"][1], "themes": {t: x for t, x in themes.items() if x is not None}}
+        moves = [m for m in f["moves"] if m["iso3"] == iso3] + moves
+    return {"rules": rules, "countries": countries, "moves": sorted(moves, key=lambda m: m["date"], reverse=True)}
+
+
+def load(path: Path = PATH, folder: Path = FOLDER, but: str = "") -> dict:
+    """The last state and the moves, newest first. `but` leaves out one pull request's own file."""
+    saved = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"rules": "", "countries": {}, "moves": []}
+    return replay(saved, [json.loads(f.read_text(encoding="utf-8")) for f in sorted(folder.glob("*.json")) if f.stem != but])
+
+
+def record(saved: dict, now: dict[str, dict], mark: str, today: date) -> dict:
+    """One pull request's file: its moves, and every country whose figures it changed. Empty when it changed nothing."""
+    changed = {iso3: difference(old, new) for iso3, new in sorted(now.items()) if (old := saved["countries"].get(iso3)) and old != new}
+    if not changed and mark == saved["rules"]:
+        return {}
+    return {"moves": compare(saved, now, mark, today), "countries": changed} | ({"rules": mark} if mark != saved["rules"] else {})
+
+
+def write(path: Path, data: dict) -> None:
+    path.parent.mkdir(exist_ok=True)
+    path.write_text(json.dumps(data, indent=1, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
 def main() -> None:
-    import build  # here, because build reads the file this writes
-    today, tax = date.today(), taxonomy()
+    import build  # here, because build reads the files this writes
+    if len(sys.argv) != 2 or not (sys.argv[1] == "--fold" or re.fullmatch(r"[a-z0-9][a-z0-9-]*", sys.argv[1])):
+        raise SystemExit("In a pull request: python pipelines/bands.py NAME, such as 2027-01-saudi-reports. Only the monthly refresh uses --fold.")
+    name, today, tax = sys.argv[1], date.today(), taxonomy()
+    fold = name == "--fold"
     now = {iso3: state(c) for iso3, c in build.build(today)["countries"].items()}
-    saved = json.loads(PATH.read_text(encoding="utf-8")) if PATH.exists() else {"rules": rules_mark(tax), "countries": {}, "moves": []}
-    moves = compare(saved, now, rules_mark(tax), today)
-    PATH.write_text(json.dumps({"rules": rules_mark(tax), "saved": today.isoformat(), "countries": now, "moves": recent(moves + saved["moves"], today)},
-                               indent=1, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"bands.json: {len(moves)} moved")
+    mark, saved = rules_mark(tax), load(but="" if fold else name)
+    if fold:
+        moves = compare(saved, now, mark, today)
+        write(PATH, {"rules": mark, "saved": today.isoformat(), "countries": now, "moves": recent(moves + saved["moves"], today)})
+        for f in FOLDER.glob("*.json"):
+            f.unlink()
+        print(f"bands.json: {len(moves)} moved")
+        return
+    mine, path = record(saved, now, mark, today), FOLDER / f"{name}.json"
+    if mine:
+        write(path, mine)
+        print(f"{path.name}: {len(mine['moves'])} moved, {len(mine['countries'])} changed")
+    else:
+        path.unlink(missing_ok=True)
+        print("Nothing changed, so there is no file to add")
 
 
 if __name__ == "__main__":
