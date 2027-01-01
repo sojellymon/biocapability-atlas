@@ -1,3 +1,4 @@
+import { STAGES } from './records.js';
 import { day, esc } from './text.js';
 import { WAYS, WIDTHS } from './trade.js';
 
@@ -77,7 +78,7 @@ function evidence(atlas) {
           bin: (c) => bins[tier(c)], order: (c) => ['NA', 'T0', 'T3', 'T2', 'T1'].indexOf(tier(c)),
           text: (c) => `${tiers[tier(c)].label}${axis === 'any' && best(c).length ? ` (${best(c).map((k) => axes[k.split('/')[2]]).join(', ')})` : ''}${c.cells?.[mine[0]]?.shared ? ', EU-wide approval' : ''}`,
           legend: Object.keys(bins).map((t) => [bins[t], tiers[t].label]),
-          note: `${axis === 'any' ? 'Shows the highest tier across the clinical and commercial stages. ' : ''}Tiers come from the type, age and number of records. Open a country to read them.${shared ? ' The 30 EU and EEA countries share one approval system, so they show the same result. US approvals come from FDA. Other regulators are mostly not covered yet.' : ''}`,
+          note: `${dim === 'modality' ? `${STAGES} ` : ''}${axis === 'any' ? 'Shows the highest tier across the clinical and commercial stages. ' : ''}Tiers come from the type, age and number of records. Open a country to read them.${shared ? ' The 30 EU and EEA countries share one approval system, so they show the same result. US approvals come from FDA. Other regulators are mostly not covered yet.' : ''}`,
         };
       });
     }));

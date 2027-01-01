@@ -1,4 +1,5 @@
 // How the atlas works, in plain words. Numbers come from the data file, so this page cannot drift from the rules.
+import { STAGES } from './records.js';
 import { day, DOWNLOAD, esc, moveText, reportLink } from './text.js';
 
 const table = (heads, rows) => `<div class="scroll"><table><thead><tr>${heads.map((h) => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(([first, ...rest]) => `<tr><th scope="row">${first}</th>${rest.map((x) => `<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
@@ -54,6 +55,7 @@ export function renderMethods(el, atlas, onBack) {
     <h3>How evidence is graded</h3>
     <p>Each entry is one country, one modality or disease area, and one stage or question. Its grade is worked out from the records behind it.</p>
     ${table(['Grade', 'Meaning'], Object.values(tax.tiers).map((t) => [esc(t.label), `${esc(t.meaning)}.`]))}
+    <p>${STAGES}</p>
     <p>“Not assessed” and “No public evidence” are different. The first means there is no record and no search by hand is logged, though an automatic scan may have looked and found nothing. The second means a search by hand found nothing, which is not proof of absence.</p>
     ${shelf ? table(['Kind of record', 'What counts', 'Shelf life'], Object.entries(names).filter(([k]) => shelf[k]).map(([k, [n, what]]) => [n, `${what}.`, `${shelf[k]} months`])) : ''}
     <p>Most records have not been checked by a person. Where one has, the record says so.</p>
