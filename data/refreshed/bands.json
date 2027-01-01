@@ -20,7 +20,7 @@
     "manufacturing": {
      "modalities": 2,
      "sites": 0,
-     "step": 1
+     "step": 2
     }
    }
   },
@@ -1652,7 +1652,7 @@
      "value": 74
     },
     "manufacturing": {
-     "modalities": 1,
+     "modalities": 2,
      "sites": 0,
      "step": 1
     },
@@ -2455,7 +2455,7 @@
     "manufacturing": {
      "modalities": 2,
      "sites": 1,
-     "step": 1
+     "step": 2
     },
     "research": {
      "articles": 37,
@@ -3412,9 +3412,9 @@
      "value": 74
     },
     "manufacturing": {
-     "modalities": 4,
+     "modalities": 5,
      "sites": 9,
-     "step": 2
+     "step": 3
     },
     "regulator": {
      "step": 3
