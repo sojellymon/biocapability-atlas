@@ -256,6 +256,29 @@ def manufacturing(c: dict, tax: dict) -> dict:
     return {"status": "ok" if items or sites else "none", "headline": headline, "note": note, "lines": lines}
 
 
+def access_parts(c: dict, tax: dict, ema: dict | None, cells: dict, current: dict) -> list[dict]:
+    """Approved, available and deliverable, each on its own. What was never collected says so, so it cannot read as a low count."""
+    out, of = [], len(tax["areas"])
+    for axis, label in tax["treatment_axes"].items():
+        mine = {k: x for k, x in cells.items() if k.startswith("treatment/") and k.endswith(f"/{axis}")}
+        now, held = sum(k in current for k in mine), sum(bool(x["evidence"]) for x in mine.values())
+        home, us = c.get("approvals"), c.get("fda_approvals")
+        if axis == "approved" and (home or us):
+            short, text = "national list", f"{(home or us)['total']:,} medicines listed by {home['regulator'] if home else 'FDA'}"
+        elif axis == "approved" and ema:
+            short, text = "EU-wide list", f"{ema['total']:,} medicines on EMA’s EU-wide list"
+        elif now:
+            short, text = f"{now} of {of} areas", f"Current records in {now} of {of} disease areas" + (f", older ones in {held - now} more" if held > now else "")
+        elif held:
+            short, text = "older records", f"Older records only, in {held} of {of} disease areas"
+        elif mine:
+            short, text = "searched, none found", "Searched, no public evidence found"
+        else:
+            short, text = "not collected", "No approval list collected for this country yet" if axis == "approved" else "Not assessed yet"
+        out.append({"label": label, "short": short, "text": text})
+    return out
+
+
 def treatment(c: dict, tax: dict, ema: dict | None) -> dict:
     cells = own(c)
     lines, items = by_tier(cells, tax, "treatment"), covered(cells, "treatment")
@@ -265,18 +288,13 @@ def treatment(c: dict, tax: dict, ema: dict | None) -> dict:
     aged = [e for k, x in cells.items() if k.startswith("treatment/") and k.split("/")[1] in old for e in x["evidence"]]
     survey = [e["record_date"][:4] for e in aged if e["source_id"] == "who_ncd"]
     mostly = f"{'from' if len(survey) == len(aged) else 'including'} WHO's {min(survey)} survey of governments" if survey else "undated or past their shelf life"
-    counts = [(label.lower(), len({k for k, x in current.items() if k.startswith("treatment/") and k.endswith(f"/{axis}")})) for axis, label in tax["treatment_axes"].items()]
-    note = ", ".join(f"{label} in {n}" for label, n in counts if n)
-    note = f"{note[0].upper()}{note[1:]}." if note else ""
     if items:
         said = f"Current records cover {len(fresh)} of {len(tax['areas'])} disease areas."
         if old:
             said += f" {len(old)} more {'rests' if len(old) == 1 else 'rest'} only on older records, {mostly}. Treat those as a picture of that time, not of today."
-            note = f"{note} {len(old)} more on older records only.".strip() if fresh else f"{len(old)} of {len(tax['areas'])} disease areas, {mostly}."
         lines.insert(0, (said, sorted({e["source_id"] for k, x in cells.items() if k.startswith("treatment/") for e in x["evidence"]})))
     if ema:
         lines.append((f"Approved, EU-wide: EMA lists {ema['total']:,} centrally authorised medicines, valid in all 30 EU and EEA countries. This says nothing about local availability.", ["ema_medicines"]))
-        note = f"{note} EU-wide approvals too.".strip() if items else "Shared by 30 countries; nothing local yet."
     if us := c.get("fda_approvals"):
         lines.append((f"Approved in the US: FDA lists {us['total']:,} prescription medicines, counting each active ingredient or combination once. {us['placed']:,} have a label that mentions one of these disease areas. "
                       "This says nothing about availability.", ["openfda_approvals"]))
@@ -295,8 +313,11 @@ def treatment(c: dict, tax: dict, ema: dict | None) -> dict:
         lines.append(("No treatment record here yet. Anything not listed as searched has not been assessed.", []))
     if c.get("uhc"):
         lines.append((f"Context: WHO's service coverage index is {c['uhc']['value']} out of 100 ({c['uhc']['year']}).", ["who_uhc"]))
-    headline = f"Current evidence for {len(fresh)} of {len(tax['areas'])} disease areas" if fresh else ("EU-wide approvals; older local evidence" if ema else "Older evidence only") if items else "EU-wide approvals only" if ema else "No record yet"
-    return {"status": "ok" if fresh or (ema and not items) else "thin" if items else "none", "current": len(fresh), "older": len(old), "headline": headline, "note": note or "A gap in this site, not a finding.", "lines": lines}
+    parts = access_parts(c, tax, ema, cells, current)
+    # No single count: it mostly showed which approval lists this site had loaded.
+    headline = "; ".join(f"{p['label'] if i == 0 else p['label'].lower()}: {p['short']}" for i, p in enumerate(parts)) if items or ema else "No record yet"
+    return {"status": "ok" if fresh or (ema and not items) else "thin" if items else "none", "parts": parts if items or ema else [], "headline": headline,
+            "note": "What this site holds, not how much patients can get." if items or ema else "A gap in this site, not a finding.", "lines": lines}
 
 
 def certainty(c: dict, tax: dict) -> dict:

@@ -200,14 +200,20 @@ class Profile(unittest.TestCase):
         old = ev("proxy", "who_ncd", "2021-12-31") | {"lapsed": True}
         cells = {"treatment/cardio/available": {"tier": "T3", "evidence": [old]}}
         got = insight.treatment(country(cells=cells), self.TAX, None)
-        self.assertEqual((got["status"], got["headline"], got["current"], got["older"]), ("thin", "Older evidence only", 0, 1))
-        self.assertIn("2021 survey", got["note"])
-        self.assertEqual(insight.treatment(country(cells=cells), self.TAX, {"total": 5})["headline"], "EU-wide approvals; older local evidence")
+        self.assertEqual((got["status"], got["headline"]), ("thin", "Approved: not collected; available: older records; deliverable: not collected"))
+        self.assertIn("2021 survey", got["lines"][0][0])
+        self.assertIn("Approved: EU-wide list; available: older records", insight.treatment(country(cells=cells), self.TAX, {"total": 5})["headline"])
         cells["treatment/infect/available"] = {"tier": "T3", "evidence": [ev("proxy") | {"lapsed": False}]}
         cells["treatment/renal/available"] = {"tier": "T3", "evidence": [ev("proxy", when="") | {"lapsed": False}]}
         got = insight.treatment(country(cells=cells), self.TAX, None)
-        self.assertEqual((got["current"], got["older"]), (1, 2), "an undated record is not current")
-        self.assertIn("Current evidence for 1 of", got["headline"])
+        self.assertEqual(got["parts"][1]["text"], "Current records in 1 of 14 disease areas, older ones in 2 more", "an undated record is not current")
+
+    def test_an_approval_list_never_counts_towards_access(self):
+        listed = {"total": 900, "placed": 800, "regulator": "Agency", "source_id": "x"}
+        cells = {f"treatment/{a}/approved": {"tier": "T1", "evidence": [ev() | {"lapsed": False}]} for a in self.TAX["areas"]}
+        got = insight.treatment(country(cells=cells, approvals=listed), self.TAX, None)
+        self.assertEqual([p["text"] for p in got["parts"]], ["900 medicines listed by Agency", "Not assessed yet", "Not assessed yet"])
+        self.assertNotIn("14", got["headline"])
 
     def test_the_transitional_list_is_a_label_of_its_own(self):
         c = {"name": "Z", "regulatory": [], "transitional": {"authority": "Agency", "source_id": "who_twla"}}

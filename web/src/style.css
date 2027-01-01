@@ -136,6 +136,9 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
 .fact.ok strong { color: var(--green); }
 .fact.none strong, .fact.thin strong { color: var(--muted); font-weight: 700; font-size: 16px; }
 .fact span { display: block; font-size: 15px; }
+#panel ul.parts, #page ul.parts { list-style: none; margin: 0 0 4px; padding: 0; }
+#panel .parts li, #page .parts li { max-width: none; margin: 0; padding: 1px 0; }
+.parts em { display: block; color: var(--green); font-style: normal; font-weight: 700; }
 .fact small { color: var(--muted); font-size: 12px; }
 #panel .actions { margin: 14px 0; }
 #page .headline { font-size: 28px; line-height: 1.2; font-weight: 700; margin: 4px 0; }
