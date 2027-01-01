@@ -125,22 +125,30 @@ def anvisa_records(snap: dict) -> Iterator[tuple]:
         yield iso3, name, item, step, "official", snap["source_id"], (f"GMP certificate {number}, valid to {day.day} {day:%b %Y}", FOLDER)
 
 
-def by_country(records: Iterable[tuple], names: Names) -> dict[str, list[dict]]:
-    """Companies per country, in alphabetical order, each with what records say it makes."""
+def spellings(firms: Iterable[str], names: Names) -> dict[str, str]:
+    """The name to show for each printed one. Names that do not read as a company are left out.
+
+    Where records spell one company several ways, the commonest spelling wins; on a tie, the one with fewer capitals."""
     spelt: dict[str, Counter] = defaultdict(Counter)
+    keys = {}
+    for name in firms:
+        company = names.company(name) or ""
+        if re.search(r"[^\W\d_]{2}", company):
+            keys[name] = fold(company).replace("pharmaceuticals", "pharmaceutical").replace("solutions", "solution")
+            spelt[keys[name]][company] += 1
+    shown = {k: min(c, key=lambda s: (-c[s], sum(x.isupper() for x in s), s)) for k, c in spelt.items()}
+    return {name: shown[key] for name, key in keys.items()}
+
+
+def by_country(records: Iterable[tuple], shown: dict[str, str]) -> dict[str, list[dict]]:
+    """Companies per country, in alphabetical order, each with what records say it makes."""
     held: dict[tuple, dict[tuple, dict]] = defaultdict(lambda: defaultdict(dict))
     for iso3, name, item, step, cls, source, product in records:
-        company = names.company(name) or ""
-        if not re.search(r"[^\W\d_]{2}", company):
-            continue
-        key = fold(company).replace("pharmaceuticals", "pharmaceutical").replace("solutions", "solution")
-        spelt[key][company] += 1
-        held[iso3, key][item, step, cls, source].setdefault(*product)
-    # The commonest spelling; on a tie, the one with fewer capitals.
-    shown = {k: min(c, key=lambda s: (-c[s], sum(x.isupper() for x in s), s)) for k, c in spelt.items()}
+        if name in shown:
+            held[iso3, shown[name]][item, step, cls, source].setdefault(*product)
     out: dict[str, list[dict]] = defaultdict(list)
-    for (iso3, key), makes in sorted(held.items()):
-        out[iso3].append({"name": shown[key], "makes": [
+    for (iso3, company), makes in sorted(held.items(), key=lambda kv: (kv[0][0], fold(kv[0][1]))):
+        out[iso3].append({"name": company, "makes": [
             {"item": item, "axis": step, "evidence_class": cls, "source_id": source, "products": len(found), "examples": [[p, found[p]] for p in sorted(found, key=lambda p: (len(p), p))[:EXAMPLES]]}
             for (item, step, cls, source), found in sorted(makes.items())]})
     return dict(out)

@@ -32,6 +32,12 @@ def tally(medicines: Iterable[dict]) -> dict:
     return {"total": total, "area": counts, "copies": copies}
 
 
+def products(medicines: Iterable[dict]) -> dict[str, list]:
+    """Name, common name and whether it is a biosimilar, by page name. Joins brands to ingredients on the medicine pages."""
+    return {m["medicine_url"].rpartition("/")[2]: [m["name_of_medicine"], m["international_non_proprietary_name_common_name"] or m["active_substance"], m["biosimilar"] == "Yes"]
+            for m in medicines if m["category"] == "Human" and m["medicine_status"] == "Authorised"}
+
+
 def main() -> None:
     report = get_json(URL)
     result = tally(report["data"])
@@ -40,6 +46,7 @@ def main() -> None:
         "data_as_of": report["meta"]["timestamp"][:10],
         "retrieved_at": now(),
         "countries": {iso3: result for iso3 in EEA} if result["total"] else {},
+        "products": products(report["data"]),
     }, size=lambda cs: sum(c["total"] for c in cs.values()))
 
 

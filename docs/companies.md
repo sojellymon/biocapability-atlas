@@ -72,3 +72,15 @@ Anvisa certifies plants in Brazil and plants abroad that supply Brazil. `anvisa_
 ## Company pages
 
 The build also writes `web/public/data/company/`, the same records arranged by company and split by first letter. Searching for a company colours the countries where records name it, and its page lists what each record names it for. Countries are in order of name, never ranked.
+
+## Medicine pages
+
+`pipelines/medicines.py` arranges the same records by medicine: for each one, the countries where a record names a maker of the active substance or of the finished medicine. It writes `web/public/data/medicine/`, split by first letter, and `index/medicines.json` for the search box. Searching for a medicine, or an EU brand of it, colours those countries.
+
+- Sources: EMA documents, WHO prequalification and US labels. Brazil's certificates and the licence lists name no medicine, so they are left out.
+- EMA documents print the brand. `ema.py` keeps each brand's common name, and whether it is a biosimilar, in `ema.json` every month.
+- A name is cut down to its ingredients: salts, strengths, forms and the four-letter US suffix for biologics go. Simple salts such as magnesium sulfate keep their whole name. Names join only when what is left is the same. Esters that act for longer, such as haloperidol decanoate, stay apart.
+- `data/curated/medicine_names.csv` joins different names for one medicine ("acetaminophen" and paracetamol). Kind `name` is shown and searchable. Kind `spelling` only joins a misprint or a form. Labels do contain misprints.
+- Vaccines, blood products and fluids are grouped by `GROUPS`, because their printed names are long descriptions. All influenza vaccines share a page.
+- One country on record is mostly a sign of few records. Never write "only made in".
+- None of this feeds a tier or a band.
