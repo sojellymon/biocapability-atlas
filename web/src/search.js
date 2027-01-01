@@ -8,6 +8,8 @@ const ALIASES = {
   COG: 'congo brazzaville', TLS: 'east timor', PSE: 'state of palestine', RUS: 'russian federation', VAT: 'holy see',
 };
 const plain = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+// The file that holds a company, by first letter. `shelf` in pipelines/build.py must agree.
+export const shelf = (name) => (/^[a-z]/.test(plain(name)) ? plain(name)[0].toUpperCase() : '0');
 const SHOWN = 6; // the most listed in one group
 
 // How many letters must change, counting two swapped neighbours as one. Gives up above `most`.

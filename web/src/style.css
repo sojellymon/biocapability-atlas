@@ -245,3 +245,9 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
 .makers th[scope=row] { width: 34%; }
 .capacity { padding-left: 18px; }
 .capacity li { margin-bottom: 8px; }
+#legend .places { max-height: 7.5em; overflow-y: auto; }
+#detail { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.places span { white-space: nowrap; }
+.made th[scope=row] { width: 34%; }
+.made th small { display: block; font-size: 13px; font-weight: 400; }
+#page h3 button.link { font: inherit; color: inherit; text-decoration-thickness: 1px; text-underline-offset: 4px; }
