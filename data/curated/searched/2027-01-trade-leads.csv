@@ -1,0 +1,4 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+HRV,modality,plasma,commercial_dp,2027-01-01,"Web search in Croatian and English, which found production only planned; the medicines regulator's licence pages"
+NZL,modality,plasma,commercial_dp,2027-01-01,"Web search in English, which found New Zealand plasma processed in Australia; OpenAlex paper search"
+SGP,modality,plasma,commercial_dp,2027-01-01,"Web search in English, which found contract manufacture in South Korea; OpenAlex paper search"
