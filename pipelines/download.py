@@ -23,7 +23,7 @@ UNCLEAR = {
     # Regulators, ministries, health services and other official or research bodies
     "cchen", "cgtc_gmp", "chai_rvmc", "cofepris", "eda_licensing", "equinet", "fda_ghana", "rwanda_fda", "hse_nccp", "moph_lbn", "nhse_cart",
     "nmrc_hematology", "ohri", "who_emro", "who_opt",
-    "akppm", "almbih", "amdm", "gov_uz", "tkm_gov", "ugd_eprints",
+    "akppm", "almbih", "cmf_tn", "vvkt", "amdm", "gov_uz", "tkm_gov", "ugd_eprints",
     "aben_bol", "minsa_pan",
     "bfa_sante", "unido", "waho", "who_afro",
     "dtu_hevesy", "pmda",
