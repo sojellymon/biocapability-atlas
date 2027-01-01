@@ -36,7 +36,7 @@ function bands({ taxonomy: tax, countries, band_moves }) {
       [esc(o.labels.health), `${o.weights.health}%`, `WHO’s service coverage index (steps from ${from(s.health)}). It covers health services in general, because records on treatment are still too uneven to compare`],
     ])}
     <ul>
-      <li>A country needs at least ${tax.coverage_min_trials} open trials, or ${o.started_trials} started in the last ten full years, and some manufacturing evidence. Trials started only let a country qualify: its step still rests on trials open now. Without both it shows as “Not enough evidence”, never as weak.</li>
+      <li>A country needs at least ${tax.coverage_min_trials} open trials, or ${o.started_trials} started in the last ten full years, and some manufacturing evidence. Trials started only let a country qualify: its step still rests on trials open now. In EU and EEA countries, open trials found only on the EU’s register count towards the ${tax.coverage_min_trials}, but never raise a step, because other regions have no such source. Without both it shows as “Not enough evidence”, never as weak.</li>
       ${o.per_million ? `<li>Counts favour large countries, so trials, articles and US-registered sites are also marked per million people (trials from ${from(o.per_million.trials)}; articles from ${from(o.per_million.articles)}; sites from ${from(o.per_million.sites)}). Where that is higher, the step rises halfway towards it. It never lowers a step. Small countries that join many international trials gain most, and Taiwan gains nothing because the World Bank gives no population for it.</li>
       <li>Some countries have been searched by hand more than others. The band is worked out again using only manufacturing records from sources read the same way each time, and regulators’ own records still in date. A regulator’s record counts however it was found. ${relies} of the ${banded} banded countries would change band. Their records are kept, because they are genuine. The automated sources have a slant of their own: they favour makers that supply the US or global health programmes.</li>` : '<li>The steps measure size, so large countries tend to sit higher.</li>'}
       <li><strong>Provisional bands.</strong> ${unsure} of the ${banded} bands are labelled provisional. The band would change without the extra searching, or the country has too few open trials and qualifies on trials started over ten years.</li>
@@ -102,6 +102,7 @@ export function renderMethods(el, atlas, onBack) {
 
     <h3>Known bias</h3>
     <ul>
+      <li>In the EU and EEA we also read the EU’s clinical trial register and count the open trials that ClinicalTrials.gov does not seem to list in that country. We look for shared numbers and matching titles, so a few duplicates may remain and a few separate trials may be dropped. The figure is shown on each country’s page and kept out of every other count.</li>
       <li>ClinicalTrials.gov leans towards the US. China, India and much of the Middle East and Africa will look thinner than they are.</li>
       <li>Manufacturing evidence comes mostly from WHO’s prequalification lists, which favour makers that supply global health programmes. Large producers that do not take part are under-shown.</li>
       <li>FDA registration covers only sites that supply the US.</li>
