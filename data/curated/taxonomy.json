@@ -8,7 +8,7 @@
   },
   "activity_bands": [{"label": "Low", "from": 1}, {"label": "Medium", "from": 10}, {"label": "High", "from": 100}],
   "coverage_min_trials": 20,
-  "profile_rules": {"standout_trials": 10, "standout_times": 1.5, "highlight_starts": 500, "region_countries": 5, "well_trials": 100, "well_standout": 30, "well_modalities": 3, "well_share": 0.5,
+  "profile_rules": {"standout_trials": 10, "standout_times": 1.5, "highlight_starts": 500, "highlight_modality_starts": 100, "highlight_importers": 100, "region_countries": 5, "well_trials": 100, "well_standout": 30, "well_modalities": 3, "well_share": 0.5,
     "reliance_imports": 1000,
     "reliance_half": 0.5,
     "reliance_weight": 0.02,

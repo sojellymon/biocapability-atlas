@@ -629,10 +629,11 @@ def conclusion(c: dict, answers: dict, trade: dict | None, tax: dict, years: lis
     return [{"text": text, "sources": sources} for text, sources in (makes(c, tax), (change_text, cited), depends(c, trade, tax, rules, names), trust(answers, tax))]
 
 
-def highlights(countries: dict, avg: dict, tax: dict, years: list[int]) -> list[dict]:
+def highlights(countries: dict, avg: dict, tax: dict, years: list[int], more: list[dict] = ()) -> list[dict]:
     """The findings on the opening view: one per theme, each picked by a fixed rule that is printed beside it.
 
     `atlas` marks a finding that also rests on this site's own records, which are dated by the build.
+    `more` holds the findings about modalities and supply, from modalities.py.
     """
     out, rules = [], tax["profile_rules"]
     least = rules["highlight_starts"]
@@ -645,28 +646,11 @@ def highlights(countries: dict, avg: dict, tax: dict, years: list[int]) -> list[
             "text": f"{amount[0].upper() + amount[1:]} trials started in {countries[up]['name']} from {years[-3]} to {years[-1]} {than} from {years[0]} to {years[2]}. In {countries[down]['name']}, {change(fall)[0]} did.",
             "basis": f"The largest rise and fall among the {len(moves)} countries with at least {least} trial starts from {years[0]} to {years[2]}. All countries pooled: {change(avg['trend'])[0]}.",
         })
-    gaps = []
-    for key, item in tax["modalities"].items():
-        active = [c for c in countries.values() if c.get("activity", {}).get(f"modality/{key}", {}).get("trials", 0) >= rules["standout_trials"]]
-        made = [c for c in active if any(k.startswith(f"modality/{key}/") and x["evidence"] for k, x in c.get("cells", {}).items())]
-        gaps.append((len(active) - len(made), len(active), key, item["label"]))
-    gap, active, key, label = max(gaps, key=lambda g: g[0])
-    if gap:
-        out.append({
-            "theme": "Manufacturing", "sources": ["ctgov"], "atlas": True, "link": f"view=modality&modality={key}", "see": "See the countries",
-            "text": f"{gap} of the {active} countries that test {low(label)} have no manufacturing evidence on this site yet.",
-            "basis": f"The modality with the most such countries, counting those with at least {rules['standout_trials']} open trials. A gap in this site, not a finding about a country.",
-        })
+    out += more
     listed = sum(bool(c["regulatory"]) for c in countries.values())
     out.append({
         "theme": "Regulators", "sources": ["who_wla", "who_ml"], "atlas": False, "link": "layer=regulatory", "see": "See the globe",
         "text": f"{listed} of {len(countries)} countries and territories have a regulator on a WHO list of mature authorities.",
         "basis": "WHO-Listed Authorities, or maturity level 3 or 4. Absence is not a finding of weakness.",
-    })
-    full = sum(len(c.get("coverage", [])) == 4 for c in countries.values())
-    out.append({
-        "theme": "This site", "sources": [], "atlas": True, "link": "layer=coverage", "see": "See the gaps",
-        "text": f"{full} of {len(countries)} countries and territories have data on all four themes.",
-        "basis": "The themes are regulator, research, manufacturing and treatment. The picture sharpens as sources are added.",
     })
     return out

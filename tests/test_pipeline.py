@@ -452,24 +452,32 @@ class Highlights(unittest.TestCase):
     def test_each_finding_follows_its_rule(self):
         tax = {"profile_rules": {"standout_trials": 10, "highlight_starts": 500}, "modalities": {"a": {"label": "Vaccine"}, "b": {"label": "Peptide"}}}
         start = lambda first, last: {"started": [first, 0, 0, 0, 0, 0, 0, 0, 0, last]}  # noqa: E731
-        busy = {"modality/a": {"trials": 10}, "modality/b": {"trials": 9}}
-        made = {"modality/a/ds_clin": {"evidence": [{}]}}
         countries = {
-            "UPP": {"name": "Up", "regulatory": [{}], "trends": start(500, 1500), "activity": busy, "coverage": [1, 2, 3, 4]},
-            "DWN": {"name": "Down", "regulatory": [], "trends": start(1000, 500), "activity": busy, "cells": made},
+            "UPP": {"name": "Up", "regulatory": [{}], "trends": start(500, 1500), "coverage": [1, 2, 3, 4]},
+            "DWN": {"name": "Down", "regulatory": [], "trends": start(1000, 500)},
             "SML": {"name": "Small", "regulatory": [], "trends": start(499, 4990)},  # moved most, but too few starts
         }
-        trend, gap, listed, full = insight.highlights(countries, {"trend": 1.15}, tax, list(range(2016, 2026)))
+        trend, more, listed = insight.highlights(countries, {"trend": 1.15}, tax, list(range(2016, 2026)), [{"theme": "Supply"}])
         self.assertEqual(trend["text"], "3.0 times as many trials started in Up from 2023 to 2025 as from 2016 to 2018. In Down, 50% fewer did.")
         self.assertIn("among the 2 countries", trend["basis"])
-        self.assertTrue(gap["text"].startswith("1 of the 2 countries that test vaccine have no"))
+        self.assertEqual(more["theme"], "Supply")
         self.assertTrue(listed["text"].startswith("1 of 3 "))
-        self.assertTrue(full["text"].startswith("1 of 3 "))
+
+    def test_modality_and_supply_findings_follow_their_rules(self):
+        tax = {"profile_rules": {"highlight_modality_starts": 100, "highlight_importers": 2}, "modalities": {"a": {"label": "Peptides"}, "b": {"label": "Vaccines"}}, "trade_groups": {"all": {"label": "All"}, "x": {"label": "Antibiotics in bulk"}}}
+        found = {"years": list(range(2016, 2026)), "world": {"all": [300] * 10, "a": [50] * 7 + [200] * 3, "b": [30] * 7 + [300] * 3},  # b rose more, from too few
+                 "countries": {"UPP": {"modality": {"a": [15, 300]}}, "DWN": {"modality": {"a": [60, 60]}}}}
+        relies = lambda s: {"reliance": {g: {"supplier": s} for g in ("all", "x")}}  # noqa: E731
+        countries = {"UPP": {"name": "Up"} | relies("DWN"), "DWN": {"name": "Down"}, "SML": {"name": "Small"} | relies("DWN")}
+        rise, supply = modalities.findings(found, {"years": ["2024"]}, countries, tax)
+        self.assertEqual(rise["text"], "4.0 times as many trials of peptides started from 2023 to 2025 as from 2016 to 2018. Up had a site in 50% of them, against 10% before.")
+        self.assertEqual(supply["text"], "Down is the largest supplier of antibiotics in bulk to 2 of the 2 countries that import them in quantity.")
+        self.assertEqual(modalities.findings(None, None, countries, tax), [])
 
     def test_no_trend_finding_without_both_directions(self):
         tax = {"profile_rules": {"standout_trials": 10, "highlight_starts": 1}, "modalities": {"a": {"label": "Vaccine"}}}
         found = insight.highlights({"UPP": {"name": "Up", "regulatory": [], "trends": {"started": [1] * 9 + [9]}}}, {"trend": 1}, tax, list(range(2016, 2026)))
-        self.assertEqual([h["theme"] for h in found], ["Regulators", "This site"])
+        self.assertEqual([h["theme"] for h in found], ["Regulators"])
 
 
 class Population(unittest.TestCase):
