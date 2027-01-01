@@ -1,5 +1,5 @@
 // The country profile: the same questions for every country. The sentences come from pipelines/insight.py.
-import { bars, chip, matrix, missed, openRecords, PHASES } from './records.js';
+import { bars, chip, matrix, missed, openRecords, PHASES, terms } from './records.js';
 import { companyList } from './companies.js';
 import { day, esc } from './text.js';
 import { tradeProfile } from './trade.js';
@@ -56,10 +56,10 @@ function behind(atlas, c, q) {
   const key = `<div class="key">${['T1', 'T2', 'T3', 'T0', 'NA'].map((k) => chip(tax, k)).join('')}</div>`;
   const note = '<p class="muted">Press a tier to read its records. Research activity counts open trials and shows neither manufacturing nor access to treatment.</p>';
   if (q === 'manufacturing') {
-    return fold('Companies named as makers', companyList(atlas, c)) + fold('Records by modality', `${note}${matrix(atlas, c, 'modality', tax.modalities, tax.modality_axes)}${key}
+    return fold('Companies named as makers', companyList(atlas, c)) + fold('Records by modality', `${note}${matrix(atlas, c, 'modality', tax.modalities, tax.modality_axes)}${key}${terms(tax, 'modality')}
       ${c.decrs ? `<p class="muted">Of the US-registered sites, ${c.decrs.api.toLocaleString('en-GB')} list API manufacture and ${c.decrs.other.toLocaleString('en-GB')} list other drug manufacture. A site can list both. Sites serving only other markets are not registered.</p>` : ''}`);
   }
-  if (q === 'treatment') return fold('Records by disease area', `${note}${matrix(atlas, c, 'treatment', tax.areas, tax.treatment_axes)}${key}`);
+  if (q === 'treatment') return fold('Records by disease area', `${note}${matrix(atlas, c, 'treatment', tax.areas, tax.treatment_axes)}${key}${terms(tax, 'treatment')}`);
   if (q === 'regulator' && c.regulatory.length) return `<p class="muted">${c.regulatory.map((r) => `${esc(r.authority)}: announced ${esc(day(r.listed))}.${r.note ? ` ${esc(r.note)}.` : ''}`).join(' ')}</p>`;
   return '';
 }
