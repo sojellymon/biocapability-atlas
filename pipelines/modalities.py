@@ -109,17 +109,41 @@ def supplied(m: str, trade: dict | None, tax: dict, countries: dict) -> list[tup
     return [(f"{tax['trade_groups'][group]['label']}: {name} is the largest supplier to {n} of {len(rows)} importing countries in {trade['years'][-1]}. In {half} of the {len(rows)}, one supplier provides at least half of imports.{hub} {note}", ["baci"])]
 
 
-HEADINGS = {"moving": "Is it growing?", "tested": "Where is it tested?", "made": "Where is it made?", "companies": "Who makes it?", "supplied": "Who supplies it?"}
+def concentrated(m: str, products: list[dict], countries: dict) -> list[tuple[str, list[str]]]:
+    """How many EU-authorised products rest on one country for their active substance. From EMA documents, so biologics only."""
+    mine = [p for p in products if m in p["items"]]
+    if not mine:
+        return []
+    alone = [p for p in mine if len(set(p["countries"])) == 1]
+    those = "all" if len(alone) == len(mine) else f"{len(alone) or 'none'}"
+    lines = [f"EMA documents name who makes the active substance of {plural(len(mine), 'EU-authorised product')} of this type. For {those} of them{f' ({pct(len(alone) / len(mine))})' if alone and len(mine) >= 20 else ''}, every maker named is in one country."]
+    if len(alone) >= 20:
+        (most, n), = Counter(p["countries"][0] for p in alone).most_common(1)
+        lines[0] += f" That country is most often {the(countries[most]['name'])} ({n})."
+    shared: dict[str, set] = {}
+    for p in mine:
+        shared.setdefault(p["medicine"], set()).update(p["countries"])
+    if len(shared) < len(mine):
+        one = sum(len(v) == 1 for v in shared.values())
+        lines.append(f"Counting products with the same active substance together, {one or 'none'} of {len(shared)} medicines {'rests' if one == 1 else 'rest'} on one country.")
+    if copies := [p for p in mine if p["biosimilar"]]:
+        places = sorted(countries[k]["name"] for k in {k for p in copies for k in p["countries"]})
+        lines.append(f"{len(copies)} of the products {'is a biosimilar' if len(copies) == 1 else 'are biosimilars'}, with the active substance made in {the(places[0]) if len(places) == 1 else f'{len(places)} countries'}{f': {join([the(x) for x in places])}' if 1 < len(places) <= 12 else ''}.")
+    lines.append("This covers products authorised for the whole EU. The same medicine can have other makers for other markets.")
+    return [(x, ["ema_sites", "ema_medicines"]) for x in lines]
 
 
-def analyse(countries: dict, trends: dict | None, trade: dict | None, tax: dict) -> dict:
+HEADINGS = {"moving": "Is it growing?", "tested": "Where is it tested?", "made": "Where is it made?", "concentrated": "How concentrated is it?", "companies": "Who makes it?", "supplied": "Who supplies it?"}
+
+
+def analyse(countries: dict, trends: dict | None, trade: dict | None, tax: dict, products: list[dict] = ()) -> dict:
     """For each modality: the answers, and the figures for the side-by-side table. Nothing here orders countries."""
     rules = tax["profile_rules"] | {"min_trials": tax["coverage_min_trials"]}
     years, out = (trends or {}).get("years", []), {}
     for m in tax["modalities"]:
         made_lines, counts = made(m, tax, countries)
         firm_lines, firms = companies(m, countries)
-        answers = {"moving": moving(m, trends, years), "tested": tested(m, trends, years, countries, rules), "made": made_lines, "companies": firm_lines, "supplied": supplied(m, trade, tax, countries)}
+        answers = {"moving": moving(m, trends, years), "tested": tested(m, trends, years, countries, rules), "made": made_lines, "concentrated": concentrated(m, products, countries), "companies": firm_lines, "supplied": supplied(m, trade, tax, countries)}
         started = (trends or {}).get("world", {}).get(m)
         out[m] = {"answers": {q: [{"text": t, "sources": s} for t, s in lines] for q, lines in answers.items() if lines}, "companies": firms} | counts
         if started:

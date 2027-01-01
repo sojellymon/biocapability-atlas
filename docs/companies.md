@@ -84,3 +84,4 @@ The build also writes `web/public/data/company/`, the same records arranged by c
 - Vaccines, blood products and fluids are grouped by `GROUPS`, because their printed names are long descriptions. All influenza vaccines share a page.
 - One country on record is mostly a sign of few records. Never write "only made in".
 - None of this feeds a tier or a band.
+- Annex II names every maker authorised for an EU product's biological active substance. So for those products the atlas can say how many rest on one country (`authorised` in `medicines.py`, `concentrated` in `modalities.py`). That holds for the EU product only, never for the medicine worldwide.

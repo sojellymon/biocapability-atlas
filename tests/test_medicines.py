@@ -6,6 +6,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipelines"))
 import common  # noqa: E402
 import medicines  # noqa: E402
+import modalities  # noqa: E402
 
 TABLE = common.rows("medicine_names.csv")
 NAMES = medicines.Names(TABLE)
@@ -63,6 +64,18 @@ class ByMedicine(unittest.TestCase):
         m = got["Adalimumab"]
         self.assertEqual((m["items"], m["brands"], [r["iso3"] for r in m["made"]]), (["fillfinish", "mab_mamm"], ["Humira"], ["AUT", "USA"]))
         self.assertEqual([(x["axis"], x["company"], x["examples"]) for x in m["made"][1]["makes"]], [("commercial_ds", "A", [["Humira", "u1"]]), ("commercial_dp", "A", [["Adalimumab-aqvh", "u2"]])])
+
+    def test_products_that_rest_on_one_country(self):
+        sites = {"medicines": {"humira": {"items": ["mab_mamm"], "countries": ["AUT", "USA"]}, "copy": {"items": ["mab_mamm"], "countries": ["AUT"]}, "gone": {"items": ["mab_mamm"], "countries": ["AUT"]}}}
+        products = medicines.authorised(sites, self.LISTED | {"copy": ("Copy", "adalimumab", True)}, NAMES)
+        made = {"Adalimumab": {}}
+        medicines.add_eu(made, products)
+        self.assertEqual(made["Adalimumab"]["eu"], {"products": 2, "single": 1, "biosimilars": 1, "countries": 2})
+        said = [t for t, _ in modalities.concentrated("mab_mamm", products, {"AUT": {"name": "Austria"}, "USA": {"name": "United States"}})]
+        self.assertIn("2 EU-authorised products of this type. For 1 of them, every maker named is in one country.", said[0])
+        self.assertIn("none of 1 medicines", said[1])
+        self.assertIn("a biosimilar, with the active substance made in Austria", said[2])
+        self.assertEqual(modalities.concentrated("sm_api", products, {}), [])
 
     def test_real_snapshots(self):
         listed = medicines.ema_products(snapshot("ema"))
