@@ -177,8 +177,14 @@ def named(snaps: dict[str, dict], listed: dict[str, tuple]) -> Iterator[tuple]:
 
 def authorised(sites: dict, listed: dict[str, tuple], names: Names) -> list[dict]:
     """Each EU-authorised biologic whose document names where the active substance is made. The document names every maker authorised for it."""
-    return [{"medicine": names.medicine(listed[slug][1]), "biosimilar": listed[slug][2], "items": m["items"], "countries": m["countries"]}
+    return [{"product": listed[slug][0], "medicine": names.medicine(listed[slug][1]), "biosimilar": listed[slug][2], "items": m["items"], "countries": m["countries"]}
             for slug, m in sites.get("medicines", {}).items() if slug in listed and m["countries"]]
+
+
+def places(products: list[dict], modalities: list[str]) -> list[list]:
+    """For the charts page: each product, its modality and the countries with a named maker, by modality and then name, never by count."""
+    found = [[p["product"], min(p["items"], key=modalities.index), sorted(set(p["countries"]))] for p in products]
+    return sorted(found, key=lambda x: (modalities.index(x[1]), x[0].lower()))
 
 
 def single(products: list[dict]) -> int:

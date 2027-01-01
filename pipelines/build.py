@@ -735,7 +735,8 @@ def build(today: date) -> dict:
                                for k, v in tax[group].items() if v.get("match")},
                     "companies": dict(sorted(named.items())),
                     "medicines": {name: [len(m["made"]), *m["also"], *m["brands"]] for name, m in made.items()},  # how many countries, then its other names
-                    "modalities": modalities.analyse(out, refreshed["trends"], trade, tax, products)},
+                    "modalities": modalities.analyse(out, refreshed["trends"], trade, tax, products),
+                    "products": medicines.places(products, list(tax["modalities"]))},
     }
 
 

@@ -15,7 +15,7 @@ function answers(atlas, found, item) {
   const bars = top ? `<details open><summary>Trials started each year, worldwide</summary>${years.map((y, i) => `<div class="bar years"><span>${y}</span><b style="width:${(100 * mine.started[i]) / top}%"></b><span>${n(mine.started[i])}</span></div>`).join('')}<p class="muted">Each trial counts once. Tags are keyword matches and miss some trials. Late registration can still raise the latest years.</p></details>` : '';
   return Object.entries(headings).filter(([q]) => mine.answers[q]).map(([q, title]) => {
     const lines = mine.answers[q];
-    return `<section><h3>${esc(title)}</h3>${lines.map((l, i) => `<p>${esc(l.text)}${String(l.sources) === String(lines[i + 1]?.sources) ? '' : cite(l.sources)}</p>`).join('')}${q === 'moving' ? bars : ''}</section>`;
+    return `<section><h3>${esc(title)}</h3>${lines.map((l, i) => `<p>${esc(l.text)}${String(l.sources) === String(lines[i + 1]?.sources) ? '' : cite(l.sources)}</p>`).join('')}${q === 'moving' ? bars : ''}${q === 'concentrated' ? '<p><a href="#view=charts">What if one country stopped making?</a></p>' : ''}</section>`;
   }).join('');
 }
 

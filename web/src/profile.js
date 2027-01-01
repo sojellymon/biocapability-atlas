@@ -4,6 +4,7 @@ import { companyList } from './companies.js';
 import { allTrials } from './registry.js';
 import { day, esc } from './text.js';
 import { tradeProfile } from './trade.js';
+import { the } from './visuals.js';
 
 // "31 Dec 2026", or a range when a section draws on sources of different ages.
 export function asOf(atlas, ids) {
@@ -128,10 +129,13 @@ export function conclusion(atlas, c) {
   return `<section class="conclusion"><h3>In short</h3>${c.conclusion.map((x) => `<p>${esc(x.text)}</p>`).join('')}<p class="cite">Written by fixed rules from the sections below. Data as of ${esc(asOf(atlas, ids))}.</p></section>`;
 }
 
+// To the chart of EU biologics that rest on this country, where EMA documents name a maker here.
+const rests = (c, iso3) => (c.companies?.some((x) => x.makes.some((m) => m.source_id === 'ema_sites')) ? `<p><a href="#view=charts&off=${iso3}">Which EU biologics rest on ${esc(the(c.name))}?</a></p>` : '');
+
 export function renderProfile(el, atlas, iso3, onBack, { onTrade, onCountry }) {
   const c = atlas.countries[iso3];
   const { taxonomy: tax } = atlas;
-  const sections = c.profile && tax.profile_questions ? Object.entries(tax.profile_questions).map(([q, label]) => `<section><h3>${esc(label)}</h3>${answer(atlas, c, q)}</section>`).join('') : '<p>The profile arrives with the next data build.</p>';
+  const sections = c.profile && tax.profile_questions ? Object.entries(tax.profile_questions).map(([q, label]) => `<section><h3>${esc(label)}</h3>${answer(atlas, c, q)}${q === 'manufacturing' ? rests(c, iso3) : ''}</section>`).join('') : '<p>The profile arrives with the next data build.</p>';
   const ids = [...new Set([...Object.values(c.profile ?? {}).flatMap(used), ...Object.values(c.cells ?? {}).flatMap((x) => x.evidence.map((e) => e.source_id)), ...(c.trade ? ['baci'] : []), ...(c.profile?.trend?.reasons ?? []).map((r) => r.source_id)])];
   const every = ids.length ? `<h3>Sources</h3><details><summary>${ids.length} source${ids.length === 1 ? '' : 's'} used for this country</summary><ul>${ids.map((id) => `<li>${cite(atlas, [id])}</li>`).join('')}</ul></details>` : '';
   el.innerHTML = `<div><button id="back">Back</button><h2>${esc(c.name)}</h2>

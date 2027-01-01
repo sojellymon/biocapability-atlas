@@ -212,7 +212,7 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
   .find input { width: 100%; margin: 0; padding: 5px 12px; }
   #miss, nav, #show { grid-column: 1 / -1; }
   nav { order: 1; margin: 0 -8px; overflow-x: auto; justify-content: space-between; }
-  nav button { padding: 5px 8px; font-size: var(--s15); }
+  nav button { padding: 5px 5px; font-size: var(--s15); }
   #show { order: 2; flex-wrap: nowrap; gap: 6px; }
   #show label { flex: 1 1 0; min-width: 0; font-size: 0; }
   #show select { width: 100%; margin: 0; padding: 5px 10px; text-overflow: ellipsis; }
@@ -319,3 +319,25 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
   h3, h4 { break-after: avoid; }
   th, .bar b, .gauge *, .chip i, .swatch { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 }
+/* Charts. */
+#page .say { font-size: var(--s20); line-height: 1.35; max-width: 46em; }
+.say b { color: var(--red); }
+.squares { display: grid; grid-template-columns: repeat(auto-fill, minmax(15px, 1fr)); gap: 3px; }
+.squares i { aspect-ratio: 1; }
+:is(.squares, .marks) i { border-radius: 2px; background: #cbbba8; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+:is(.squares, .marks) .gone { background: var(--red); }
+:is(.squares, .marks) .part { background: linear-gradient(135deg, var(--red) 50%, #cbbba8 50%); }
+#page .marks { list-style: none; display: flex; flex-wrap: wrap; gap: 2px 20px; margin: 10px 0; padding: 0; font-size: var(--s15); }
+.marks li { display: flex; align-items: center; gap: 8px; }
+.marks i { width: 15px; height: 15px; flex: none; }
+.lines { display: block; width: 100%; height: 400px; }
+.lines text { font-size: var(--s13); fill: var(--text); }
+.lines .end { font-size: var(--s15); font-weight: 700; }
+.lines tspan { font-weight: 400; }
+.sparks { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 14px 16px; margin: 10px 0; }
+.sparks button { border: 0; border-radius: 0; padding: 0; background: none; text-align: left; }
+.sparks button[aria-pressed] { outline: 2px solid var(--red); outline-offset: 4px; }
+.sparks svg { display: block; width: 100%; height: 46px; }
+.sparks b { display: block; line-height: 1.2; margin-top: 3px; }
+.sparks span { font-size: var(--s13); color: var(--muted); }
+.readout { position: fixed; z-index: 9; pointer-events: none; max-width: 280px; padding: 6px 10px; background: var(--raised); border: 1px solid #8f8478; font-size: var(--s15); }
