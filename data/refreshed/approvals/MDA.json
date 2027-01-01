@@ -1,0 +1,103 @@
+{
+ "basis": "ATC code",
+ "countries": {
+  "MDA": {
+   "area": {
+    "cardio": 98,
+    "gastro": 47,
+    "haem_onc": 15,
+    "immuno": 28,
+    "infect": 154,
+    "maternal": 5,
+    "mental": 36,
+    "metabolic": 38,
+    "neuro": 35,
+    "ophth": 40,
+    "rare": 13,
+    "renal": 5,
+    "resp": 19,
+    "solid_onc": 40
+   },
+   "examples": {
+    "cardio": [
+     "rivaroxabanum",
+     "bisoprololum",
+     "acidum acetylsalicylicum"
+    ],
+    "gastro": [
+     "pantoprazolum",
+     "acidum ursodeoxycholicum",
+     "drotaverinum"
+    ],
+    "haem_onc": [
+     "lenalidomidum",
+     "bortezomibum",
+     "imatinibum"
+    ],
+    "immuno": [
+     "cetirizinum",
+     "levocetirizinum",
+     "desloratadinum"
+    ],
+    "infect": [
+     "fluconazolum",
+     "amoxicillinum + acidum clavulanicum",
+     "ceftriaxonum"
+    ],
+    "maternal": [
+     "surfactantum",
+     "oxytocinum",
+     "misoprostolum"
+    ],
+    "mental": [
+     "alprazolamum",
+     "risperidonum",
+     "escitalopramum"
+    ],
+    "metabolic": [
+     "metforminum",
+     "rosuvastatinum",
+     "allopurinolum"
+    ],
+    "neuro": [
+     "pregabalinum",
+     "levetiracetamum",
+     "lamotriginum"
+    ],
+    "ophth": [
+     "brimonidinum + timololum",
+     "dexamethasonum + neomycinum + polymyxinum b",
+     "moxifloxacinum"
+    ],
+    "rare": [
+     "ademetioninum",
+     "factor viii de coagulare uman",
+     "nitisinonum"
+    ],
+    "renal": [
+     "epoetinum alfa",
+     "darbepoetinum alfa",
+     "cinacalcetum"
+    ],
+    "resp": [
+     "salmeterolum + fluticasonum",
+     "montelukastum",
+     "budesonidum + formoterolum"
+    ],
+    "solid_onc": [
+     "paclitaxelum",
+     "docetaxelum",
+     "bevacizumabum"
+    ]
+   },
+   "placed": 567,
+   "total": 924
+  }
+ },
+ "data_as_of": "2026-12-18",
+ "language": "Latin or Romanian",
+ "page": "https://nomenclator.amdm.gov.md/",
+ "regulator": "Moldova's medicines agency",
+ "retrieved_at": "2027-01-01T13:31:45Z",
+ "source_id": "moldova_register"
+}

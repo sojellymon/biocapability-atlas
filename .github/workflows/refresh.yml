@@ -48,6 +48,9 @@ jobs:
       - id: ukraine
         continue-on-error: true
         run: python pipelines/ukraine.py
+      - id: moldova
+        continue-on-error: true
+        run: python pipelines/moldova.py
       - id: who_ncd
         continue-on-error: true
         run: python pipelines/who_ncd.py

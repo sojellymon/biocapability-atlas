@@ -86,7 +86,7 @@
      "value": 80
     },
     "manufacturing": {
-     "modalities": 6,
+     "modalities": 7,
      "sites": 13,
      "step": 4
     },
@@ -358,7 +358,7 @@
      "value": 80
     },
     "manufacturing": {
-     "modalities": 3,
+     "modalities": 4,
      "sites": 0,
      "step": 2
     },
@@ -1101,7 +1101,7 @@
    }
   },
   "GEO": {
-   "band": 1,
+   "band": 2,
    "themes": {
     "health": {
      "step": 3,
@@ -1110,7 +1110,7 @@
     "manufacturing": {
      "modalities": 2,
      "sites": 0,
-     "step": 1
+     "step": 2
     },
     "research": {
      "articles": 48,
@@ -1431,7 +1431,7 @@
      "value": 82
     },
     "manufacturing": {
-     "modalities": 6,
+     "modalities": 7,
      "sites": 68,
      "step": 4
     },
@@ -1446,16 +1446,16 @@
    }
   },
   "IRN": {
-   "band": 2,
+   "band": 3,
    "themes": {
     "health": {
      "step": 4,
      "value": 81
     },
     "manufacturing": {
-     "modalities": 5,
+     "modalities": 6,
      "sites": 0,
-     "step": 3
+     "step": 4
     },
     "research": {
      "articles": 511,
@@ -1948,7 +1948,7 @@
      "value": 71
     },
     "manufacturing": {
-     "modalities": 2,
+     "modalities": 3,
      "sites": 0,
      "step": 2
     },
@@ -2301,7 +2301,7 @@
      "value": 85
     },
     "manufacturing": {
-     "modalities": 9,
+     "modalities": 10,
      "sites": 40,
      "step": 4
     },
@@ -2316,16 +2316,16 @@
    }
   },
   "NOR": {
-   "band": 2,
+   "band": 3,
    "themes": {
     "health": {
      "step": 4,
      "value": 89
     },
     "manufacturing": {
-     "modalities": 3,
+     "modalities": 4,
      "sites": 8,
-     "step": 2
+     "step": 3
     },
     "regulator": {
      "step": 4
@@ -2637,7 +2637,7 @@
      "value": 77
     },
     "manufacturing": {
-     "modalities": 4,
+     "modalities": 5,
      "sites": 7,
      "step": 3
     },
@@ -2659,9 +2659,9 @@
      "value": 81
     },
     "manufacturing": {
-     "modalities": 6,
+     "modalities": 7,
      "sites": 0,
-     "step": 3
+     "step": 4
     },
     "research": {
      "articles": 1022,
@@ -3469,6 +3469,36 @@
   }
  },
  "moves": [
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "stronger manufacturing records"
+   ],
+   "from": 1,
+   "iso3": "GEO",
+   "kind": "evidence",
+   "to": 2
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 5 to 6"
+   ],
+   "from": 2,
+   "iso3": "IRN",
+   "kind": "evidence",
+   "to": 3
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 3 to 4"
+   ],
+   "from": 2,
+   "iso3": "NOR",
+   "kind": "evidence",
+   "to": 3
+  },
   {
    "date": "2027-01-01",
    "figures": [

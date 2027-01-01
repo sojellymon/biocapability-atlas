@@ -1,0 +1,934 @@
+{
+ "countries": {
+  "ARG": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "filgrastimum",
+     "somatropinum",
+     "epoetinum alfa"
+    ],
+    "medicines": 4
+   },
+   "protein_micro/commercial_dp": {
+    "examples": [
+     "filgrastimum",
+     "somatropinum"
+    ],
+    "medicines": 2
+   }
+  },
+  "ARM": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "ketorolacum",
+     "tetracainum",
+     "loteprednolum"
+    ],
+    "medicines": 10
+   }
+  },
+  "AUT": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "caffeinum",
+     "urapidilum",
+     "lornoxicamum"
+    ],
+    "medicines": 4
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "cefuroximum",
+     "amoxicillinum",
+     "nonivamidum + nicoboxilum"
+    ],
+    "medicines": 4
+   }
+  },
+  "BEL": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "paliperidonum",
+     "vaccin pneumococic",
+     "vaccin rujeolic, oreionic, rubeolic, viu atenuat"
+    ],
+    "medicines": 4
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "esketaminum",
+     "mometasonum",
+     "macitentanum"
+    ],
+    "medicines": 13
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "vaccin rotavirus",
+     "vaccin pneumococic",
+     "vaccin rujeolic, oreionic, rubeolic, viu atenuat"
+    ],
+    "medicines": 4
+   }
+  },
+  "BGR": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "dexketoprofenum",
+     "norepinephrinum",
+     "metamizoli natrium + pitofenonum + fenpiverini bromidum"
+    ],
+    "medicines": 3
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "inosinum",
+     "ambroxolum",
+     "famotidinum"
+    ],
+    "medicines": 29
+   }
+  },
+  "BIH": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "lysozymum",
+     "hexetidinum",
+     "minoxidilum"
+    ],
+    "medicines": 19
+   }
+  },
+  "BLR": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "inosinum",
+     "cefepimum",
+     "meldonium"
+    ],
+    "medicines": 37
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "inosinum",
+     "meldonium",
+     "ambroxolum"
+    ],
+    "medicines": 48
+   }
+  },
+  "CHE": {
+   "adc/commercial_dp": {
+    "examples": [
+     "polatuzumab vedotin"
+    ],
+    "medicines": 1
+   },
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "albuminum",
+     "faricimabum",
+     "golimumabum"
+    ],
+    "medicines": 10
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "faricimabum",
+     "golimumabum",
+     "bevacizumabum"
+    ],
+    "medicines": 6
+   },
+   "plasma/commercial_dp": {
+    "examples": [
+     "albuminum",
+     "immunoglobulinum",
+     "immunoglobulinum humanum"
+    ],
+    "medicines": 3
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "alectinibum",
+     "amiodaronum",
+     "risdiplamum"
+    ],
+    "medicines": 8
+   }
+  },
+  "CHN": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "glucosum",
+     "cefepimum",
+     "cefazolinum"
+    ],
+    "medicines": 25
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "sevofluranum",
+     "tenofoviri disoproxilum"
+    ],
+    "medicines": 2
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "vaccin gripal (virion fragmentat), inactivat, cvadrivalent"
+    ],
+    "medicines": 1
+   }
+  },
+  "CYP": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "cefepimum",
+     "cefazolinum",
+     "cefuroximum"
+    ],
+    "medicines": 9
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "itopridum",
+     "cefaclorum",
+     "memantinum"
+    ],
+    "medicines": 21
+   }
+  },
+  "CZE": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "itopridum",
+     "famotidinum",
+     "ibuprofenum"
+    ],
+    "medicines": 11
+   }
+  },
+  "DEU": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "iopromidum",
+     "propofolum",
+     "cetuximabum"
+    ],
+    "medicines": 24
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "cetuximabum",
+     "ranibizumabum"
+    ],
+    "medicines": 2
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "cetrorelixum"
+    ],
+    "medicines": 1
+   },
+   "plasma/commercial_dp": {
+    "examples": [
+     "coagulation factor viii",
+     "factor viii de coagulare uman/factor von willebrand"
+    ],
+    "medicines": 2
+   },
+   "protein_micro/commercial_dp": {
+    "examples": [
+     "insulinum glarginum",
+     "insulinum glulisinum"
+    ],
+    "medicines": 2
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "nicotinum",
+     "ambroxolum",
+     "bilastinum"
+    ],
+    "medicines": 69
+   }
+  },
+  "DNK": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "insulinum humanum",
+     "insulinum aspartum"
+    ],
+    "medicines": 2
+   },
+   "protein_micro/commercial_dp": {
+    "examples": [
+     "insulinum humanum",
+     "insulinum aspartum"
+    ],
+    "medicines": 2
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "repaglinidum",
+     "lactobacillus rhamnosus + lacobacillus gasseri"
+    ],
+    "medicines": 2
+   }
+  },
+  "EGY": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "amikacinum",
+     "tenoxicamum",
+     "ceftriaxonum"
+    ],
+    "medicines": 5
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "vincaminum",
+     "albendazolum",
+     "daclatasvirum"
+    ],
+    "medicines": 8
+   }
+  },
+  "ESP": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "bemiparinum",
+     "citicolinum",
+     "denosumabum"
+    ],
+    "medicines": 8
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "denosumabum"
+    ],
+    "medicines": 1
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "bilastinum",
+     "naproxenum",
+     "tacrolimus"
+    ],
+    "medicines": 34
+   }
+  },
+  "FIN": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "warfarinum",
+     "estradiolum",
+     "levonorgestrelum"
+    ],
+    "medicines": 5
+   }
+  },
+  "FRA": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "nefopamum",
+     "mepivacainum",
+     "ustekinumabum"
+    ],
+    "medicines": 9
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "ustekinumabum"
+    ],
+    "medicines": 1
+   },
+   "radio/commercial_dp": {
+    "examples": [
+     "technetium (99m tc) sestamibi"
+    ],
+    "medicines": 1
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "diosminum",
+     "tibolonum",
+     "pyrantelum"
+    ],
+    "medicines": 39
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "vaccin poliomielitic trivalent, inactivat"
+    ],
+    "medicines": 1
+   }
+  },
+  "GBR": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "docetaxelum",
+     "azacitidinum",
+     "irinotecanum"
+    ],
+    "medicines": 7
+   }
+  },
+  "GEO": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "ambroxolum",
+     "orlistatum",
+     "cetirizinum"
+    ],
+    "medicines": 17
+   }
+  },
+  "GRC": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "meloxicamum",
+     "tenoxicamum",
+     "levocarnitinum"
+    ],
+    "medicines": 4
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "ibuprofenum",
+     "sildenafilum",
+     "trimebutinum"
+    ],
+    "medicines": 6
+   }
+  },
+  "HUN": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "piracetamum",
+     "drotaverinum",
+     "vinpocetinum"
+    ],
+    "medicines": 6
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "diosminum",
+     "ambroxolum",
+     "clomifenum"
+    ],
+    "medicines": 67
+   }
+  },
+  "IND": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "bleomycinum",
+     "cefotaximum",
+     "cisplatinum"
+    ],
+    "medicines": 40
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "bevacizumabum",
+     "trastuzumabum"
+    ],
+    "medicines": 2
+   },
+   "protein_micro/commercial_dp": {
+    "examples": [
+     "filgrastimum"
+    ],
+    "medicines": 1
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "benzocaine",
+     "imatinibum",
+     "letrozolum"
+    ],
+    "medicines": 110
+   }
+  },
+  "IRL": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "iohexolum",
+     "iodixanolum",
+     "bevacizumabum"
+    ],
+    "medicines": 6
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "bevacizumabum"
+    ],
+    "medicines": 1
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "glatiramer acetate"
+    ],
+    "medicines": 1
+   }
+  },
+  "IRN": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "denosumabum",
+     "rituximabum",
+     "adalimumabum"
+    ],
+    "medicines": 13
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "denosumabum",
+     "rituximabum",
+     "adalimumabum"
+    ],
+    "medicines": 6
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "liraglutidum",
+     "teriparatidum",
+     "glatiramer acetate"
+    ],
+    "medicines": 3
+   },
+   "protein_micro/commercial_dp": {
+    "examples": [
+     "somatropinum"
+    ],
+    "medicines": 1
+   }
+  },
+  "ISL": {
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "denosumabum"
+    ],
+    "medicines": 1
+   }
+  },
+  "ITA": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "albuminum",
+     "cefuroximum",
+     "citicolinum"
+    ],
+    "medicines": 22
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "palivizumabum"
+    ],
+    "medicines": 1
+   },
+   "plasma/commercial_dp": {
+    "examples": [
+     "albuminum",
+     "factor ix de coagulare",
+     "factor viii de coagulare uman"
+    ],
+    "medicines": 4
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "methadone",
+     "morphinum",
+     "bilastinum"
+    ],
+    "medicines": 30
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "vaccin meningococic grup b (recombinant, adsorbit)"
+    ],
+    "medicines": 1
+   }
+  },
+  "JOR": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "timololum",
+     "tadalafilum",
+     "hedera helix"
+    ],
+    "medicines": 7
+   }
+  },
+  "KOR": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "gadobutrolum",
+     "botulinum a toxin",
+     "influenza vaccine"
+    ],
+    "medicines": 4
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "albendazolum",
+     "oseltamivirum",
+     "naproxenum + esomeprazolum"
+    ],
+    "medicines": 3
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "influenza vaccine"
+    ],
+    "medicines": 1
+   }
+  },
+  "LVA": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "meldonium",
+     "diazepamum",
+     "fentanylum"
+    ],
+    "medicines": 15
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "oxytocinum",
+     "demoxytocin"
+    ],
+    "medicines": 2
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "meldonium",
+     "tegafurum",
+     "diazepamum"
+    ],
+    "medicines": 28
+   }
+  },
+  "MDA": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "oxytocinum",
+     "vincaminum",
+     "amiodaronum"
+    ],
+    "medicines": 52
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "oxytocinum"
+    ],
+    "medicines": 1
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "iodum",
+     "estriolum",
+     "ambroxolum"
+    ],
+    "medicines": 142
+   }
+  },
+  "MKD": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "amlodipinum",
+     "cetirizinum",
+     "ibuprofenum"
+    ],
+    "medicines": 13
+   }
+  },
+  "MLT": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "apixabanum",
+     "cefuroximum",
+     "mirtazapinum"
+    ],
+    "medicines": 6
+   }
+  },
+  "NLD": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "guselkumabum",
+     "daratumumabum",
+     "ustekinumabum"
+    ],
+    "medicines": 8
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "guselkumabum",
+     "daratumumabum",
+     "ustekinumabum"
+    ],
+    "medicines": 3
+   },
+   "radio/commercial_dp": {
+    "examples": [
+     "tc 99m - acid pentetic",
+     "tc 99 m - pertechnetate",
+     "tc 99m - acid oxidronic"
+    ],
+    "medicines": 3
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "lactulosum",
+     "ibuprofenum",
+     "paroxetinum"
+    ],
+    "medicines": 16
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "vaccin gripal inactivat",
+     "influenza vaccine quadrivalent, surface antigen, inactivated",
+     "vaccin papilomavirus uman (tipurile 6, 11, 16, 18, 31, 33, 45, 52, 58)"
+    ],
+    "medicines": 3
+   }
+  },
+  "NOR": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "calcium + cholecalciferolum",
+     "calcii carbonas + cholecalciferolum"
+    ],
+    "medicines": 2
+   }
+  },
+  "PAK": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "cetirizinum",
+     "linezolidum",
+     "hedera helix"
+    ],
+    "medicines": 11
+   }
+  },
+  "POL": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "etoposidum",
+     "docetaxelum",
+     "azacitidinum"
+    ],
+    "medicines": 9
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "apixabanum",
+     "baclofenum",
+     "diazepamum"
+    ],
+    "medicines": 50
+   }
+  },
+  "PRT": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "inosinum",
+     "aciclovirum",
+     "ibuprofenum"
+    ],
+    "medicines": 14
+   }
+  },
+  "ROU": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "colistinum",
+     "aciclovirum",
+     "cefuroximum"
+    ],
+    "medicines": 41
+   },
+   "radio/commercial_dp": {
+    "examples": [
+     "tc 99m - pertechnetate"
+    ],
+    "medicines": 1
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "ambazonum",
+     "cefiximum",
+     "timololum"
+    ],
+    "medicines": 99
+   }
+  },
+  "RUS": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "morphinum",
+     "cortexinum",
+     "fentanylum"
+    ],
+    "medicines": 15
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "morphinum",
+     "tiloronum",
+     "fentanylum"
+    ],
+    "medicines": 52
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "vaccin rabic inactivat",
+     "vaccin gripal inactivat + azoximer bromidum"
+    ],
+    "medicines": 2
+   }
+  },
+  "SRB": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "diclofenacum",
+     "azithromycinum",
+     "natrii chloridum + kalii chloridum + calcii chloridum"
+    ],
+    "medicines": 3
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "butamiratum",
+     "diclofenacum",
+     "amoxicillinum"
+    ],
+    "medicines": 4
+   }
+  },
+  "SVK": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "pramipexolum",
+     "amitriptylinum",
+     "alpha-tocopherolum"
+    ],
+    "medicines": 3
+   }
+  },
+  "SVN": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "tramadolum",
+     "amiodaronum",
+     "enalaprilum"
+    ],
+    "medicines": 16
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "apixabanum",
+     "naftifinum",
+     "naproxenum"
+    ],
+    "medicines": 61
+   }
+  },
+  "SWE": {
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "durvalumabum"
+    ],
+    "medicines": 1
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "nicotinum",
+     "budesonidum",
+     "ticagrelorum"
+    ],
+    "medicines": 7
+   }
+  },
+  "SYR": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "vardenafilum",
+     "linagliptinum"
+    ],
+    "medicines": 2
+   }
+  },
+  "TUR": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "caffeinum",
+     "iohexolum",
+     "meldonium"
+    ],
+    "medicines": 41
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "cefiximum",
+     "cytisinum",
+     "timololum"
+    ],
+    "medicines": 183
+   }
+  },
+  "UKR": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "glucosum",
+     "inosinum",
+     "digoxinum"
+    ],
+    "medicines": 107
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "octreotidum"
+    ],
+    "medicines": 1
+   },
+   "plasma/commercial_dp": {
+    "examples": [
+     "human normal immunoglobulin"
+    ],
+    "medicines": 1
+   },
+   "protein_micro/commercial_dp": {
+    "examples": [
+     "insulinum humanum"
+    ],
+    "medicines": 1
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "glycinum",
+     "inosinum",
+     "taurinum"
+    ],
+    "medicines": 169
+   }
+  },
+  "VNM": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "diosminum",
+     "losartanum",
+     "ibuprofenum"
+    ],
+    "medicines": 6
+   }
+  }
+ },
+ "data_as_of": "2026-12-18",
+ "retrieved_at": "2027-01-01T13:31:41Z",
+ "source_id": "moldova_register"
+}
