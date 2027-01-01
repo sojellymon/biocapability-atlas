@@ -75,6 +75,9 @@ jobs:
       - id: trade
         continue-on-error: true
         run: python pipelines/trade.py
+      - id: who_deaths
+        continue-on-error: true
+        run: python pipelines/who_deaths.py
       - id: fda_shortages
         continue-on-error: true
         run: python pipelines/shortages.py fda
