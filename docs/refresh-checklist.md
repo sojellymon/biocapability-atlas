@@ -8,6 +8,7 @@ The monthly refresh publishes itself. A source that fails, or whose countries or
 - [ ] Run `python pipelines/ema_sites.py` (needs `pdftotext`). It downloads only the EMA documents revised since the last run. Read the medicines it lists as having no document, an address without a country, or a country without a named maker.
 - [ ] UK approvals: run `python pipelines/uk_approvals.py` (needs `pdftotext`, about three minutes) and commit `data/refreshed/approvals/GBR.json`.
 - [ ] Japan approvals: save the list of approved products since April 2004 (PDF) from [PMDA](https://www.pmda.go.jp/english/review-services/reviews/approved-information/drugs/0002.html) in a browser, run `python pipelines/japan_approvals.py path/to/file.pdf` (needs `pdftotext`) and commit `data/refreshed/approvals/JPN.json`. Never download it with a script: PMDA does not allow it.
+- [ ] South Korea approvals: download the CSV from [the medicine standard code page](https://www.data.go.kr/data/15067462/fileData.do) in a browser (the button reads 다운로드; no account needed), keep the date at the end of its name, run `python pipelines/korea_approvals.py path/to/file.csv` and commit `data/refreshed/approvals/KOR.json`.
 - [ ] Trade data (BACI) comes out each January, and the monthly job picks it up. Read CEPII's release notes: past years can change between releases.
 - [ ] Look for newer licence lists from Ghana and Rwanda, and replace their rows in `licensed_makers.csv`.
 - [ ] Reopen the company reports in `capacity.csv` and replace any figure that has a newer report.

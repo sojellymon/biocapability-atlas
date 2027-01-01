@@ -6,6 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipelines"))
 import anvisa_classes  # noqa: E402
 import atc  # noqa: E402
 import japan_approvals  # noqa: E402
+import korea_approvals  # noqa: E402
 import national_approvals  # noqa: E402
 import uk_approvals  # noqa: E402
 from common import taxonomy  # noqa: E402
@@ -20,7 +21,7 @@ class Atc(unittest.TestCase):
 
     def test_places_only_codes_that_point_to_an_area(self):
         for code, expected in {"A10BA02": {"metabolic"}, "L01FF02": {"solid_onc"}, "L01FC01": {"haem_onc"}, "J07BB02": {"infect"}, "A02BD07": {"gastro", "infect"},
-                               "M09AX07": {"rare", "neuro"}, "N02BE01": set(), "L01DB01": set(), "H02AB06": set(), "L04AC03": set(), "B03XA06": set()}.items():
+                               "M09AX07": {"rare", "neuro"}, "N02BE01": set(), "L01DB01": set(), "H02AB06": set(), "L04AC03": set(), "B03XA06": set(), "M09AX01": set(), "A16AX01": set()}.items():
             self.assertEqual(atc.areas(code), expected, code)
 
     def test_counts_a_code_once_and_leaves_out_short_codes(self):
@@ -134,6 +135,15 @@ class Japan(unittest.TestCase):
         (row,) = national_approvals.evidence({"JPN": snap})
         self.assertEqual((row["evidence_class"], row["record_date"]), ("official", "2025-10-30"))
         self.assertIn("1 medicine approved for a use in this area since April 2004: bixalomer. The area is read from the use the list states", row["summary"])
+
+
+class Korea(unittest.TestCase):
+    def test_counts_current_home_market_products_once(self):
+        def row(product, code, cancelled="", name="약", note="", reason=""):
+            return {"품목기준코드": product, "국제표준코드(ATC코드)": code, "취소일자": cancelled, "한글상품명": name, "비고": note, "일련번호생략사유": reason}
+        rows = [row("1", "A10BA02"), row("1", "A10BA02"), row("2", "J01CA04", "2020-01-01"), row("3", "J01CA04", name="약(수출용)"), row("4", "J01CA04", note="수출용"),
+                row("5", "J01CA04", reason="수출용의약품"), row("6", "a10bk03 ")]
+        self.assertEqual(list(korea_approvals.products(rows, {"A10BA02": "metformin"})), [("A10BA02", "metformin"), ("A10BK03", "")])
 
 
 if __name__ == "__main__":
