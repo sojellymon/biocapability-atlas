@@ -80,7 +80,7 @@ export function renderMethods(el, atlas, onBack) {
     <p>Customs codes do not match the modalities on this site. Only human vaccines have a code of their own. Oligonucleotides, viral vectors, gene therapies and fill-finish cannot be separated. Tonnes are left out where flows with a weight cover less than 95% of the value.</p>` : ''}
 
     ${rules ? `<h3>How the country profiles work</h3>
-    <p>Fixed rules write every sentence, so two countries with the same data get the same words. Percentages need at least ${tax.coverage_min_trials} open trials. An area or modality stands out when it has at least ${rules.standout_trials} trials and ${rules.standout_times} times its usual share of trials, which pools every country’s listings.</p>
+    <p>Fixed rules write every sentence, so two countries with the same data get the same words. Percentages need at least ${tax.coverage_min_trials} open trials. An area or modality stands out when it has at least ${rules.standout_trials} trials and ${rules.standout_times} times its usual share of trials, both against every country’s listings pooled and against the typical country in the region. A trend reads “No clear change” when chance alone could explain the difference.</p>
     <p>Rates are compared with the typical country in the region: the middle one when its countries are put in order, so a few very large countries do not set the mark. A region needs at least ${rules.region_countries ?? 5} countries with enough trials. Otherwise the comparison is worldwide.</p>` : ''}
 
     ${bands(atlas)}

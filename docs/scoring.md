@@ -156,17 +156,17 @@ Every country gets the same seven questions in the same order. The country sideb
 |---|---|
 | How is the regulator rated? | On a WHO list |
 | What is researched, and by whom? | 20 open drug and biologic trials for any percentage; a count alone below that |
-| What stands out? | 20 trials in all, then at least 10 trials in the area or modality and 1.5 times its average share |
+| What stands out? | 20 trials in all, then at least 10 trials in the area or modality, and 1.5 times both its average share and the typical country's share |
 | Which way is research moving? | 20 trials started in the first three of the ten years |
 | What is made here? | One manufacturing record or US-registered site |
 | What can patients get? | One treatment record in date, or EU-wide approvals. Areas resting only on undated or lapsed records, such as WHO's 2021 survey, are counted apart as older evidence. The heading answers approved, available and deliverable apart, with no single count, because one count mostly showed which approval lists had been loaded |
 | How sure are we? | Always answered |
 
-Rates (industry share, phases, trials per million, trend) are compared with the typical country: the median of the countries in the same region that have enough trials for that rate. Each country counts once, so China or the United States cannot set the mark. A region needs 5 such countries (`region_countries`); North America and South Asia have fewer, so they use the median worldwide. The comparison page always uses the worldwide median. Shares by area and modality are still set against every country's listings pooled, where a trial in ten countries counts ten times. "Stands out" is about the mix of a country's trials, not their number. The minimum is `coverage_min_trials`; the other thresholds are in `profile_rules` in `taxonomy.json`.
+Rates (industry share, phases, trials per million, trend) are compared with the typical country: the median of the countries in the same region that have enough trials for that rate. Each country counts once, so China or the United States cannot set the mark. A region needs 5 such countries (`region_countries`); North America and South Asia have fewer, so they use the median worldwide. The comparison page always uses the worldwide median. Shares by area and modality are set against every country's listings pooled, where a trial in ten countries counts ten times, and also against the typical country's share in the region, or worldwide where the region has too few countries. The US and China supply about a third of the pooled listings, so the pooled test alone called ordinary regional patterns distinctive. "Stands out" is about the mix of a country's trials, not their number. The minimum is `coverage_min_trials`; the other thresholds are in `profile_rules` in `taxonomy.json`.
 
 ### Trends
 
-`pipelines/trends.py` counts drug and biologic trials by the year they started, for the last ten full years, whatever their status now except withdrawn. The profile compares the last three years with the first three, which needs 20 trials in the first three. Recent years can still rise through late registration, and a change in registration habits can look like a change in research.
+`pipelines/trends.py` counts drug and biologic trials by the year they started, for the last ten full years, whatever their status now except withdrawn. The profile compares the last three years with the first three, which needs 20 trials in the first three. A change reads "No clear change" when chance alone could explain it: the log of the ratio is less than 1.96 times its standard error, treating starts as independent counts. Starts can cluster, so a change that passes is still only likely, not proven. Recent years can still rise through late registration, and a change in registration habits can look like a change in research.
 
 ### Per million people
 
