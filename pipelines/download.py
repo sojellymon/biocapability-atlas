@@ -44,7 +44,7 @@ UNCLEAR = {
     "aacr", "asiae", "bernama", "biospectrum_asia", "pharma_manufacturing", "prnewswire", "springer_closed", "wiley_closed",
     "ansn_br", "daily_mirror_lk", "gub_uy", "rri_id",
     "annahar", "enca", "expreso_pe", "giz", "nafdac_gmp", "spyur", "vreme", "wuxi_xdc",
-    "beone", "biospectrum_india", "bioprocess_intl", "china_daily", "dd_india", "sedaily", "syngene", "wuxi_apptec", "bia_uk", "atomvie", "eurogentec", "sylentis",
+    "beone", "biospectrum_india", "bioprocess_intl", "china_daily", "dd_india", "sedaily", "syngene", "wuxi_apptec", "polypeptide", "bia_uk", "atomvie", "eurogentec", "sylentis",
     # Journals with no open licence found, or a conflicting one
     "ajtmh", "gabi", "health_physics", "intqhc", "jopp", "mjpms",
 }
