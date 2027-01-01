@@ -1,0 +1,572 @@
+{
+ "countries": {
+  "USA": {
+   "read": 1615
+  }
+ },
+ "data_as_of": "2027-01-01",
+ "retrieved_at": "2027-01-01T11:24:21Z",
+ "shortages": [
+  {
+   "name": "Alglucosidase Alfa Injection",
+   "out": 0,
+   "packs": 1,
+   "since": "2026-12-08",
+   "updated": "2026-12-08",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Alglucosidase+Alfa+Injection&st=c"
+  },
+  {
+   "name": "Amino Acid Injection",
+   "out": 3,
+   "packs": 16,
+   "since": "2020-12-08",
+   "updated": "2026-12-22",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Amino+Acid+Injection&st=c"
+  },
+  {
+   "name": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",
+   "out": 13,
+   "packs": 73,
+   "since": "2022-10-12",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Amphetamine+Aspartate+Monohydrate%2C+Amphetamine+Sulfate%2C+Dextroamphetamine+Saccharate%2C+Dextroamphetamine+Sulfate+Tablet&st=c"
+  },
+  {
+   "name": "Atropine Sulfate Injection",
+   "out": 8,
+   "packs": 17,
+   "since": "2012-01-01",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Atropine+Sulfate+Injection&st=c"
+  },
+  {
+   "name": "Azacitidine Injection",
+   "out": 5,
+   "packs": 9,
+   "since": "2020-12-18",
+   "updated": "2026-12-17",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Azacitidine+Injection&st=c"
+  },
+  {
+   "name": "Bacitracin Ophthalmic Ointment",
+   "out": 1,
+   "packs": 1,
+   "since": "2025-03-03",
+   "updated": "2026-10-23",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Bacitracin+Ophthalmic+Ointment&st=c"
+  },
+  {
+   "name": "Bupivacaine Hydrochloride Injection",
+   "out": 9,
+   "packs": 57,
+   "since": "2018-02-20",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Bupivacaine+Hydrochloride+Injection&st=c"
+  },
+  {
+   "name": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+   "out": 11,
+   "packs": 26,
+   "since": "2018-02-20",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Bupivacaine+Hydrochloride%2C+Epinephrine+Bitartrate+Injection&st=c"
+  },
+  {
+   "name": "Carboplatin Injection",
+   "out": 10,
+   "packs": 29,
+   "since": "2023-04-28",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Carboplatin+Injection&st=c"
+  },
+  {
+   "name": "Clindamycin Phosphate Injection",
+   "out": 5,
+   "packs": 17,
+   "since": "2023-03-21",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Clindamycin+Phosphate+Injection&st=c"
+  },
+  {
+   "name": "Conivaptan Hydrochloride Injection",
+   "out": 1,
+   "packs": 1,
+   "since": "2022-03-14",
+   "updated": "2026-12-03",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Conivaptan+Hydrochloride+Injection&st=c"
+  },
+  {
+   "name": "Cromolyn Sodium Concentrate",
+   "out": 0,
+   "packs": 6,
+   "since": "2023-11-03",
+   "updated": "2026-12-17",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Cromolyn+Sodium+Concentrate&st=c"
+  },
+  {
+   "name": "Desmopressin Acetate Spray",
+   "out": 4,
+   "packs": 4,
+   "since": "2021-03-12",
+   "updated": "2026-11-17",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Desmopressin+Acetate+Spray&st=c"
+  },
+  {
+   "name": "Dexamethasone Sodium Phosphate Injection",
+   "out": 6,
+   "packs": 19,
+   "since": "2019-02-08",
+   "updated": "2026-12-17",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Dexamethasone+Sodium+Phosphate+Injection&st=c"
+  },
+  {
+   "name": "Dexmedetomidine Hydrochloride Injection",
+   "out": 13,
+   "packs": 56,
+   "since": "2020-04-10",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Dexmedetomidine+Hydrochloride+Injection&st=c"
+  },
+  {
+   "name": "Dextroamphetamine Transdermal System",
+   "out": 4,
+   "packs": 4,
+   "since": "2026-12-15",
+   "updated": "2026-12-15",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Dextroamphetamine+Transdermal+System&st=c"
+  },
+  {
+   "name": "Dextrose Monohydrate 10% Injection",
+   "out": 1,
+   "packs": 13,
+   "since": "2022-03-01",
+   "updated": "2026-12-22",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Dextrose+Monohydrate+10%25+Injection&st=c"
+  },
+  {
+   "name": "Dextrose Monohydrate 5% Injection",
+   "out": 4,
+   "packs": 36,
+   "since": "2022-02-14",
+   "updated": "2026-12-22",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Dextrose+Monohydrate+5%25+Injection&st=c"
+  },
+  {
+   "name": "Dextrose Monohydrate 50% Injection",
+   "out": 2,
+   "packs": 3,
+   "since": "2022-01-13",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Dextrose+Monohydrate+50%25+Injection&st=c"
+  },
+  {
+   "name": "Dextrose Monohydrate 70% Injection",
+   "out": 0,
+   "packs": 4,
+   "since": "2024-10-11",
+   "updated": "2026-12-22",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Dextrose+Monohydrate+70%25+Injection&st=c"
+  },
+  {
+   "name": "Dobutamine Hydrochloride Injection",
+   "out": 1,
+   "packs": 10,
+   "since": "2017-11-06",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Dobutamine+Hydrochloride+Injection&st=c"
+  },
+  {
+   "name": "Dopamine Hydrochloride Injection",
+   "out": 5,
+   "packs": 11,
+   "since": "2017-11-06",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Dopamine+Hydrochloride+Injection&st=c"
+  },
+  {
+   "name": "Echothiophate Iodide Ophthalmic Solution",
+   "out": 0,
+   "packs": 1,
+   "since": "2019-09-24",
+   "updated": "2026-12-01",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Echothiophate+Iodide+Ophthalmic+Solution&st=c"
+  },
+  {
+   "name": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+   "out": 13,
+   "packs": 22,
+   "since": "2012-02-22",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Epinephrine+Bitartrate%2C+Lidocaine+Hydrochloride+Injection&st=c"
+  },
+  {
+   "name": "Etomidate Injection",
+   "out": 2,
+   "packs": 18,
+   "since": "2022-10-05",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Etomidate+Injection&st=c"
+  },
+  {
+   "name": "Fentanyl Citrate Injection",
+   "out": 4,
+   "packs": 20,
+   "since": "2012-01-01",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Fentanyl+Citrate+Injection&st=c"
+  },
+  {
+   "name": "Flurazepam Hydrochloride Capsule",
+   "out": 2,
+   "packs": 6,
+   "since": "2022-08-03",
+   "updated": "2026-09-15",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Flurazepam+Hydrochloride+Capsule&st=c"
+  },
+  {
+   "name": "Furosemide Injection",
+   "out": 12,
+   "packs": 27,
+   "since": "2020-04-07",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Furosemide+Injection&st=c"
+  },
+  {
+   "name": "Furosemide Oral Solution",
+   "out": 0,
+   "packs": 3,
+   "since": "2026-03-31",
+   "updated": "2026-12-14",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Furosemide+Oral+Solution&st=c"
+  },
+  {
+   "name": "Heparin Sodium Injection",
+   "out": 3,
+   "packs": 8,
+   "since": "2017-11-14",
+   "updated": "2026-12-22",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Heparin+Sodium+Injection&st=c"
+  },
+  {
+   "name": "Hydromorphone Hydrochloride Injection",
+   "out": 7,
+   "packs": 26,
+   "since": "2017-10-31",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Hydromorphone+Hydrochloride+Injection&st=c"
+  },
+  {
+   "name": "Hydroxocobalamin Injection",
+   "out": 1,
+   "packs": 2,
+   "since": "2024-11-04",
+   "updated": "2026-12-17",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Hydroxocobalamin+Injection&st=c"
+  },
+  {
+   "name": "Ifosfamide Injection",
+   "out": 3,
+   "packs": 8,
+   "since": "2026-06-12",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Ifosfamide+Injection&st=c"
+  },
+  {
+   "name": "Isocarboxazid Tablet",
+   "out": 0,
+   "packs": 1,
+   "since": "2026-04-16",
+   "updated": "2026-08-06",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Isocarboxazid+Tablet&st=c"
+  },
+  {
+   "name": "Ketorolac Tromethamine Injection",
+   "out": 13,
+   "packs": 25,
+   "since": "2018-03-23",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Ketorolac+Tromethamine+Injection&st=c"
+  },
+  {
+   "name": "Lidocaine Hydrochloride Injection",
+   "out": 29,
+   "packs": 65,
+   "since": "2012-02-22",
+   "updated": "2026-12-22",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Lidocaine+Hydrochloride+Injection&st=c"
+  },
+  {
+   "name": "Liraglutide Injection",
+   "out": 0,
+   "packs": 9,
+   "since": "2023-07-18",
+   "updated": "2026-12-14",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Liraglutide+Injection&st=c"
+  },
+  {
+   "name": "Lisdexamfetamine Dimesylate Capsule",
+   "out": 1,
+   "packs": 90,
+   "since": "2023-07-14",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Lisdexamfetamine+Dimesylate+Capsule&st=c"
+  },
+  {
+   "name": "Lisdexamfetamine Dimesylate Tablet, Chewable",
+   "out": 0,
+   "packs": 18,
+   "since": "2023-07-14",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Lisdexamfetamine+Dimesylate+Tablet%2C+Chewable&st=c"
+  },
+  {
+   "name": "Lorazepam Injection",
+   "out": 5,
+   "packs": 11,
+   "since": "2018-05-03",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Lorazepam+Injection&st=c"
+  },
+  {
+   "name": "Meperidine Hydrochloride Injection",
+   "out": 0,
+   "packs": 6,
+   "since": "2025-05-30",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Meperidine+Hydrochloride+Injection&st=c"
+  },
+  {
+   "name": "Methotrexate Sodium Injection",
+   "out": 5,
+   "packs": 15,
+   "since": "2023-03-13",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Methotrexate+Sodium+Injection&st=c"
+  },
+  {
+   "name": "Methylphenidate Film, Extended Release",
+   "out": 0,
+   "packs": 4,
+   "since": "2025-02-28",
+   "updated": "2026-10-16",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Methylphenidate+Film%2C+Extended+Release&st=c"
+  },
+  {
+   "name": "Methylphenidate Hydrochloride Tablet, Extended Release",
+   "out": 6,
+   "packs": 34,
+   "since": "2023-07-26",
+   "updated": "2026-12-22",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Methylphenidate+Hydrochloride+Tablet%2C+Extended+Release&st=c"
+  },
+  {
+   "name": "Methylprednisolone Acetate Injection",
+   "out": 7,
+   "packs": 23,
+   "since": "2021-12-15",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Methylprednisolone+Acetate+Injection&st=c"
+  },
+  {
+   "name": "Metronidazole Injection",
+   "out": 1,
+   "packs": 4,
+   "since": "2022-01-13",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Metronidazole+Injection&st=c"
+  },
+  {
+   "name": "Midazolam Hydrochloride Injection",
+   "out": 10,
+   "packs": 30,
+   "since": "2020-04-02",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Midazolam+Hydrochloride+Injection&st=c"
+  },
+  {
+   "name": "Morphine Sulfate Injection",
+   "out": 6,
+   "packs": 24,
+   "since": "2017-10-31",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Morphine+Sulfate+Injection&st=c"
+  },
+  {
+   "name": "Olipudase alfa-rpcp Injection",
+   "out": 1,
+   "packs": 2,
+   "since": "2026-11-16",
+   "updated": "2026-12-16",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Olipudase+alfa-rpcp+Injection&st=c"
+  },
+  {
+   "name": "Penicillin G Benzathine Injection",
+   "out": 1,
+   "packs": 4,
+   "since": "2023-04-26",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Penicillin+G+Benzathine+Injection&st=c"
+  },
+  {
+   "name": "Pentostatin Injection",
+   "out": 1,
+   "packs": 1,
+   "since": "2026-08-27",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Pentostatin+Injection&st=c"
+  },
+  {
+   "name": "Promethazine Hydrochloride Injection",
+   "out": 5,
+   "packs": 10,
+   "since": "2023-11-21",
+   "updated": "2026-12-14",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Promethazine+Hydrochloride+Injection&st=c"
+  },
+  {
+   "name": "Propranolol Hydrochloride Injection",
+   "out": 1,
+   "packs": 2,
+   "since": "2023-10-31",
+   "updated": "2026-12-15",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Propranolol+Hydrochloride+Injection&st=c"
+  },
+  {
+   "name": "Quinapril Hydrochloride Tablet",
+   "out": 12,
+   "packs": 16,
+   "since": "2023-01-19",
+   "updated": "2026-12-15",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Quinapril+Hydrochloride+Tablet&st=c"
+  },
+  {
+   "name": "Quinapril/Hydrochlorothiazide Tablet",
+   "out": 3,
+   "packs": 6,
+   "since": "2023-01-19",
+   "updated": "2026-12-15",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Quinapril%2FHydrochlorothiazide+Tablet&st=c"
+  },
+  {
+   "name": "Remifentanil Hydrochloride Injection",
+   "out": 4,
+   "packs": 9,
+   "since": "2022-06-28",
+   "updated": "2026-12-17",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Remifentanil+Hydrochloride+Injection&st=c"
+  },
+  {
+   "name": "Rifampin Capsule",
+   "out": 4,
+   "packs": 9,
+   "since": "2021-12-22",
+   "updated": "2026-12-15",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Rifampin+Capsule&st=c"
+  },
+  {
+   "name": "Rifampin Injection",
+   "out": 2,
+   "packs": 4,
+   "since": "2021-02-17",
+   "updated": "2026-12-17",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Rifampin+Injection&st=c"
+  },
+  {
+   "name": "Rocuronium Bromide Injection",
+   "out": 4,
+   "packs": 26,
+   "since": "2023-02-15",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Rocuronium+Bromide+Injection&st=c"
+  },
+  {
+   "name": "Ropivacaine Hydrochloride Injection",
+   "out": 14,
+   "packs": 49,
+   "since": "2018-03-23",
+   "updated": "2026-12-16",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Ropivacaine+Hydrochloride+Injection&st=c"
+  },
+  {
+   "name": "Sodium Acetate Injection",
+   "out": 1,
+   "packs": 15,
+   "since": "2016-02-03",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Sodium+Acetate+Injection&st=c"
+  },
+  {
+   "name": "Sodium Bicarbonate Injection",
+   "out": 4,
+   "packs": 11,
+   "since": "2017-03-01",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Sodium+Bicarbonate+Injection&st=c"
+  },
+  {
+   "name": "Sterile Water Injection",
+   "out": 2,
+   "packs": 13,
+   "since": "2021-11-23",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Sterile+Water+Injection&st=c"
+  },
+  {
+   "name": "Sterile Water Irrigant",
+   "out": 4,
+   "packs": 9,
+   "since": "2023-04-28",
+   "updated": "2026-12-22",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Sterile+Water+Irrigant&st=c"
+  },
+  {
+   "name": "Streptozocin Powder, For Solution",
+   "out": 1,
+   "packs": 2,
+   "since": "2022-07-12",
+   "updated": "2026-12-15",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Streptozocin+Powder%2C+For+Solution&st=c"
+  },
+  {
+   "name": "Sufentanil Citrate Injection",
+   "out": 3,
+   "packs": 4,
+   "since": "2022-05-03",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Sufentanil+Citrate+Injection&st=c"
+  },
+  {
+   "name": "Technetium TC-99M Pyrophosphate Kit Injection",
+   "out": 0,
+   "packs": 3,
+   "since": "2023-12-27",
+   "updated": "2026-12-21",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Technetium+TC-99M+Pyrophosphate+Kit+Injection&st=c"
+  },
+  {
+   "name": "Triamcinolone Hexacetonide Injection",
+   "out": 0,
+   "packs": 1,
+   "since": "2021-05-04",
+   "updated": "2026-09-15",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Triamcinolone+Hexacetonide+Injection&st=c"
+  },
+  {
+   "name": "Valproate Sodium Injection",
+   "out": 1,
+   "packs": 2,
+   "since": "2020-12-30",
+   "updated": "2026-12-15",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Valproate+Sodium+Injection&st=c"
+  },
+  {
+   "name": "Vinblastine Sulfate Injection",
+   "out": 1,
+   "packs": 1,
+   "since": "2026-12-11",
+   "updated": "2026-12-15",
+   "url": "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?AI=Vinblastine+Sulfate+Injection&st=c"
+  }
+ ],
+ "source_id": "fda_shortages"
+}

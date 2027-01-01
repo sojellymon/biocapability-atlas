@@ -7,6 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipelines"))
 import common  # noqa: E402
 import medicines  # noqa: E402
 import modalities  # noqa: E402
+import shortages  # noqa: E402
 
 TABLE = common.rows("medicine_names.csv")
 NAMES = medicines.Names(TABLE)
@@ -85,6 +86,19 @@ class ByMedicine(unittest.TestCase):
         records = list(medicines.named({"ema_sites": sites, "who_makers": snapshot("who_makers"), "us_labels": snapshot("us_labels")}, listed))
         unnamed = {r[0] for r in records if not NAMES.medicine(r[0])}
         self.assertLess(len(unnamed), 10, unnamed)
+
+
+class Shortages(unittest.TestCase):
+    PACK = {"status": "Current", "generic_name": "Meperidine Hydrochloride Injection", "initial_posting_date": "05/30/2025", "update_date": "12/21/2026", "availability": "Available"}
+
+    def test_fda_packs_are_grouped_and_other_statuses_left_out(self):
+        got = shortages.fda([self.PACK, self.PACK | {"availability": "Unavailable, 45 days", "initial_posting_date": "01/02/2024"}, self.PACK | {"generic_name": "Old", "status": "Resolved"}, self.PACK | {"generic_name": "Gone", "status": "To Be Discontinued"}])
+        self.assertEqual([(x["name"], x["since"], x["updated"], x["packs"], x["out"]) for x in got], [("Meperidine Hydrochloride Injection", "2024-01-02", "2026-12-21", 2, 1)])
+
+    def test_a_shortage_reaches_its_medicine_page_only(self):
+        made = {"Pethidine": {}}
+        medicines.add_shortages(made, [{"source_id": "fda_shortages", "shortages": shortages.fda([self.PACK, self.PACK | {"generic_name": "Streptozocin Powder, For Solution"}])}], NAMES)
+        self.assertEqual([(list(made), x["source_id"]) for x in made["Pethidine"]["shortages"]], [(["Pethidine"], "fda_shortages")])
 
 
 if __name__ == "__main__":
