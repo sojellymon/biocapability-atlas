@@ -45,7 +45,7 @@
     "focus": "Research focus",
     "trend": "Research trend",
     "manufacturing": "Manufacturing",
-    "treatment": "Treatment access",
+    "treatment": "Treatment evidence",
     "certainty": "Evidence held"
   },
   "tag_check": {"date": "2026-12-31", "trials": 100, "areas": {"right": 77, "wrong": 0, "missed": 14}, "modalities": {"right": 32, "wrong": 1, "missed": 15}},

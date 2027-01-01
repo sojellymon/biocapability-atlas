@@ -379,7 +379,7 @@ def summary(c: dict) -> dict:
     """The part of a country that the globe, table and search need. Keep it small: every reader loads it for every country."""
     out = {k: c[k] for k in SHARED_KEYS if k in c}
     out["overview"] = {k: c["overview"][k] for k in ("band", "provisional") if k in c["overview"]} | ({"relies": True} if "without_searches" in c["overview"] else {})
-    out["profile"] = {q: {k: a[k] for k in ("headline", "status", "current", "older") if k in a} for q, a in c["profile"].items()}
+    out["profile"] = {q: {k: a[k] for k in ("headline", "status") if k in a} for q, a in c["profile"].items()}
     if "trials" in c:
         out["trials"] = {"total": c["trials"]["total"]}
     if "cells" in c:

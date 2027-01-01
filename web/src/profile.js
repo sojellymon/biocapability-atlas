@@ -63,12 +63,15 @@ function behind(atlas, c, q) {
 
 const cite = (atlas, ids) => ids.map((id) => `<a href="${esc(atlas.sources[id].url)}" target="_blank" rel="noopener">${esc(atlas.sources[id].name)}</a>, data as of ${esc(day(atlas.sources[id].data_as_of))}`).join('; ');
 
+// The headline, or one line for each part where a heading has several answers that must not be merged.
+export const headline = (s) => (s.parts?.length ? `<ul class="parts">${s.parts.map((p) => `<li><em>${esc(p.label)}</em> ${esc(p.text)}</li>`).join('')}</ul>` : `<strong>${esc(s.headline)}</strong>`);
+
 // One answer in full: headline, sentences with their sources, and the folded counts. The profile and the sidebar share it.
 export function answer(atlas, c, q) {
   const s = c.profile[q];
   const cites = s.lines.map((l) => (l.sources.length ? cite(atlas, l.sources) : `Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}`));
   // Neighbouring lines with the same source share one citation, under the last of them.
-  return `<p class="headline">${esc(s.headline)}</p>${s.lines.map((l, i) => `<p>${esc(l.text)}${cites[i] === cites[i + 1] ? '' : `<span class="cite">${cites[i]}</span>`}</p>`).join('')}${behind(atlas, c, q)}`;
+  return `${s.parts?.length ? headline(s) : `<p class="headline">${esc(s.headline)}</p>`}${s.lines.map((l, i) => `<p>${esc(l.text)}${cites[i] === cites[i + 1] ? '' : `<span class="cite">${cites[i]}</span>`}</p>`).join('')}${behind(atlas, c, q)}`;
 }
 
 export function renderProfile(el, atlas, iso3, onBack, { onTrade, onCountry }) {

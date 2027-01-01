@@ -1,5 +1,5 @@
 // Two or three countries side by side: the same rows for each, in the order chosen. No score, no winner, no ranking.
-import { asOf, headlineSources } from './profile.js';
+import { asOf, headline, headlineSources } from './profile.js';
 import { day, esc } from './text.js';
 
 export const MOST = 3;
@@ -47,7 +47,7 @@ export function renderCompare(el, atlas, picked, { find, onChange, onBack }) {
 
   const questions = tax.profile_headings && all.every((c) => c.profile) ? table('Heading', Object.entries(tax.profile_headings).map(([q, label]) => [esc(label), ...all.map((c) => {
     const s = c.profile[q];
-    return `<strong>${esc(s.headline)}</strong><br>${esc(s.note)}<span class="cite">Data as of ${esc(asOf(atlas, headlineSources(q, s)))}</span>`;
+    return `${headline(s)}<div>${esc(s.note)}</div><span class="cite">Data as of ${esc(asOf(atlas, headlineSources(q, s)))}</span>`;
   })])) : '';
 
   // Tiers by item. Every stage or question keeps its own label, so approved never stands in for available.

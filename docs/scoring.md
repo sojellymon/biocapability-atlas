@@ -159,7 +159,7 @@ Every country gets the same seven questions in the same order. The country sideb
 | What stands out? | 20 trials in all, then at least 10 trials in the area or modality and 1.5 times its average share |
 | Which way is research moving? | 20 trials started in the first three of the ten years |
 | What is made here? | One manufacturing record or US-registered site |
-| What can patients get? | One treatment record in date, or EU-wide approvals. Areas resting only on undated or lapsed records, such as WHO's 2021 survey, are counted apart as older evidence |
+| What can patients get? | One treatment record in date, or EU-wide approvals. Areas resting only on undated or lapsed records, such as WHO's 2021 survey, are counted apart as older evidence. The heading answers approved, available and deliverable apart, with no single count, because one count mostly showed which approval lists had been loaded |
 | How sure are we? | Always answered |
 
 Rates (industry share, phases, trials per million, trend) are compared with the typical country: the median of the countries in the same region that have enough trials for that rate. Each country counts once, so China or the United States cannot set the mark. A region needs 5 such countries (`region_countries`); North America and South Asia have fewer, so they use the median worldwide. The comparison page always uses the worldwide median. Shares by area and modality are still set against every country's listings pooled, where a trial in ten countries counts ten times. "Stands out" is about the mix of a country's trials, not their number. The minimum is `coverage_min_trials`; the other thresholds are in `profile_rules` in `taxonomy.json`.
