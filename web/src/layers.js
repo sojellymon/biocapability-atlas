@@ -114,6 +114,10 @@ export function makeLayers(atlas) {
   const words = { 3: 'WHO-Listed Authority', 2: 'WHO maturity level 4', 1: 'WHO maturity level 3', 0: 'WHO transitional list only', '-1': 'On none of these WHO lists' };
   const known = (c) => c.coverage ?? [];
   const bands = atlas.taxonomy.overview?.bands;
+  const unsure = (b) => { // how many countries in a band are provisional, in words beside its colour
+    const held = Object.values(atlas.countries).filter((c) => c.overview?.band === b), n = held.filter((c) => c.overview.provisional).length;
+    return n ? ` (${n} of ${held.length} provisional)` : '';
+  };
   const dates = OVERVIEW.map((id) => atlas.sources[id]?.data_as_of).filter(Boolean).sort();
   const standing = {
     id: 'regulatory', theme: 'regulatory', label: 'Regulatory standing', ready: true, overview: true, ramp: ['#568f57', '#3a7843', '#1f5a2a', '#0a3a16'],
@@ -126,9 +130,9 @@ export function makeLayers(atlas) {
     // Older cached data has no bands, so the overview then falls back to regulatory standing.
     bands ? {
       id: 'overview', theme: 'overview', label: 'Overview, strongest to weakest', ready: true, ramp: BANDS, asOf: `${day(dates[0])} to ${day(dates.at(-1))}`,
-      bin: (c) => c.overview?.band ?? -1, order: (c) => (c.overview?.band ?? -1) + 1, text: (c) => bands[c.overview?.band] ?? 'Not enough evidence',
-      legend: [...[4, 3, 2, 1, 0].map((b) => [b, bands[b]]), [-1, 'Not enough evidence']],
-      note: 'Broad bands from evidence on R&amp;D, manufacturing, regulator and health services. Not a ranking: countries in one band are not placed in order. Open a country to see why it is there.',
+      bin: (c) => c.overview?.band ?? -1, order: (c) => (c.overview?.band ?? -1) + 1, text: (c) => (bands[c.overview?.band] ? `${bands[c.overview.band]}${c.overview.provisional ? ', provisional' : ''}` : 'Not enough evidence'),
+      legend: [...[4, 3, 2, 1, 0].map((b) => [b, `${bands[b]}${unsure(b)}`]), [-1, 'Not enough evidence']],
+      note: 'A provisional band could change with a small change in the rules, or rests on extra searching. Broad bands from evidence on R&amp;D, manufacturing, regulator and health services. Not a ranking: countries in one band are not placed in order. Open a country to see why it is there.',
     } : { ...standing, id: 'overview', theme: 'overview', label: 'Overview, coloured by regulatory standing' },
     standing,
     {

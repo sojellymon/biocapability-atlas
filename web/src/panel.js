@@ -4,7 +4,7 @@ import { companyList } from './companies.js';
 import { answer, asOf, headlineSources } from './profile.js';
 import { OVERVIEW } from './layers.js';
 import { chip, openRecords, recordList } from './records.js';
-import { day, esc, reportLink } from './text.js';
+import { day, esc, moveText, reportLink } from './text.js';
 import { tradeCard, tradeDetail } from './trade.js';
 
 const n = (x) => x.toLocaleString('en-GB');
@@ -32,10 +32,15 @@ function band(atlas, c) {
   };
   const credit = (t, x) => (x.raised && c.population ? `. Raised for size: ${raised[t](x)} per million people` : '');
   const without = o.without_searches;
-  const searched = without === undefined ? '' : `<p class="muted">This band relies on records found by extra searching, which some countries have had more of. Without them ${without === null ? 'there would not be enough evidence for a band' : `it would be ${esc(rules.bands[without])}`}.</p>`;
+  const reasons = [
+    ...(o.near === undefined ? [] : [`It sits close to the line with ${esc(rules.bands[o.near])}, so a small change in the rules would move it.`]),
+    ...(without === undefined ? [] : [`It relies on records found by extra searching, which some countries have had more of. Without them ${without === null ? 'there would not be enough evidence for a band' : `it would be ${esc(rules.bands[without])}`}.`]),
+  ];
+  const doubts = reasons.length ? `<p class="muted"><strong>Why provisional?</strong> ${reasons.join(' ')}</p>` : '';
+  const moved = o.moved ? `<p class="muted">${esc(moveText(rules.bands, o.moved))}</p>` : '';
   const lines = Object.entries(rules.labels).map(([t, label]) => `<div><dt>${esc(label)}</dt><dd>${o.themes[t] ? `<strong>${level(o.themes[t].step)}</strong>: ${why[t](o.themes[t])}${credit(t, o.themes[t])}` : `<span class="muted">${t === 'regulator' ? (c.transitional ? 'On WHO’s transitional list only, so left out' : 'Not on a WHO list, so left out') : 'Not enough evidence'}</span>`}</dd></div>`).join('');
-  return `<section class="band"><p class="headline${o.band == null ? ' quiet' : ''}">${esc(rules.bands[o.band] ?? 'Not enough evidence')}</p>
-    <p class="muted">${o.band == null ? `${esc(o.why)} This is a gap in the evidence, not a finding of weakness.` : `One of five broad bands, from ${esc(rules.bands[4])} to ${esc(rules.bands[0])}. What put it there:`}</p><dl>${lines}</dl>${searched}
+  return `<section class="band"><p class="headline${o.band == null ? ' quiet' : ''}">${esc(rules.bands[o.band] ?? 'Not enough evidence')}${o.provisional ? ', provisional' : ''}</p>
+    <p class="muted">${o.band == null ? `${esc(o.why)} This is a gap in the evidence, not a finding of weakness.` : `One of five broad bands, from ${esc(rules.bands[4])} to ${esc(rules.bands[0])}. What put it there:`}</p><dl>${lines}</dl>${doubts}${moved}
     <p class="cite">Data as of ${esc(asOf(atlas, OVERVIEW))}. The Methods page gives the rules.</p></section>`;
 }
 

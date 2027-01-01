@@ -54,7 +54,7 @@ evidence here, not that a country lacks the capability. Most records have not be
 checked by a person.
 
 FILES
-countries.csv  One row per country or territory: overview band, open drug and biologic
+countries.csv  One row per country or territory: overview band, whether it is provisional, open drug and biologic
                trials, US-registered sites, research articles (last 24 months).
                An empty number means the source gives none.
 entries.csv    One row per country, topic and stage (or question) that has a record or a
@@ -146,7 +146,7 @@ def tables(atlas: dict, terms: dict[str, str]) -> dict[str, list[list]]:
     """Every sheet, by file name, with its header first."""
     tax, sources = atlas["taxonomy"], atlas["sources"]
     named = {"modality": (tax["modalities"], tax["modality_axes"]), "treatment": (tax["areas"], tax["treatment_axes"])}
-    countries = [["iso3", "country", "region", "overview_band",
+    countries = [["iso3", "country", "region", "overview_band", "band_is_provisional",
                   "open_trials", "us_registered_sites", "research_articles"]]
     entries = [["iso3", "country", "dimension", "topic", "stage_or_question", "grade", "confidence", "records",
                 "records_left_out", "shared_eu_eea", "searched_on"]]
@@ -156,7 +156,7 @@ def tables(atlas: dict, terms: dict[str, str]) -> dict[str, list[list]]:
     for iso3, c in sorted(atlas["countries"].items(), key=lambda x: x[1]["name"]):
         band = c["overview"]["band"]
         countries.append([
-            iso3, c["name"], c["region"], "Not enough evidence" if band is None else tax["overview"]["bands"][band],
+            iso3, c["name"], c["region"], "Not enough evidence" if band is None else tax["overview"]["bands"][band], yes(c["overview"].get("provisional")),
             c.get("trials", {}).get("total", ""), c.get("decrs", {}).get("sites", ""),
             sum(c["openalex"]["modality"].values()) if "openalex" in c else "",
         ])
