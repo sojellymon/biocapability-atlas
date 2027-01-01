@@ -544,7 +544,7 @@
      "value": 85
     },
     "manufacturing": {
-     "modalities": 13,
+     "modalities": 14,
      "sites": 1137,
      "step": 4
     },
@@ -1224,7 +1224,7 @@
    "band": 2,
    "themes": {
     "manufacturing": {
-     "modalities": 1,
+     "modalities": 2,
      "sites": 26,
      "step": 2.5
     },
@@ -1297,7 +1297,7 @@
      "value": 80
     },
     "manufacturing": {
-     "modalities": 5,
+     "modalities": 6,
      "sites": 10,
      "step": 4
     },
@@ -2383,7 +2383,7 @@
      "value": 82
     },
     "manufacturing": {
-     "modalities": 6,
+     "modalities": 7,
      "sites": 15,
      "step": 4
     },
