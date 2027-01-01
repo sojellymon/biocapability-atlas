@@ -6,6 +6,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import './style.css';
 import { Map as GlobeMap, NavigationControl, setWorkerUrl } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
+import { addCite } from './cite.js';
 import { MOST, renderCompare } from './compare.js';
 import { contents } from './contents.js';
 import { fileName, filteredRows, narrowKey, narrowNote, OUTSIDE, renderUse, save, toCsv } from './filtered.js';
@@ -348,11 +349,11 @@ function showPage(kind) {
   const closing = page && !kind;
   page = kind;
   const back = leave;
-  if (kind === 'profile') withDetail($('page'), [selected], () => { renderProfile($('page'), atlas, selected, back, { onTrade: seeTrade, onCountry: select }); contents($('page')); });
+  if (kind === 'profile') withDetail($('page'), [selected], () => { renderProfile($('page'), atlas, selected, back, { onTrade: seeTrade, onCountry: select }); contents($('page')); addCite($('page'), atlas, `${atlas.countries[selected].name}: country profile`); });
   if (kind === 'compare') {
     others = others.filter((k) => k !== selected);
     const picked = selected ? [selected, ...others] : [];
-    withDetail($('page'), picked, () => { renderCompare($('page'), atlas, picked, { search, onBack: back, onChange: ([first, ...rest]) => { others = rest; if (first !== selected) select(first); else showPage('compare'); } }); contents($('page')); });
+    withDetail($('page'), picked, () => { renderCompare($('page'), atlas, picked, { search, onBack: back, onChange: ([first, ...rest]) => { others = rest; if (first !== selected) select(first); else showPage('compare'); } }); contents($('page')); if (picked.length > 1) addCite($('page'), atlas, `${picked.map((k) => atlas.countries[k].name).join(', ')}: side by side`); });
   }
   if (['modality', 'grid', 'methods', ...Object.keys(KINDS)].includes(kind) || !kind) latest.delete($('page'));
   if (kind === 'modality') {
@@ -377,6 +378,7 @@ function showPage(kind) {
   }
   if (kind === 'methods') renderMethods($('page'), atlas, back);
   if ([...Object.keys(KINDS), 'methods'].includes(kind)) contents($('page'));
+  if (KINDS[kind] || ['modality', 'grid', 'methods'].includes(kind)) addCite($('page'), atlas, KINDS[kind] ? `${firm.name}: makers on record` : kind === 'modality' ? `${atlas.taxonomy.modalities[modality].label}: modality` : NAMES[kind]);
   $('page').hidden = !kind;
   if (kind) { $('page').scrollTop = 0; $('page').focus({ preventScroll: true }); } else map?.resize();
   if (closing) refocus(from.page);

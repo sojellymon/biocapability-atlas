@@ -142,6 +142,8 @@ summary { cursor: pointer; padding: 6px 0; }
 #page ul { padding-left: 20px; }
 #page li { margin: 6px 0; }
 #page h4 { font-size: var(--s15); font-weight: 700; margin: 20px 0 6px; }
+.citing { margin-top: 26px; border-top: 1px solid var(--line); padding-top: 8px; }
+.citing .quote { overflow-wrap: anywhere; }
 #page > .wide { max-width: 1040px; }
 #page > .full { max-width: 1560px; }
 .gridbox { overflow: auto; max-height: calc(100dvh - 150px); border: 1px solid var(--line); }
@@ -305,7 +307,7 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
 @media print {
   :root { --bg: #fff; --surface: #fff; --raised: #fff; }
   html, body, main { display: block; height: auto; overflow: visible; }
-  nav, .find, #show, #miss, #filters, #grip, #legend, #welcome, #tip, #page button:not(.link, .chip), #panel button:not(.link, .chip), #page form, .contents { display: none !important; }
+  nav, .find, #show, #miss, #filters, #grip, #legend, #welcome, #tip, .citing, #page button:not(.link, .chip), #panel button:not(.link, .chip), #page form, .contents { display: none !important; }
   body:has(:is(#page, #panel, #table):not([hidden])) #map, body:has(#page:not([hidden])) :is(#panel, #table), body:has(#panel:not([hidden])) #table { display: none; }
   main:has(> :is(#page, #panel, #table):not([hidden])) > :is(#page, #panel, #table):not([hidden]) { position: static; width: auto; height: auto; max-height: none; overflow: visible; padding: 0; border: 0; }
   body:not(:has(:is(#page, #panel, #table):not([hidden]))) main { height: 75vh; }

@@ -615,6 +615,8 @@ def build(today: date) -> dict:
                 c[key] = snap["countries"][iso3]
         if "trials" in c:
             c["activity"] = activity(c["trials"], tax["activity_bands"])
+            if name_there := refreshed["trials"].get("names", {}).get(iso3):
+                c["registry_name"] = name_there  # only for links to the registry's search
         if iso3 in cells:
             c["cells"] = {}
             for key, items in sorted(cells[iso3].items()):
