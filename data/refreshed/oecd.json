@@ -1,0 +1,2445 @@
+{
+ "countries": {
+  "ALB": {
+   "operations": {
+    "CM131_138": {
+     "value": 4090.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 662.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 429.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 4965.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 8962.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 399.0,
+     "year": 2024
+    }
+   }
+  },
+  "AUS": {
+   "operations": {
+    "CM131_138": {
+     "value": 349145.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 12241.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 48178.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 1185.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 66379.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 118307.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 12247.0,
+     "year": 2024
+    }
+   }
+  },
+  "AUT": {
+   "medicines": {
+    "A02B": {
+     "differs": true,
+     "value": 26.2,
+     "year": 2024
+    },
+    "A10": {
+     "differs": true,
+     "value": 60.6,
+     "year": 2024
+    },
+    "C": {
+     "differs": true,
+     "value": 265.7,
+     "year": 2024
+    },
+    "J01": {
+     "value": 11.8,
+     "year": 2024
+    },
+    "N06A": {
+     "differs": true,
+     "value": 62.5,
+     "year": 2024
+    },
+    "N06D": {
+     "differs": true,
+     "value": 14.4,
+     "year": 2024
+    },
+    "R03": {
+     "differs": true,
+     "value": 24.7,
+     "year": 2024
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 136431.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 3126.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 27943.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 592.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 18174.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 24588.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 3429.0,
+     "year": 2024
+    }
+   }
+  },
+  "BEL": {
+   "medicines": {
+    "A02B": {
+     "differs": true,
+     "value": 108.6,
+     "year": 2024
+    },
+    "A10": {
+     "differs": true,
+     "value": 93.4,
+     "year": 2024
+    },
+    "C": {
+     "differs": true,
+     "value": 514.4,
+     "year": 2024
+    },
+    "J01": {
+     "differs": true,
+     "value": 20.5,
+     "year": 2024
+    },
+    "N06A": {
+     "differs": true,
+     "value": 95.4,
+     "year": 2024
+    },
+    "N06D": {
+     "differs": true,
+     "value": 2.3,
+     "year": 2024
+    },
+    "R03": {
+     "differs": true,
+     "value": 58.7,
+     "year": 2024
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 172180.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 6187.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 32387.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 1039.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 28515.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 24222.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 8320.0,
+     "year": 2024
+    }
+   }
+  },
+  "BGR": {
+   "medicines": {
+    "J01": {
+     "value": 23.4,
+     "year": 2024
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 56976.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 3297.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 25439.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 217.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 7208.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 25175.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 2448.0,
+     "year": 2024
+    }
+   }
+  },
+  "CAN": {
+   "medicines": {
+    "A02B": {
+     "differs": true,
+     "value": 79.5,
+     "year": 2025
+    },
+    "A10": {
+     "differs": true,
+     "value": 268.7,
+     "year": 2025
+    },
+    "C": {
+     "differs": true,
+     "value": 548.9,
+     "year": 2025
+    },
+    "J01": {
+     "differs": true,
+     "value": 12.9,
+     "year": 2025
+    },
+    "N06A": {
+     "differs": true,
+     "value": 138.3,
+     "year": 2025
+    },
+    "N06D": {
+     "differs": true,
+     "value": 2.4,
+     "year": 2025
+    },
+    "R03": {
+     "differs": true,
+     "value": 30.1,
+     "year": 2025
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 449059.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 19329.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 52192.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 2443.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 82525.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 120217.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 10085.0,
+     "year": 2024
+    }
+   }
+  },
+  "CHE": {
+   "operations": {
+    "CM131_138": {
+     "value": 42315.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 3296.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 29263.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 668.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 19076.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 26316.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 3264.0,
+     "year": 2024
+    }
+   }
+  },
+  "CHL": {
+   "medicines": {
+    "A02B": {
+     "value": 72.4,
+     "year": 2025
+    },
+    "A10": {
+     "value": 81.5,
+     "year": 2025
+    },
+    "C": {
+     "value": 594.4,
+     "year": 2025
+    },
+    "J01": {
+     "value": 29.9,
+     "year": 2025
+    },
+    "N06A": {
+     "value": 96.3,
+     "year": 2025
+    },
+    "N06D": {
+     "value": 3.7,
+     "year": 2025
+    },
+    "R03": {
+     "value": 86.6,
+     "year": 2025
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 72359.0,
+     "year": 2025
+    },
+    "CM361": {
+     "inpatients": true,
+     "value": 6996.0,
+     "year": 2025
+    },
+    "CM36_TRS": {
+     "inpatients": true,
+     "value": 17938.0,
+     "year": 2025
+    },
+    "CM5122_5123": {
+     "inpatients": true,
+     "value": 90298.0,
+     "year": 2025
+    },
+    "CM74_CAE": {
+     "inpatients": true,
+     "value": 77692.0,
+     "year": 2025
+    },
+    "CM85_MAS": {
+     "inpatients": true,
+     "value": 4728.0,
+     "year": 2025
+    }
+   }
+  },
+  "COL": {
+   "operations": {
+    "CM131_138": {
+     "value": 34347.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 16321.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 16321.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 675.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 70968.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 106371.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 5289.0,
+     "year": 2024
+    }
+   }
+  },
+  "CRI": {
+   "medicines": {
+    "A02B": {
+     "value": 81.6,
+     "year": 2024
+    },
+    "A10": {
+     "value": 83.2,
+     "year": 2024
+    },
+    "C": {
+     "value": 368.0,
+     "year": 2024
+    },
+    "J01": {
+     "value": 19.9,
+     "year": 2024
+    },
+    "N06A": {
+     "value": 49.8,
+     "year": 2024
+    },
+    "R03": {
+     "value": 59.9,
+     "year": 2024
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 20026.0,
+     "year": 2025
+    },
+    "CM361": {
+     "value": 194.0,
+     "year": 2025
+    },
+    "CM36_TRS": {
+     "value": 2540.0,
+     "year": 2025
+    },
+    "CM410": {
+     "value": 94.0,
+     "year": 2025
+    },
+    "CM5122_5123": {
+     "value": 8045.0,
+     "year": 2025
+    },
+    "CM74_CAE": {
+     "value": 12179.0,
+     "year": 2025
+    },
+    "CM85_MAS": {
+     "value": 804.0,
+     "year": 2025
+    }
+   }
+  },
+  "CYP": {
+   "operations": {
+    "CM131_138": {
+     "value": 13368.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 818.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 3882.0,
+     "year": 2024
+    },
+    "CM410": {
+     "differs": true,
+     "value": 54.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 2630.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 6142.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 346.0,
+     "year": 2024
+    }
+   }
+  },
+  "CZE": {
+   "medicines": {
+    "A02B": {
+     "value": 83.0,
+     "year": 2024
+    },
+    "A10": {
+     "value": 107.1,
+     "year": 2024
+    },
+    "C": {
+     "value": 667.5,
+     "year": 2024
+    },
+    "J01": {
+     "value": 18.9,
+     "year": 2024
+    },
+    "N06A": {
+     "value": 78.8,
+     "year": 2024
+    },
+    "N06D": {
+     "value": 10.0,
+     "year": 2024
+    },
+    "R03": {
+     "value": 53.4,
+     "year": 2024
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 152500.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 4207.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 21439.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 734.0,
+     "year": 2025
+    },
+    "CM5122_5123": {
+     "value": 24576.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 22133.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 2642.0,
+     "year": 2024
+    }
+   }
+  },
+  "DEU": {
+   "medicines": {
+    "A02B": {
+     "differs": true,
+     "value": 83.0,
+     "year": 2024
+    },
+    "A10": {
+     "differs": true,
+     "value": 112.6,
+     "year": 2024
+    },
+    "C": {
+     "differs": true,
+     "value": 858.5,
+     "year": 2024
+    },
+    "J01": {
+     "value": 13.8,
+     "year": 2024
+    },
+    "N06A": {
+     "differs": true,
+     "value": 70.5,
+     "year": 2024
+    },
+    "N06D": {
+     "differs": true,
+     "value": 3.9,
+     "year": 2024
+    },
+    "R03": {
+     "differs": true,
+     "value": 55.6,
+     "year": 2024
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 1065645.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 37940.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 327382.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 7723.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 206656.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 218082.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 28805.0,
+     "year": 2024
+    }
+   }
+  },
+  "DNK": {
+   "medicines": {
+    "A02B": {
+     "value": 75.3,
+     "year": 2024
+    },
+    "A10": {
+     "value": 106.4,
+     "year": 2024
+    },
+    "C": {
+     "value": 756.9,
+     "year": 2024
+    },
+    "J01": {
+     "value": 16.1,
+     "year": 2024
+    },
+    "N06A": {
+     "value": 96.2,
+     "year": 2024
+    },
+    "N06D": {
+     "value": 5.6,
+     "year": 2024
+    },
+    "R03": {
+     "value": 61.8,
+     "year": 2024
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 85795.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 1369.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 8867.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 428.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 10280.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 11537.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 2721.0,
+     "year": 2024
+    }
+   }
+  },
+  "ESP": {
+   "medicines": {
+    "A02B": {
+     "value": 132.1,
+     "year": 2025
+    },
+    "A10": {
+     "value": 103.5,
+     "year": 2025
+    },
+    "C": {
+     "value": 488.3,
+     "year": 2025
+    },
+    "J01": {
+     "value": 24.2,
+     "year": 2024
+    },
+    "N06A": {
+     "value": 109.0,
+     "year": 2025
+    },
+    "N06D": {
+     "value": 7.2,
+     "year": 2025
+    },
+    "R03": {
+     "value": 65.0,
+     "year": 2025
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 445978.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 7436.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 63680.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 3844.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 92787.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 78246.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 14869.0,
+     "year": 2024
+    }
+   }
+  },
+  "EST": {
+   "medicines": {
+    "A02B": {
+     "value": 70.3,
+     "year": 2025
+    },
+    "A10": {
+     "value": 97.0,
+     "year": 2025
+    },
+    "C": {
+     "value": 515.2,
+     "year": 2025
+    },
+    "J01": {
+     "value": 12.9,
+     "year": 2024
+    },
+    "N06A": {
+     "value": 58.5,
+     "year": 2025
+    },
+    "N06D": {
+     "value": 4.4,
+     "year": 2025
+    },
+    "R03": {
+     "value": 26.8,
+     "year": 2025
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 20295.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 377.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 2703.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 93.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 3045.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 2002.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 317.0,
+     "year": 2024
+    }
+   }
+  },
+  "FIN": {
+   "medicines": {
+    "A02B": {
+     "value": 76.3,
+     "year": 2025
+    },
+    "A10": {
+     "value": 136.1,
+     "year": 2025
+    },
+    "C": {
+     "value": 826.7,
+     "year": 2025
+    },
+    "J01": {
+     "value": 13.6,
+     "year": 2024
+    },
+    "N06A": {
+     "value": 98.6,
+     "year": 2025
+    },
+    "N06D": {
+     "value": 16.9,
+     "year": 2025
+    },
+    "R03": {
+     "value": 74.7,
+     "year": 2025
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 66541.0,
+     "year": 2025
+    },
+    "CM361": {
+     "value": 1097.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 12178.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 169.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 10170.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 8792.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 1902.0,
+     "year": 2024
+    }
+   }
+  },
+  "FRA": {
+   "medicines": {
+    "A02B": {
+     "value": 88.0,
+     "year": 2024
+    },
+    "A10": {
+     "differs": true,
+     "value": 111.3,
+     "year": 2024
+    },
+    "C": {
+     "value": 488.6,
+     "year": 2024
+    },
+    "J01": {
+     "value": 26.5,
+     "year": 2024
+    },
+    "N06A": {
+     "value": 66.7,
+     "year": 2024
+    },
+    "N06D": {
+     "value": 0.5,
+     "year": 2024
+    },
+    "R03": {
+     "value": 73.7,
+     "year": 2024
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 1127403.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 17982.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 205891.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 5540.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 129643.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 142889.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 23510.0,
+     "year": 2024
+    }
+   }
+  },
+  "GBR": {
+   "medicines": {
+    "A02B": {
+     "differs": true,
+     "value": 122.5,
+     "year": 2024
+    },
+    "A10": {
+     "differs": true,
+     "value": 104.6,
+     "year": 2024
+    },
+    "C": {
+     "differs": true,
+     "value": 629.4,
+     "year": 2024
+    },
+    "J01": {
+     "differs": true,
+     "value": 18.0,
+     "year": 2024
+    },
+    "N06A": {
+     "differs": true,
+     "value": 139.7,
+     "year": 2024
+    },
+    "N06D": {
+     "differs": true,
+     "value": 4.8,
+     "year": 2024
+    },
+    "R03": {
+     "differs": true,
+     "value": 72.5,
+     "year": 2024
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 863077.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 13764.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 85311.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 4050.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 96176.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 272144.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 21222.0,
+     "year": 2024
+    }
+   }
+  },
+  "GRC": {
+   "medicines": {
+    "A02B": {
+     "differs": true,
+     "value": 100.0,
+     "year": 2025
+    },
+    "A10": {
+     "differs": true,
+     "value": 112.9,
+     "year": 2025
+    },
+    "C": {
+     "differs": true,
+     "value": 499.4,
+     "year": 2025
+    },
+    "J01": {
+     "value": 27.8,
+     "year": 2025
+    },
+    "N06A": {
+     "differs": true,
+     "value": 82.0,
+     "year": 2025
+    },
+    "N06D": {
+     "differs": true,
+     "value": 13.7,
+     "year": 2025
+    },
+    "R03": {
+     "differs": true,
+     "value": 56.8,
+     "year": 2025
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 82701.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 4542.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 10365.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 26344.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 35099.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 6530.0,
+     "year": 2024
+    }
+   }
+  },
+  "HRV": {
+   "medicines": {
+    "J01": {
+     "value": 22.0,
+     "year": 2024
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 42053.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 2628.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 23886.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 333.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 9937.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 9336.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 1711.0,
+     "year": 2024
+    }
+   }
+  },
+  "HUN": {
+   "medicines": {
+    "A02B": {
+     "differs": true,
+     "value": 106.8,
+     "year": 2025
+    },
+    "A10": {
+     "differs": true,
+     "value": 90.2,
+     "year": 2025
+    },
+    "C": {
+     "differs": true,
+     "value": 743.5,
+     "year": 2025
+    },
+    "J01": {
+     "value": 13.8,
+     "year": 2024
+    },
+    "N06A": {
+     "differs": true,
+     "value": 33.4,
+     "year": 2025
+    },
+    "N06D": {
+     "differs": true,
+     "value": 2.0,
+     "year": 2025
+    },
+    "R03": {
+     "differs": true,
+     "value": 37.5,
+     "year": 2025
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 88963.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 2397.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 23824.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 433.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 21148.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 29555.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 2639.0,
+     "year": 2024
+    }
+   }
+  },
+  "IRL": {
+   "medicines": {
+    "J01": {
+     "value": 23.0,
+     "year": 2024
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 49114.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 1777.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 10500.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 257.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 8370.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 21235.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 1939.0,
+     "year": 2024
+    }
+   }
+  },
+  "ISL": {
+   "medicines": {
+    "A02B": {
+     "differs": true,
+     "value": 128.1,
+     "year": 2025
+    },
+    "A10": {
+     "differs": true,
+     "value": 81.5,
+     "year": 2025
+    },
+    "C": {
+     "differs": true,
+     "value": 465.1,
+     "year": 2025
+    },
+    "J01": {
+     "value": 19.8,
+     "year": 2024
+    },
+    "N06A": {
+     "differs": true,
+     "value": 171.9,
+     "year": 2025
+    },
+    "N06D": {
+     "differs": true,
+     "value": 3.3,
+     "year": 2025
+    },
+    "R03": {
+     "differs": true,
+     "value": 33.4,
+     "year": 2025
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "inpatients": true,
+     "value": 5.0,
+     "year": 2025
+    },
+    "CM361": {
+     "value": 55.0,
+     "year": 2025
+    },
+    "CM36_TRS": {
+     "value": 913.0,
+     "year": 2025
+    },
+    "CM5122_5123": {
+     "value": 1029.0,
+     "year": 2025
+    },
+    "CM74_CAE": {
+     "value": 577.0,
+     "year": 2025
+    },
+    "CM85_MAS": {
+     "value": 155.0,
+     "year": 2025
+    }
+   }
+  },
+  "ISR": {
+   "medicines": {
+    "A02B": {
+     "differs": true,
+     "value": 71.5,
+     "year": 2025
+    },
+    "A10": {
+     "differs": true,
+     "value": 66.6,
+     "year": 2025
+    },
+    "C": {
+     "differs": true,
+     "value": 300.6,
+     "year": 2025
+    },
+    "J01": {
+     "differs": true,
+     "value": 16.0,
+     "year": 2025
+    },
+    "N06A": {
+     "differs": true,
+     "value": 72.9,
+     "year": 2025
+    },
+    "N06D": {
+     "differs": true,
+     "value": 5.5,
+     "year": 2025
+    },
+    "R03": {
+     "differs": true,
+     "value": 23.3,
+     "year": 2025
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 83493.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 3043.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 26944.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 611.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 12671.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 25318.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 1429.0,
+     "year": 2024
+    }
+   }
+  },
+  "ITA": {
+   "medicines": {
+    "A02B": {
+     "value": 72.5,
+     "year": 2025
+    },
+    "A10": {
+     "value": 75.5,
+     "year": 2025
+    },
+    "C": {
+     "value": 525.8,
+     "year": 2025
+    },
+    "J01": {
+     "value": 22.4,
+     "year": 2024
+    },
+    "N06A": {
+     "value": 49.7,
+     "year": 2025
+    },
+    "N06D": {
+     "value": 2.7,
+     "year": 2025
+    },
+    "R03": {
+     "value": 32.0,
+     "year": 2025
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 592182.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 17370.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 139852.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 6304.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 111505.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 115932.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 24610.0,
+     "year": 2024
+    }
+   }
+  },
+  "KOR": {
+   "medicines": {
+    "A02B": {
+     "value": 92.3,
+     "year": 2024
+    },
+    "A10": {
+     "value": 88.8,
+     "year": 2024
+    },
+    "C": {
+     "value": 266.7,
+     "year": 2024
+    },
+    "J01": {
+     "value": 33.6,
+     "year": 2024
+    },
+    "N06A": {
+     "value": 40.7,
+     "year": 2024
+    },
+    "N06D": {
+     "value": 35.5,
+     "year": 2024
+    },
+    "R03": {
+     "value": 15.7,
+     "year": 2024
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 691968.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 4301.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 87720.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 3026.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 97470.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 160804.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 22321.0,
+     "year": 2024
+    }
+   }
+  },
+  "LTU": {
+   "medicines": {
+    "A02B": {
+     "value": 59.1,
+     "year": 2024
+    },
+    "A10": {
+     "value": 75.1,
+     "year": 2024
+    },
+    "C": {
+     "value": 628.5,
+     "year": 2024
+    },
+    "J01": {
+     "value": 19.5,
+     "year": 2024
+    },
+    "N06A": {
+     "value": 45.1,
+     "year": 2024
+    },
+    "N06D": {
+     "value": 7.7,
+     "year": 2024
+    },
+    "R03": {
+     "value": 20.9,
+     "year": 2024
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 32611.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 1479.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 7488.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 308.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 7893.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 4378.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 932.0,
+     "year": 2024
+    }
+   }
+  },
+  "LUX": {
+   "medicines": {
+    "A02B": {
+     "differs": true,
+     "value": 83.7,
+     "year": 2025
+    },
+    "A10": {
+     "differs": true,
+     "value": 73.2,
+     "year": 2025
+    },
+    "C": {
+     "differs": true,
+     "value": 298.3,
+     "year": 2025
+    },
+    "J01": {
+     "value": 21.6,
+     "year": 2024
+    },
+    "N06A": {
+     "differs": true,
+     "value": 59.5,
+     "year": 2025
+    },
+    "N06D": {
+     "differs": true,
+     "value": 2.8,
+     "year": 2025
+    },
+    "R03": {
+     "differs": true,
+     "value": 15.8,
+     "year": 2025
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 11361.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 187.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 944.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 1360.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 1923.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 294.0,
+     "year": 2024
+    }
+   }
+  },
+  "LVA": {
+   "medicines": {
+    "A02B": {
+     "value": 55.6,
+     "year": 2025
+    },
+    "A10": {
+     "value": 65.0,
+     "year": 2025
+    },
+    "C": {
+     "value": 357.9,
+     "year": 2025
+    },
+    "J01": {
+     "value": 15.5,
+     "year": 2024
+    },
+    "N06A": {
+     "value": 31.8,
+     "year": 2025
+    },
+    "N06D": {
+     "value": 2.1,
+     "year": 2025
+    },
+    "R03": {
+     "value": 6.6,
+     "year": 2025
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 25135.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 446.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 7008.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 45.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 3515.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 3168.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 359.0,
+     "year": 2024
+    }
+   }
+  },
+  "MDA": {
+   "operations": {
+    "CM131_138": {
+     "value": 17268.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 639.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 5686.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 5419.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 7356.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 669.0,
+     "year": 2024
+    }
+   }
+  },
+  "MEX": {
+   "operations": {
+    "CM131_138": {
+     "value": 87690.3,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 5239.5,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 3725.7,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 675.1,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 164863.6,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 1077752.7,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 8143.6,
+     "year": 2024
+    }
+   }
+  },
+  "MLT": {
+   "operations": {
+    "CM131_138": {
+     "differs": true,
+     "value": 6090.0,
+     "year": 2024
+    },
+    "CM361": {
+     "differs": true,
+     "value": 107.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "differs": true,
+     "value": 1049.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "differs": true,
+     "value": 394.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "differs": true,
+     "value": 1495.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "differs": true,
+     "value": 117.0,
+     "year": 2024
+    }
+   }
+  },
+  "NLD": {
+   "medicines": {
+    "A02B": {
+     "differs": true,
+     "value": 123.4,
+     "year": 2024
+    },
+    "A10": {
+     "differs": true,
+     "value": 89.5,
+     "year": 2024
+    },
+    "C": {
+     "differs": true,
+     "value": 473.4,
+     "year": 2024
+    },
+    "J01": {
+     "value": 9.8,
+     "year": 2024
+    },
+    "N06A": {
+     "differs": true,
+     "value": 52.2,
+     "year": 2024
+    },
+    "N06D": {
+     "differs": true,
+     "value": 0.7,
+     "year": 2024
+    },
+    "R03": {
+     "differs": true,
+     "value": 53.0,
+     "year": 2024
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 235060.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 7940.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 37720.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 1580.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 27550.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 26510.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 7360.0,
+     "year": 2024
+    }
+   }
+  },
+  "NOR": {
+   "medicines": {
+    "A02B": {
+     "value": 76.1,
+     "year": 2025
+    },
+    "A10": {
+     "value": 105.7,
+     "year": 2025
+    },
+    "C": {
+     "value": 537.8,
+     "year": 2025
+    },
+    "J01": {
+     "value": 16.1,
+     "year": 2024
+    },
+    "N06A": {
+     "value": 67.4,
+     "year": 2025
+    },
+    "N06D": {
+     "value": 3.1,
+     "year": 2025
+    },
+    "R03": {
+     "value": 67.3,
+     "year": 2025
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 23246.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 1120.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 9779.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 407.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 8219.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 8702.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 1746.0,
+     "year": 2024
+    }
+   }
+  },
+  "NZL": {
+   "medicines": {
+    "A02B": {
+     "value": 114.5,
+     "year": 2025
+    },
+    "A10": {
+     "value": 69.4,
+     "year": 2025
+    },
+    "C": {
+     "value": 536.3,
+     "year": 2025
+    },
+    "J01": {
+     "value": 26.5,
+     "year": 2025
+    },
+    "N06A": {
+     "value": 104.6,
+     "year": 2025
+    },
+    "N06D": {
+     "value": 1.7,
+     "year": 2025
+    },
+    "R03": {
+     "value": 74.5,
+     "year": 2025
+    }
+   }
+  },
+  "PER": {
+   "medicines": {
+    "A02B": {
+     "value": 19.2,
+     "year": 2024
+    },
+    "A10": {
+     "value": 11.0,
+     "year": 2024
+    },
+    "C": {
+     "value": 68.5,
+     "year": 2024
+    },
+    "J01": {
+     "value": 14.7,
+     "year": 2024
+    },
+    "N06A": {
+     "value": 8.1,
+     "year": 2024
+    },
+    "R03": {
+     "value": 5.6,
+     "year": 2024
+    }
+   }
+  },
+  "POL": {
+   "medicines": {
+    "A02B": {
+     "differs": true,
+     "value": 51.7,
+     "year": 2025
+    },
+    "A10": {
+     "differs": true,
+     "value": 110.7,
+     "year": 2025
+    },
+    "C": {
+     "differs": true,
+     "value": 631.2,
+     "year": 2025
+    },
+    "J01": {
+     "value": 22.7,
+     "year": 2024
+    },
+    "N06A": {
+     "differs": true,
+     "value": 49.3,
+     "year": 2025
+    },
+    "N06D": {
+     "differs": true,
+     "value": 3.6,
+     "year": 2025
+    },
+    "R03": {
+     "differs": true,
+     "value": 46.2,
+     "year": 2025
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 252431.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 9990.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 64030.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 1820.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 86063.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 107875.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 10965.0,
+     "year": 2024
+    }
+   }
+  },
+  "PRT": {
+   "medicines": {
+    "A02B": {
+     "value": 112.8,
+     "year": 2025
+    },
+    "A10": {
+     "value": 101.5,
+     "year": 2025
+    },
+    "C": {
+     "value": 465.5,
+     "year": 2025
+    },
+    "J01": {
+     "value": 20.8,
+     "year": 2024
+    },
+    "N06A": {
+     "value": 174.4,
+     "year": 2025
+    },
+    "N06D": {
+     "value": 18.9,
+     "year": 2025
+    },
+    "R03": {
+     "value": 24.0,
+     "year": 2025
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 117577.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 2193.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 11263.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 337.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 16538.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 32392.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 3825.0,
+     "year": 2024
+    }
+   }
+  },
+  "ROU": {
+   "medicines": {
+    "J01": {
+     "value": 25.2,
+     "year": 2024
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 81757.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 4414.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 29025.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 332.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 45292.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 82092.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 4953.0,
+     "year": 2024
+    }
+   }
+  },
+  "SRB": {
+   "operations": {
+    "CM131_138": {
+     "differs": true,
+     "value": 46115.0,
+     "year": 2024
+    },
+    "CM361": {
+     "differs": true,
+     "value": 6326.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "differs": true,
+     "value": 19672.0,
+     "year": 2024
+    },
+    "CM410": {
+     "differs": true,
+     "value": 243.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "differs": true,
+     "value": 13643.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "differs": true,
+     "value": 20927.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "differs": true,
+     "value": 1908.0,
+     "year": 2024
+    }
+   }
+  },
+  "SVK": {
+   "medicines": {
+    "A02B": {
+     "value": 57.0,
+     "year": 2024
+    },
+    "A10": {
+     "value": 89.1,
+     "year": 2024
+    },
+    "C": {
+     "value": 565.9,
+     "year": 2024
+    },
+    "J01": {
+     "value": 20.4,
+     "year": 2024
+    },
+    "N06A": {
+     "value": 53.1,
+     "year": 2024
+    },
+    "N06D": {
+     "value": 16.3,
+     "year": 2024
+    },
+    "R03": {
+     "value": 32.3,
+     "year": 2024
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 53073.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 1865.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 298.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 14793.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 14419.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 1404.0,
+     "year": 2024
+    }
+   }
+  },
+  "SVN": {
+   "medicines": {
+    "J01": {
+     "value": 14.4,
+     "year": 2024
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 20906.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 720.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 4840.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 100.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 4678.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 3680.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 554.0,
+     "year": 2024
+    }
+   }
+  },
+  "SWE": {
+   "medicines": {
+    "A02B": {
+     "value": 86.3,
+     "year": 2025
+    },
+    "A10": {
+     "value": 109.8,
+     "year": 2025
+    },
+    "C": {
+     "value": 668.9,
+     "year": 2025
+    },
+    "J01": {
+     "value": 11.9,
+     "year": 2024
+    },
+    "N06A": {
+     "value": 123.2,
+     "year": 2025
+    },
+    "N06D": {
+     "value": 7.3,
+     "year": 2025
+    },
+    "R03": {
+     "value": 61.8,
+     "year": 2025
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 133267.0,
+     "year": 2024
+    },
+    "CM361": {
+     "value": 2388.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 17175.0,
+     "year": 2024
+    },
+    "CM410": {
+     "value": 868.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 17566.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 18725.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 3427.0,
+     "year": 2024
+    }
+   }
+  },
+  "THA": {
+   "operations": {
+    "CM131_138": {
+     "value": 514585.0,
+     "year": 2025
+    },
+    "CM74_CAE": {
+     "value": 182405.0,
+     "year": 2025
+    }
+   }
+  },
+  "TUR": {
+   "medicines": {
+    "A02B": {
+     "value": 77.0,
+     "year": 2024
+    },
+    "A10": {
+     "value": 93.2,
+     "year": 2024
+    },
+    "C": {
+     "value": 237.2,
+     "year": 2024
+    },
+    "J01": {
+     "value": 37.7,
+     "year": 2024
+    },
+    "N06A": {
+     "value": 58.0,
+     "year": 2024
+    },
+    "N06D": {
+     "value": 4.4,
+     "year": 2024
+    },
+    "R03": {
+     "value": 36.5,
+     "year": 2024
+    }
+   },
+   "operations": {
+    "CM131_138": {
+     "value": 801577.0,
+     "year": 2025
+    },
+    "CM361": {
+     "value": 46888.0,
+     "year": 2025
+    },
+    "CM36_TRS": {
+     "value": 350668.0,
+     "year": 2025
+    },
+    "CM410": {
+     "value": 6148.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 210930.0,
+     "year": 2025
+    },
+    "CM74_CAE": {
+     "value": 573749.0,
+     "year": 2024
+    },
+    "CM85_MAS": {
+     "value": 71515.0,
+     "year": 2025
+    }
+   }
+  },
+  "UKR": {
+   "operations": {
+    "CM131_138": {
+     "value": 118690.0,
+     "year": 2024
+    },
+    "CM36_TRS": {
+     "value": 43569.0,
+     "year": 2024
+    },
+    "CM5122_5123": {
+     "value": 56606.0,
+     "year": 2024
+    },
+    "CM74_CAE": {
+     "value": 51248.0,
+     "year": 2024
+    }
+   }
+  },
+  "USA": {
+   "operations": {
+    "CM74_CAE": {
+     "inpatients": true,
+     "value": 1173391.0,
+     "year": 2024
+    }
+   }
+  }
+ },
+ "data_as_of": "2025",
+ "retrieved_at": "2027-01-01T10:08:14Z",
+ "source_id": "oecd_health"
+}

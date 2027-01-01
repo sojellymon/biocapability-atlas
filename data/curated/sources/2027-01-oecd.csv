@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+oecd_health,OECD health statistics: medicines used and surgical procedures,https://data-explorer.oecd.org/,yearly,monthly automated,live,"OECD terms (copy of March 2024): data may be used for any purpose with credit to the OECD; the user must check whether others own any of it, so it is kept out of the data download",

@@ -96,8 +96,8 @@ def get_text(url: str) -> str:
     return fetch(url, "text/html").decode("utf-8", "replace")
 
 
-def fetch(url: str, accept: str, tries: int = 4) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": accept, "Accept-Encoding": "gzip"})
+def fetch(url: str, accept: str, tries: int = 4, agent: str = USER_AGENT) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": agent, "Accept": accept, "Accept-Encoding": "gzip"})
     for attempt in range(tries):
         try:
             with urllib.request.urlopen(req, timeout=60) as r:

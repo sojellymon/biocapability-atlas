@@ -24,6 +24,7 @@ import fda_biologics
 import fda_labels
 import insight
 import national_approvals
+import oecd
 import overview
 import who_stats
 from common import REFRESHED, ROOT, now, rows, taxonomy
@@ -223,6 +224,32 @@ def eurostat_evidence(snap: dict) -> list[dict]:
                 "record_date": f"{x['year']}-12-31", "reviewed_on": "",
                 "summary": f"{words[0][0].upper()}{words[0][1:]} in {x['year']}, in national figures reported to Eurostat: {x['value']:,.0f}.{words[1]}",
             })
+    return out
+
+
+def oecd_evidence(snap: dict, in_eurostat: set[str]) -> list[dict]:
+    """Treatment records from the OECD's figures on medicines used and operations done. Proxies: the area is inferred.
+
+    Operations are left out where Eurostat has them, because both print the same national return.
+    """
+    out = []
+    for iso3, kinds in snap["countries"].items():
+        for kind, figures in kinds.items():
+            if kind == "operations" and iso3 in in_eurostat:
+                continue
+            for code, x in figures.items():
+                area, words, *caution = (oecd.MEDICINES if kind == "medicines" else oecd.OPERATIONS)[code]
+                head = f"{words[0].upper()}{words[1:]}"
+                if kind == "medicines":
+                    says = f"{head} used in {x['year']}, in national figures reported to the OECD: {x['value']:,g} daily doses a day for every 1,000 people."
+                else:
+                    says = f"{head} in {x['year']}, in national figures reported to the OECD: {x['value']:,.0f}{', hospital inpatients only' if x.get('inpatients') else ''}.{caution[0]}"
+                out.append({
+                    "iso3": iso3, "dimension": "treatment", "item": area, "axis": "available" if kind == "medicines" else "deliverable", "evidence_class": "proxy",
+                    "source_id": snap["source_id"], "record_url": oecd.query(kind, code, iso3, startPeriod=str(x["year"]), endPeriod=str(x["year"])),
+                    "record_date": f"{x['year']}-12-31", "reviewed_on": "",
+                    "summary": says + (" The OECD notes that this country counts them differently." if x.get("differs") else ""),
+                })
     return out
 
 
@@ -531,6 +558,9 @@ def build(today: date) -> dict:
         if path.exists():
             snapshots[name] = json.loads(path.read_text(encoding="utf-8"))
             evidence = evidence + to_evidence(snapshots[name])
+    if (path := REFRESHED / "oecd.json").exists():
+        snapshots["oecd"] = json.loads(path.read_text(encoding="utf-8"))
+        evidence = evidence + oecd_evidence(snapshots["oecd"], set((snapshots.get("eurostat") or {"countries": {}})["countries"]))
     if refreshed["us_labels"]:
         evidence = evidence + us_label_evidence(refreshed["us_labels"])
     if refreshed["anvisa_gmp"]:
