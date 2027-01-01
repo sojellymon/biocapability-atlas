@@ -152,6 +152,8 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
 #filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding: 12px 0 0; }
 #filters select { max-width: calc(100% - 6px); }
 #filters input { width: auto; }
+#use { flex: 1 1 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+#use[hidden] { display: none; }
 #shown { color: var(--muted); font-size: var(--s13); }
 #rows thead button { color: inherit; font-size: inherit; font-weight: 700; }
 #rows thead i { font-style: normal; font-size: var(--s13); margin-left: 5px; }
