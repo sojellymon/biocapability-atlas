@@ -119,7 +119,8 @@ function coverage(atlas, c) {
 
 function detail(atlas, c, layer, iso3) {
   if (layer.theme === 'manufacturing' || layer.theme === 'treatment') return evidence(atlas, c, layer, iso3);
-  if (layer.theme === 'trials' && layer.item !== 'all') return research(atlas, c, layer);
+  if (layer.theme === 'both') return `<p class="headline">${trials(c.activity?.[layer.item]?.trials ?? 0)}</p>${evidence(atlas, c, { ...layer, axis: 'any' }, iso3)}`;
+  if (layer.theme === 'trials' && !['all', 'starts'].includes(layer.item)) return research(atlas, c, layer);
   if (layer.theme === 'coverage') return coverage(atlas, c);
   if (layer.theme === 'trade') return tradeDetail(atlas, c, layer);
   if (!c.profile) return '<p>The country summary arrives with the next data build.</p>';
@@ -134,7 +135,7 @@ function detail(atlas, c, layer, iso3) {
 export function renderPanel(el, atlas, iso3, layer, { onClose, onProfile, onCompare, onItem, onAxis, onTrade, onCountry }) {
   const c = atlas.countries[iso3];
   const stage = layer.axis && layer.axis !== 'any' ? `, ${layer.theme === 'treatment' ? layer.axisLabel.toLowerCase() : layer.axisLabel}` : '';
-  const title = { regulatory: 'Regulatory standing', coverage: 'Evidence coverage', trials: layer.item === 'all' ? 'Drug and biologic trials' : `Trials: ${layer.itemLabel}`, manufacturing: `Manufacturing: ${layer.itemLabel}${stage}`, treatment: `Treatment: ${layer.itemLabel}${stage}`, trade: layer.label }[layer.theme];
+  const title = { regulatory: 'Regulatory standing', coverage: 'Evidence coverage', trials: ['all', 'starts'].includes(layer.item) ? 'Drug and biologic trials' : `Trials: ${layer.itemLabel}`, both: `Tested against made: ${layer.itemLabel}`, manufacturing: `Manufacturing: ${layer.itemLabel}${stage}`, treatment: `Treatment: ${layer.itemLabel}${stage}`, trade: layer.label }[layer.theme];
   el.innerHTML = `<header><h2>${esc(c.name)}</h2><button id="close">Close</button></header>
     <p class="actions"><button id="full">Full profile</button> <button id="versus">Compare</button></p>
     ${title ? `<p class="subject">${esc(title)}</p>` : ''}${detail(atlas, c, layer, iso3)}

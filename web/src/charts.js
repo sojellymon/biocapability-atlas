@@ -45,7 +45,7 @@ function decade(el, atlas, chosen, onLine) {
     <h4>Country by country</h4><p class="muted">Each on its own scale, A to Z, so compare shapes, not heights. The last three years are darker. Select one to draw it above.</p>
     <div class="sparks">${big.map(spark).join('')}</div>
     <details><summary>The figures</summary><div class="scroll"><table><thead><tr><th scope="col">Country</th>${years.map((v) => `<th scope="col" class="n">${v}</th>`).join('')}</tr></thead><tbody>${byName(atlas, new Set([...big, a, b, me])).map((k) => `<tr><th scope="row">${esc(name(k))}</th>${y(k).map((v) => `<td class="n">${num(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>
-    <p class="cite">${link(atlas, 'ctgov')}, data as of ${esc(asOf(atlas, ['ctgov']))}</p>`;
+    <p class="cite">${link(atlas, 'ctgov')}, data as of ${esc(asOf(atlas, ['ctgov']))}. <a href="#layer=starts/${years.at(-1)}">See each year on the globe</a></p>`;
   const pick = (k, focus) => { decade(el, atlas, k, onLine); onLine(k); el.querySelector(focus)?.focus({ preventScroll: true }); };
   el.querySelector('#line').onchange = (e) => pick(e.target.value, '#line');
   for (const s of el.querySelectorAll('[data-line]')) s.onclick = () => rest.includes(s.dataset.line) && pick(s.dataset.line, `[data-line="${s.dataset.line}"]`);

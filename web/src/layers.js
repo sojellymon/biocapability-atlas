@@ -8,7 +8,8 @@ const RAMP = ['#8bb54e', '#377a39', '#0a3d23'];
 const BANDS = ['#adc04f', '#70a240', '#3d813a', '#1c5f31', '#0a3d23']; // five overview bands; each has a label in the legend, sidebar and table
 export const OVERVIEW = ['ctgov', 'openalex', 'fda_decrs', 'wb_population', 'who_wla', 'who_ml', 'who_uhc']; // plus the site's own records
 const NONE = '#e2d3c0';
-export const HATCH = '#8a7f74'; // stripes over NONE: searched, nothing found
+export const SPOT = '#8a7f74'; // dots over NONE: searched, nothing found
+export const PAPER = '#f5ece3'; // stripes over a colour: the band is provisional
 
 function regulatory(c) {
   const has = (s) => c.regulatory.some((r) => r.status === s);
@@ -50,6 +51,44 @@ function research(atlas) {
         note: 'Drug and biologic trials with a site in the country, tagged by keyword. An indicative picture of clinical research, not of manufacturing or access to treatment. ClinicalTrials.gov only, which leans towards the US.',
       };
     })).filter((l) => l.ready);
+}
+
+// Trials started in one year, a layer for each year. The steps are the same every year, so colours can be compared between them.
+const STARTS = [[1, '1 to 9'], [10, '10 to 99'], [100, '100 to 999'], [1000, '1,000 or more']];
+function byYear(atlas) {
+  const years = atlas.trend_years ?? [], countries = Object.values(atlas.countries);
+  return years.map((year, i) => {
+    const get = (c) => c.trends?.started[i] ?? 0;
+    const bin = (c) => STARTS.findLastIndex(([from]) => get(c) >= from);
+    return {
+      id: `starts/${year}`, theme: 'trials', item: 'starts', itemLabel: 'Trials started, year by year', group: 'All', axis: String(year), axisLabel: String(year), years,
+      label: `Trials started in ${year}`, asOf: day(atlas.sources.ctgov?.data_as_of), ready: countries.some(get), ramp: ['#adc04f', '#589641', '#246a34', '#0a3d23'],
+      bin, order: get, text: (c) => (get(c) ? `${get(c).toLocaleString('en-GB')} trial${get(c) === 1 ? '' : 's'} started in ${year}` : `None started in ${year}`),
+      legend: [...STARTS.map(([, t], b) => [b, t]).reverse(), [-1, 'None listed']],
+      note: 'Drug and biologic trials with a site in the country, by the year they started, whether or not still open. Every year uses the same steps. Late registration can still raise the latest years. ClinicalTrials.gov only, which leans towards the US.',
+    };
+  }).reverse(); // the latest year first
+}
+
+// Trials and manufacturing evidence for one modality on one map. Two separate facts: trials never count as evidence of making.
+function both(atlas) {
+  const { modalities, tiers, profile_rules: rules } = atlas.taxonomy, countries = Object.values(atlas.countries), least = rules?.standout_trials ?? 10;
+  return Object.entries(modalities).filter(([, x]) => x.tracked).map(([m, { label }]) => {
+    const item = `modality/${m}`;
+    const held = (c) => Object.entries(c.cells ?? {}).filter(([k]) => k.startsWith(`${item}/`)).map(([, x]) => x);
+    const best = (c) => ORDER.find((t) => held(c).some((x) => x.tier === t));
+    const trials = (c) => c.activity?.[item]?.trials ?? 0;
+    const bin = (c) => { const t = trials(c) >= least, made = held(c).some((x) => x.records); return t && made ? 2 : t ? 1 : made ? 0 : -1; };
+    const dates = recordDates(countries, [...new Set(countries.flatMap((c) => Object.keys(c.cells ?? {}).filter((k) => k.startsWith(`${item}/`))))]);
+    return {
+      id: `both/${m}`, theme: 'both', item, itemLabel: label, label: `${label}: tested and made`, ready: true, ramp: ['#b8651b', '#8bb54e', '#1c5f31'],
+      asOf: `${day(atlas.sources.ctgov?.data_as_of)} (trials), ${dates} (manufacturing)`, reach: countries.filter((c) => bin(c) === 2).length,
+      bin, order: (c) => bin(c) + 1,
+      text: (c) => `${trials(c).toLocaleString('en-GB')} open trial${trials(c) === 1 ? '' : 's'}. Manufacturing: ${(tiers[best(c)]?.label ?? 'not assessed').toLowerCase()}`,
+      legend: [[2, `Tested, with manufacturing evidence (${countries.filter((c) => bin(c) === 2).length})`], [1, `Tested, no manufacturing evidence held (${countries.filter((c) => bin(c) === 1).length})`], [0, `Manufacturing evidence, fewer than ${least} open trials (${countries.filter((c) => bin(c) === 0).length})`], [-1, 'Neither']],
+      note: `Tested means at least ${least} open trials in this modality with a site in the country. Manufacturing evidence means any record at any stage, including a single signal. Trials never count as evidence of making. “No evidence held” is a gap in this site, not a finding about the country: point at it to see whether anyone has searched.`,
+    };
+  });
 }
 
 // Evidence for one modality or area. Treatment axes stay separate: approved says nothing about deliverable.
@@ -106,7 +145,7 @@ function trade(atlas) {
 // What the globe can show. The country sidebar follows the choice.
 export const GLOBE = {
   overview: 'Overview',
-  regulatory: 'Regulatory standing', trials: 'Drug and biologic trials', manufacturing: 'Manufacturing evidence',
+  regulatory: 'Regulatory standing', trials: 'Drug and biologic trials', manufacturing: 'Manufacturing evidence', both: 'Tested against made',
   treatment: 'Treatment evidence', trade: 'Trade', coverage: 'Evidence coverage',
 };
 
@@ -132,8 +171,9 @@ export function makeLayers(atlas) {
     // Older cached data has no bands, so the overview then falls back to regulatory standing.
     bands ? {
       id: 'overview', theme: 'overview', label: 'Overview, strongest to weakest', ready: true, ramp: BANDS, asOf: `${day(dates[0])} to ${day(dates.at(-1))}`,
+      unsure: (c) => Boolean(c.overview?.provisional),
       bin: (c) => c.overview?.band ?? -1, order: (c) => (c.overview?.band ?? -1) + 1, text: (c) => (bands[c.overview?.band] ? `${bands[c.overview.band]}${c.overview.provisional ? ', provisional' : ''}` : 'Not enough evidence'),
-      legend: [...[4, 3, 2, 1, 0].map((b) => [b, `${bands[b]}${unsure(b)}`]), [-1, 'Not enough evidence']],
+      legend: [...[4, 3, 2, 1, 0].map((b) => [b, `${bands[b]}${unsure(b)}`]), ['unsure', 'Striped: provisional'], [-1, 'Not enough evidence']],
       note: 'A provisional band could change with a small change in the rules, or rests on extra searching. Broad bands from evidence on R&amp;D, manufacturing, regulator and health services. Not a ranking: countries in one band are not placed in order. Open a country to see why it is there.',
     } : { ...standing, id: 'overview', theme: 'overview', label: 'Overview, coloured by regulatory standing' },
     standing,
@@ -142,7 +182,9 @@ export function makeLayers(atlas) {
         'Trials testing a drug, biologic, gene therapy or combination product. Countries split into three equal groups. ClinicalTrials.gov only, which leans towards the US.', 'None listed', asOf('ctgov')),
       theme: 'trials', item: 'all', itemLabel: 'All trials', group: 'All', overview: true,
     },
+    ...byYear(atlas),
     ...research(atlas),
+    ...both(atlas),
     ...evidence(atlas),
     ...trade(atlas),
     {
