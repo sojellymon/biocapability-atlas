@@ -4,5 +4,9 @@ rank,iso3,entry,reason
 3,TWN,modality/mab_mamm/commercial_dp,A contract maker's news page on commercial antibody manufacture could not be read on 2027-01-01
 4,TUR,modality/mab_mamm/commercial_ds,Only sponsored content found so far; look for a regulator or trade body record of local drug substance
 5,SAU,modality/mab_mamm/commercial_dp,A biologics filling plant was reported approved in August 2025; that report is too old to count
-6,UKR,modality/protein_micro/commercial_ds,One insulin maker is called full-cycle; look for a record that the active substance is made there now
-7,CAN,modality/mab_mamm/clinical_ds,A public facility's page lists antibody production for trials but shows no date
+6,CAN,modality/mab_mamm/clinical_ds,A public facility's page lists antibody production for trials but shows no date
+7,BGD,modality/peptide/commercial_dp,WHO lists ten companies making or marketing semaglutide; look for a record that finished pens or tablets are made there
+8,PRY,modality/peptide/commercial_dp,WHO lists one company making or marketing semaglutide; look for a record of local manufacture
+9,BRA,modality/peptide/commercial_dp,Semaglutide pens approved in December 2026 are to be made in Brazil; look for a record that production runs
+10,RUS,modality/mrna/clinical_ds,A personalised mRNA vaccine was first given in April 2026; look for a record that says who makes it and where
+11,ZAF,modality/mrna/clinical_ds,The mRNA hub gained a manufacturing licence for trial products in May 2026; look for a first batch
