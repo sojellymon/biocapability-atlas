@@ -57,6 +57,8 @@ Some official records are written by a connector, not by hand. EMA's list of cen
 - **Singapore:** the Health Sciences Authority's list of registered therapeutic products on data.gov.sg, which it updates every six months.
 - **Colombia:** INVIMA's list of current medicine codes, products with a current registration and an active presentation, samples left out. Products whose registration is being renewed are on another list and are not counted. Medicine names are in Spanish.
 
+- **South Korea:** HIRA, the national health insurance reviewer, lists every medicine with a Korean standard code, insured or not. Cancelled and export-only products are left out. A suspended medicine, such as ranitidine, still counts, because its approval stands. A few withdrawn products have no cancellation date in the file (4 of 57 sibutramine products on 30 November 2026), so a count can include some. Of the 1,213 codes placed, Canada and EMA do not name about 285; Claude read those against their Korean product names on 1 January 2027 and took out two that did not fit, in every country. Run by hand each quarter, because the portal refuses cloud connections.
+
 ### Brazil's approvals, placed by drug class
 
 Anvisa's open data gives no ATC code, only a drug class in Portuguese. `pipelines/anvisa_classes.py` reads words in the class name. Active registrations count; homeopathic and low-risk products do not. Two salts of one ingredient count as two. **Cancer is left out**, because the class does not separate blood cancers from solid tumours, so those two areas stay "Not assessed" rather than guessed. Claude read every class name against its area on 31 December 2026 and corrected four rules; no person has checked.

@@ -1,0 +1,103 @@
+{
+ "basis": "ATC code",
+ "countries": {
+  "KOR": {
+   "area": {
+    "cardio": 165,
+    "gastro": 112,
+    "haem_onc": 43,
+    "immuno": 70,
+    "infect": 272,
+    "maternal": 7,
+    "mental": 62,
+    "metabolic": 129,
+    "neuro": 84,
+    "ophth": 78,
+    "rare": 52,
+    "renal": 11,
+    "resp": 52,
+    "solid_onc": 85
+   },
+   "examples": {
+    "cardio": [
+     "telmisartan and amlodipine",
+     "amlodipine and valsartan",
+     "rivaroxaban"
+    ],
+    "gastro": [
+     "esomeprazole",
+     "rabeprazole",
+     "famotidine"
+    ],
+    "haem_onc": [
+     "imatinib",
+     "lenalidomide",
+     "cytarabine"
+    ],
+    "immuno": [
+     "cetirizine",
+     "fexofenadine",
+     "tofacitinib"
+    ],
+    "infect": [
+     "amoxicillin and beta-lactamase inhibitor",
+     "clarithromycin",
+     "oseltamivir"
+    ],
+    "maternal": [
+     "oxytocin",
+     "carbetocin",
+     "anti-d (rh) immunoglobulin"
+    ],
+    "mental": [
+     "quetiapine",
+     "escitalopram",
+     "fluoxetine"
+    ],
+    "metabolic": [
+     "rosuvastatin",
+     "metformin and sitagliptin",
+     "atorvastatin"
+    ],
+    "neuro": [
+     "donepezil",
+     "pregabalin",
+     "gabapentin"
+    ],
+    "ophth": [
+     "olopatadine",
+     "fluorometholone",
+     "ofloxacin"
+    ],
+    "rare": [
+     "deferasirox",
+     "coagulation factor viii",
+     "coagulation factor ix"
+    ],
+    "renal": [
+     "erythropoietin",
+     "sevelamer",
+     "paricalcitol"
+    ],
+    "resp": [
+     "montelukast",
+     "theophylline",
+     "budesonide"
+    ],
+    "solid_onc": [
+     "pemetrexed",
+     "oxaliplatin",
+     "gemcitabine"
+    ]
+   },
+   "placed": 1213,
+   "total": 1968
+  }
+ },
+ "data_as_of": "2026-11-30",
+ "language": "",
+ "page": "https://www.data.go.kr/data/15067462/fileData.do",
+ "regulator": "South Korea's HIRA",
+ "retrieved_at": "2027-01-01T01:32:53Z",
+ "source_id": "hira_standard_codes"
+}

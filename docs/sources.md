@@ -33,6 +33,7 @@
 | EMA centrally authorised medicines | Medicines approved across the EU and EEA, by area | National authorisations, availability, delivery or manufacturing |
 | FACT, JACIE, health-service lists | Centres designated or accredited for cell therapy | Patient throughput |
 | MHRA lists of marketing authorisations granted (UK) | That a UK national licence was granted since 2014; the area is inferred from the ingredient | Whether the licence still stands, older or EU-wide licences, combinations, availability or manufacturing |
+| HIRA medicine standard codes (South Korea) | Medicines with a current approval in South Korea, by area read from the ATC code | That sales are not suspended, availability, insurance cover or manufacturing |
 | PMDA list of approved products (Japan) | New medicines and new uses approved since April 2004, by area read from the use the list states | Whether the approval still stands, generics, older approvals, availability or manufacturing |
 | National approvals lists (Health Canada, Singapore's HSA, INVIMA in Colombia, Anvisa in Brazil) | Medicines approved in that country, by area read from the ATC code, or from the drug class for Brazil | Availability, supply or manufacturing; every use a medicine is approved for |
 | EFPIA W.A.I.T. | Availability of new medicines in Europe | Anything outside Europe |
