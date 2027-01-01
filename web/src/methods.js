@@ -102,7 +102,7 @@ export function renderMethods(el, atlas, onBack) {
 
     <h3>Known bias</h3>
     <ul>
-      <li>In the EU and EEA we also read the EU’s clinical trial register and count the open trials we could not find on ClinicalTrials.gov. We look for shared numbers and matching titles, so a few duplicates may remain and a few separate trials may be dropped. The figure is shown on each country’s page and kept out of every other count.</li>
+      <li>In the EU and EEA we also read the EU’s clinical trial register and count the open trials that ClinicalTrials.gov does not seem to list in that country. We look for shared numbers and matching titles, so a few duplicates may remain and a few separate trials may be dropped. The figure is shown on each country’s page and kept out of every other count.</li>
       <li>ClinicalTrials.gov leans towards the US. China, India and much of the Middle East and Africa will look thinner than they are.</li>
       <li>Manufacturing evidence comes mostly from WHO’s prequalification lists, which favour makers that supply global health programmes. Large producers that do not take part are under-shown.</li>
       <li>FDA registration covers only sites that supply the US.</li>

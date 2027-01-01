@@ -44,6 +44,11 @@ class Ctis(unittest.TestCase):
     def test_a_country_the_other_record_leaves_out_counts(self):
         self.assertEqual(extra([study("NCT1", TITLE, ("Norway",))], countries=("Iceland:4", "Norway:4")), {"ISL": 1, "NOR": 0})
 
+    def test_a_trial_that_cites_its_parent_study_is_not_counted_twice(self):
+        parent, itself = study("NCT00000098", "Iceland kidney screening programme", kind="OTHER"), study("NCT00000099", "Apixaban for stroke prevention in dialysis")
+        self.assertEqual(extra([parent], cites=["NCT00000098"]), {"ISL": 1})
+        self.assertEqual(extra([parent, itself], title="Iceland kidney screening and treatment programme, IKST: " + TITLE, cites=["NCT00000098"]), {"ISL": 0})
+
     def test_disagreement_on_whether_it_is_open_is_left_out(self):
         for status in ("TERMINATED", "COMPLETED", "UNKNOWN"):
             self.assertEqual(extra([study("NCT1", TITLE, status=status)]), {"ISL": 0})

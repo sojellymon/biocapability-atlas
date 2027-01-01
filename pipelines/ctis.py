@@ -32,7 +32,7 @@ OPEN = [2, 3, 4, 5]  # authorised, recruitment pending, recruiting, and recruitm
 EEA = ("Austria", "Belgium", "Bulgaria", "Croatia", "Cyprus", "Czechia", "Denmark", "Estonia", "Finland", "France", "Germany", "Greece", "Hungary", "Iceland",
        "Ireland", "Italy", "Latvia", "Liechtenstein", "Lithuania", "Luxembourg", "Malta", "Netherlands", "Norway", "Poland", "Portugal", "Romania", "Slovakia",
        "Slovenia", "Spain", "Sweden")
-SINCE = "2021-06-01"  # a trial open in the EU register was moved or added there from 2022, so its other record was touched about then or later
+SINCE = "2021-06-01"  # a trial open in the EU register was moved or added there from 2022, so its other record, if closed, was usually touched then or later
 CLOSE = 0.6  # share of a title's distinctive words found in one on ClinicalTrials.gov. In a check, this found nine in ten reworded titles
 NUMBER = re.compile(r"20\d\d-5\d{5}-\d\d")
 NCT = re.compile(r"NCT0(?!0{7})\d{7}")  # leaves out placeholders such as NCT00000000 and mistyped numbers, which the other register rejects
@@ -98,6 +98,7 @@ class Known:
     def __init__(self, studies: Iterable[dict], lookup: dict[str, str]):
         self.lookup, self.trials = lookup, {}
         self.by_number, self.by_title, self.by_word = defaultdict(set), defaultdict(set), defaultdict(list)
+        self.titles: dict[str, list[set[str]]] = {}
         self.add(studies)
 
     def add(self, studies: Iterable[dict]) -> None:
@@ -112,6 +113,7 @@ class Known:
             for t in titles:
                 if len(squash(t)) > 30:  # a short title can belong to several trials
                     self.by_title[squash(t)].add(i["nctId"])
+            self.titles[i["nctId"]] = [words(t) for t in titles]
             for w in words(" ".join(titles)):
                 self.by_word[w].append(i["nctId"])
             for x in i.get("secondaryIdInfos", []):
@@ -121,9 +123,18 @@ class Known:
     def linked(self, number: str, title: str) -> set[str]:
         return self.by_number.get(number, set()) | self.by_title.get(squash(title), set())
 
+    def weight(self, word: str) -> float:
+        """How distinctive a word is: rare words count for more."""
+        return math.log((len(self.trials) + 1) / (len(self.by_word.get(word, ())) + 1))
+
+    def within(self, title: str, iso3: str) -> bool:
+        """Whether a trial already counted in this country has its own title mostly inside this one."""
+        mine = words(title)
+        return any(sum(map(self.weight, t & mine)) >= CLOSE * sum(map(self.weight, t)) for n, x in self.trials.items() if iso3 in x["counted"] for t in self.titles[n] if t & mine)
+
     def similar(self, title: str) -> bool:
         """Whether a trial there has most of this title's distinctive words. Errs towards yes, so the count errs low."""
-        weight = {w: math.log((len(self.trials) + 1) / (len(self.by_word.get(w, ())) + 1)) for w in words(title)}
+        weight = {w: self.weight(w) for w in words(title)}
         score: Counter = Counter()
         for w, x in weight.items():
             for n in self.by_word.get(w, ()):
@@ -143,11 +154,13 @@ def tally(trials: dict[str, dict], links: dict[str, set[str]], alike: set[str], 
     for number, t in trials.items():
         found = [known.trials[n] for n in links.get(number, ()) if n in known.trials]
         missed = bool(found) and all(x["open"] for x in found) if links.get(number) else number not in alike
+        here = authorised(t, lookup)
         counted = set().union(*(x["counted"] for x in found))
         for iso3 in authorised(t, lookup):
             c = out.setdefault(iso3, {"open": 0, "extra": 0})
             c["open"] += 1
-            c["extra"] += missed and iso3 not in counted
+            # Sponsors sometimes cite a parent study, while the trial itself is there under another number.
+            c["extra"] += missed and iso3 not in counted and not (found and known.within(t["ctTitle"], iso3))
     return out
 
 
@@ -155,7 +168,8 @@ def main() -> None:
     lookup, started = country_lookup(), now()
     trials = eu_trials()
     where = " OR ".join(f'"{c}"' for c in EEA)
-    known = Known(other_register({"filter.advanced": f"AREA[StudyType]INTERVENTIONAL AND AREA[LastUpdatePostDate]RANGE[{SINCE},MAX] AND (AREA[LocationCountry]({where}) OR AREA[LocationCountry]MISSING)"}), lookup)
+    still = " OR ".join(f"AREA[OverallStatus]{s}" for s in STATUSES.split("|"))  # some open records have not been touched for years
+    known = Known(other_register({"filter.advanced": f"AREA[StudyType]INTERVENTIONAL AND (AREA[LastUpdatePostDate]RANGE[{SINCE},MAX] OR {still}) AND (AREA[LocationCountry]({where}) OR AREA[LocationCountry]MISSING)"}), lookup)
     links = {n: known.linked(n, t["ctTitle"]) for n, t in trials.items()}
     # Only trials still unmatched need their full record opened, one request each.
     alike = {n for n, t in trials.items() if not links[n] and known.similar(t["ctTitle"])}

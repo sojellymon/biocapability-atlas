@@ -1,15 +1,15 @@
 {
  "countries": {
   "AUT": {
-   "extra": 152,
+   "extra": 132,
    "open": 756
   },
   "BEL": {
-   "extra": 241,
+   "extra": 182,
    "open": 1529
   },
   "BGR": {
-   "extra": 65,
+   "extra": 53,
    "open": 538
   },
   "CYP": {
@@ -17,19 +17,19 @@
    "open": 6
   },
   "CZE": {
-   "extra": 122,
+   "extra": 95,
    "open": 989
   },
   "DEU": {
-   "extra": 409,
+   "extra": 321,
    "open": 2598
   },
   "DNK": {
-   "extra": 199,
+   "extra": 170,
    "open": 1034
   },
   "ESP": {
-   "extra": 470,
+   "extra": 380,
    "open": 3295
   },
   "EST": {
@@ -37,39 +37,39 @@
    "open": 107
   },
   "FIN": {
-   "extra": 89,
+   "extra": 83,
    "open": 399
   },
   "FRA": {
-   "extra": 320,
+   "extra": 237,
    "open": 3202
   },
   "GRC": {
-   "extra": 82,
+   "extra": 53,
    "open": 729
   },
   "HRV": {
-   "extra": 23,
+   "extra": 19,
    "open": 175
   },
   "HUN": {
-   "extra": 92,
+   "extra": 73,
    "open": 777
   },
   "IRL": {
-   "extra": 54,
+   "extra": 43,
    "open": 314
   },
   "ISL": {
-   "extra": 6,
+   "extra": 5,
    "open": 21
   },
   "ITA": {
-   "extra": 405,
+   "extra": 297,
    "open": 2644
   },
   "LTU": {
-   "extra": 23,
+   "extra": 17,
    "open": 163
   },
   "LUX": {
@@ -77,43 +77,43 @@
    "open": 5
   },
   "LVA": {
-   "extra": 26,
+   "extra": 25,
    "open": 120
   },
   "NLD": {
-   "extra": 350,
+   "extra": 300,
    "open": 1703
   },
   "NOR": {
-   "extra": 109,
+   "extra": 100,
    "open": 506
   },
   "POL": {
-   "extra": 238,
+   "extra": 172,
    "open": 1874
   },
   "PRT": {
-   "extra": 94,
+   "extra": 75,
    "open": 580
   },
   "ROU": {
-   "extra": 76,
+   "extra": 60,
    "open": 580
   },
   "SVK": {
-   "extra": 38,
+   "extra": 29,
    "open": 308
   },
   "SVN": {
-   "extra": 11,
+   "extra": 8,
    "open": 60
   },
   "SWE": {
-   "extra": 170,
+   "extra": 150,
    "open": 783
   }
  },
  "data_as_of": "2027-01-01",
- "retrieved_at": "2027-01-01T16:06:36Z",
+ "retrieved_at": "2027-01-01T16:26:16Z",
  "source_id": "ctis"
 }

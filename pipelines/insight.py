@@ -266,7 +266,7 @@ def research(c: dict, typ: dict | None, rules: dict) -> dict:
     if c.get("openalex", {}).get("total"):
         lines.append((f"{plural(c['openalex']['total'], 'research article')} in any field over the last 24 months {'has' if c['openalex']['total'] == 1 else 'have'} an author here. This is research output, not clinical or manufacturing activity.", ["openalex"]))
     if extra := (c.get("ctis") or {}).get("extra"):
-        lines.append((f"The EU's register lists {plural(extra, 'more open trial')} authorised here that we did not find among the open trials on ClinicalTrials.gov. {'It is' if extra == 1 else 'They are'} not in the figures above, because other regions have no matching source.", ["ctis"]))
+        lines.append((f"The EU's register lists {plural(extra, 'more open trial')} authorised here that ClinicalTrials.gov does not seem to list here. {'It is' if extra == 1 else 'They are'} not in the figures above, because other regions have no matching source.", ["ctis"]))
     return {"status": status, "headline": headline, "note": note, "lines": lines}
 
 
