@@ -2,11 +2,11 @@ import { day, esc } from './text.js';
 import { WAYS, WIDTHS } from './trade.js';
 
 // Each layer maps a country to a colour, a legend, a plain-words value and a sort key for the table (`order`).
-// The darkest means most. Every step has at least 3:1 contrast with NONE.
-const RAMP = ['#568f57', '#2c6a35', '#0a3a16'];
-const BANDS = ['#8fab52', '#64924b', '#3f7843', '#1f5a36', '#052b18']; // five overview bands; each has a label in the legend, sidebar and table
+// The darkest means most. Steps are evenly spaced to the eye, also with red-green colour blindness. All stand apart from NONE.
+const RAMP = ['#8bb54e', '#377a39', '#0a3d23'];
+const BANDS = ['#adc04f', '#70a240', '#3d813a', '#1c5f31', '#0a3d23']; // five overview bands; each has a label in the legend, sidebar and table
 export const OVERVIEW = ['ctgov', 'openalex', 'fda_decrs', 'wb_population', 'who_wla', 'who_ml', 'who_uhc']; // plus the site's own records
-const NONE = '#f0e4d6';
+const NONE = '#e2d3c0';
 export const HATCH = '#8a7f74'; // stripes over NONE: searched, nothing found
 
 function regulatory(c) {
@@ -121,7 +121,7 @@ export function makeLayers(atlas) {
   };
   const dates = OVERVIEW.map((id) => atlas.sources[id]?.data_as_of).filter(Boolean).sort();
   const standing = {
-    id: 'regulatory', theme: 'regulatory', label: 'Regulatory standing', ready: true, overview: true, ramp: ['#568f57', '#3a7843', '#1f5a2a', '#0a3a16'],
+    id: 'regulatory', theme: 'regulatory', label: 'Regulatory standing', ready: true, overview: true, ramp: ['#9fbc4e', '#589641', '#246a34', '#0a3d23'],
     asOf: `${asOf('who_wla')} (WHO-Listed Authorities), ${asOf('who_ml')} (maturity levels), ${asOf('who_twla')} (transitional list)`,
     bin: regulatory, order: regulatory, text: (c) => words[regulatory(c)],
     legend: [3, 2, 1, 0, -1].map((b) => [b, words[b]]),
