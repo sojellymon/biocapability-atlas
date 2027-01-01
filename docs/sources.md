@@ -50,6 +50,7 @@
 | News reports (national newspapers listed in `sources.csv`) | That an approval, plant or product was reported | The regulator's own decision, or current output |
 | WHO country response reports | Services delivered with WHO or partner support, and medicines out of stock | Routine national provision |
 | Company filings with the US SEC | What a company says it makes, and in which country | A regulator's decision, or independent confirmation. Capacity is quoted as the company states it |
+| Annual reports of companies listed on other exchanges (Saudi Arabia) | What the company says it makes, and in which country | A regulator's decision, or independent confirmation |
 | Peer-reviewed papers (MDPI and single journals listed in `sources.csv`) | What the authors report, at the paper's date | A regulator's decision; reviews may repeat older figures |
 | Government country reports (Danish Immigration Service, UK Home Office) | Medicines in stock and services offered, as surveyed or compiled from hospital websites and other reports | National coverage, quality or patient numbers |
 | Eurostat business statistics (pharmaceutical manufacturing, C21) | How many people and companies are in pharmaceutical manufacturing, and the value they add, in one year | Which products or modalities are made, capacity, or research done by firms counted under another activity |
