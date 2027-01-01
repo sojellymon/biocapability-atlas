@@ -13,5 +13,6 @@ The monthly refresh publishes itself. A source that fails, or whose countries or
 - [ ] Look for newer licence lists from Ghana and Rwanda, and replace their rows in `licensed_makers.csv`.
 - [ ] Reopen the company reports in `capacity.csv` and replace any figure that has a newer report.
 - [ ] Reopen the three pages in `recognition.csv` (EMA's agreements, the Commission's active-substance list, MHRA's guidance), and update rows and `data_as_of`.
+- [ ] OECD jobs: the table is named by year (`DF_STAN_2025`). When the OECD publishes the next one, change `PEOPLE` in `pipelines/industry.py`.
 - [ ] Recheck the links in `evidence.csv` and look for newer records.
 - [ ] Any "Unplaced country names" in the job log? Add them to `ALIASES` in `pipelines/common.py`.

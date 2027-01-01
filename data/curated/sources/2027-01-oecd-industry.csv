@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+oecd_industry,OECD: research spending and jobs in pharmaceutical manufacturing,https://data-explorer.oecd.org/,yearly,monthly automated,live,"Same OECD terms as the health statistics: any purpose with credit to the OECD, but the user must check whether others own any of it, so it is kept out of the data download",
