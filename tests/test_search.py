@@ -24,9 +24,9 @@ def record(**over):
 
 
 class Picks(unittest.TestCase):
-    def pick(self, countries, priorities=(), searched=(), history=(), leads=()):
+    def pick(self, countries, priorities=(), searched=(), history=(), leads=(), elsewhere=()):
         people = {k: 5_000_000 for k in countries} | {"TUV": 10_000}
-        return next_searches.picks(countries, people, taxonomy(), list(priorities), list(searched), list(history), list(leads), TODAY)
+        return next_searches.picks(countries, people, taxonomy(), list(priorities), list(searched), list(history), list(leads), TODAY, list(elsewhere))
 
     def test_ranked_gaps_come_first_and_rest_after_a_search(self):
         ranked = [{"rank": "1", "iso3": "KEN", "entry": "modality/plasma/commercial_dp", "reason": "no record"}]
@@ -45,6 +45,15 @@ class Picks(unittest.TestCase):
         self.assertLessEqual(max(sum(p["target"].startswith(k) for p in entries) for k in ("AAA", "BAA")), next_searches.PER_COUNTRY)
         self.assertFalse([p for p in entries if p["target"].startswith("TUV")], "small places wait until ranked")
         self.assertEqual(len(entries), len({p["target"] for p in entries}))
+
+    def test_countries_searched_elsewhere_are_left_until_the_date(self):
+        both, mine = {"KEN": {"region": "a"}, "EGY": {"region": "b"}}, {"iso3": "KEN", "dimension": "modality"}
+        made = lambda **kw: [p["target"] for p in self.pick(both, **kw) if p["target"].startswith("KEN modality")]  # noqa: E731
+        self.assertTrue(made(elsewhere=[mine | {"until": "2027-01-03"}]), "the date has passed")
+        away = [mine | {"until": RUN}]
+        self.assertEqual(made(elsewhere=away), [])
+        ranked = {"rank": "1", "iso3": "KEN", "entry": "modality/plasma/commercial_dp", "reason": "no record"}
+        self.assertEqual(made(elsewhere=away, priorities=[ranked]), ["KEN modality/plasma/commercial_dp"])
 
     def test_ageing(self):
         shelf = {"proxy": 24}
@@ -129,6 +138,10 @@ class Files(unittest.TestCase):
             self.assertIn(r["status"], {"untested", "retry", "adopt", "added", "rejected", "needs owner"}, r)
             date.fromisoformat(r["last_checked"])
         known, entries = {r["iso3"] for r in rows("countries.csv")}, set(next_searches.possible(taxonomy()))
+        for r in rows("search_elsewhere.csv"):
+            self.assertIn(r["iso3"], known, r)
+            self.assertIn(r["dimension"], {"modality", "treatment"}, r)
+            date.fromisoformat(r["until"])
         for r in rows("search_priorities.csv"):
             self.assertIn(r["iso3"], known, r)
             self.assertIn(r["entry"], entries, r)
