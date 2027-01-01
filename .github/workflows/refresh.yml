@@ -75,6 +75,9 @@ jobs:
       - id: trade
         continue-on-error: true
         run: python pipelines/trade.py
+      - id: eurostat_industry
+        continue-on-error: true
+        run: python pipelines/industry.py eurostat
       - id: who_deaths
         continue-on-error: true
         run: python pipelines/who_deaths.py

@@ -1,0 +1,610 @@
+{
+ "countries": {
+  "AUT": {
+   "companies": {
+    "value": 130,
+    "year": 2024
+   }
+  },
+  "BEL": {
+   "companies": {
+    "value": 165,
+    "year": 2024
+   },
+   "people": {
+    "value": 32292,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 6.44,
+    "year": 2024
+   },
+   "value": {
+    "value": 16919.86,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 21.98,
+    "year": 2024
+   }
+  },
+  "BGR": {
+   "companies": {
+    "value": 59,
+    "year": 2024
+   }
+  },
+  "CHE": {
+   "companies": {
+    "estimate": true,
+    "value": 232,
+    "year": 2024
+   },
+   "people": {
+    "estimate": true,
+    "value": 57177,
+    "year": 2024
+   },
+   "people_share": {
+    "estimate": true,
+    "value": 8.26,
+    "year": 2024
+   },
+   "value": {
+    "estimate": true,
+    "value": 43436.97,
+    "year": 2023
+   },
+   "value_share": {
+    "estimate": true,
+    "value": 27.99,
+    "year": 2023
+   }
+  },
+  "CYP": {
+   "companies": {
+    "value": 9,
+    "year": 2024
+   },
+   "people": {
+    "value": 2206,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 5.77,
+    "year": 2024
+   },
+   "value": {
+    "value": 160.07,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 9.26,
+    "year": 2024
+   }
+  },
+  "CZE": {
+   "companies": {
+    "value": 87,
+    "year": 2024
+   },
+   "people": {
+    "value": 11382,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 0.91,
+    "year": 2024
+   },
+   "value": {
+    "value": 902.59,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 1.6,
+    "year": 2024
+   }
+  },
+  "DEU": {
+   "companies": {
+    "value": 700,
+    "year": 2024
+   },
+   "people": {
+    "value": 168553,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 2.13,
+    "year": 2024
+   },
+   "value": {
+    "value": 24127.78,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 3.17,
+    "year": 2024
+   }
+  },
+  "DNK": {
+   "companies": {
+    "value": 140,
+    "year": 2024
+   },
+   "people": {
+    "value": 41870,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 12.13,
+    "year": 2024
+   },
+   "value": {
+    "value": 10839.69,
+    "year": 2022
+   },
+   "value_share": {
+    "value": 25.84,
+    "year": 2022
+   }
+  },
+  "ESP": {
+   "companies": {
+    "value": 367,
+    "year": 2024
+   },
+   "people": {
+    "value": 62229,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 2.84,
+    "year": 2024
+   },
+   "value": {
+    "value": 7912.15,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 4.87,
+    "year": 2024
+   }
+  },
+  "EST": {
+   "companies": {
+    "value": 16,
+    "year": 2024
+   },
+   "people": {
+    "value": 501,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 0.48,
+    "year": 2024
+   },
+   "value": {
+    "value": 18.63,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 0.44,
+    "year": 2024
+   }
+  },
+  "FIN": {
+   "companies": {
+    "value": 43,
+    "year": 2024
+   }
+  },
+  "FRA": {
+   "companies": {
+    "value": 262,
+    "year": 2024
+   },
+   "people": {
+    "value": 98216,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 3.01,
+    "year": 2024
+   },
+   "value": {
+    "value": 18034.22,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 6.1,
+    "year": 2024
+   }
+  },
+  "GRC": {
+   "companies": {
+    "value": 130,
+    "year": 2024
+   },
+   "people": {
+    "value": 15129,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 3.72,
+    "year": 2024
+   },
+   "value": {
+    "value": 1015.23,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 5.11,
+    "year": 2024
+   }
+  },
+  "HRV": {
+   "companies": {
+    "value": 50,
+    "year": 2024
+   },
+   "people": {
+    "value": 6926,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 2.49,
+    "year": 2024
+   },
+   "value": {
+    "value": 484.73,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 5.05,
+    "year": 2024
+   }
+  },
+  "HUN": {
+   "companies": {
+    "value": 107,
+    "year": 2024
+   },
+   "people": {
+    "value": 20968,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 2.73,
+    "year": 2024
+   },
+   "value": {
+    "value": 2165.41,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 6.21,
+    "year": 2024
+   }
+  },
+  "IRL": {
+   "companies": {
+    "value": 247,
+    "year": 2023
+   },
+   "people": {
+    "value": 28184,
+    "year": 2023
+   },
+   "people_share": {
+    "value": 10.35,
+    "year": 2023
+   }
+  },
+  "ISL": {
+   "companies": {
+    "value": 9,
+    "year": 2024
+   },
+   "people": {
+    "value": 1091,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 4.77,
+    "year": 2024
+   },
+   "value": {
+    "value": 201.43,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 7.77,
+    "year": 2024
+   }
+  },
+  "ITA": {
+   "companies": {
+    "value": 418,
+    "year": 2024
+   },
+   "people": {
+    "value": 67652,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 1.72,
+    "year": 2024
+   },
+   "value": {
+    "value": 11722.58,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 3.69,
+    "year": 2024
+   }
+  },
+  "LTU": {
+   "companies": {
+    "value": 20,
+    "year": 2024
+   }
+  },
+  "LUX": {
+   "companies": {
+    "value": 1,
+    "year": 2024
+   }
+  },
+  "LVA": {
+   "companies": {
+    "value": 28,
+    "year": 2024
+   },
+   "people": {
+    "value": 1958,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 1.69,
+    "year": 2024
+   },
+   "value": {
+    "value": 126.9,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 3.32,
+    "year": 2024
+   }
+  },
+  "MKD": {
+   "companies": {
+    "value": 16,
+    "year": 2024
+   },
+   "people": {
+    "value": 2622,
+    "year": 2022
+   },
+   "people_share": {
+    "value": 2.27,
+    "year": 2022
+   }
+  },
+  "MLT": {
+   "companies": {
+    "value": 25,
+    "year": 2024
+   },
+   "people": {
+    "value": 1524,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 5.83,
+    "year": 2024
+   },
+   "value": {
+    "value": 87.84,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 7.17,
+    "year": 2024
+   }
+  },
+  "NLD": {
+   "companies": {
+    "value": 279,
+    "year": 2024
+   },
+   "people": {
+    "value": 19590,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 2.51,
+    "year": 2024
+   },
+   "value": {
+    "value": 10398.94,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 9.54,
+    "year": 2024
+   }
+  },
+  "NOR": {
+   "companies": {
+    "value": 36,
+    "year": 2024
+   },
+   "people": {
+    "value": 3120,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 1.39,
+    "year": 2024
+   },
+   "value": {
+    "value": 752.1,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 3.05,
+    "year": 2024
+   }
+  },
+  "POL": {
+   "companies": {
+    "value": 313,
+    "year": 2024
+   },
+   "people": {
+    "value": 27936,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 0.99,
+    "year": 2024
+   },
+   "value": {
+    "value": 2308.73,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 1.88,
+    "year": 2024
+   }
+  },
+  "PRT": {
+   "companies": {
+    "value": 190,
+    "year": 2024
+   },
+   "people": {
+    "value": 10576,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 1.41,
+    "year": 2024
+   },
+   "value": {
+    "value": 655.37,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 2.14,
+    "year": 2024
+   }
+  },
+  "ROU": {
+   "companies": {
+    "value": 114,
+    "year": 2024
+   },
+   "people": {
+    "value": 11628,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 1.08,
+    "year": 2024
+   },
+   "value": {
+    "value": 621.14,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 1.93,
+    "year": 2024
+   }
+  },
+  "SRB": {
+   "companies": {
+    "value": 54,
+    "year": 2024
+   },
+   "people": {
+    "value": 5510,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 1.12,
+    "year": 2024
+   },
+   "value": {
+    "value": 241.43,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 2.02,
+    "year": 2024
+   }
+  },
+  "SVK": {
+   "companies": {
+    "value": 29,
+    "year": 2024
+   }
+  },
+  "SVN": {
+   "companies": {
+    "value": 31,
+    "year": 2024
+   },
+   "people": {
+    "value": 13902,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 6.25,
+    "year": 2024
+   },
+   "value": {
+    "value": 1542.16,
+    "year": 2023
+   },
+   "value_share": {
+    "value": 13.18,
+    "year": 2023
+   }
+  },
+  "SWE": {
+   "companies": {
+    "value": 123,
+    "year": 2024
+   },
+   "people": {
+    "value": 17003,
+    "year": 2024
+   },
+   "people_share": {
+    "value": 2.74,
+    "year": 2024
+   },
+   "value": {
+    "value": 7982.0,
+    "year": 2024
+   },
+   "value_share": {
+    "value": 11.16,
+    "year": 2024
+   }
+  },
+  "UKR": {
+   "companies": {
+    "value": 250,
+    "year": 2024
+   }
+  }
+ },
+ "data_as_of": "2024",
+ "retrieved_at": "2027-01-01T11:36:04Z",
+ "source_id": "eurostat_industry"
+}

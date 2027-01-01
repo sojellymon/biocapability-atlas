@@ -63,6 +63,18 @@ function accepted(atlas, c, fold) {
     <p class="muted">GMP is good manufacturing practice. Only links with the EU and the UK are read here; other agreements exist. They say nothing about any one plant.</p>`);
 }
 
+// How large the industry is in jobs and money. On a country's own page only, and never a ranking.
+function industry(atlas, c, fold) {
+  const e = c.industry_eurostat;
+  if (!e || !atlas.sources.eurostat_industry) return '';
+  const n = (x) => Math.round(x).toLocaleString('en-GB');
+  const row = (label, x, text, share, of) => `<tr><th scope="row">${label}</th><td>${x ? `${text(x.value)}${share && share.year === x.year ? `<div class="muted">${share.value.toFixed(1)}% of ${of}</div>` : ''}` : '<span class="muted">Not published for recent years</span>'}</td><td>${x ? `${x.year}${x.estimate ? '<div class="muted">Estimate</div>' : ''}` : ''}</td></tr>`;
+  return fold('Size of the industry', `<div class="scroll"><table><thead><tr><th scope="col">Pharmaceutical manufacturing</th><th scope="col">Figure</th><th scope="col">Year</th></tr></thead><tbody>
+    ${row('People employed', e.people, n, e.people_share, 'all manufacturing jobs')}${row('Value added', e.value, (v) => `€${n(v)} million`, e.value_share, 'all manufacturing')}${row('Companies', e.companies, n)}</tbody></table></div>
+    <p class="muted">All medicines together, so this does not show which kinds are made. Companies count under their main activity: research firms and wholesalers sit elsewhere, and people employed need not work in a plant. Some offices keep figures confidential when few companies report.</p>
+    <p class="cite">${cite(atlas, ['eurostat_industry'])}</p>`);
+}
+
 // The counts and records behind each answer, folded away.
 function behind(atlas, c, q) {
   const { taxonomy: tax } = atlas;
@@ -78,7 +90,7 @@ function behind(atlas, c, q) {
   const key = `<div class="key">${['T1', 'T2', 'T3', 'T0', 'NA'].map((k) => chip(tax, k)).join('')}</div>`;
   const note = '<p class="muted">Press a tier to read its records. Research activity counts open trials and shows neither manufacturing nor access to treatment.</p>';
   if (q === 'manufacturing') {
-    return fold('Companies named as makers', companyList(atlas, c)) + fold('Records by modality', `${note}${matrix(atlas, c, 'modality', tax.modalities, tax.modality_axes)}${key}${terms(tax, 'modality')}
+    return fold('Companies named as makers', companyList(atlas, c)) + industry(atlas, c, fold) + fold('Records by modality', `${note}${matrix(atlas, c, 'modality', tax.modalities, tax.modality_axes)}${key}${terms(tax, 'modality')}
       ${c.decrs ? `<p class="muted">Of the US-registered sites, ${c.decrs.api.toLocaleString('en-GB')} list API manufacture and ${c.decrs.other.toLocaleString('en-GB')} list other drug manufacture. A site can list both. Sites serving only other markets are not registered.</p>` : ''}`);
   }
   if (q === 'treatment') return fold('Records by disease area', `${note}${matrix(atlas, c, 'treatment', tax.areas, tax.treatment_axes)}${key}${terms(tax, 'treatment')}`);
