@@ -42,6 +42,14 @@ function byYear(atlas, c) {
     <p class="muted">${home ? 'The darker part of each bar is trials with sites only here. The lighter part also runs in other countries. ' : ''}All trials with a site here except withdrawn ones, whether or not still open. Late registration can still raise the latest years, and changes in registration habits can look like changes in research.</p></details>`;
 }
 
+// Whose inspections of medicine makers the EU accepts. Having no entry is not a judgement on a country's inspections.
+function accepted(atlas, c, fold) {
+  if (!c.recognition) return '';
+  const lines = c.recognition.map((r) => `<p>${esc(r.text)}<span class="cite"><a href="${esc(r.record_url)}" target="_blank" rel="noopener">${esc(atlas.sources[r.source_id].name)}</a>, data as of ${esc(day(atlas.sources[r.source_id].data_as_of))}</span></p>`).join('');
+  return fold('Whose GMP inspections are accepted', `${lines || `<p>In none of the EU agreements or lists read here. That says nothing about how well its regulator inspects.<span class="cite">${cite(atlas, ['ema_mra', 'ec_api_list'])}</span></p>`}
+    <p class="muted">GMP is good manufacturing practice. Only links with the EU and the UK are read here; other agreements exist. They say nothing about any one plant.</p>`);
+}
+
 // The counts and records behind each answer, folded away.
 function behind(atlas, c, q) {
   const { taxonomy: tax } = atlas;
@@ -61,7 +69,7 @@ function behind(atlas, c, q) {
       ${c.decrs ? `<p class="muted">Of the US-registered sites, ${c.decrs.api.toLocaleString('en-GB')} list API manufacture and ${c.decrs.other.toLocaleString('en-GB')} list other drug manufacture. A site can list both. Sites serving only other markets are not registered.</p>` : ''}`);
   }
   if (q === 'treatment') return fold('Records by disease area', `${note}${matrix(atlas, c, 'treatment', tax.areas, tax.treatment_axes)}${key}${terms(tax, 'treatment')}`);
-  if (q === 'regulator' && c.regulatory.length) return `<p class="muted">${c.regulatory.map((r) => `${esc(r.authority)}: announced ${esc(day(r.listed))}.${r.note ? ` ${esc(r.note)}.` : ''}`).join(' ')}</p>`;
+  if (q === 'regulator') return (c.regulatory.length ? `<p class="muted">${c.regulatory.map((r) => `${esc(r.authority)}: announced ${esc(day(r.listed))}.${r.note ? ` ${esc(r.note)}.` : ''}`).join(' ')}</p>` : '') + accepted(atlas, c, fold);
   return '';
 }
 

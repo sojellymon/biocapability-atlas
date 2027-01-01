@@ -29,6 +29,7 @@ import national_approvals
 import oecd
 import overview
 import reasons
+import recognition
 import who_stats
 from common import REFRESHED, ROOT, now, rows, taxonomy
 from fda_labels import PHRASES, URL, naming, search, spellings
@@ -606,6 +607,7 @@ def build(today: date) -> dict:
     for iso3, key in looked:
         cells[iso3][key]  # creates the cell, so a fruitless search shows as T0
 
+    recognised = recognition.by_country(rows("recognition.csv"), countries, sources)
     published = reasons.by_country(rows("reasons.csv"), set(countries), sources)
     out = {}
     for iso3, name in countries.items():
@@ -641,6 +643,7 @@ def build(today: date) -> dict:
             c["transitional"] = interim[iso3]
         if iso3 in published:
             c["reasons"] = published[iso3]
+        c["recognition"] = recognised[iso3]
         c["coverage"] = coverage(c, tax["coverage_min_trials"])
         out[iso3] = c
 
@@ -664,7 +667,7 @@ def build(today: date) -> dict:
         c["profile"] = insight.profile(c, avg, tax, ema.get(iso3), years, typ)
         c["conclusion"] = insight.conclusion(c, c["profile"], trade, tax, years, countries | (trade or {}).get("other_places", {}), (refreshed["trends"] or {}).get("world"))
 
-    as_of = {r["source_id"]: r["data_as_of"] for r in regulatory}
+    as_of = {r["source_id"]: r["data_as_of"] for r in [*regulatory, *rows("recognition.csv")]}
     as_of |= {r["source_id"]: r["data_as_of"] for r in listed_interim if interim}
     as_of |= {s["source_id"]: s["data_as_of"] for s in snapshots.values() if s}
     if trade:
