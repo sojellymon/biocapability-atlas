@@ -60,7 +60,7 @@ function accepted(atlas, c, fold) {
   if (!c.recognition) return '';
   const lines = c.recognition.map((r) => `<p>${esc(r.text)}<span class="cite"><a href="${esc(r.record_url)}" target="_blank" rel="noopener">${esc(atlas.sources[r.source_id].name)}</a>, data as of ${esc(day(atlas.sources[r.source_id].data_as_of))}</span></p>`).join('');
   return fold('Whose GMP inspections are accepted', `${lines || `<p>In none of the EU agreements or lists read here. That says nothing about how well its regulator inspects.<span class="cite">${cite(atlas, ['ema_mra', 'ec_api_list'])}</span></p>`}
-    <p class="muted">GMP is good manufacturing practice. Only links with the EU and the UK are read here; other agreements exist. They say nothing about any one plant.</p>`);
+    <p class="muted">GMP is good manufacturing practice. Only links with the EU and the UK are read here; other agreements exist. They say nothing about any one plant. Regulators also join the PIC/S scheme, which aligns how they inspect. Its site limits reuse, so membership is not shown here: see <a href="https://picscheme.org/en/members" target="_blank" rel="noopener">the members on the PIC/S site</a>.</p>`);
 }
 
 // How large the industry is in jobs and money. On a country's own page only, and never a ranking.
