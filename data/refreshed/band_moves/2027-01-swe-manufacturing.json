@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "SWE": {
+   "band": [
+    4,
+    4
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 8,
+      "sites": 21,
+      "step": 4
+     },
+     {
+      "modalities": 11,
+      "sites": 21,
+      "step": 4
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
