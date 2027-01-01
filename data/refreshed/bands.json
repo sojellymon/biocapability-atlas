@@ -167,7 +167,7 @@
      "value": 84
     },
     "manufacturing": {
-     "modalities": 9,
+     "modalities": 10,
      "sites": 24,
      "step": 4
     },
@@ -245,7 +245,7 @@
    "themes": {}
   },
   "BFA": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 2,
@@ -255,6 +255,11 @@
      "modalities": 2,
      "sites": 0,
      "step": 1
+    },
+    "research": {
+     "articles": 9,
+     "step": 0.25,
+     "trials": 13
     }
    }
   },
@@ -278,16 +283,16 @@
    }
   },
   "BGR": {
-   "band": 2,
+   "band": 3,
    "themes": {
     "health": {
      "step": 3,
      "value": 73
     },
     "manufacturing": {
-     "modalities": 2,
+     "modalities": 3,
      "sites": 5,
-     "step": 2
+     "step": 3
     },
     "regulator": {
      "step": 4
@@ -392,16 +397,16 @@
    }
   },
   "BRA": {
-   "band": 3,
+   "band": 4,
    "themes": {
     "health": {
      "step": 4,
      "value": 84
     },
     "manufacturing": {
-     "modalities": 5,
+     "modalities": 6,
      "sites": 18,
-     "step": 3
+     "step": 4
     },
     "research": {
      "articles": 871,
@@ -447,7 +452,7 @@
    "themes": {}
   },
   "BWA": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 3,
@@ -457,6 +462,11 @@
      "modalities": 1,
      "sites": 0,
      "step": 1
+    },
+    "research": {
+     "articles": 3,
+     "step": 0.5,
+     "trials": 14
     }
    }
   },
@@ -525,7 +535,7 @@
      "value": 84
     },
     "manufacturing": {
-     "modalities": 2,
+     "modalities": 3,
      "sites": 2,
      "step": 2
     },
@@ -559,7 +569,7 @@
    }
   },
   "CIV": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 2,
@@ -569,11 +579,16 @@
      "modalities": 1,
      "sites": 0,
      "step": 1
+    },
+    "research": {
+     "articles": 3,
+     "step": 0.25,
+     "trials": 8
     }
    }
   },
   "CMR": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 2,
@@ -583,11 +598,16 @@
      "modalities": 1,
      "sites": 0,
      "step": 1
+    },
+    "research": {
+     "articles": 14,
+     "step": 0.0,
+     "trials": 5
     }
    }
   },
   "COD": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 2,
@@ -597,6 +617,11 @@
      "modalities": 1,
      "sites": 0,
      "step": 1
+    },
+    "research": {
+     "articles": 14,
+     "step": 0.0,
+     "trials": 17
     }
    }
   },
@@ -706,19 +731,24 @@
    "themes": {}
   },
   "CYP": {
-   "band": null,
+   "band": 2,
    "themes": {
     "health": {
      "step": 3,
      "value": 76
     },
     "manufacturing": {
-     "modalities": 1,
+     "modalities": 2,
      "sites": 0,
-     "step": 1
+     "step": 2
     },
     "regulator": {
      "step": 4
+    },
+    "research": {
+     "articles": 38,
+     "step": 1.5,
+     "trials": 15
     }
    }
   },
@@ -732,7 +762,7 @@
     "manufacturing": {
      "modalities": 3,
      "sites": 15,
-     "step": 2
+     "step": 3
     },
     "regulator": {
      "step": 4
@@ -752,7 +782,7 @@
      "value": 87
     },
     "manufacturing": {
-     "modalities": 14,
+     "modalities": 15,
      "sites": 166,
      "step": 4
     },
@@ -807,7 +837,7 @@
    }
   },
   "DOM": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 3,
@@ -817,6 +847,11 @@
      "modalities": 2,
      "sites": 6,
      "step": 1
+    },
+    "research": {
+     "articles": 8,
+     "step": 0.25,
+     "trials": 19
     }
    }
   },
@@ -918,7 +953,7 @@
      "value": 79
     },
     "manufacturing": {
-     "modalities": 1,
+     "modalities": 2,
      "sites": 2,
      "step": 1.5
     },
@@ -933,7 +968,7 @@
    }
   },
   "ETH": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 1,
@@ -946,20 +981,25 @@
     },
     "regulator": {
      "step": 3
+    },
+    "research": {
+     "articles": 46,
+     "step": 0.5,
+     "trials": 13
     }
    }
   },
   "FIN": {
-   "band": 3,
+   "band": 4,
    "themes": {
     "health": {
      "step": 4,
      "value": 86
     },
     "manufacturing": {
-     "modalities": 5,
+     "modalities": 6,
      "sites": 12,
-     "step": 3
+     "step": 4
     },
     "regulator": {
      "step": 4
@@ -992,7 +1032,7 @@
      "value": 82
     },
     "manufacturing": {
-     "modalities": 9,
+     "modalities": 11,
      "sites": 145,
      "step": 4
     },
@@ -1020,7 +1060,7 @@
    }
   },
   "GAB": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 2,
@@ -1030,6 +1070,11 @@
      "modalities": 1,
      "sites": 0,
      "step": 1
+    },
+    "research": {
+     "articles": 3,
+     "step": 0.25,
+     "trials": 5
     }
    }
   },
@@ -1063,7 +1108,7 @@
      "value": 71
     },
     "manufacturing": {
-     "modalities": 1,
+     "modalities": 2,
      "sites": 0,
      "step": 1
     },
@@ -1105,7 +1150,7 @@
    "themes": {}
   },
   "GIN": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 2,
@@ -1115,6 +1160,11 @@
      "modalities": 1,
      "sites": 0,
      "step": 1
+    },
+    "research": {
+     "articles": 5,
+     "step": 0.0,
+     "trials": 2
     }
    }
   },
@@ -1128,6 +1178,11 @@
     "health": {
      "step": 2,
      "value": 53
+    },
+    "research": {
+     "articles": 19,
+     "step": 0.75,
+     "trials": 6
     }
    }
   },
@@ -1240,7 +1295,7 @@
    "themes": {}
   },
   "HND": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 3,
@@ -1250,6 +1305,11 @@
      "modalities": 1,
      "sites": 2,
      "step": 1
+    },
+    "research": {
+     "articles": 5,
+     "step": 0.25,
+     "trials": 17
     }
    }
   },
@@ -1263,7 +1323,7 @@
     "manufacturing": {
      "modalities": 6,
      "sites": 4,
-     "step": 3
+     "step": 4
     },
     "regulator": {
      "step": 4
@@ -1297,7 +1357,7 @@
      "value": 80
     },
     "manufacturing": {
-     "modalities": 6,
+     "modalities": 7,
      "sites": 10,
      "step": 4
     },
@@ -1393,7 +1453,7 @@
      "value": 81
     },
     "manufacturing": {
-     "modalities": 4,
+     "modalities": 5,
      "sites": 0,
      "step": 3
     },
@@ -1424,7 +1484,7 @@
    }
   },
   "ISL": {
-   "band": null,
+   "band": 2,
    "themes": {
     "health": {
      "step": 4,
@@ -1437,6 +1497,11 @@
     },
     "regulator": {
      "step": 4
+    },
+    "research": {
+     "articles": 17,
+     "step": 1.5,
+     "trials": 15
     }
    }
   },
@@ -1448,7 +1513,7 @@
      "value": 85
     },
     "manufacturing": {
-     "modalities": 8,
+     "modalities": 9,
      "sites": 38,
      "step": 4
     },
@@ -1467,7 +1532,7 @@
      "value": 82
     },
     "manufacturing": {
-     "modalities": 13,
+     "modalities": 14,
      "sites": 157,
      "step": 4
     },
@@ -1580,7 +1645,7 @@
    }
   },
   "KGZ": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 3,
@@ -1590,6 +1655,11 @@
      "modalities": 1,
      "sites": 0,
      "step": 1
+    },
+    "research": {
+     "articles": 30,
+     "step": 0.5,
+     "trials": 1
     }
    }
   },
@@ -1633,7 +1703,7 @@
      "value": 88
     },
     "manufacturing": {
-     "modalities": 9,
+     "modalities": 10,
      "sites": 160,
      "step": 4
     },
@@ -1648,7 +1718,7 @@
    }
   },
   "KWT": {
-   "band": null,
+   "band": 1,
    "themes": {
     "health": {
      "step": 4,
@@ -1658,11 +1728,16 @@
      "modalities": 1,
      "sites": 0,
      "step": 1
+    },
+    "research": {
+     "articles": 45,
+     "step": 1.0,
+     "trials": 11
     }
    }
   },
   "LAO": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 3,
@@ -1672,6 +1747,11 @@
      "modalities": 1,
      "sites": 0,
      "step": 1
+    },
+    "research": {
+     "articles": 6,
+     "step": 0.25,
+     "trials": 10
     }
    }
   },
@@ -1730,7 +1810,7 @@
    }
   },
   "LKA": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 3,
@@ -1740,6 +1820,11 @@
      "modalities": 1,
      "sites": 0,
      "step": 1
+    },
+    "research": {
+     "articles": 36,
+     "step": 0.75,
+     "trials": 11
     }
    }
   },
@@ -1794,7 +1879,7 @@
      "value": 77
     },
     "manufacturing": {
-     "modalities": 3,
+     "modalities": 4,
      "sites": 2,
      "step": 3
     },
@@ -1823,7 +1908,7 @@
    "themes": {}
   },
   "MAR": {
-   "band": null,
+   "band": 2,
    "themes": {
     "health": {
      "step": 3,
@@ -1833,6 +1918,11 @@
      "modalities": 4,
      "sites": 0,
      "step": 3
+    },
+    "research": {
+     "articles": 106,
+     "step": 1.0,
+     "trials": 7
     }
    }
   },
@@ -1921,7 +2011,7 @@
    }
   },
   "MKD": {
-   "band": 0,
+   "band": 1,
    "themes": {
     "health": {
      "step": 3,
@@ -1930,7 +2020,7 @@
     "manufacturing": {
      "modalities": 2,
      "sites": 0,
-     "step": 1
+     "step": 2
     },
     "research": {
      "articles": 15,
@@ -1940,7 +2030,7 @@
    }
   },
   "MLI": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 2,
@@ -1950,6 +2040,11 @@
      "modalities": 2,
      "sites": 0,
      "step": 1
+    },
+    "research": {
+     "articles": 11,
+     "step": 0.25,
+     "trials": 8
     }
    }
   },
@@ -1994,7 +2089,7 @@
    }
   },
   "MNG": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 3,
@@ -2004,6 +2099,11 @@
      "modalities": 1,
      "sites": 0,
      "step": 1
+    },
+    "research": {
+     "articles": 13,
+     "step": 0.5,
+     "trials": 2
     }
    }
   },
@@ -2012,7 +2112,7 @@
    "themes": {}
   },
   "MOZ": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 2,
@@ -2025,6 +2125,11 @@
     },
     "regulator": {
      "step": 3
+    },
+    "research": {
+     "articles": 7,
+     "step": 0.25,
+     "trials": 11
     }
    }
   },
@@ -2043,10 +2148,16 @@
   },
   "MTQ": {
    "band": null,
-   "themes": {}
+   "themes": {
+    "research": {
+     "articles": 2,
+     "step": 0.0,
+     "trials": 8
+    }
+   }
   },
   "MUS": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 3,
@@ -2056,11 +2167,16 @@
      "modalities": 1,
      "sites": 0,
      "step": 1
+    },
+    "research": {
+     "articles": 2,
+     "step": 0.5,
+     "trials": 5
     }
    }
   },
   "MWI": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 2,
@@ -2070,6 +2186,11 @@
      "modalities": 1,
      "sites": 0,
      "step": 1
+    },
+    "research": {
+     "articles": 17,
+     "step": 0.25,
+     "trials": 17
     }
    }
   },
@@ -2180,7 +2301,7 @@
      "value": 85
     },
     "manufacturing": {
-     "modalities": 8,
+     "modalities": 9,
      "sites": 40,
      "step": 4
     },
@@ -2217,7 +2338,7 @@
    }
   },
   "NPL": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 2,
@@ -2227,6 +2348,11 @@
      "modalities": 1,
      "sites": 0,
      "step": 1
+    },
+    "research": {
+     "articles": 48,
+     "step": 0.75,
+     "trials": 18
     }
    }
   },
@@ -2259,16 +2385,16 @@
    }
   },
   "OMN": {
-   "band": 0,
+   "band": 1,
    "themes": {
     "health": {
      "step": 3,
      "value": 73
     },
     "manufacturing": {
-     "modalities": 2,
+     "modalities": 3,
      "sites": 1,
-     "step": 1
+     "step": 2
     },
     "research": {
      "articles": 40,
@@ -2481,7 +2607,7 @@
    "themes": {}
   },
   "QAT": {
-   "band": null,
+   "band": 1,
    "themes": {
     "health": {
      "step": 4,
@@ -2491,6 +2617,11 @@
      "modalities": 2,
      "sites": 0,
      "step": 1
+    },
+    "research": {
+     "articles": 70,
+     "step": 1.5,
+     "trials": 16
     }
    }
   },
@@ -2499,16 +2630,16 @@
    "themes": {}
   },
   "ROU": {
-   "band": 2,
+   "band": 3,
    "themes": {
     "health": {
      "step": 3,
      "value": 77
     },
     "manufacturing": {
-     "modalities": 2,
+     "modalities": 4,
      "sites": 7,
-     "step": 2
+     "step": 3
     },
     "regulator": {
      "step": 4
@@ -2540,7 +2671,7 @@
    }
   },
   "RWA": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 2,
@@ -2553,6 +2684,11 @@
     },
     "regulator": {
      "step": 3
+    },
+    "research": {
+     "articles": 11,
+     "step": 0.25,
+     "trials": 7
     }
    }
   },
@@ -2593,7 +2729,7 @@
    }
   },
   "SEN": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 2,
@@ -2606,6 +2742,11 @@
     },
     "regulator": {
      "step": 3
+    },
+    "research": {
+     "articles": 4,
+     "step": 0.0,
+     "trials": 2
     }
    }
   },
@@ -2764,7 +2905,7 @@
      "value": 78
     },
     "manufacturing": {
-     "modalities": 3,
+     "modalities": 4,
      "sites": 5,
      "step": 3
     },
@@ -2779,16 +2920,16 @@
    }
   },
   "SVN": {
-   "band": 3,
+   "band": 4,
    "themes": {
     "health": {
      "step": 4,
      "value": 84
     },
     "manufacturing": {
-     "modalities": 4,
+     "modalities": 5,
      "sites": 5,
-     "step": 3
+     "step": 4
     },
     "regulator": {
      "step": 4
@@ -2845,7 +2986,7 @@
    }
   },
   "SYR": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 3,
@@ -2855,6 +2996,11 @@
      "modalities": 1,
      "sites": 0,
      "step": 1
+    },
+    "research": {
+     "articles": 24,
+     "step": 0.5,
+     "trials": 10
     }
    }
   },
@@ -3078,16 +3224,16 @@
    }
   },
   "UKR": {
-   "band": 2,
+   "band": 3,
    "themes": {
     "health": {
      "step": 4,
      "value": 80
     },
     "manufacturing": {
-     "modalities": 3,
+     "modalities": 7,
      "sites": 1,
-     "step": 2
+     "step": 4
     },
     "research": {
      "articles": 122,
@@ -3137,7 +3283,7 @@
    }
   },
   "UZB": {
-   "band": null,
+   "band": 1,
    "themes": {
     "health": {
      "step": 3,
@@ -3147,6 +3293,11 @@
      "modalities": 3,
      "sites": 0,
      "step": 2
+    },
+    "research": {
+     "articles": 121,
+     "step": 1.0,
+     "trials": 11
     }
    }
   },
@@ -3193,9 +3344,9 @@
      "value": 71
     },
     "manufacturing": {
-     "modalities": 3,
+     "modalities": 4,
      "sites": 7,
-     "step": 2
+     "step": 3
     },
     "regulator": {
      "step": 3
@@ -3276,7 +3427,7 @@
    }
   },
   "ZMB": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 3,
@@ -3286,11 +3437,16 @@
      "modalities": 1,
      "sites": 0,
      "step": 1
+    },
+    "research": {
+     "articles": 12,
+     "step": 0.25,
+     "trials": 15
     }
    }
   },
   "ZWE": {
-   "band": null,
+   "band": 0,
    "themes": {
     "health": {
      "step": 2,
@@ -3303,11 +3459,396 @@
     },
     "regulator": {
      "step": 4
+    },
+    "research": {
+     "articles": 8,
+     "step": 0.25,
+     "trials": 18
     }
    }
   }
  },
  "moves": [
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 13, now enough to count"
+   ],
+   "from": null,
+   "iso3": "BFA",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 14, now enough to count"
+   ],
+   "from": null,
+   "iso3": "BWA",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 8, now enough to count"
+   ],
+   "from": null,
+   "iso3": "CIV",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 5, now enough to count"
+   ],
+   "from": null,
+   "iso3": "CMR",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 17, now enough to count"
+   ],
+   "from": null,
+   "iso3": "COD",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 15, now enough to count"
+   ],
+   "from": null,
+   "iso3": "CYP",
+   "kind": "rules",
+   "to": 2
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 19, now enough to count"
+   ],
+   "from": null,
+   "iso3": "DOM",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 13, now enough to count"
+   ],
+   "from": null,
+   "iso3": "ETH",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 5, now enough to count"
+   ],
+   "from": null,
+   "iso3": "GAB",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 2, now enough to count"
+   ],
+   "from": null,
+   "iso3": "GIN",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 17, now enough to count"
+   ],
+   "from": null,
+   "iso3": "HND",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 15, now enough to count"
+   ],
+   "from": null,
+   "iso3": "ISL",
+   "kind": "rules",
+   "to": 2
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 1, now enough to count"
+   ],
+   "from": null,
+   "iso3": "KGZ",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 11, now enough to count"
+   ],
+   "from": null,
+   "iso3": "KWT",
+   "kind": "rules",
+   "to": 1
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 10, now enough to count"
+   ],
+   "from": null,
+   "iso3": "LAO",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 11, now enough to count"
+   ],
+   "from": null,
+   "iso3": "LKA",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 7, now enough to count"
+   ],
+   "from": null,
+   "iso3": "MAR",
+   "kind": "rules",
+   "to": 2
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 8, now enough to count"
+   ],
+   "from": null,
+   "iso3": "MLI",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 2, now enough to count"
+   ],
+   "from": null,
+   "iso3": "MNG",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 11, now enough to count"
+   ],
+   "from": null,
+   "iso3": "MOZ",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 5, now enough to count"
+   ],
+   "from": null,
+   "iso3": "MUS",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 17, now enough to count"
+   ],
+   "from": null,
+   "iso3": "MWI",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 18, now enough to count"
+   ],
+   "from": null,
+   "iso3": "NPL",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 16, now enough to count"
+   ],
+   "from": null,
+   "iso3": "QAT",
+   "kind": "rules",
+   "to": 1
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 7, now enough to count"
+   ],
+   "from": null,
+   "iso3": "RWA",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 2, now enough to count"
+   ],
+   "from": null,
+   "iso3": "SEN",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 10, now enough to count"
+   ],
+   "from": null,
+   "iso3": "SYR",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 11, now enough to count"
+   ],
+   "from": null,
+   "iso3": "UZB",
+   "kind": "rules",
+   "to": 1
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 15, now enough to count"
+   ],
+   "from": null,
+   "iso3": "ZMB",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "open trials: 18, now enough to count"
+   ],
+   "from": null,
+   "iso3": "ZWE",
+   "kind": "rules",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 2 to 3"
+   ],
+   "from": 2,
+   "iso3": "BGR",
+   "kind": "evidence",
+   "to": 3
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 5 to 6"
+   ],
+   "from": 3,
+   "iso3": "BRA",
+   "kind": "evidence",
+   "to": 4
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 5 to 6"
+   ],
+   "from": 3,
+   "iso3": "FIN",
+   "kind": "evidence",
+   "to": 4
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "stronger manufacturing records"
+   ],
+   "from": 0,
+   "iso3": "MKD",
+   "kind": "evidence",
+   "to": 1
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 2 to 3"
+   ],
+   "from": 0,
+   "iso3": "OMN",
+   "kind": "evidence",
+   "to": 1
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 2 to 4"
+   ],
+   "from": 2,
+   "iso3": "ROU",
+   "kind": "evidence",
+   "to": 3
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 4 to 5"
+   ],
+   "from": 3,
+   "iso3": "SVN",
+   "kind": "evidence",
+   "to": 4
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 3 to 7"
+   ],
+   "from": 2,
+   "iso3": "UKR",
+   "kind": "evidence",
+   "to": 3
+  },
   {
    "date": "2027-01-01",
    "figures": [
@@ -3619,6 +4160,6 @@
    "to": 2
   }
  ],
- "rules": "0b19a0b321da",
+ "rules": "cf5533eb8c5b",
  "saved": "2027-01-01"
 }

@@ -20,7 +20,7 @@ function band(atlas, c) {
   if (!rules || !o) return '';
   const count = (k, one) => `${n(k)} ${one}${k === 1 ? '' : 's'}`;
   const why = {
-    research: (t) => `${trials(t.trials)}, ${count(t.articles, 'article')} on the modalities tracked`,
+    research: (t) => `${trials(t.trials)}${t.started ? ` (${n(t.started)} started in the last ten full years)` : ''}, ${count(t.articles, 'article')} on the modalities tracked`,
     manufacturing: (t) => `records for ${count(t.modalities, 'modality').replace('modalitys', 'modalities')}, ${count(t.sites, 'US-registered site')}`,
     regulator: () => 'on a WHO list',
     health: (t) => `WHO index ${t.value} of 100 (${t.year})`,
@@ -34,6 +34,7 @@ function band(atlas, c) {
   const credit = (t, x) => (x.raised && c.population ? `. Raised for size: ${raised[t](x)} per million people` : '');
   const without = o.without_searches;
   const reasons = [
+    ...(o.band == null || !o.themes.research?.started ? [] : [`Only ${trials(o.themes.research.trials)} here, so it qualifies on the ${n(o.themes.research.started)} trials started in the last ten full years.`]),
     ...(o.near === undefined ? [] : [`It sits close to the line with ${esc(rules.bands[o.near])}, so a small change in the rules would move it.`]),
     ...(without === undefined ? [] : [`It relies on records found by extra searching, which some countries have had more of. Without them ${without === null ? 'there would not be enough evidence for a band' : `it would be ${esc(rules.bands[without])}`}.`]),
   ];
@@ -110,7 +111,7 @@ function evidence(atlas, c, layer, iso3) {
 
 // What the site knows about the country, theme by theme.
 function coverage(atlas, c) {
-  const themes = { regulator: 'a place on a WHO list', research: `at least ${atlas.taxonomy.coverage_min_trials} open trials`, manufacturing: 'a manufacturing record or US-registered site', treatment: 'a treatment record of its own' };
+  const themes = { regulator: 'a place on a WHO list', research: `at least ${atlas.taxonomy.coverage_min_trials} open trials, or ${atlas.taxonomy.overview.started_trials} started in the last ten full years`, manufacturing: 'a manufacturing record or US-registered site', treatment: 'a treatment record of its own' };
   const known = c.coverage ?? [];
   return `<p class="headline">${known.length ? `${known.length} of 4 themes have data` : 'No theme has enough data'}</p>
     <ul class="picks">${Object.entries(themes).map(([t, needs]) => `<li>${t[0].toUpperCase()}${t.slice(1)} <span>${known.includes(t) ? 'Has data' : 'Not enough yet'}</span><div class="muted">Needs: ${needs}</div></li>`).join('')}</ul>

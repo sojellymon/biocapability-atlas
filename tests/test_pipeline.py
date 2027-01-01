@@ -311,6 +311,16 @@ class Overview(unittest.TestCase):
             self.assertTrue(found["why"])
         self.assertIsNone(self.band(self.make(5000, 500), "PRI")["band"])
 
+    def test_trials_started_over_ten_years_can_stand_in_for_open_ones(self):
+        few = lambda started: self.make(3, 500, trends={"started": [started] + [0] * 9})  # noqa: E731
+        self.assertIsNone(self.band(few(19))["band"])
+        found = overview.rests_on_searching(self.band(few(20)), self.band(few(20)))
+        self.assertEqual((found["themes"]["research"]["step"], found["themes"]["research"]["started"], found["provisional"]), (0, 20, True))
+        self.assertIsNotNone(found["band"])
+        self.assertNotIn("started", self.band(self.make(20, 500, trends={"started": [99] * 10}))["themes"]["research"], "open trials are enough")
+        self.assertNotIn("provisional", overview.rests_on_searching(self.band(few(19)), self.band(few(19))))
+        self.assertIsNone(self.band(self.make(3, 0, trends={"started": [20] * 10}))["band"], "a manufacturing record is still needed")
+
     def test_trials_never_count_as_manufacturing(self):
         self.assertNotIn("manufacturing", self.band(self.make(9999))["themes"])
 
@@ -366,6 +376,8 @@ class Overview(unittest.TestCase):
         self.assertEqual(why(at(1, 1, modalities=1), at(2, 2, modalities=1))[0]["figures"], ["stronger manufacturing records"])
         self.assertEqual(why(at(1, 1, sites=1), at(2, 2, sites=99))[0]["kind"], "figures")
         self.assertEqual(why(at(1, 1, modalities=1), at(2, 2, modalities=3), "new")[0]["kind"], "rules")
+        gained = bands.compare({"rules": "r", "countries": {"X": {"band": None, "themes": {}}}}, {"X": at(1, 1, modalities=2)}, "r", TODAY)[0]
+        self.assertEqual(gained["figures"], ["modalities with a manufacturing record: 2, now enough to count"], "no earlier figure was kept, so none is given")
 
 
 class Trends(unittest.TestCase):
@@ -541,14 +553,14 @@ class Activity(unittest.TestCase):
 class Coverage(unittest.TestCase):
     def test_each_theme_needs_its_own_data(self):
         cell = {"evidence": [{}]}
-        self.assertEqual(build.coverage({"regulatory": []}, 20), [])
-        self.assertEqual(build.coverage({"regulatory": [], "trials": {"total": 19}}, 20), [])
-        self.assertEqual(build.coverage({"regulatory": [{}], "trials": {"total": 20}}, 20), ["regulator", "research"])
-        self.assertEqual(build.coverage({"regulatory": [], "decrs": {"sites": 1}}, 20), ["manufacturing"])
-        self.assertEqual(build.coverage({"regulatory": [], "cells": {"treatment/haem_onc/approved": cell}}, 20), ["treatment"])
+        self.assertEqual(build.coverage({"regulatory": []}, 20, 20), [])
+        self.assertEqual(build.coverage({"regulatory": [], "trials": {"total": 19}}, 20, 20), [])
+        self.assertEqual(build.coverage({"regulatory": [{}], "trials": {"total": 20}}, 20, 20), ["regulator", "research"])
+        self.assertEqual(build.coverage({"regulatory": [], "decrs": {"sites": 1}}, 20, 20), ["manufacturing"])
+        self.assertEqual(build.coverage({"regulatory": [], "cells": {"treatment/haem_onc/approved": cell}}, 20, 20), ["treatment"])
 
     def test_a_fruitless_search_is_not_coverage(self):
-        self.assertEqual(build.coverage({"regulatory": [], "cells": {"modality/vaccine/commercial_dp": {"evidence": []}}}, 20), [])
+        self.assertEqual(build.coverage({"regulatory": [], "cells": {"modality/vaccine/commercial_dp": {"evidence": []}}}, 20, 20), [])
 
 
 class Ema(unittest.TestCase):
