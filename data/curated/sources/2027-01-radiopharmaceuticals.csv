@@ -1,0 +1,8 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+einstein_sp,Einstein (São Paulo),https://journal.einstein.br/,continuous,quarterly manual,live,Paper used is CC BY; confirm the licence on each paper and credit its authors,
+nnc_kz,NNC RK Bulletin (Kazakhstan),https://journals.nnc.kz/,continuous,quarterly manual,live,Paper used is CC BY; confirm the licence on each paper and credit its authors,
+ansn_br,Brazil: nuclear safety authority and radiation protection institute news,https://www.gov.br/ird/pt-br,continuous,quarterly manual,live,"CC BY-ND 3.0, stated on the page. Facts in our own words with a link",
+primeminister_kz,Prime Minister of Kazakhstan: official website,https://primeminister.kz/en,continuous,quarterly manual,live,"CC BY 4.0, stated on the page: credit the source",
+daily_mirror_lk,Daily Mirror (Sri Lanka),https://www.dailymirror.lk/,continuous,quarterly manual,live,Copyright protected; the site allows reproduction with due credit. Facts in our own words with a link,
+gub_uy,Uruguay government portal: Presidency news,https://www.gub.uy/presidencia,continuous,quarterly manual,live,Terms treat portal information as public unless marked otherwise; no reuse terms found. Single facts in our own words with a link,
+rri_id,Radio Republik Indonesia,https://rri.co.id/en,continuous,quarterly manual,live,No copyright notice on the page and no reuse terms found. Single facts in our own words with a link,
