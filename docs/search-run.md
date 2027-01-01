@@ -26,7 +26,7 @@ No country gets more than three entries a run. An entry that was searched rests 
 5. Put results in files of their own, named `YYYY-MM-DD-search.csv`, in `evidence/`, `searched/`, `sources/` and `changes/`.
 6. Give every line of the log an outcome.
 7. Run `python pipelines/bands.py`, the tests and the build. Commit, then run `python pipelines/check_run.py YYYY-MM-DD`.
-8. Open one pull request. For each record, quote the sentence it rests on. List new sources with the phrase that allows their use.
+8. Open one pull request. For each record, quote the sentence it rests on. List new sources with the phrase that allows their use. List separately every source that states no reuse terms, as `check_run.py` prints them, and repeat that list in the weekly report.
 
 ## Outcomes
 
@@ -40,6 +40,15 @@ No country gets more than three entries a run. An entry that was searched rests 
 | `retry`, `needs owner` | For a possible source: it did not load, or its terms are unclear | The reason |
 
 Use `nothing` only after a real search. If sites failed to load, it is `unclear`. Update the lead's `status` and `last_checked` in `source_leads.csv` to match.
+
+## Pages that state no reuse terms
+
+On 1 January 2027 the owner agreed that a run may use these without asking, within limits:
+
+- single facts, in our own words, with a link. Never a whole register or dataset, and no more than 5 records a run from one source
+- look for the terms first: the footer, the terms or legal page, and the document itself
+- the `terms_note` must read exactly `No reuse terms found. Single facts in our own words with a link`, or start `Copyright notice only; no reuse terms found.` if the page carries only a copyright line. That wording also keeps the source out of the download
+- "All rights reserved", a ban on copying, a need for permission, or terms you cannot interpret are different. Say so in the note, and the run goes to the owner
 
 ## Finding new sources
 
@@ -57,7 +66,7 @@ A new automated source gets its own connector, tests and pull request, never a p
 - adds more than 30 records or 5 sources
 - fills in `reviewed_on` or `terms_checked`
 
-It sends the run to the owner when a new source's terms are unclear, when more than three countries change band, or when one moves by more than one band. Otherwise it may be merged once GitHub's tests pass.
+It sends the run to the owner when a new source's terms are unclear or restrict reuse, when more than 5 records come from one source that states no terms, when more than three countries change band, or when one moves by more than one band. Otherwise it may be merged once GitHub's tests pass.
 
 The script cannot tell whether a record says what its row claims. Step 4 is the only control on that.
 

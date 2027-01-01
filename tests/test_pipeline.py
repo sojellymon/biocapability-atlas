@@ -1106,7 +1106,7 @@ class Download(unittest.TestCase):
 
     def test_held_back_sources_appear_nowhere(self):
         for sheet in ("evidence.csv", "sources.csv"):
-            self.assertFalse({r["source_id"] for r in self.sheets[sheet]} & download.HELD_BACK)
+            self.assertFalse({r["source_id"] for r in self.sheets[sheet]} & download.held_back(self.terms))
         self.assertFalse([k for k in self.sheets["countries.csv"][0] if "regulator" in k or "transitional" in k])
 
     def test_every_record_is_given_or_counted_as_left_out(self):

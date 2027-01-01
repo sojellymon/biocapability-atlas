@@ -15,7 +15,7 @@ import sys
 from collections import Counter
 from urllib.parse import urlparse
 
-from common import ROOT
+from common import ROOT, rows
 
 OUTCOMES = {
     "entry": {"added", "nothing", "rejected", "unclear"},
@@ -24,6 +24,10 @@ OUTCOMES = {
 }
 EXPLAIN = {"rejected", "unclear", "adopt", "retry", "needs owner"}  # outcomes that must say why
 MOST_ROWS, MOST_SOURCES, MOST_MOVES = 30, 5, 3
+# The owner agreed on 2027-01-01 to single facts from pages that state no reuse terms. Only these two notes count as that.
+NO_TERMS = {"No reuse terms found. Single facts in our own words with a link",
+            "Copyright notice only; no reuse terms found. Single facts in our own words with a link"}
+MOST_FACTS = 5  # from one such source in a run; more looks like copying a register
 TABLES = ("evidence", "searched", "sources", "changes", "search_runs")
 LEADS, BANDS = "data/curated/source_leads.csv", "data/refreshed/bands.json"
 
@@ -92,14 +96,23 @@ def check(run: str, log: list[dict], evidence: list[dict], searched: list[dict],
     return errors
 
 
-def for_owner(before: dict[str, dict], after: dict[str, dict], sources: list[dict]) -> list[str]:
-    """Reasons to leave the merge to the owner."""
+def no_terms(evidence: list[dict], sources: list[dict]) -> Counter:
+    """Records in this run from each source that states no reuse terms, old or new."""
+    silent = {r["source_id"] for r in sources if r["terms_note"].strip().rstrip(".") in NO_TERMS}
+    return Counter(r["source_id"] for r in evidence if r["source_id"] in silent)
+
+
+def for_owner(before: dict[str, dict], after: dict[str, dict], sources: list[dict], silent: Counter) -> list[str]:
+    """Reasons to leave the merge to the owner. `sources` are the new ones, `silent` the result of no_terms()."""
     moved = [(k, before[k]["band"], after[k]["band"]) for k in sorted(after) if k in before and before[k]["band"] != after[k]["band"]]
     out = []
     if len(moved) > MOST_MOVES:
         out.append(f"{len(moved)} countries change band: {', '.join(k for k, _, _ in moved)}")
     out += [f"{k} moves more than one band" for k, a, b in moved if a is not None and b is not None and abs(a - b) > 1]
-    return out + [f"source {r['source_id']} has unclear terms" for r in sources if re.search(r"unclear|not clear|no (reuse )?terms|no licen[cs]e", r["terms_note"], re.I)]
+    out += [f"{n} records from {k}, which states no reuse terms; a run may use {MOST_FACTS}" for k, n in silent.items() if n > MOST_FACTS]
+    unclear = r"unclear|not clear|no (reuse )?terms|no licen[cs]e|rights reserved|permission|prohibit|restrict|not allowed"
+    return out + [f"source {r['source_id']} has unclear or restrictive terms" for r in sources
+                  if r["source_id"] not in silent and re.search(unclear, r["terms_note"], re.I)]
 
 
 def main() -> None:
@@ -123,8 +136,13 @@ def main() -> None:
     if errors:
         raise SystemExit("\n".join(errors))
     before = json.loads(git("show", f"{start}:{BANDS}"))["countries"]
-    reasons = for_owner(before, json.loads((ROOT / BANDS).read_text(encoding="utf-8"))["countries"], sources)
+    everything = {r["source_id"]: r for r in rows("sources.csv")}
+    silent = no_terms(evidence, list(everything.values()))
+    reasons = for_owner(before, json.loads((ROOT / BANDS).read_text(encoding="utf-8"))["countries"], sources, silent)
     print(f"{run}: {len(evidence)} records, {len(mine('searched'))} fruitless searches, {len(sources)} new sources. Checks passed.")
+    if silent:
+        print("List in the pull request and the report. These state no reuse terms:\n" + "\n".join(
+            f"- {everything[k]['name']}, {everything[k]['url']} ({n} record{'s' * (n > 1)})" for k, n in sorted(silent.items())))
     if reasons:
         print("The owner decides this one:\n" + "\n".join(f"- {r}" for r in reasons))
         raise SystemExit(2)

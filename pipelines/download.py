@@ -47,6 +47,11 @@ UNCLEAR = {
 }
 HELD_BACK = WHO_HELD | UNCLEAR
 
+
+def held_back(terms: dict[str, str]) -> set[str]:
+    """Sources kept out of the download: the lists above, and any whose terms note says it states no reuse terms."""
+    return HELD_BACK | {k for k, note in terms.items() if "no reuse terms found" in note.lower()}
+
 README = """BioCapability Atlas: data download
 Built {built}
 
@@ -156,6 +161,7 @@ def tables(atlas: dict, terms: dict[str, str]) -> dict[str, list[list]]:
                 "records_left_out", "shared_eu_eea", "searched_on"]]
     evidence = [["iso3", "country", "dimension", "topic", "stage_or_question", "kind_of_record", "summary", "source_id", "source",
                  "link", "record_date", "study_first_year", "study_last_year", "past_shelf_life", "checked_by_owner_on", "shared_eu_eea"]]
+    held = held_back(terms)
     used = {"ctgov", "fda_decrs", "openalex"} | ({"baci"} if atlas.get("trade") else set())
     for iso3, c in sorted(atlas["countries"].items(), key=lambda x: x[1]["name"]):
         band = c["overview"]["band"]
@@ -168,7 +174,7 @@ def tables(atlas: dict, terms: dict[str, str]) -> dict[str, list[list]]:
             dimension, item, axis = key.split("/")
             things, axes = named[dimension]
             where = [iso3, c["name"], dimension, things[item]["label"], axes[axis]]
-            kept = [e for e in cell["evidence"] if e["source_id"] not in HELD_BACK]
+            kept = [e for e in cell["evidence"] if e["source_id"] not in held]
             entries.append([*where, tax["tiers"][cell["tier"]]["label"], cell["confidence"] or "", len(cell["evidence"]),
                             len(cell["evidence"]) - len(kept), yes(cell.get("shared")), cell.get("searched_on", "")])
             for e in kept:
@@ -181,7 +187,7 @@ def tables(atlas: dict, terms: dict[str, str]) -> dict[str, list[list]]:
 
 
 def write(atlas: dict, terms: dict[str, str], path: Path) -> None:
-    held = "\n".join(f"- {atlas['sources'][k]['name']}: {atlas['sources'][k]['url']}" for k in sorted(HELD_BACK) if k in atlas["sources"])
+    held = "\n".join(f"- {atlas['sources'][k]['name']}: {atlas['sources'][k]['url']}" for k in sorted(held_back(terms)) if k in atlas["sources"])
     groups = "\n".join(f"- {g['label']} ({', '.join(g['codes'])}): {g['note']}" for g in atlas["taxonomy"]["trade_groups"].values())
     day = atlas["built_at"][:10]
     text = README.format(built=day, day=day, groups=groups, held=held, licence=LICENCE, licence_url=LICENCE_URL, site=SITE,
