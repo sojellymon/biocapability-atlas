@@ -545,6 +545,7 @@ SNAPSHOTS = (
     "openalex",
     "population",
     "shortages_fda",
+    "shortages_ema",
     "trends",
     "trials",
     "uhc",

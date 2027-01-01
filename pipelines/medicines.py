@@ -199,5 +199,6 @@ def add_shortages(made: dict[str, dict], lists: list[dict], names: Names) -> Non
     """On each medicine: the shortages that regulators report for it now. Those of medicines with no page here are left out."""
     for snap in lists:
         for x in snap["shortages"]:
-            if (name := names.medicine(x["name"])) in made:
-                made[name].setdefault("shortages", []).append(x | {"source_id": snap["source_id"]})
+            entry = {k: v for k, v in x.items() if k != "substances"} | {"source_id": snap["source_id"]}
+            for name in sorted({names.medicine(s) for s in x.get("substances", [x["name"]])} & made.keys()):
+                made[name].setdefault("shortages", []).append(entry)

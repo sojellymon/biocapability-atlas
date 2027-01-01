@@ -3,7 +3,7 @@
 Each list covers its own market only. A shortage says nothing about where a medicine is made, and a medicine
 with no entry can still be short. Nothing here feeds a tier or a band.
 
-    python pipelines/shortages.py fda
+    python pipelines/shortages.py fda|ema
 """
 from __future__ import annotations
 
@@ -18,6 +18,9 @@ from common import get_json, now, save_refreshed
 
 FDA = "https://api.fda.gov/drug/shortages.json"
 FDA_PAGE = "https://www.accessdata.fda.gov/scripts/drugshortages/dsp_ActiveIngredientDetails.cfm?"
+
+
+EMA = "https://www.ema.europa.eu/en/documents/report/shortages-output-json-report_en.json"
 
 
 def iso(text: str, pattern: str) -> str:
@@ -46,7 +49,23 @@ def read_fda() -> dict:
     return {"source_id": "fda_shortages", "data_as_of": page["meta"]["last_updated"], "retrieved_at": now(), "countries": {"USA": {"read": len(records)}}, "shortages": fda(records)}
 
 
-READERS = {"fda": ("shortages_fda.json", read_fda)}
+def ema(records: Iterable[dict]) -> list[dict]:
+    """Ongoing shortages handled at EU level. One entry can name several substances, each with its own page."""
+    found = []
+    for r in records:
+        if r["category"] == "Human" and r["supply_shortage_status"] == "Shortage ongoing":
+            first = iso(r["first_published_date"], "%d/%m/%Y")
+            found.append({"name": r["medicine_affected"].strip(), "substances": [s.strip() for s in r["international_non_proprietary_name_inn_or_common_name"].split(";") if s.strip()],
+                          "since": first, "updated": iso(r["last_updated_date"], "%d/%m/%Y") or first, "url": r["shortage_url"]})
+    return sorted(found, key=lambda x: x["name"])
+
+
+def read_ema() -> dict:
+    file = get_json(EMA)
+    return {"source_id": "ema_shortages", "data_as_of": file["meta"]["timestamp"][:10], "retrieved_at": now(), "countries": {"EU": {"read": len(file["data"])}}, "shortages": ema(file["data"])}
+
+
+READERS = {"fda": ("shortages_fda.json", read_fda), "ema": ("shortages_ema.json", read_ema)}
 
 if __name__ == "__main__":
     name, reader = READERS[sys.argv[1]]

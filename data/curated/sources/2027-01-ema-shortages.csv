@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+ema_shortages,EMA medicine shortages (JSON),https://www.ema.europa.eu/en/about-us/about-website/download-website-data-json-data-format,twice daily,monthly automated,live,"Same legal notice as the medicines list: reuse allowed if EMA is acknowledged; files offered for automated use",
