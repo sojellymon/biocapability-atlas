@@ -14,3 +14,10 @@ rank,iso3,entry,reason
 13,PER,modality/fillfinish/commercial_dp,Consumer regulator rulings in 2025 and 2026 concern saline from a Peruvian maker; look for a record that sterile production runs now
 14,KAZ,modality/fillfinish/commercial_dp,A plant making 90 million infusion bottles a year was reported in 2020; look for a current record
 15,EST,modality/fillfinish/commercial_dp,Look up current GMP certificates for sterile products by hand
+16,GUY,modality/sm_dp/commercial_dp,A local maker passed a United States inspection in 2019; look for a current record of tablets made in Guyana
+17,BRB,modality/sm_dp/commercial_dp,June 2026 local news discusses medicine production; the article could not be opened on 2027-01-01
+18,SSD,modality/sm_dp/commercial_dp,Local news reports on a medicines company launch and a factory could not be opened on 2027-01-01; check their dates
+19,LBR,modality/sm_dp/commercial_dp,A maker was licensed in 2023 and its undated site lists tablets and capsules; look for a dated record
+20,CPV,modality/sm_dp/commercial_dp,A long-standing maker exists; look for a dated record of what it makes now
+21,BRN,modality/sm_dp/commercial_dp,"The health ministry lists preparations it makes, without a date; look for a dated record"
+22,FJI,modality/sm_dp/commercial_dp,A plant was being set up in July 2025; look for proof that production started
