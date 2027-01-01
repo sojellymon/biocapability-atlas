@@ -226,7 +226,7 @@ Open trials are divided by the World Bank's latest mid-year population. The rate
 | Who makes it? | Companies named as makers, and how many are named in more than one country |
 | Who supplies it? | Where a customs code holds the modality: the commonest largest supplier, counting countries that import at least $1 million, and how many rely on one supplier for half or more |
 
-Trade appears in sentences only, never as a map or a ranking of countries. The side-by-side table keeps the menu's order.
+Trade never appears as a map, a value across countries or a ranking. Besides the sentences, the page groups each importing country under its largest supplier, A to Z, which Sa'ad allowed on this page only (1 January 2027). The side-by-side table keeps the menu's order.
 
 A country's short conclusion also names the modality whose trials rose most there, beside the worldwide rise. It needs 10 trials in the first three years, 20 in the last three and a change larger than chance.
 
@@ -235,6 +235,11 @@ A country's short conclusion also names the modality whose trials rose most ther
 - **Provisional bands** are striped on the Overview map, so the doubt shows without reading the legend. Dots, not stripes, now mark "searched, nothing found".
 - **Trials started, year by year** uses the same four steps every year (1, 10, 100 and 1,000), so colours can be compared as the slider moves.
 - **Tested against made** sets at least 10 open trials (`standout_trials`) beside any manufacturing record, for one modality. The two stay separate facts: trials feed no grade. "No evidence held" covers both "Not assessed" and "No public evidence", so the pointer, sidebar and table always say which.
+
+## Two charts on each profile
+
+- **From trial to product** puts open trials beside the best grade for drug substance and drug product, one row per modality. "Not assessed", "Searched, none found" and "Does not apply" stay different words. Compare shows the same rows.
+- **Beside other countries** marks every country with at least 20 open trials on five measures (`insight.spread`), with the chosen one in red. Sa'ad allowed it on profiles only (1 January 2027): state no position and never combine the measures.
 
 ## Charts
 

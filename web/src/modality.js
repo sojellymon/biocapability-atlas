@@ -15,8 +15,23 @@ function answers(atlas, found, item) {
   const bars = top ? `<details open><summary>Trials started each year, worldwide</summary>${years.map((y, i) => `<div class="bar years"><span>${y}</span><b style="width:${(100 * mine.started[i]) / top}%"></b><span>${n(mine.started[i])}</span></div>`).join('')}<p class="muted">Each trial counts once. Tags are keyword matches and miss some trials. Late registration can still raise the latest years.</p></details>` : '';
   return Object.entries(headings).filter(([q]) => mine.answers[q]).map(([q, title]) => {
     const lines = mine.answers[q];
-    return `<section><h3>${esc(title)}</h3>${lines.map((l, i) => `<p>${esc(l.text)}${String(l.sources) === String(lines[i + 1]?.sources) ? '' : cite(l.sources)}</p>`).join('')}${q === 'moving' ? bars : ''}${q === 'concentrated' ? '<p><a href="#view=charts">What if one country stopped making?</a></p>' : ''}</section>`;
+    return `<section><h3>${esc(title)}</h3>${lines.map((l, i) => `<p>${esc(l.text)}${String(l.sources) === String(lines[i + 1]?.sources) ? '' : cite(l.sources)}</p>`).join('')}${q === 'moving' ? bars : ''}${q === 'supplied' ? leaning(atlas, found, item) : ''}${q === 'concentrated' ? '<p><a href="#view=charts">What if one country stopped making?</a></p>' : ''}</section>`;
   }).join('');
+}
+
+// Each importing country under its largest supplier. Suppliers and importers run A to Z, with no values, so it shows a pattern and not a ranking.
+const FEW = 3; // suppliers that lead for fewer countries than this share one group
+function leaning(atlas, found, item) {
+  const group = found.items[item].group, pairs = Object.entries(found.suppliers?.[group] ?? {});
+  if (!pairs.length) return '';
+  const name = (k) => atlas.countries[k]?.name ?? atlas.trade.other_places[k] ?? k, az = (ks) => ks.sort((a, b) => name(a).localeCompare(name(b)));
+  const by = Map.groupBy ? Map.groupBy(pairs, ([, s]) => s) : pairs.reduce((m, p) => m.set(p[1], [...(m.get(p[1]) ?? []), p]), new Map());
+  const main = az([...by.keys()].filter((s) => by.get(s).length >= FEW)), rest = az([...by.keys()].filter((s) => by.get(s).length < FEW));
+  const tiles = (ks, say = () => '') => `<div class="tiles">${az(ks).map((k) => `<button data-iso="${esc(k)}">${esc(name(k))}${say(k)}</button>`).join('')}</div>`;
+  const box = (s) => `<h4>${esc(name(s))} <span class="muted">largest supplier to ${by.get(s).length}</span></h4>${tiles(by.get(s).map(([k]) => k))}`;
+  return `<details open class="leaning"><summary>Who leans on whom: ${esc(atlas.taxonomy.trade_groups[group].label.toLowerCase())}</summary>
+    <p class="muted">Each of the ${pairs.length} importing countries sits under its largest supplier by value in ${atlas.trade.years.at(-1)}, whatever that supplier’s share. Suppliers run A to Z. A supplier may pass on goods made elsewhere. Countries importing under $1 million are left out.</p>
+    ${main.map(box).join('')}${rest.length ? `<h4>Other suppliers <span class="muted">each the largest for one or two countries</span></h4>${tiles(rest.flatMap((s) => by.get(s).map(([k]) => k)), (k) => ` <small>from ${esc(name(found.suppliers[group][k]))}</small>`)}` : ''}</details>`;
 }
 
 // Every modality in the menu's order, so nothing reads as a ranking.
@@ -71,6 +86,7 @@ export function renderModality(el, atlas, item, { analysis, onPick, onCountry, o
   const box = el.querySelector('#analysis');
   analysis().then((found) => {
     box.innerHTML = found.items[item] ? answers(atlas, found, item) + sideBySide(atlas, found) : '';
+    for (const b of box.querySelectorAll('[data-iso]')) b.onclick = () => atlas.countries[b.dataset.iso] && onCountry(b.dataset.iso);
     for (const b of box.querySelectorAll('[data-modality]')) b.onclick = () => onPick(b.dataset.modality);
   }).catch(() => { box.innerHTML = '<p role="status">The analysis did not load. Check your connection and open the page again.</p>'; });
   for (const b of el.querySelectorAll('[data-iso]')) b.onclick = () => onCountry(b.dataset.iso);

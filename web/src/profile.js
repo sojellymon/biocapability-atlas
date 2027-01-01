@@ -1,10 +1,12 @@
 // The country profile: the same questions for every country. The sentences come from pipelines/insight.py.
 import { bars, chip, matrix, missed, openRecords, PHASES, terms } from './records.js';
+import { chainSection } from './chain.js';
 import { companyList } from './companies.js';
 import { allTrials } from './registry.js';
+import { strips } from './strips.js';
 import { day, esc } from './text.js';
 import { tradeProfile } from './trade.js';
-import { the } from './visuals.js';
+import { hover, the } from './visuals.js';
 
 // "31 Dec 2026", or a range when a section draws on sources of different ages.
 export function asOf(atlas, ids) {
@@ -139,8 +141,9 @@ export function renderProfile(el, atlas, iso3, onBack, { onTrade, onCountry }) {
   const ids = [...new Set([...Object.values(c.profile ?? {}).flatMap(used), ...Object.values(c.cells ?? {}).flatMap((x) => x.evidence.map((e) => e.source_id)), ...(c.trade ? ['baci'] : []), ...(c.profile?.trend?.reasons ?? []).map((r) => r.source_id)])];
   const every = ids.length ? `<h3>Sources</h3><details><summary>${ids.length} source${ids.length === 1 ? '' : 's'} used for this country</summary><ul>${ids.map((id) => `<li>${cite(atlas, [id])}</li>`).join('')}</ul></details>` : '';
   el.innerHTML = `<div><button id="back">Back</button><h2>${esc(c.name)}</h2>
-    <p class="muted">Every country gets the same questions, answered by fixed rules from public sources. This is an indicative picture, with no scores or positions. It sharpens as sources are added.</p>${conclusion(atlas, c)}${sections}${tradeProfile(atlas, c)}${every}</div>`;
+    <p class="muted">Every country gets the same questions, answered by fixed rules from public sources. This is an indicative picture, with no scores or positions. It sharpens as sources are added.</p>${conclusion(atlas, c)}${chainSection(atlas, c)}${sections}${strips(atlas, iso3)}${tradeProfile(atlas, c)}${every}</div>`;
   el.querySelector('#back').onclick = onBack;
+  hover(el.firstElementChild);
   for (const b of el.querySelectorAll('[data-trade]')) b.onclick = () => onTrade(b.dataset.trade);
   for (const b of el.querySelectorAll('[data-iso]')) b.onclick = () => onCountry(b.dataset.iso);
   openRecords(el, atlas, c);

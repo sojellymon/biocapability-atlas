@@ -64,7 +64,7 @@ export function renderMethods(el, atlas, onBack) {
     <ul>
       <li>Clinical trials show research activity. They never count as evidence of manufacturing or treatment.</li>
       <li>Approved, available and deliverable are separate questions. Evidence for one says nothing about the others.</li>
-      <li>Trade shows goods crossing a border, not where they were made. It never counts as evidence, and it is shown one country at a time so that it does not act as a ranking.</li>
+      <li>Trade shows goods crossing a border, not where they were made. It never counts as evidence, and its values are shown one country at a time so that they do not act as a ranking. The Modalities page also groups importing countries under their largest supplier, A to Z and without values.</li>
       <li>US-registered sites are counted, but registration names no modality and is not approval.</li>
       <li>EU-wide approvals are shared by 30 countries, so they are labelled and left out of a country’s own evidence.</li>
       <li>US approvals come from FDA’s own lists and count each active ingredient or combination once. EMA’s list counts each product, so the two totals cannot be compared. Vaccines, and cell and gene therapies, come from two further FDA lists and are shown as records of their own. Some therapies are on more than one list, so the figures should not be added up. Plasma products are only partly covered, and medicines sold only as generics are left out.</li>

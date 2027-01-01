@@ -181,6 +181,13 @@ class Profile(unittest.TestCase):
         avg = insight.average({"A": country(90, 90, {"infect": 9}), "B": country(10, 0, {"infect": 1}), "C": {"name": "C"}})
         self.assertEqual((avg["industry"], avg["area"]["infect"]), (0.9, 0.1))
 
+    def test_spread_leaves_out_countries_with_too_few_trials(self):
+        few, enough = country(total=19), country(total=40, industry=10)
+        enough["trials"]["modality"] = {"mab_mamm": 8}
+        got = insight.spread({"AAA": few, "BBB": enough}, {"min_trials": 20})
+        self.assertEqual(list(got), ["BBB"])
+        self.assertEqual((got["BBB"]["industry"], got["BBB"]["mab"]), (0.25, 0.2))
+
     def test_typical_is_the_middle_country_of_a_big_enough_region(self):
         rules = {"min_trials": 20, "region_countries": 3}
         shares = {"A": 10, "B": 20, "C": 90}
@@ -431,6 +438,9 @@ class Trends(unittest.TestCase):
         self.assertEqual(counts, {"ds": 2, "dp": 1})
         self.assertEqual([t for t, _ in lines], ["Drug substance has a record in 2 countries and drug product in 1 country; 1 has both.", "Official records show commercial drug substance in 1 country: the United Kingdom."])
         said = modalities.supplied("adc", {"years": ["2024"]}, common.taxonomy(), countries)[0][0]
+        found = modalities.analyse(countries, None, {"years": ["2024"]}, common.taxonomy())
+        self.assertEqual(set(found["suppliers"]["immuno"].values()), {"CCC"})
+        self.assertEqual((found["items"]["adc"]["group"], "group" in found["items"]["gene"]), ("immuno", False))
         self.assertIn("Chad is the largest supplier to 2 of 2 importing countries in 2024. In 1 of the 2, one supplier provides at least half", said)
         self.assertEqual(modalities.supplied("gene", {"years": ["2024"]}, common.taxonomy(), countries), [])
 
