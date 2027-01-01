@@ -48,6 +48,22 @@ function relianceTable(atlas, c) {
     <p class="muted">Share of import value in ${atlas.trade.years.at(-1)}. Groups with less than ${least} of imports are left out. “May pass on” means the supplier’s own imports in the group are at least half its exports. A large share is one year’s pattern, not a measure of risk, and it says nothing about what the country makes for itself.</p>`;
 }
 
+// The other way round: who takes at least half of a product group's imports from the chosen country. A to Z, never by size.
+const leant = (atlas, c) => Object.keys(atlas.taxonomy.trade_groups).filter((g) => c.dependents?.[g]).map((g) => ({ g, ...c.dependents[g] }));
+function dependentsLine(atlas, c) {
+  if (!c.trade) return '';
+  const rows = leant(atlas, c).filter((r) => r.g !== 'all');
+  const list = new Intl.ListFormat('en-GB').format(rows.map((r) => `${name(atlas, r.g)} (${r.on.length} of ${r.of} importers)`));
+  return `<p><strong>Who depends on it:</strong> ${rows.length ? `it supplies at least half of another country’s imports of ${esc(list)}.` : 'no country takes half of its imports in any product group from here.'}</p>`;
+}
+function dependentsTable(atlas, c) {
+  const rows = leant(atlas, c);
+  if (!rows.length) return '';
+  const one = ([k, s]) => `<span><button class="link" data-iso="${esc(k)}">${esc(place(atlas, k))}</button> (${pc(s)})</span>`;
+  return `<div class="scroll"><table class="leant"><thead><tr><th scope="col">Group</th><th scope="col">Countries that take at least half of these imports from ${esc(c.name)}, A to Z</th></tr></thead><tbody>${rows.map((r) => `<tr><th scope="row">${esc(atlas.taxonomy.trade_groups[r.g].label)}${r.passes ? '<div class="muted">May pass on goods made elsewhere</div>' : ''}</th><td>${r.on.map(one).join(', ')}<div class="muted">${r.on.length} of ${r.of} importing countries</div></td></tr>`).join('')}</tbody></table></div>
+    <p class="muted">The figure is ${esc(c.name)}’s share of that country’s import value in ${atlas.trade.years.at(-1)}. Countries importing less than ${money(atlas.taxonomy.profile_rules.reliance_imports)} in a group are left out. Goods sent on from ${esc(c.name)} may have been made elsewhere. What a country makes for itself is not counted.</p>`;
+}
+
 // Rows for the comparison of chosen countries. Each cell stands on its own: no total across countries and no order.
 export function tradeRows(atlas, all) {
   const none = (c) => `<span class="muted">${c.trade ? 'None recorded' : 'No trade data'}</span>`;
@@ -66,7 +82,7 @@ export function tradeRows(atlas, all) {
 // The short section on the summary card.
 export function tradeCard(atlas, c) {
   if (!atlas.trade) return '';
-  return `<section class="trade"><h3>What crosses the border?</h3>${c.trade ? `${sentence(atlas, c, 'imports')}${sentence(atlas, c, 'exports')}${relianceLine(atlas, c)}<p>${CAUTION}</p>${source(atlas)}` : '<p>No trade data in this source. That is a gap in the data, not a finding of no trade.</p>'}</section>`;
+  return `<section class="trade"><h3>What crosses the border?</h3>${c.trade ? `${sentence(atlas, c, 'imports')}${sentence(atlas, c, 'exports')}${relianceLine(atlas, c)}${dependentsLine(atlas, c)}<p>${CAUTION}</p>${source(atlas)}` : '<p>No trade data in this source. That is a gap in the data, not a finding of no trade.</p>'}</section>`;
 }
 
 // Named partners, everyone else together, and the total. The table view and the sidebar share it.
@@ -111,9 +127,10 @@ export function tradeProfile(atlas, c) {
   const cell = (g, way) => { const f = flow(atlas, c, g, way); return `<td class="n">${f ? money(f.value) : '<span class="muted">None recorded</span>'}</td>`; };
   const traded = Object.entries(groups).filter(([g]) => c.trade?.[g]);
   const fold = (title, inner) => `<details><summary>${title}</summary>${inner}</details>`;
-  return `<section><h3>What crosses the border?</h3>${!c.trade ? '<p>No trade data in this source. That is a gap in the data, not a finding of no trade.</p>' : `${sentence(atlas, c, 'imports')}${sentence(atlas, c, 'exports')}${relianceLine(atlas, c)}<p>${CAUTION} Exports can include goods made elsewhere and passed through.</p>${source(atlas)}
+  return `<section><h3>What crosses the border?</h3>${!c.trade ? '<p>No trade data in this source. That is a gap in the data, not a finding of no trade.</p>' : `${sentence(atlas, c, 'imports')}${sentence(atlas, c, 'exports')}${relianceLine(atlas, c)}${dependentsLine(atlas, c)}<p>${CAUTION} Exports can include goods made elsewhere and passed through.</p>${source(atlas)}
     ${fold(`Product groups, ${year}`, `<div class="scroll"><table class="traded"><thead><tr><th scope="col">Group</th><th scope="col" class="n">Imports</th><th scope="col" class="n">Exports</th></tr></thead><tbody>${traded.map(([g, x]) => `<tr><th scope="row">${esc(x.label)}<div class="muted">${esc(x.note)}</div></th>${cell(g, 'imports')}${cell(g, 'exports')}</tr>`).join('')}</tbody></table></div>`)}
     ${held(atlas, c).length ? fold('How far imports rest on one supplier', relianceTable(atlas, c)) : ''}
+    ${leant(atlas, c).length ? fold('Which countries depend on it', dependentsTable(atlas, c)) : ''}
     ${Object.keys(WAYS).map((way) => (flow(atlas, c, 'all', way) ? fold(`${WAYS[way]} by partner, all pharmaceutical products`, `${partnerTable(atlas, c, 'all', way)}${yearly(atlas, c.trade.all[way])}<p class="muted">US dollars, not adjusted for inflation. Tonnes are not doses.</p>`) : '')).join('')}`}</section>`;
 }
 

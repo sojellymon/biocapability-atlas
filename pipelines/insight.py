@@ -430,6 +430,24 @@ def reliance(iso3: str, trade: dict, rules: dict) -> dict[str, dict]:
     return out
 
 
+def dependents(countries: dict, half: float) -> dict[str, dict]:
+    """The same figures from the supplier's side: who takes at least half of a product group's imports from it. Importers are in order of name.
+
+    Kept in the supplier's own file and never totalled, so nothing can order countries by it."""
+    importers: dict[str, int] = {}
+    out: dict[str, dict] = {}
+    for iso3, c in sorted(countries.items(), key=lambda kv: kv[1]["name"]):
+        for group, r in c.get("reliance", {}).items():
+            importers[group] = importers.get(group, 0) + 1
+            if r["share"] >= half:
+                found = out.setdefault(r["supplier"], {}).setdefault(group, {"passes": r["passes"], "on": []})
+                found["on"].append([iso3, r["share"]])
+    for groups in out.values():
+        for group, found in groups.items():
+            found["of"] = importers[group]
+    return out
+
+
 SUPPORT = {"well": "Well supported", "partly": "Partly supported", "thin": "Thin"}
 
 
