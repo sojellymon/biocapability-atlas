@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "ISL": {
+   "band": [
+    2,
+    2
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 2,
+      "sites": 2,
+      "step": 2.5
+     },
+     {
+      "modalities": 4,
+      "sites": 2,
+      "step": 3
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
