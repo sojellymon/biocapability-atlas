@@ -1,0 +1,103 @@
+{
+ "basis": "ATC code",
+ "countries": {
+  "CHE": {
+   "area": {
+    "cardio": 129,
+    "gastro": 56,
+    "haem_onc": 45,
+    "immuno": 58,
+    "infect": 207,
+    "maternal": 7,
+    "mental": 75,
+    "metabolic": 77,
+    "neuro": 92,
+    "ophth": 76,
+    "rare": 62,
+    "renal": 12,
+    "resp": 46,
+    "solid_onc": 92
+   },
+   "examples": {
+    "cardio": [
+     "rivaroxaban",
+     "apixaban",
+     "amlodipine"
+    ],
+    "gastro": [
+     "pantoprazole",
+     "mesalazine",
+     "loperamide"
+    ],
+    "haem_onc": [
+     "imatinib",
+     "lenalidomide",
+     "pomalidomide"
+    ],
+    "immuno": [
+     "ustekinumab",
+     "adalimumab",
+     "mesalazine"
+    ],
+    "infect": [
+     "amoxicillin and beta-lactamase inhibitor",
+     "voriconazole",
+     "clindamycin"
+    ],
+    "maternal": [
+     "carbetocin",
+     "dinoprostone",
+     "misoprostol"
+    ],
+    "mental": [
+     "aripiprazole",
+     "escitalopram",
+     "quetiapine"
+    ],
+    "metabolic": [
+     "atorvastatin",
+     "rosuvastatin",
+     "insulin lispro"
+    ],
+    "neuro": [
+     "levetiracetam",
+     "valproic acid",
+     "gabapentin"
+    ],
+    "ophth": [
+     "aflibercept",
+     "latanoprost",
+     "ranibizumab"
+    ],
+    "rare": [
+     "coagulation factor viii",
+     "coagulation factor ix",
+     "deferasirox"
+    ],
+    "renal": [
+     "erythropoietin",
+     "sevelamer",
+     "cinacalcet"
+    ],
+    "resp": [
+     "montelukast",
+     "nintedanib",
+     "salbutamol"
+    ],
+    "solid_onc": [
+     "letrozole",
+     "paclitaxel",
+     "pemetrexed"
+    ]
+   },
+   "placed": 1025,
+   "total": 1712
+  }
+ },
+ "data_as_of": "2026-12-31",
+ "language": "",
+ "page": "https://opendata.swiss/en/dataset/daten-von-human-und-tierarzneimitteln/resource/179244d3-b03c-49ed-8746-006aa8dd5692",
+ "regulator": "Swissmedic",
+ "retrieved_at": "2027-01-01T17:43:02Z",
+ "source_id": "swissmedic_ogd"
+}
