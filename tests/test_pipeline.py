@@ -362,7 +362,16 @@ class Trends(unittest.TestCase):
         self.assertEqual(trends.window("2027-01-03")[-1], 2026)
 
     def test_a_trial_counts_once_per_country(self):
-        self.assertEqual(trends.tally([study(["Egypt", "Egypt", "Atlantis"], "x")], common.country_lookup()), {"EGY": 1})
+        every, home = trends.tally([study(["Egypt", "Egypt", "Atlantis"], "x"), study(["Egypt", "Egypt"]), study(["Egypt", "Kenya"])], common.country_lookup())
+        self.assertEqual((every, home), ({"EGY": 3, "KEN": 1}, {"EGY": 1}))  # a site in an unknown place is still a site elsewhere
+
+    def test_home_and_shared_trials_are_compared_apart(self):
+        c = {"trends": {"started": [100] * 7 + [90] * 3, "home": [60] * 7 + [20] * 3}}
+        self.assertEqual(insight.split(c, self.RULES), [("only here", 180, 60, "\u221267%"), ("shared", 120, 210, "+75%")])
+        self.assertIn("Sites only here: \u221267%. Shared with other countries: +75%.", insight.direction(c, None, self.RULES, list(range(2016, 2026)))["note"])
+        few = {"trends": {"started": [100] * 10, "home": [1] * 10}}
+        self.assertEqual([p[3] for p in insight.split(few, self.RULES)], ["too few to compare", "no clear change"])
+        self.assertEqual(insight.split({"trends": {"started": [100] * 10}}, self.RULES), [])  # an older snapshot without the split
 
     def test_change_needs_enough_trials(self):
         years, typ = list(range(2016, 2026)), {"": {"trend": {"value": 1.15, "countries": 9}}}

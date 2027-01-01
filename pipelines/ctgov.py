@@ -3,7 +3,8 @@
 Trials that test only devices, surgery, exercise, behaviour and the like are
 counted separately as `other` and feed nothing else.
 
-A trial counts once for every country where it lists a site. Modality and
+A trial counts once for every country where it lists a site. `home` counts the ones
+whose sites are all in that country; the others are shared between countries. Modality and
 therapeutic area come from keyword rules in taxonomy.json, so they are
 indicative and say nothing about where a product is made.
 """
@@ -20,6 +21,12 @@ BASE = "https://clinicaltrials.gov/api/v2"
 STATUSES = "RECRUITING|NOT_YET_RECRUITING|ENROLLING_BY_INVITATION|ACTIVE_NOT_RECRUITING"
 FIELDS = "NCTId|OverallStatus|Phase|Condition|InterventionName|InterventionType|LeadSponsorClass|LocationCountry"
 MEDICINES = {"DRUG", "BIOLOGICAL", "GENETIC", "COMBINATION_PRODUCT"}
+
+
+def places(study: dict, lookup: dict[str, str]) -> tuple[set[str], set[str]]:
+    """The countries where a trial lists a site: codes, and names the lookup does not know."""
+    names = {(loc.get("country") or "").strip() for loc in study.get("protocolSection", {}).get("contactsLocationsModule", {}).get("locations", [])} - {""}
+    return {lookup[n.lower()] for n in names if n.lower() in lookup}, {n for n in names if n.lower() not in lookup}
 
 
 def fetch() -> Iterator[dict]:
@@ -48,22 +55,16 @@ def tally(studies: Iterable[dict]) -> tuple[dict[str, dict], Counter]:
     unknown: Counter = Counter()
     for study in studies:
         p = study.get("protocolSection", {})
-        places = set()
-        for loc in p.get("contactsLocationsModule", {}).get("locations", []):
-            name = (loc.get("country") or "").strip()
-            iso3 = lookup.get(name.lower())
-            if iso3:
-                places.add(iso3)
-            elif name:
-                unknown[name] += 1
-        if not places:
+        here, strange = places(study, lookup)
+        unknown.update(strange)
+        if not here:
             continue
         interventions = p.get("armsInterventionsModule", {}).get("interventions", [])
-        for iso3 in places:
-            out.setdefault(iso3, {"total": 0, "recruiting": 0, "industry": 0, "other": 0,
+        for iso3 in here:
+            out.setdefault(iso3, {"total": 0, "home": 0, "recruiting": 0, "industry": 0, "other": 0,
                                   "phase": Counter(), "modality": Counter(), "area": Counter()})
         if not any(i.get("type") in MEDICINES for i in interventions):
-            for iso3 in places:
+            for iso3 in here:
                 out[iso3]["other"] += 1
             continue
         phases = p.get("designModule", {}).get("phases", [])
@@ -74,9 +75,10 @@ def tally(studies: Iterable[dict]) -> tuple[dict[str, dict], Counter]:
         tas = [k for k, rx in areas.items() if rx.search(conditions)]
         recruiting = p.get("statusModule", {}).get("overallStatus") == "RECRUITING"
         industry = p.get("sponsorCollaboratorsModule", {}).get("leadSponsor", {}).get("class") == "INDUSTRY"
-        for iso3 in places:
+        for iso3 in here:
             c = out[iso3]
             c["total"] += 1
+            c["home"] += len(here) == 1 and not strange
             c["recruiting"] += recruiting
             c["industry"] += industry
             c["phase"][phase] += 1

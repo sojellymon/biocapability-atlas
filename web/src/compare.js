@@ -22,7 +22,8 @@ export function renderCompare(el, atlas, picked, { search, onChange, onBack }) {
   const share = (label, get, usual) => [label, ...all.map((c) => (enough(c) ? pc(get(c.trials)) : muted('Too few trials'))), usual == null ? '' : pc(usual)];
   const early = (p) => (p.PHASE1 ?? 0) + (p.EARLY_PHASE1 ?? 0);
   const years = atlas.trend_years;
-  const sum3 = (c, from) => c.trends.started.slice(from, from + 3 || undefined).reduce((a, b) => a + b, 0);
+  const counts = { all: (t) => t.started, only: (t) => t.home, shared: (t) => t.started.map((x, i) => x - t.home[i]) };
+  const sum3 = (c, from, part = 'all') => counts[part](c.trends).slice(from, from + 3 || undefined).reduce((a, b) => a + b, 0);
   const yearly = (c, from) => Math.round(sum3(c, from) / 3);
   const signed = (r) => Math.abs(r - 1) < 0.005 ? 'No change' : `${r >= 1 ? '+' : '−'}${Math.abs(Math.round(100 * (r - 1)))}%`;
   const million = (x) => x.toLocaleString('en-GB', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
@@ -32,10 +33,15 @@ export function renderCompare(el, atlas, picked, { search, onChange, onBack }) {
     share('Led by industry', (t) => t.industry / t.total, usual('industry')),
     share('Phase 1 or earlier', (t) => early(t.phase) / t.total, usual('early')),
     share('Phase 3', (t) => (t.phase.PHASE3 ?? 0) / t.total, usual('phase3')),
+    ...(all.every((c) => !c.trials || 'home' in c.trials) ? [share('Sites only in this country', (t) => t.home / t.total, usual('home'))] : []),
     ...(years?.length ? [
       [`Started a year, ${years[0]} to ${years[2]}`, ...all.map((c) => (c.trends ? n(yearly(c, 0)) : '0')), ''],
       [`Started a year, ${years.at(-3)} to ${years.at(-1)}`, ...all.map((c) => (c.trends ? n(yearly(c, -3)) : '0')), ''],
       ['Change between the two', ...all.map((c) => (c.trends && sum3(c, 0) >= tax.coverage_min_trials ? signed(sum3(c, -3) / sum3(c, 0)) : muted('Too few trials'))), usual('trend') ? signed(usual('trend')) : ''],
+      ...(all.every((c) => !c.trends || c.trends.home) ? [['only', 'Change in trials run only there'], ['shared', 'Change in trials shared with other countries']].map(([part, label]) => [label, ...all.map((c) => {
+        const [a, b] = [0, -3].map((from) => (c.trends ? sum3(c, from, part) : 0));
+        return a >= tax.coverage_min_trials ? `${signed(b / a)} ${muted(`(${n(a)} to ${n(b)})`)}` : muted('Too few trials');
+      }), '']) : []),
     ] : []),
   ], 'Typical country');
 

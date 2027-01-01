@@ -1,6 +1,8 @@
 """ClinicalTrials.gov: drug and biologic trials started in each of the last ten full years, by country.
 
 A trial counts once for every country where it lists a site, in the year it started.
+`home` counts the trials whose sites are all in that country. The rest are shared between
+countries, and joining them says something different about a country from running its own.
 Withdrawn trials never enrolled anyone, so they are left out. The count covers trials
 of any other status, unlike trials.json, which covers open trials only.
 """
@@ -13,7 +15,7 @@ from collections.abc import Iterable, Iterator
 from datetime import date
 
 from common import country_lookup, get_json, now, save_refreshed
-from ctgov import BASE, MEDICINES
+from ctgov import BASE, MEDICINES, places
 
 YEARS = 10
 
@@ -40,23 +42,28 @@ def fetch(year: int) -> Iterator[dict]:
         time.sleep(1)
 
 
-def tally(studies: Iterable[dict], lookup: dict[str, str]) -> Counter:
-    out: Counter = Counter()
+def tally(studies: Iterable[dict], lookup: dict[str, str]) -> tuple[Counter, Counter]:
+    """All trials by country, and the ones with sites in that country only."""
+    every: Counter = Counter()
+    home: Counter = Counter()
     for s in studies:
-        locations = s.get("protocolSection", {}).get("contactsLocationsModule", {}).get("locations", [])
-        out.update({lookup[n] for loc in locations if (n := (loc.get("country") or "").strip().lower()) in lookup})
-    return out
+        here, strange = places(s, lookup)
+        every.update(here)
+        if len(here) == 1 and not strange:
+            home.update(here)
+    return every, home
 
 
 def main() -> None:
     as_of, lookup = get_json(f"{BASE}/version")["dataTimestamp"][:10], country_lookup()
     years = window(as_of)
     by_year = {y: tally(fetch(y), lookup) for y in years}
-    if not all(by_year.values()):
+    if not all(every for every, _ in by_year.values()):
         raise SystemExit("trends: a year came back empty; keeping the previous snapshot")
     save_refreshed("trends.json", {
         "source_id": "ctgov", "data_as_of": as_of, "retrieved_at": now(), "years": years,
-        "countries": {iso3: {"started": [by_year[y][iso3] for y in years]} for iso3 in sorted(set().union(*by_year.values()))},
+        "countries": {iso3: {"started": [by_year[y][0][iso3] for y in years], "home": [by_year[y][1][iso3] for y in years]}
+                      for iso3 in sorted(set().union(*(every for every, _ in by_year.values())))},
     }, size=lambda cs: sum(sum(c["started"]) for c in cs.values()))
 
 
