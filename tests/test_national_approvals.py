@@ -5,6 +5,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipelines"))
 import anvisa_classes  # noqa: E402
 import atc  # noqa: E402
+import japan_approvals  # noqa: E402
 import national_approvals  # noqa: E402
 import uk_approvals  # noqa: E402
 from common import taxonomy  # noqa: E402
@@ -87,6 +88,52 @@ PLGB 00057/1711   11/03/2022    PFIZER LIMITED     A LONG NAME THAT RUNS INTO TH
         (row,) = national_approvals.evidence({"GBR": snap})
         self.assertEqual((row["evidence_class"], row["record_date"]), ("proxy", "2025-10-30"))
         self.assertIn("1 active ingredient in this area since January 2014: cinacalcet. Its lists name no disease", row["summary"])
+
+
+def page(*words, width=976):
+    """A page as pdftotext -bbox prints it: each item is left, top and a phrase."""
+    out = [f'width="{width}" height="1380">']
+    for left, top, phrase in words:
+        for word in phrase.split():
+            out.append(f'<word xMin="{left}" yMin="{top}" xMax="{left + 5 * len(word)}" yMax="{top + 8}">{word}</word>')
+            left += 5 * len(word) + 2
+    return "\n".join(out)
+
+
+class Japan(unittest.TestCase):
+    HEAD = [(165, 90, "Approval Date"), (487, 90, "Approval/"), (560, 90, "(underlined: new active"), (581, 102, "ingredient)"), (758, 90, "Notes")]
+
+    def test_reads_columns_wrapped_cells_and_rows_that_run_on(self):
+        first = page(*self.HEAD, (165, 120, "May 11, 2026"), (236, 120, "1"), (264, 120, "Brand"), (483, 120, "Approval"), (554, 120, "Alpha"), (656, 120, "A drug indicated for"),
+                     (554, 132, "sodium"), (656, 132, "asthma."), (165, 160, "Oct. 19,"), (236, 160, "2"), (264, 160, "Other"), (483, 160, "Change"), (554, 160, "Beta"), (656, 160, "A drug for"), (165, 172, "2007"))
+        second = page(*self.HEAD, (656, 120, "gout."), (165, 150, "Jun. 2, 2026"), (483, 150, "Approval"), (554, 150, "Gamma"), (656, 150, "A drug."))
+        self.assertEqual(list(japan_approvals.approvals([first, second])),
+                         [("2026-05-11", "Alpha sodium", "A drug indicated for asthma."), ("2007-10-19", "Beta", "A drug for gout."), ("2026-06-02", "Gamma", "A drug.")])
+
+    def test_reads_smaller_pages_and_short_dates(self):
+        small = page((76, 83, "26-Jul-06"), (298, 83, "Partial"), (339, 83, "Delta"), (400, 83, "Drugs for epilepsy."), width=595.2)
+        self.assertEqual(list(japan_approvals.approvals([small])), [("2006-07-26", "Delta", "Drugs for epilepsy.")])
+
+    def test_limits_on_who_may_have_it_are_not_uses(self):
+        for note, kept, dropped in (("Drugs for the treatment of obesity. For use only in patients with hypertension.", "obesity", "hypertension"),
+                                    ("A drug for asthma (for use only in patients with diabetes (type 2)). [Orphan drug]", "asthma", "diabetes"),
+                                    ("Drugs for rejection in kidney transplantation and heart transplantation.", "kidney transplantation", "heart")):
+            got = japan_approvals.use(note)
+            self.assertIn(kept, got)
+            self.assertNotIn(dropped, got)
+
+    def test_counts_an_ingredient_once_with_every_use(self):
+        got = japan_approvals.tally([("2020-01-01", "Alpha (genetical recombination)", "A drug for asthma."), ("2024-01-01", "Alpha", "A drug for gout."), ("2025-01-01", "Alpha", "A drug with a new dosage."),
+                                     ("2021-01-01", "N/A for this combination drug", "For dialysis."), ("2022-01-01", "Beta/Gamma", "For gout."), ("2023-01-01", "Gamma/Beta", "For gout.")])
+        self.assertEqual((got["total"], got["unnamed"], got["placed"], got["area"], got["newest"]),
+                         (2, 1, 2, {"metabolic": 2, "resp": 1}, {"metabolic": "2024-01-01", "resp": "2020-01-01"}))
+
+    def test_records_are_official_and_dated_by_the_latest_approval(self):
+        snap = {"source_id": "s", "regulator": "Japan's PMDA", "page": "https://example.org", "stated_use": True, "data_as_of": "2026-06-19",
+                "countries": {"JPN": {"area": {"renal": 1}, "examples": {"renal": ["bixalomer"]}, "newest": {"renal": "2025-10-30"}}}}
+        (row,) = national_approvals.evidence({"JPN": snap})
+        self.assertEqual((row["evidence_class"], row["record_date"]), ("official", "2025-10-30"))
+        self.assertIn("1 medicine approved for a use in this area since April 2004: bixalomer. The area is read from the use the list states", row["summary"])
 
 
 if __name__ == "__main__":

@@ -110,6 +110,17 @@ def inferred(iso3: str, snap: dict, area: str, n: int, named: list[str]) -> dict
     }
 
 
+def stated(iso3: str, snap: dict, area: str, n: int, named: list[str]) -> dict:
+    """An official record, for a regulator that states the use of each approval. Only Japan so far; see japan_approvals.py. Dated by the latest approval in the area."""
+    return {
+        "iso3": iso3, "dimension": "treatment", "item": area, "axis": "approved", "evidence_class": "official",
+        "source_id": snap["source_id"], "record_url": snap["page"], "record_date": snap["countries"][iso3]["newest"][area], "reviewed_on": "",
+        "summary": f"{snap['regulator']} lists {n} medicine{'s' * (n != 1)} approved for a use in this area since April 2004{', such as' if n > len(named) else ':'} {join(named)}. "
+                   "The area is read from the use the list states. Each active ingredient or combination counts once. Generics and older approvals are not in the list, and some of these may have been withdrawn. "
+                   "Approval does not show availability.",
+    }
+
+
 def evidence(snaps: dict[str, dict]) -> list[dict]:
     """One record per country and area for the approved axis: official, unless the area is inferred."""
     out = []
@@ -119,6 +130,9 @@ def evidence(snaps: dict[str, dict]) -> list[dict]:
             named = c["examples"][area]
             if snap.get("inferred"):
                 out.append(inferred(iso3, snap, area, n, named))
+                continue
+            if snap.get("stated_use"):
+                out.append(stated(iso3, snap, area, n, named))
                 continue
             tongue = f" ({snap['language']} names)" if snap.get("language") and named else ""
             eg = f"{', such as' if n > len(named) else ':'} {join(named)}{tongue}" if named else ""

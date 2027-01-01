@@ -283,6 +283,9 @@ def treatment(c: dict, tax: dict, ema: dict | None) -> dict:
     if (home := c.get("approvals")) and home.get("inferred"):
         lines.append((f"Approved nationally: {home['regulator']}'s lists since January 2014 cover {home['total']:,} active ingredients in single-ingredient products. {home['placed']:,} could be placed in one of these disease areas, inferred from the ingredient. "
                       "This says nothing about availability.", [home["source_id"]]))
+    elif home and home.get("stated_use"):
+        lines.append((f"Approved nationally: {home['regulator']} lists {home['total']:,} medicines with a new approval since April 2004, counting each active ingredient or combination once. {home['placed']:,} have a stated use in one of these disease areas. "
+                      "This says nothing about availability.", [home["source_id"]]))
     elif home:
         lines.append((f"Approved nationally: {home['regulator']} lists {home['total']:,} medicines, counting each active ingredient or combination once. {home['placed']:,} have a medicine code that points to one of these disease areas. "
                       "This says nothing about availability.", [home["source_id"]]))
