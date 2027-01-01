@@ -88,31 +88,31 @@ class Gate(unittest.TestCase):
         self.assertEqual(self.check(sources=[new]), [])
 
     def test_only_its_own_new_files(self):
-        fine = [("A", f"data/curated/evidence/{RUN}-search.csv"), ("A", f"data/curated/search_runs/{RUN}.csv"), ("M", check_run.LEADS), ("M", check_run.BANDS)]
+        fine = [("A", f"data/curated/evidence/{RUN}-search.csv"), ("A", f"data/curated/search_runs/{RUN}.csv"), ("M", check_run.LEADS), ("A", f"{check_run.MOVES}/{RUN}-search.json")]
         self.assertEqual(check_run.files_allowed(fine, RUN), [])
         for bad in (("M", "pipelines/build.py"), ("M", "data/curated/evidence.csv"), ("M", f"data/curated/evidence/{RUN}-search.csv"), ("D", check_run.LEADS),
-                    ("A", "data/curated/evidence/other.csv"), ("M", "data/curated/taxonomy.json")):
+                    ("A", "data/curated/evidence/other.csv"), ("M", "data/curated/taxonomy.json"), ("M", "data/refreshed/bands.json"), ("A", f"{check_run.MOVES}/other.json")):
             self.assertTrue(check_run.files_allowed([bad], RUN), bad)
 
     def test_what_goes_to_the_owner(self):
-        band = lambda *b: {k: {"band": v} for k, v in zip("ABCDEF", b)}  # noqa: E731
-        self.assertEqual(check_run.for_owner(band(1, 1), band(2, 1), [{"source_id": "s", "terms_note": "CC BY 4.0"}], Counter()), [])
-        self.assertTrue(check_run.for_owner(band(1), band(3), [], Counter()))
-        self.assertTrue(check_run.for_owner(band(1, 1, 1, 1), band(2, 2, 2, 2), [], Counter()))
+        moved = lambda *to: [{"iso3": k, "from": 1, "to": v} for k, v in zip("ABCDEF", to)]  # noqa: E731
+        self.assertEqual(check_run.for_owner(moved(2), [{"source_id": "s", "terms_note": "CC BY 4.0"}], Counter()), [])
+        self.assertTrue(check_run.for_owner(moved(3), [], Counter()))
+        self.assertTrue(check_run.for_owner(moved(2, 2, 2, 2), [], Counter()))
         for note in ("Terms unclear", "All rights reserved; no reuse terms found. Single facts in our own words with a link", "Written permission needed",
                      "No reuse terms found. The whole register"):
             source = [{"source_id": "s", "terms_note": note}]
-            self.assertTrue(check_run.for_owner({}, {}, source, check_run.no_terms([record()], source)), note)
+            self.assertTrue(check_run.for_owner([], source, check_run.no_terms([record()], source)), note)
 
     def test_single_facts_from_pages_that_state_no_terms(self):
         for note in check_run.NO_TERMS:
             source = [{"source_id": "s", "terms_note": note}]
             silent = check_run.no_terms([record()] * check_run.MOST_FACTS, source)
             self.assertEqual(silent, {"s": check_run.MOST_FACTS})
-            self.assertEqual(check_run.for_owner({}, {}, source, silent), [])
+            self.assertEqual(check_run.for_owner([], source, silent), [])
             self.assertEqual(download.held_back({"s": note}) - download.HELD_BACK, {"s"}, "kept out of the download")
             many = check_run.no_terms([record()] * (check_run.MOST_FACTS + 1), source)
-            self.assertTrue(check_run.for_owner({}, {}, [], many), "a source already on the atlas counts too")
+            self.assertTrue(check_run.for_owner([], [], many), "a source already on the atlas counts too")
 
 
 class Files(unittest.TestCase):

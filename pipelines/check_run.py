@@ -1,6 +1,6 @@
 """Check a search run before it is merged: python pipelines/check_run.py 2027-01-04 [base, default origin/main]
 
-Run it on the run's branch after `python pipelines/bands.py`, with everything committed. It stops a run that
+Run it on the run's branch after `python pipelines/bands.py YYYY-MM-DD-search`, with everything committed. It stops a run that
 touched anything but its own new files, left a target unexplained, or added more than it may.
 Exit code 0: may be merged once the tests pass. 1: fix it. 2: sound, but the owner decides.
 """
@@ -29,7 +29,7 @@ NO_TERMS = {"No reuse terms found. Single facts in our own words with a link",
             "Copyright notice only; no reuse terms found. Single facts in our own words with a link"}
 MOST_FACTS = 5  # from one such source in a run; more looks like copying a register
 TABLES = ("evidence", "searched", "sources", "changes", "search_runs")
-LEADS, BANDS = "data/curated/source_leads.csv", "data/refreshed/bands.json"
+LEADS, MOVES = "data/curated/source_leads.csv", "data/refreshed/band_moves"
 
 
 def table(text: str | None) -> list[dict[str, str]]:
@@ -42,9 +42,9 @@ def entry(r: dict) -> str:
 
 def files_allowed(changed: list[tuple[str, str]], run: str) -> list[str]:
     """Errors for anything changed that a run may not change. `changed` is (git status letter, path)."""
-    new = re.compile(rf"data/curated/({'|'.join(TABLES)})/{run}(-search)?\.csv")
-    return [f"{path}: a search run may only add its own {run} files and update the source leads and the band log"
-            for status, path in changed if not (status == "M" and path in (LEADS, BANDS)) and not (status == "A" and new.fullmatch(path))]
+    new = re.compile(rf"data/curated/({'|'.join(TABLES)})/{run}(-search)?\.csv|{MOVES}/{run}-search\.json")
+    return [f"{path}: a search run may only add its own {run} files and update the source leads"
+            for status, path in changed if not (status == "M" and path == LEADS) and not (status == "A" and new.fullmatch(path))]
 
 
 def check(run: str, log: list[dict], evidence: list[dict], searched: list[dict], sources: list[dict], old_urls: set[tuple[str, str]]) -> list[str]:
@@ -102,9 +102,9 @@ def no_terms(evidence: list[dict], sources: list[dict]) -> Counter:
     return Counter(r["source_id"] for r in evidence if r["source_id"] in silent)
 
 
-def for_owner(before: dict[str, dict], after: dict[str, dict], sources: list[dict], silent: Counter) -> list[str]:
-    """Reasons to leave the merge to the owner. `sources` are the new ones, `silent` the result of no_terms()."""
-    moved = [(k, before[k]["band"], after[k]["band"]) for k in sorted(after) if k in before and before[k]["band"] != after[k]["band"]]
+def for_owner(moves: list[dict], sources: list[dict], silent: Counter) -> list[str]:
+    """Reasons to leave the merge to the owner. `moves` are the run's band moves, `sources` are the new ones, `silent` the result of no_terms()."""
+    moved = [(m["iso3"], m["from"], m["to"]) for m in moves]
     out = []
     if len(moved) > MOST_MOVES:
         out.append(f"{len(moved)} countries change band: {', '.join(k for k, _, _ in moved)}")
@@ -135,10 +135,11 @@ def main() -> None:
     errors = files_allowed(changed, run) + check(run, mine("search_runs"), evidence, mine("searched"), sources, old_urls)
     if errors:
         raise SystemExit("\n".join(errors))
-    before = json.loads(git("show", f"{start}:{BANDS}"))["countries"]
+    log = ROOT / MOVES / f"{run}-search.json"
+    moves = json.loads(log.read_text(encoding="utf-8"))["moves"] if log.exists() else []
     everything = {r["source_id"]: r for r in rows("sources.csv")}
     silent = no_terms(evidence, list(everything.values()))
-    reasons = for_owner(before, json.loads((ROOT / BANDS).read_text(encoding="utf-8"))["countries"], sources, silent)
+    reasons = for_owner(moves, sources, silent)
     print(f"{run}: {len(evidence)} records, {len(mine('searched'))} fruitless searches, {len(sources)} new sources. Checks passed.")
     if silent:
         print("List in the pull request and the report. These state no reuse terms:\n" + "\n".join(

@@ -18,6 +18,9 @@ jobs:
         with: { ref: main }
       - uses: actions/setup-python@v7
         with: { python-version: '3.13' }
+      - id: evidence_moves # before any source: moves from evidence merged since the last refresh keep their own cause
+        continue-on-error: true
+        run: python pipelines/bands.py --fold
       - id: trials
         continue-on-error: true
         run: python pipelines/ctgov.py
@@ -101,7 +104,7 @@ jobs:
         run: python pipelines/shortages.py ema
       - id: bands # after every source: logs which bands moved, and why
         continue-on-error: true
-        run: python pipelines/bands.py
+        run: python pipelines/bands.py --fold
       - run: python -m unittest discover -s tests && python pipelines/build.py
       - name: Publish
         env:

@@ -17,6 +17,7 @@ from statistics import median
 from urllib.parse import urlencode
 
 import anvisa_gmp
+import bands
 import companies
 import download
 import ema_sites
@@ -700,8 +701,7 @@ def build(today: date) -> dict:
         if iso3 in out:
             out[iso3]["dependents"] = found
 
-    path = REFRESHED / "bands.json"
-    moves = json.loads(path.read_text(encoding="utf-8"))["moves"] if path.exists() else []
+    moves = bands.load()["moves"]
     automated = {k for k, s in sources.items() if s["refresh_mode"] == "monthly automated"} | READ_WHOLE
     avg = insight.average(out)
     years = (refreshed["trends"] or {}).get("years", [])

@@ -393,6 +393,39 @@ class Overview(unittest.TestCase):
         gained = bands.compare({"rules": "r", "countries": {"X": {"band": None, "themes": {}}}}, {"X": at(1, 1, modalities=2)}, "r", TODAY)[0]
         self.assertEqual(gained["figures"], ["modalities with a manufacturing record: 2, now enough to count"], "no earlier figure was kept, so none is given")
 
+    def test_pull_requests_side_by_side_log_their_own_moves(self):
+        at = lambda band, made, trials=5: {"band": band, "themes": {"manufacturing": {"step": made, "modalities": made}, "research": {"step": 1, "trials": trials}}}  # noqa: E731
+        base = {"rules": "r", "countries": {"X": at(1, 1), "Y": at(1, 1)}, "moves": []}
+        pull = lambda saved, mark="r", **new: bands.record(saved, saved["countries"] | new, mark, TODAY)  # noqa: E731
+        said = lambda s: [(m["iso3"], m["from"], m["to"], m["figures"]) for m in s["moves"]]  # noqa: E731
+        count = lambda a, b: [f"modalities with a manufacturing record: {a} to {b}"]  # noqa: E731
+        x, y = pull(base, X=at(2, 2)), pull(base, Y=at(2, 2))
+        for files in ([x, y], [y, x]):
+            both = bands.replay(base, files)
+            self.assertEqual(sorted(said(both)), [("X", 1, 2, count(1, 2)), ("Y", 1, 2, count(1, 2))])
+            self.assertEqual(both["countries"], {"X": at(2, 2), "Y": at(2, 2)})
+            self.assertEqual(pull(both), {}, "nothing left to log")
+        # Built on top of another: found whatever the file names, newest first.
+        later = pull(bands.replay(base, [x]), X=at(3, 3))
+        self.assertEqual(said(bands.replay(base, [later, x])), [("X", 2, 3, count(2, 3)), ("X", 1, 2, count(1, 2))])
+        # Two changed the same country: the first counts, and the next run logs the rest with its cause.
+        same = bands.replay(base, [x, pull(base, X=at(2, 2, 5))])
+        self.assertEqual(said(same), [("X", 1, 2, count(1, 2))])
+        rest = pull(same, X=at(3, 4))["moves"][0]
+        self.assertEqual((rest["from"], rest["to"], rest["kind"], rest["figures"]), (2, 3, "evidence", count(2, 4)))
+        # A refresh changed another theme in the meantime: both stay.
+        fresh = base | {"countries": base["countries"] | {"X": at(1, 1, 9)}}
+        self.assertEqual(bands.replay(fresh, [x])["countries"]["X"], at(2, 2, 9))
+        # A change of rules is kept, and evidence written beside it does not undo that.
+        rules = pull(base, "new", Y=at(2, 2))
+        self.assertEqual((rules["moves"][0]["kind"], bands.replay(base, [rules, x])["rules"]), ("rules", "new"))
+
+    def test_the_saved_band_log_adds_up(self):
+        saved = bands.load()
+        for f in bands.FOLDER.glob("*.json"):
+            self.assertLessEqual(set(json.loads(f.read_text(encoding="utf-8"))["countries"]), set(saved["countries"]), f.name)
+        self.assertEqual([m["date"] for m in saved["moves"]], sorted((m["date"] for m in saved["moves"]), reverse=True))
+
 
 class Trends(unittest.TestCase):
     RULES = Profile.RULES
