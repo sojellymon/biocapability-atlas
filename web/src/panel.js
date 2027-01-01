@@ -1,7 +1,7 @@
 // The country sidebar. It follows the "Show" menu: Overview gives the summary card, with the same headings for every
 // country. Every other choice gives what is held on that subject, down to the modality or area and stage chosen.
 import { companyList } from './companies.js';
-import { answer, asOf, headline, headlineSources } from './profile.js';
+import { answer, asOf, headline, headlineSources, supported } from './profile.js';
 import { OVERVIEW } from './layers.js';
 import { chip, openRecords, recordList, terms } from './records.js';
 import { day, esc, moveText, reportLink, stagesOf } from './text.js';
@@ -52,7 +52,7 @@ function summary(atlas, c) {
   const headings = atlas.taxonomy.profile_headings;
   const row = ([q, heading]) => {
     const s = c.profile[q];
-    return `<div class="fact ${s.status}"><dt>${esc(heading)}</dt><dd>${headline(s)}<span>${esc(s.note)}</span><small>Data as of ${esc(asOf(atlas, headlineSources(q, s)))}</small></dd></div>`;
+    return `<div class="fact ${s.status}"><dt>${esc(heading)}</dt><dd>${headline(s)}<span>${esc(s.note)}</span>${supported(s)}<small>Data as of ${esc(asOf(atlas, headlineSources(q, s)))}</small></dd></div>`;
   };
   return `${band(atlas, c)}<dl class="card">${Object.entries(headings).map(row).join('')}</dl>${tradeCard(atlas, c)}
     <p class="muted">Every country has the same headings. This is an indicative picture from public sources. A gap means this site has no evidence yet.</p>`;

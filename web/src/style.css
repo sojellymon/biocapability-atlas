@@ -170,6 +170,8 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
 .steps span { font-style: italic; }
 .steps strong { font-style: normal; }
 #page .headline { font-size: var(--s26); line-height: 1.2; font-weight: 700; margin: 4px 0; }
+.support { font-size: var(--s13); color: var(--muted); }
+.support b { color: var(--text); }
 .quiet { color: var(--muted); }
 #filters .col { display: none !important; }
 #grip, #fold { display: none; }

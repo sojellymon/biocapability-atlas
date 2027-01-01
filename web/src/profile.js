@@ -66,6 +66,10 @@ function behind(atlas, c, q) {
 
 const cite = (atlas, ids) => ids.map((id) => `<a href="${esc(atlas.sources[id].url)}" target="_blank" rel="noopener">${esc(atlas.sources[id].name)}</a>, data as of ${esc(day(atlas.sources[id].data_as_of))}`).join('; ');
 
+// How far to trust a heading, in words, with the reason. It rates the evidence, not the country.
+const LEVEL = { well: 'Well supported', partly: 'Partly supported', thin: 'Thin evidence' };
+export const supported = (s) => (LEVEL[s.support] ? `<div class="support"><b>${LEVEL[s.support]}</b>: ${esc(s.why)}</div>` : '');
+
 // The headline, or one line for each part where a heading has several answers that must not be merged.
 export const headline = (s) => (s.parts?.length ? `<ul class="parts">${s.parts.map((p) => `<li><em>${esc(p.label)}</em> ${esc(p.text)}</li>`).join('')}</ul>` : `<strong>${esc(s.headline)}</strong>`);
 
@@ -74,7 +78,7 @@ export function answer(atlas, c, q) {
   const s = c.profile[q];
   const cites = s.lines.map((l) => (l.sources.length ? cite(atlas, l.sources) : `Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}`));
   // Neighbouring lines with the same source share one citation, under the last of them.
-  return `${s.parts?.length ? headline(s) : `<p class="headline">${esc(s.headline)}</p>`}${s.lines.map((l, i) => `<p>${esc(l.text)}${cites[i] === cites[i + 1] ? '' : `<span class="cite">${cites[i]}</span>`}</p>`).join('')}${behind(atlas, c, q)}`;
+  return `${s.parts?.length ? headline(s) : `<p class="headline">${esc(s.headline)}</p>`}${supported(s)}${s.lines.map((l, i) => `<p>${esc(l.text)}${cites[i] === cites[i + 1] ? '' : `<span class="cite">${cites[i]}</span>`}</p>`).join('')}${behind(atlas, c, q)}`;
 }
 
 export function renderProfile(el, atlas, iso3, onBack, { onTrade, onCountry }) {

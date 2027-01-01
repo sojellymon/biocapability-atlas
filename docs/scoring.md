@@ -164,6 +164,21 @@ Every country gets the same seven questions in the same order. The country sideb
 | What can patients get? | One treatment record in date, or EU-wide approvals. Areas resting only on undated or lapsed records, such as WHO's 2021 survey, are counted apart as older evidence. The heading answers approved, available and deliverable apart, with no single count, because one count mostly showed which approval lists had been loaded |
 | How sure are we? | Always answered |
 
+### How well supported
+
+Each heading says how far to trust it, in words. This rates the evidence held, never the country. It feeds no grade or band. `insight.support` sets it, and the last heading sums it up. The settings `well_trials` (100), `well_standout` (30) and `well_share` (0.5) are judgements, set on 1 January 2027.
+
+| Heading | Well supported | Partly supported | Thin |
+|---|---|---|---|
+| Regulator | On a WHO list, because WHO is the source | | |
+| Clinical research | 100 open trials | 20 to 99 | Fewer |
+| Research focus | An area that stands out on 30 trials | Otherwise, because keyword tags miss trials | Fewer than 20 trials in all |
+| Research trend | The change is larger than chance would explain | Chance could explain it | Too few trials |
+| Manufacturing | At least 3 modalities, and half of those on record, are Official or Likely | Fewer, but at least one | Signals or site counts only |
+| Treatment evidence | Official or Likely records on availability or delivery in half of the disease areas | Current records of any kind in half | Fewer. Approval lists do not count, because approval is not access |
+
+A heading with nothing held has no rating.
+
 Rates (industry share, phases, trials per million, trend) are compared with the typical country: the median of the countries in the same region that have enough trials for that rate. Each country counts once, so China or the United States cannot set the mark. A region needs 5 such countries (`region_countries`); North America and South Asia have fewer, so they use the median worldwide. The comparison page always uses the worldwide median. Shares by area and modality are set against every country's listings pooled, where a trial in ten countries counts ten times, and also against the typical country's share in the region, or worldwide where the region has too few countries. The US and China supply about a third of the pooled listings, so the pooled test alone called ordinary regional patterns distinctive. "Stands out" is about the mix of a country's trials, not their number. The minimum is `coverage_min_trials`; the other thresholds are in `profile_rules` in `taxonomy.json`.
 
 ### Trends
