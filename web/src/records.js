@@ -47,8 +47,14 @@ export function bars(counts, label, total, order) {
 }
 
 // The records behind one entry, or what the lack of them means.
-export const recordList = (tax, x, where) => (x.evidence.length ? `<ul>${x.evidence.map((e) => `<li>${esc(e.summary)} <a href="${esc(e.record_url)}" target="_blank" rel="noopener">Record</a>
-          <div class="muted">${e.record_date ? `Dated ${esc(day(e.record_date))}${e.lapsed ? ', past its shelf life' : ''}` : 'Undated'}. ${{ official: 'Official record', proxy: 'Indirect evidence', announcement: 'Announcement' }[e.evidence_class]}.${e.reviewed_on ? ` Checked by a person ${esc(day(e.reviewed_on))}.` : ''} ${reportLink(where, [`Record: ${e.record_url}`, `Says: ${e.summary}`])}</div></li>`).join('')}</ul>` : `<p>Searched ${esc(day(x.searched_on))}; nothing found. This is not proof of absence.</p>`);
+const FEW = 2; // with more than one left over, the rest fold away
+export function recordList(tax, x, where) {
+  if (!x.evidence.length) return `<p>Searched ${esc(day(x.searched_on))}; nothing found. This is not proof of absence.</p>`;
+  const list = (some) => `<ul>${some.map((e) => `<li>${esc(e.summary)} <a href="${esc(e.record_url)}" target="_blank" rel="noopener">Record</a>
+          <div class="muted">${e.record_date ? `Dated ${esc(day(e.record_date))}${e.lapsed ? ', past its shelf life' : ''}` : 'Undated'}. ${{ official: 'Official record', proxy: 'Indirect evidence', announcement: 'Announcement' }[e.evidence_class]}.${e.reviewed_on ? ` Checked by a person ${esc(day(e.reviewed_on))}.` : ''} ${reportLink(where, [`Record: ${e.record_url}`, `Says: ${e.summary}`])}</div></li>`).join('')}</ul>`;
+  if (x.evidence.length <= FEW + 1) return list(x.evidence);
+  return `${list(x.evidence.slice(0, FEW))}<details><summary>${x.evidence.length - FEW} more records</summary>${list(x.evidence.slice(FEW))}</details>`;
+}
 
 // A tier opens its records in the row below.
 export function openRecords(el, atlas, c) {
