@@ -1,0 +1,3509 @@
+{
+ "countries": {
+  "ABW": {
+   "band": null,
+   "themes": {
+    "manufacturing": {
+     "modalities": 0,
+     "sites": 1,
+     "step": 2.5
+    }
+   }
+  },
+  "AFG": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 42
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "AGO": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 44
+    }
+   }
+  },
+  "AIA": {
+   "band": null,
+   "themes": {}
+  },
+  "ALA": {
+   "band": null,
+   "themes": {}
+  },
+  "ALB": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 71
+    }
+   }
+  },
+  "AND": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 75
+    }
+   }
+  },
+  "ARE": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 84
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 6,
+     "step": 2
+    },
+    "research": {
+     "articles": 154,
+     "step": 1.5,
+     "trials": 49
+    }
+   }
+  },
+  "ARG": {
+   "band": 3,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 80
+    },
+    "manufacturing": {
+     "modalities": 4,
+     "sites": 13,
+     "step": 3
+    },
+    "research": {
+     "articles": 194,
+     "step": 2.5,
+     "trials": 1043
+    }
+   }
+  },
+  "ARM": {
+   "band": 1,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 69
+    },
+    "manufacturing": {
+     "modalities": 3,
+     "sites": 1,
+     "step": 2
+    },
+    "research": {
+     "articles": 22,
+     "step": 1.5,
+     "trials": 25
+    }
+   }
+  },
+  "ASM": {
+   "band": null,
+   "themes": {}
+  },
+  "ATA": {
+   "band": null,
+   "themes": {}
+  },
+  "ATF": {
+   "band": null,
+   "themes": {}
+  },
+  "ATG": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 81
+    }
+   }
+  },
+  "AUS": {
+   "band": 4,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 89
+    },
+    "manufacturing": {
+     "modalities": 8,
+     "sites": 30,
+     "step": 4
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 1102,
+     "step": 3.5,
+     "trials": 2678
+    }
+   }
+  },
+  "AUT": {
+   "band": 4,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 84
+    },
+    "manufacturing": {
+     "modalities": 9,
+     "sites": 24,
+     "step": 4
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 498,
+     "step": 3.25,
+     "trials": 788
+    }
+   }
+  },
+  "AZE": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 67
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "BDI": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 48
+    }
+   }
+  },
+  "BEL": {
+   "band": 4,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 86
+    },
+    "manufacturing": {
+     "modalities": 10,
+     "sites": 34,
+     "step": 4
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 659,
+     "step": 3.5,
+     "trials": 1601
+    }
+   }
+  },
+  "BEN": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 1,
+     "value": 38
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "BES": {
+   "band": null,
+   "themes": {}
+  },
+  "BFA": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 47
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "BGD": {
+   "band": 1,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 54
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 12,
+     "step": 2
+    },
+    "research": {
+     "articles": 173,
+     "step": 1.5,
+     "trials": 74
+    }
+   }
+  },
+  "BGR": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 73
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 5,
+     "step": 1.5
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 56,
+     "step": 2.5,
+     "trials": 568
+    }
+   }
+  },
+  "BHR": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 78
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "BHS": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 80
+    }
+   }
+  },
+  "BIH": {
+   "band": 0,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 64
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    },
+    "research": {
+     "articles": 14,
+     "step": 1.0,
+     "trials": 42
+    }
+   }
+  },
+  "BLM": {
+   "band": null,
+   "themes": {}
+  },
+  "BLR": {
+   "band": 1,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 80
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    },
+    "research": {
+     "articles": 40,
+     "step": 1.0,
+     "trials": 41
+    }
+   }
+  },
+  "BLZ": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 70
+    }
+   }
+  },
+  "BMU": {
+   "band": null,
+   "themes": {}
+  },
+  "BOL": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 67
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 1,
+     "step": 1
+    }
+   }
+  },
+  "BRA": {
+   "band": 3,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 84
+    },
+    "manufacturing": {
+     "modalities": 5,
+     "sites": 18,
+     "step": 3
+    },
+    "research": {
+     "articles": 871,
+     "step": 3.0,
+     "trials": 1434
+    }
+   }
+  },
+  "BRB": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 82
+    },
+    "manufacturing": {
+     "modalities": 0,
+     "sites": 1,
+     "step": 2.0
+    }
+   }
+  },
+  "BRN": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 84
+    }
+   }
+  },
+  "BTN": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 69
+    }
+   }
+  },
+  "BVT": {
+   "band": null,
+   "themes": {}
+  },
+  "BWA": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 60
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "CAF": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 1,
+     "value": 39
+    }
+   }
+  },
+  "CAN": {
+   "band": 4,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 92
+    },
+    "manufacturing": {
+     "modalities": 12,
+     "sites": 169,
+     "step": 4
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 1575,
+     "step": 4.0,
+     "trials": 3281
+    }
+   }
+  },
+  "CCK": {
+   "band": null,
+   "themes": {}
+  },
+  "CHE": {
+   "band": 4,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 87
+    },
+    "manufacturing": {
+     "modalities": 10,
+     "sites": 85,
+     "step": 4
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 1080,
+     "step": 3.5,
+     "trials": 801
+    }
+   }
+  },
+  "CHL": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 84
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 2,
+     "step": 2
+    },
+    "research": {
+     "articles": 91,
+     "step": 1.5,
+     "trials": 476
+    }
+   }
+  },
+  "CHN": {
+   "band": 4,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 85
+    },
+    "manufacturing": {
+     "modalities": 13,
+     "sites": 1137,
+     "step": 4
+    },
+    "regulator": {
+     "step": 3
+    },
+    "research": {
+     "articles": 11436,
+     "step": 4.0,
+     "trials": 11493
+    }
+   }
+  },
+  "CIV": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 46
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "CMR": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 48
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "COD": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 41
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "COG": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 45
+    },
+    "manufacturing": {
+     "modalities": 0,
+     "sites": 1,
+     "step": 1
+    }
+   }
+  },
+  "COK": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 75
+    }
+   }
+  },
+  "COL": {
+   "band": 1,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 82
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 9,
+     "step": 1
+    },
+    "research": {
+     "articles": 126,
+     "step": 2.0,
+     "trials": 317
+    }
+   }
+  },
+  "COM": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 52
+    }
+   }
+  },
+  "CPV": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 71
+    }
+   }
+  },
+  "CRI": {
+   "band": 1,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 84
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 3,
+     "step": 1
+    },
+    "research": {
+     "articles": 20,
+     "step": 1.0,
+     "trials": 20
+    }
+   }
+  },
+  "CUB": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 86
+    },
+    "manufacturing": {
+     "modalities": 3,
+     "sites": 0,
+     "step": 2
+    }
+   }
+  },
+  "CUW": {
+   "band": null,
+   "themes": {}
+  },
+  "CXR": {
+   "band": null,
+   "themes": {}
+  },
+  "CYM": {
+   "band": null,
+   "themes": {}
+  },
+  "CYP": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 76
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    },
+    "regulator": {
+     "step": 4
+    }
+   }
+  },
+  "CZE": {
+   "band": 3,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 83
+    },
+    "manufacturing": {
+     "modalities": 3,
+     "sites": 15,
+     "step": 2
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 193,
+     "step": 2.75,
+     "trials": 1031
+    }
+   }
+  },
+  "DEU": {
+   "band": 4,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 87
+    },
+    "manufacturing": {
+     "modalities": 14,
+     "sites": 166,
+     "step": 4
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 2970,
+     "step": 4.0,
+     "trials": 2651
+    }
+   }
+  },
+  "DJI": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 47
+    }
+   }
+  },
+  "DMA": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 75
+    }
+   }
+  },
+  "DNK": {
+   "band": 4,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 85
+    },
+    "manufacturing": {
+     "modalities": 9,
+     "sites": 27,
+     "step": 4
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 505,
+     "step": 3.5,
+     "trials": 1065
+    }
+   }
+  },
+  "DOM": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 73
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 6,
+     "step": 1
+    }
+   }
+  },
+  "DZA": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 70
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "ECU": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 78
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 2,
+     "step": 1
+    }
+   }
+  },
+  "EGY": {
+   "band": 3,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 71
+    },
+    "manufacturing": {
+     "modalities": 5,
+     "sites": 4,
+     "step": 3
+    },
+    "regulator": {
+     "step": 3
+    },
+    "research": {
+     "articles": 322,
+     "step": 2.5,
+     "trials": 904
+    }
+   }
+  },
+  "ERI": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 40
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "ESH": {
+   "band": null,
+   "themes": {}
+  },
+  "ESP": {
+   "band": 4,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 84
+    },
+    "manufacturing": {
+     "modalities": 12,
+     "sites": 110,
+     "step": 4
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 1431,
+     "step": 3.5,
+     "trials": 3311
+    }
+   }
+  },
+  "EST": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 79
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 2,
+     "step": 1.5
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 16,
+     "step": 1.75,
+     "trials": 111
+    }
+   }
+  },
+  "ETH": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 1,
+     "value": 33
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 0,
+     "step": 2
+    },
+    "regulator": {
+     "step": 3
+    }
+   }
+  },
+  "FIN": {
+   "band": 3,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 86
+    },
+    "manufacturing": {
+     "modalities": 5,
+     "sites": 12,
+     "step": 3
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 180,
+     "step": 2.5,
+     "trials": 386
+    }
+   }
+  },
+  "FJI": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 69
+    }
+   }
+  },
+  "FLK": {
+   "band": null,
+   "themes": {}
+  },
+  "FRA": {
+   "band": 4,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 82
+    },
+    "manufacturing": {
+     "modalities": 9,
+     "sites": 145,
+     "step": 4
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 1747,
+     "step": 4.0,
+     "trials": 3678
+    }
+   }
+  },
+  "FRO": {
+   "band": null,
+   "themes": {}
+  },
+  "FSM": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 65
+    }
+   }
+  },
+  "GAB": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 48
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "GBR": {
+   "band": 4,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 88
+    },
+    "manufacturing": {
+     "modalities": 13,
+     "sites": 104,
+     "step": 4
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 2785,
+     "step": 4.0,
+     "trials": 2751
+    }
+   }
+  },
+  "GEO": {
+   "band": 1,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 71
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    },
+    "research": {
+     "articles": 48,
+     "step": 2.0,
+     "trials": 250
+    }
+   }
+  },
+  "GGY": {
+   "band": null,
+   "themes": {}
+  },
+  "GHA": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 56
+    },
+    "manufacturing": {
+     "modalities": 3,
+     "sites": 0,
+     "step": 3
+    },
+    "regulator": {
+     "step": 3
+    },
+    "research": {
+     "articles": 48,
+     "step": 1.0,
+     "trials": 22
+    }
+   }
+  },
+  "GIB": {
+   "band": null,
+   "themes": {}
+  },
+  "GIN": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 43
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "GLP": {
+   "band": null,
+   "themes": {}
+  },
+  "GMB": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 53
+    }
+   }
+  },
+  "GNB": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 43
+    }
+   }
+  },
+  "GNQ": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 49
+    }
+   }
+  },
+  "GRC": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 77
+    },
+    "manufacturing": {
+     "modalities": 3,
+     "sites": 6,
+     "step": 2
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 255,
+     "step": 2.75,
+     "trials": 846
+    }
+   }
+  },
+  "GRD": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 78
+    }
+   }
+  },
+  "GRL": {
+   "band": null,
+   "themes": {}
+  },
+  "GTM": {
+   "band": 0,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 58
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 1,
+     "step": 1
+    },
+    "research": {
+     "articles": 8,
+     "step": 0.5,
+     "trials": 45
+    }
+   }
+  },
+  "GUF": {
+   "band": null,
+   "themes": {}
+  },
+  "GUM": {
+   "band": null,
+   "themes": {}
+  },
+  "GUY": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 73
+    }
+   }
+  },
+  "HKG": {
+   "band": 2,
+   "themes": {
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 26,
+     "step": 2.5
+    },
+    "research": {
+     "articles": 312,
+     "step": 2.5,
+     "trials": 462
+    }
+   }
+  },
+  "HMD": {
+   "band": null,
+   "themes": {}
+  },
+  "HND": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 64
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 2,
+     "step": 1
+    }
+   }
+  },
+  "HRV": {
+   "band": 3,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 76
+    },
+    "manufacturing": {
+     "modalities": 6,
+     "sites": 4,
+     "step": 3
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 78,
+     "step": 2.25,
+     "trials": 209
+    }
+   }
+  },
+  "HTI": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 44
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "HUN": {
+   "band": 3,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 80
+    },
+    "manufacturing": {
+     "modalities": 4,
+     "sites": 10,
+     "step": 3
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 183,
+     "step": 2.75,
+     "trials": 895
+    }
+   }
+  },
+  "IDN": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 67
+    },
+    "manufacturing": {
+     "modalities": 4,
+     "sites": 5,
+     "step": 3
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 346,
+     "step": 1.5,
+     "trials": 91
+    }
+   }
+  },
+  "IMN": {
+   "band": null,
+   "themes": {}
+  },
+  "IND": {
+   "band": 4,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 69
+    },
+    "manufacturing": {
+     "modalities": 10,
+     "sites": 906,
+     "step": 4
+    },
+    "regulator": {
+     "step": 3
+    },
+    "research": {
+     "articles": 2420,
+     "step": 3.5,
+     "trials": 686
+    }
+   }
+  },
+  "IOT": {
+   "band": null,
+   "themes": {}
+  },
+  "IRL": {
+   "band": 4,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 82
+    },
+    "manufacturing": {
+     "modalities": 6,
+     "sites": 68,
+     "step": 4
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 223,
+     "step": 2.5,
+     "trials": 359
+    }
+   }
+  },
+  "IRN": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 81
+    },
+    "manufacturing": {
+     "modalities": 4,
+     "sites": 0,
+     "step": 3
+    },
+    "research": {
+     "articles": 511,
+     "step": 2.0,
+     "trials": 33
+    }
+   }
+  },
+  "IRQ": {
+   "band": 1,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 64
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 0,
+     "step": 2
+    },
+    "research": {
+     "articles": 180,
+     "step": 1.5,
+     "trials": 29
+    }
+   }
+  },
+  "ISL": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 90
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 2,
+     "step": 2.5
+    },
+    "regulator": {
+     "step": 4
+    }
+   }
+  },
+  "ISR": {
+   "band": 4,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 85
+    },
+    "manufacturing": {
+     "modalities": 8,
+     "sites": 38,
+     "step": 4
+    },
+    "research": {
+     "articles": 436,
+     "step": 3.5,
+     "trials": 1146
+    }
+   }
+  },
+  "ITA": {
+   "band": 4,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 82
+    },
+    "manufacturing": {
+     "modalities": 13,
+     "sites": 157,
+     "step": 4
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 1910,
+     "step": 4.0,
+     "trials": 2665
+    }
+   }
+  },
+  "JAM": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 74
+    }
+   }
+  },
+  "JEY": {
+   "band": null,
+   "themes": {}
+  },
+  "JOR": {
+   "band": 1,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 74
+    },
+    "manufacturing": {
+     "modalities": 3,
+     "sites": 5,
+     "step": 2
+    },
+    "research": {
+     "articles": 103,
+     "step": 1.5,
+     "trials": 60
+    }
+   }
+  },
+  "JPN": {
+   "band": 4,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 86
+    },
+    "manufacturing": {
+     "modalities": 11,
+     "sites": 135,
+     "step": 4
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 2364,
+     "step": 3.5,
+     "trials": 1932
+    }
+   }
+  },
+  "KAZ": {
+   "band": 1,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 83
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    },
+    "regulator": {
+     "step": 3
+    },
+    "research": {
+     "articles": 83,
+     "step": 1.0,
+     "trials": 25
+    }
+   }
+  },
+  "KEN": {
+   "band": 1,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 57
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 0,
+     "step": 2
+    },
+    "regulator": {
+     "step": 3
+    },
+    "research": {
+     "articles": 55,
+     "step": 1.0,
+     "trials": 65
+    }
+   }
+  },
+  "KGZ": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 74
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "KHM": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 62
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 1,
+     "step": 1
+    }
+   }
+  },
+  "KIR": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 51
+    }
+   }
+  },
+  "KNA": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 80
+    }
+   }
+  },
+  "KOR": {
+   "band": 4,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 88
+    },
+    "manufacturing": {
+     "modalities": 9,
+     "sites": 160,
+     "step": 4
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 1333,
+     "step": 3.5,
+     "trials": 2320
+    }
+   }
+  },
+  "KWT": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 84
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "LAO": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 64
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "LBN": {
+   "band": 1,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 67
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 0,
+     "step": 1
+    },
+    "research": {
+     "articles": 54,
+     "step": 1.5,
+     "trials": 53
+    }
+   }
+  },
+  "LBR": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 49
+    }
+   }
+  },
+  "LBY": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 71
+    }
+   }
+  },
+  "LCA": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 75
+    }
+   }
+  },
+  "LIE": {
+   "band": null,
+   "themes": {
+    "regulator": {
+     "step": 4
+    }
+   }
+  },
+  "LKA": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 72
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "LSO": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 55
+    }
+   }
+  },
+  "LTU": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 78
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 5,
+     "step": 2
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 38,
+     "step": 2.0,
+     "trials": 161
+    }
+   }
+  },
+  "LUX": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 83
+    },
+    "regulator": {
+     "step": 4
+    }
+   }
+  },
+  "LVA": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 77
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 2,
+     "step": 1.5
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 15,
+     "step": 1.75,
+     "trials": 110
+    }
+   }
+  },
+  "MAC": {
+   "band": null,
+   "themes": {
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 3,
+     "step": 2.5
+    }
+   }
+  },
+  "MAF": {
+   "band": null,
+   "themes": {}
+  },
+  "MAR": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 65
+    },
+    "manufacturing": {
+     "modalities": 4,
+     "sites": 0,
+     "step": 3
+    }
+   }
+  },
+  "MCO": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 85
+    },
+    "manufacturing": {
+     "modalities": 0,
+     "sites": 1,
+     "step": 2.5
+    }
+   }
+  },
+  "MDA": {
+   "band": 1,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 71
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 0,
+     "step": 2
+    },
+    "research": {
+     "articles": 14,
+     "step": 1.25,
+     "trials": 92
+    }
+   }
+  },
+  "MDG": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 1,
+     "value": 33
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "MDV": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 71
+    }
+   }
+  },
+  "MEX": {
+   "band": 3,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 79
+    },
+    "manufacturing": {
+     "modalities": 6,
+     "sites": 75,
+     "step": 4
+    },
+    "research": {
+     "articles": 212,
+     "step": 2.5,
+     "trials": 790
+    }
+   }
+  },
+  "MHL": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 66
+    }
+   }
+  },
+  "MKD": {
+   "band": 0,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 69
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 0,
+     "step": 1
+    },
+    "research": {
+     "articles": 15,
+     "step": 1.25,
+     "trials": 23
+    }
+   }
+  },
+  "MLI": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 41
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "MLT": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 82
+    },
+    "manufacturing": {
+     "modalities": 3,
+     "sites": 6,
+     "step": 2.5
+    },
+    "regulator": {
+     "step": 4
+    }
+   }
+  },
+  "MMR": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 52
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 1,
+     "step": 1
+    }
+   }
+  },
+  "MNE": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 70
+    }
+   }
+  },
+  "MNG": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 70
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "MNP": {
+   "band": null,
+   "themes": {}
+  },
+  "MOZ": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 50
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    },
+    "regulator": {
+     "step": 3
+    }
+   }
+  },
+  "MRT": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 40
+    }
+   }
+  },
+  "MSR": {
+   "band": null,
+   "themes": {}
+  },
+  "MTQ": {
+   "band": null,
+   "themes": {}
+  },
+  "MUS": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 75
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "MWI": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 52
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "MYS": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 80
+    },
+    "manufacturing": {
+     "modalities": 4,
+     "sites": 13,
+     "step": 2
+    },
+    "research": {
+     "articles": 173,
+     "step": 2.0,
+     "trials": 394
+    }
+   }
+  },
+  "MYT": {
+   "band": null,
+   "themes": {}
+  },
+  "NAM": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 66
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "NCL": {
+   "band": null,
+   "themes": {}
+  },
+  "NER": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 1,
+     "value": 39
+    }
+   }
+  },
+  "NFK": {
+   "band": null,
+   "themes": {}
+  },
+  "NGA": {
+   "band": 1,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 47
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    },
+    "regulator": {
+     "step": 3
+    },
+    "research": {
+     "articles": 153,
+     "step": 1.5,
+     "trials": 43
+    }
+   }
+  },
+  "NIC": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 70
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "NIU": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 67
+    }
+   }
+  },
+  "NLD": {
+   "band": 4,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 85
+    },
+    "manufacturing": {
+     "modalities": 8,
+     "sites": 40,
+     "step": 4
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 979,
+     "step": 3.5,
+     "trials": 1628
+    }
+   }
+  },
+  "NOR": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 89
+    },
+    "manufacturing": {
+     "modalities": 3,
+     "sites": 8,
+     "step": 2
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 176,
+     "step": 2.5,
+     "trials": 464
+    }
+   }
+  },
+  "NPL": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 58
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "NRU": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 62
+    }
+   }
+  },
+  "NZL": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 89
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 11,
+     "step": 2
+    },
+    "research": {
+     "articles": 123,
+     "step": 3.0,
+     "trials": 501
+    }
+   }
+  },
+  "OMN": {
+   "band": 0,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 73
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 1,
+     "step": 1
+    },
+    "research": {
+     "articles": 40,
+     "step": 1.25,
+     "trials": 28
+    }
+   }
+  },
+  "PAK": {
+   "band": 1,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 56
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 7,
+     "step": 1
+    },
+    "research": {
+     "articles": 454,
+     "step": 2.5,
+     "trials": 439
+    }
+   }
+  },
+  "PAN": {
+   "band": 1,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 82
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 0,
+     "step": 2
+    },
+    "research": {
+     "articles": 4,
+     "step": 0.75,
+     "trials": 35
+    }
+   }
+  },
+  "PCN": {
+   "band": null,
+   "themes": {}
+  },
+  "PER": {
+   "band": 1,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 68
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 1,
+     "step": 1
+    },
+    "research": {
+     "articles": 37,
+     "step": 1.5,
+     "trials": 187
+    }
+   }
+  },
+  "PHL": {
+   "band": 1,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 69
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 3,
+     "step": 1
+    },
+    "research": {
+     "articles": 55,
+     "step": 1.5,
+     "trials": 144
+    }
+   }
+  },
+  "PLW": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 75
+    }
+   }
+  },
+  "PNG": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 1,
+     "value": 32
+    }
+   }
+  },
+  "POL": {
+   "band": 3,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 82
+    },
+    "manufacturing": {
+     "modalities": 6,
+     "sites": 15,
+     "step": 3
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 715,
+     "step": 3.0,
+     "trials": 1965
+    }
+   }
+  },
+  "PRI": {
+   "band": null,
+   "themes": {
+    "manufacturing": {
+     "modalities": 3,
+     "sites": 0,
+     "step": 2
+    },
+    "research": {
+     "articles": 13,
+     "step": 2.0,
+     "trials": 616
+    }
+   }
+  },
+  "PRK": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 77
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "PRT": {
+   "band": 3,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 83
+    },
+    "manufacturing": {
+     "modalities": 4,
+     "sites": 14,
+     "step": 3
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 284,
+     "step": 2.75,
+     "trials": 630
+    }
+   }
+  },
+  "PRY": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 79
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 1,
+     "step": 1
+    }
+   }
+  },
+  "PSE": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 65
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "PYF": {
+   "band": null,
+   "themes": {}
+  },
+  "QAT": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 84
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "REU": {
+   "band": null,
+   "themes": {}
+  },
+  "ROU": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 77
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 7,
+     "step": 2
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 116,
+     "step": 2.5,
+     "trials": 633
+    }
+   }
+  },
+  "RUS": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 81
+    },
+    "manufacturing": {
+     "modalities": 3,
+     "sites": 0,
+     "step": 2
+    },
+    "research": {
+     "articles": 1022,
+     "step": 2.5,
+     "trials": 492
+    }
+   }
+  },
+  "RWA": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 59
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 1,
+     "step": 1
+    },
+    "regulator": {
+     "step": 3
+    }
+   }
+  },
+  "SAU": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 83
+    },
+    "manufacturing": {
+     "modalities": 3,
+     "sites": 1,
+     "step": 2
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 467,
+     "step": 2.5,
+     "trials": 183
+    }
+   }
+  },
+  "SDN": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 48
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "SEN": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 48
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    },
+    "regulator": {
+     "step": 3
+    }
+   }
+  },
+  "SGP": {
+   "band": 3,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 88
+    },
+    "manufacturing": {
+     "modalities": 6,
+     "sites": 27,
+     "step": 3
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 361,
+     "step": 2.75,
+     "trials": 482
+    }
+   }
+  },
+  "SGS": {
+   "band": null,
+   "themes": {}
+  },
+  "SHN": {
+   "band": null,
+   "themes": {}
+  },
+  "SJM": {
+   "band": null,
+   "themes": {}
+  },
+  "SLB": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 47
+    }
+   }
+  },
+  "SLE": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 48
+    }
+   }
+  },
+  "SLV": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 79
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 1,
+     "step": 1
+    }
+   }
+  },
+  "SMR": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 74
+    }
+   }
+  },
+  "SOM": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 1,
+     "value": 30
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "SPM": {
+   "band": null,
+   "themes": {}
+  },
+  "SRB": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 73
+    },
+    "manufacturing": {
+     "modalities": 3,
+     "sites": 1,
+     "step": 2
+    },
+    "regulator": {
+     "step": 3
+    },
+    "research": {
+     "articles": 68,
+     "step": 2.0,
+     "trials": 304
+    }
+   }
+  },
+  "SSD": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 41
+    }
+   }
+  },
+  "STP": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 60
+    }
+   }
+  },
+  "SUR": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 74
+    }
+   }
+  },
+  "SVK": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 78
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 5,
+     "step": 2
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 48,
+     "step": 2.0,
+     "trials": 348
+    }
+   }
+  },
+  "SVN": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 84
+    },
+    "manufacturing": {
+     "modalities": 3,
+     "sites": 5,
+     "step": 2
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 95,
+     "step": 2.5,
+     "trials": 106
+    }
+   }
+  },
+  "SWE": {
+   "band": 4,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 85
+    },
+    "manufacturing": {
+     "modalities": 7,
+     "sites": 21,
+     "step": 4
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 535,
+     "step": 3.25,
+     "trials": 790
+    }
+   }
+  },
+  "SWZ": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 72
+    }
+   }
+  },
+  "SXM": {
+   "band": null,
+   "themes": {}
+  },
+  "SYC": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 80
+    }
+   }
+  },
+  "SYR": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 70
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "TCA": {
+   "band": null,
+   "themes": {}
+  },
+  "TCD": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 1,
+     "value": 26
+    }
+   }
+  },
+  "TGO": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 42
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "THA": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 82
+    },
+    "manufacturing": {
+     "modalities": 3,
+     "sites": 12,
+     "step": 2
+    },
+    "regulator": {
+     "step": 3
+    },
+    "research": {
+     "articles": 315,
+     "step": 2.0,
+     "trials": 497
+    }
+   }
+  },
+  "TJK": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 72
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "TKL": {
+   "band": null,
+   "themes": {}
+  },
+  "TKM": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 81
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "TLS": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 48
+    }
+   }
+  },
+  "TON": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 71
+    }
+   }
+  },
+  "TTO": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 75
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "TUN": {
+   "band": 1,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 76
+    },
+    "manufacturing": {
+     "modalities": 3,
+     "sites": 0,
+     "step": 2
+    },
+    "research": {
+     "articles": 37,
+     "step": 1.0,
+     "trials": 42
+    }
+   }
+  },
+  "TUR": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 77
+    },
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 32,
+     "step": 2
+    },
+    "regulator": {
+     "step": 3
+    },
+    "research": {
+     "articles": 787,
+     "step": 3.0,
+     "trials": 1119
+    }
+   }
+  },
+  "TUV": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 65
+    }
+   }
+  },
+  "TWN": {
+   "band": 3,
+   "themes": {
+    "manufacturing": {
+     "modalities": 7,
+     "sites": 56,
+     "step": 3
+    },
+    "research": {
+     "articles": 500,
+     "step": 3.0,
+     "trials": 1542
+    }
+   }
+  },
+  "TZA": {
+   "band": 0,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 49
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    },
+    "regulator": {
+     "step": 3
+    },
+    "research": {
+     "articles": 20,
+     "step": 1.0,
+     "trials": 25
+    }
+   }
+  },
+  "UGA": {
+   "band": 0,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 54
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    },
+    "research": {
+     "articles": 63,
+     "step": 1.0,
+     "trials": 65
+    }
+   }
+  },
+  "UKR": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 80
+    },
+    "manufacturing": {
+     "modalities": 3,
+     "sites": 1,
+     "step": 2
+    },
+    "research": {
+     "articles": 122,
+     "step": 2.0,
+     "trials": 289
+    }
+   }
+  },
+  "UMI": {
+   "band": null,
+   "themes": {}
+  },
+  "URY": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 85
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 1,
+     "step": 1
+    }
+   }
+  },
+  "USA": {
+   "band": 4,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 88
+    },
+    "manufacturing": {
+     "modalities": 16,
+     "sites": 3627,
+     "step": 4
+    },
+    "regulator": {
+     "step": 4
+    },
+    "research": {
+     "articles": 13242,
+     "step": 4.0,
+     "trials": 15893
+    }
+   }
+  },
+  "UZB": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 79
+    },
+    "manufacturing": {
+     "modalities": 3,
+     "sites": 0,
+     "step": 2
+    }
+   }
+  },
+  "VAT": {
+   "band": null,
+   "themes": {}
+  },
+  "VCT": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 4,
+     "value": 80
+    }
+   }
+  },
+  "VEN": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 75
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "VGB": {
+   "band": null,
+   "themes": {}
+  },
+  "VIR": {
+   "band": null,
+   "themes": {}
+  },
+  "VNM": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 71
+    },
+    "manufacturing": {
+     "modalities": 3,
+     "sites": 7,
+     "step": 2
+    },
+    "regulator": {
+     "step": 3
+    },
+    "research": {
+     "articles": 117,
+     "step": 2.0,
+     "trials": 198
+    }
+   }
+  },
+  "VUT": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 52
+    }
+   }
+  },
+  "WLF": {
+   "band": null,
+   "themes": {}
+  },
+  "WSM": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 62
+    }
+   }
+  },
+  "XKX": {
+   "band": null,
+   "themes": {
+    "manufacturing": {
+     "modalities": 2,
+     "sites": 0,
+     "step": 2
+    }
+   }
+  },
+  "YEM": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 43
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "ZAF": {
+   "band": 2,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 74
+    },
+    "manufacturing": {
+     "modalities": 4,
+     "sites": 9,
+     "step": 2
+    },
+    "regulator": {
+     "step": 3
+    },
+    "research": {
+     "articles": 184,
+     "step": 2.0,
+     "trials": 407
+    }
+   }
+  },
+  "ZMB": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 3,
+     "value": 62
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    }
+   }
+  },
+  "ZWE": {
+   "band": null,
+   "themes": {
+    "health": {
+     "step": 2,
+     "value": 59
+    },
+    "manufacturing": {
+     "modalities": 1,
+     "sites": 0,
+     "step": 1
+    },
+    "regulator": {
+     "step": 4
+    }
+   }
+  }
+ },
+ "moves": [
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "stronger manufacturing records"
+   ],
+   "from": 1,
+   "iso3": "ARE",
+   "kind": "evidence",
+   "to": 2
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "stronger manufacturing records"
+   ],
+   "from": 2,
+   "iso3": "ARG",
+   "kind": "evidence",
+   "to": 3
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 1 to 8"
+   ],
+   "from": 3,
+   "iso3": "AUS",
+   "kind": "evidence",
+   "to": 4
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 3 to 9"
+   ],
+   "from": 3,
+   "iso3": "AUT",
+   "kind": "evidence",
+   "to": 4
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 0 to 1"
+   ],
+   "from": null,
+   "iso3": "BIH",
+   "kind": "evidence",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "stronger manufacturing records"
+   ],
+   "from": 1,
+   "iso3": "CHL",
+   "kind": "evidence",
+   "to": 2
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 3 to 5"
+   ],
+   "from": 2,
+   "iso3": "FIN",
+   "kind": "evidence",
+   "to": 3
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 0 to 1"
+   ],
+   "from": null,
+   "iso3": "GEO",
+   "kind": "evidence",
+   "to": 1
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 0 to 3"
+   ],
+   "from": null,
+   "iso3": "GHA",
+   "kind": "evidence",
+   "to": 2
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 4 to 6"
+   ],
+   "from": 2,
+   "iso3": "HRV",
+   "kind": "evidence",
+   "to": 3
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 4 to 6"
+   ],
+   "from": 3,
+   "iso3": "IRL",
+   "kind": "evidence",
+   "to": 4
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 7 to 8"
+   ],
+   "from": 3,
+   "iso3": "ISR",
+   "kind": "evidence",
+   "to": 4
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 1 to 2"
+   ],
+   "from": 0,
+   "iso3": "KEN",
+   "kind": "evidence",
+   "to": 1
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 0 to 2"
+   ],
+   "from": null,
+   "iso3": "MDA",
+   "kind": "evidence",
+   "to": 1
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 0 to 2"
+   ],
+   "from": null,
+   "iso3": "MKD",
+   "kind": "evidence",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 0 to 2"
+   ],
+   "from": null,
+   "iso3": "PAN",
+   "kind": "evidence",
+   "to": 1
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 4 to 7"
+   ],
+   "from": 3,
+   "iso3": "SWE",
+   "kind": "evidence",
+   "to": 4
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 0 to 1"
+   ],
+   "from": null,
+   "iso3": "TZA",
+   "kind": "evidence",
+   "to": 0
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 0 to 3"
+   ],
+   "from": 1,
+   "iso3": "VNM",
+   "kind": "evidence",
+   "to": 2
+  },
+  {
+   "date": "2027-01-01",
+   "figures": [
+    "modalities with a manufacturing record: 1 to 4"
+   ],
+   "from": 1,
+   "iso3": "ZAF",
+   "kind": "evidence",
+   "to": 2
+  }
+ ],
+ "rules": "0b19a0b321da",
+ "saved": "2027-01-01"
+}

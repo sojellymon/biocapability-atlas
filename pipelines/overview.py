@@ -68,11 +68,20 @@ def band(iso3: str, c: dict, rules: dict, min_trials: int) -> dict:
     weights = rules["weights"]
     # A theme with no evidence is left out, not counted as zero.
     value = sum(weights[t] * x["step"] for t, x in found.items()) / sum(weights[t] for t in found)
-    return {"band": step(round(value, 6), rules["cuts"]), "themes": found}
+    placed = step(round(value, 6), rules["cuts"])
+    out = {"band": placed, "themes": found}
+    # A band that a small change in the weights or cut-offs would move. Says which neighbour, never the value.
+    for shift in (rules["near"], -rules["near"]):
+        if (other := step(round(value + shift, 6), rules["cuts"])) != placed:
+            out["near"] = other
+    return out
 
 
 def rests_on_searching(found: dict, evenly: dict) -> dict:
-    """Mark a band that changes when only automated sources count. They cover every country by the same rule; searches by hand do not."""
-    if found["band"] is None or found["band"] == evenly["band"]:
-        return found
-    return found | {"without_searches": evenly["band"]}
+    """Mark a band that changes when only automated sources count. They cover every country by the same rule; searches by hand do not.
+
+    A band marked here, or near a cut-off, is provisional.
+    """
+    if found["band"] is not None and found["band"] != evenly["band"]:
+        found = found | {"without_searches": evenly["band"]}
+    return found | {"provisional": True} if "near" in found or "without_searches" in found else found

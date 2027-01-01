@@ -27,6 +27,7 @@
     },
     "regulator": {"WLA": 4, "ML4": 4, "ML3": 3},
     "cuts": [1.5, 2.0, 2.8, 3.4],
+    "near": 0.1,
     "unbanded": {"PRI": "FDA's register lists no sites under Puerto Rico separately from the US, so its manufacturing cannot be placed."}
   },
   "profile_questions": {

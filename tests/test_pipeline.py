@@ -10,6 +10,7 @@ from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipelines"))
+import bands  # noqa: E402
 import build  # noqa: E402
 import common  # noqa: E402
 import ctgov  # noqa: E402
@@ -282,6 +283,24 @@ class Overview(unittest.TestCase):
         top = self.make(9999, 999, regulatory=[{"status": "WLA"}], uhc={"value": 90, "year": 2023}, openalex={"modality": {"a": 9999}})
         self.assertEqual((self.band(low)["band"], self.band(top)["band"]), (0, 4))
         self.assertEqual(set(self.band(top)), {"band", "themes"})
+
+    def test_a_band_near_a_cut_off_is_provisional(self):
+        # Research and manufacturing weigh the same, so steps 3 and 3 give 3.0: clear of 2.8 and 3.4.
+        clear = self.make(500, 50, openalex={"modality": {"a": 400}})
+        self.assertNotIn("provisional", overview.rests_on_searching(self.band(clear), self.band(clear)))
+        edge = self.make(20, 10, openalex={"modality": {"a": 20}})  # steps 1 and 2 give 1.5, on the cut-off
+        found = overview.rests_on_searching(self.band(edge), self.band(edge))
+        self.assertEqual((found["band"], found["near"], found["provisional"]), (1, 0, True))
+
+    def test_band_moves_name_their_cause(self):
+        at = lambda band, step, **figures: {"band": band, "themes": {"manufacturing": {"step": step, **figures}}}  # noqa: E731
+        why = lambda a, b, mark="r": bands.compare({"rules": "r", "countries": {"X": a}}, {"X": b}, mark, TODAY)  # noqa: E731
+        self.assertEqual(why(at(1, 1, modalities=1), at(1, 2, modalities=2)), [], "no move, no entry")
+        found = why(at(1, 1, modalities=1, sites=3), at(2, 2, modalities=3, sites=3))[0]
+        self.assertEqual((found["from"], found["to"], found["kind"], found["figures"]), (1, 2, "evidence", ["modalities with a manufacturing record: 1 to 3"]))
+        self.assertEqual(why(at(1, 1, modalities=1), at(2, 2, modalities=1))[0]["figures"], ["stronger manufacturing records"])
+        self.assertEqual(why(at(1, 1, sites=1), at(2, 2, sites=99))[0]["kind"], "figures")
+        self.assertEqual(why(at(1, 1, modalities=1), at(2, 2, modalities=3), "new")[0]["kind"], "rules")
 
 
 class Trends(unittest.TestCase):

@@ -12,3 +12,10 @@ export const day = (s) => {
   const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(s ?? '');
   return m ? new Date(Date.UTC(m[1], m[2] - 1, m[3] ?? 1)).toLocaleDateString('en-GB', { day: m[3] ? 'numeric' : undefined, month: 'short', year: 'numeric', timeZone: 'UTC' }) : (s ?? '');
 };
+
+// One move of an Overview band, with its cause in plain words.
+const CAUSE = { evidence: 'This site found more or better evidence. That does not show a change in the country', figures: 'The figures behind it changed', rules: 'The rules for bands changed' };
+export function moveText(bands, m) {
+  const name = (b) => bands[b] ?? 'not enough evidence';
+  return `${m.from === null ? `Gained a band, ${name(m.to)}` : m.to === null ? `Lost its band, ${name(m.from)}` : `Moved from ${name(m.from)} to ${name(m.to)}`}, noted ${day(m.date)}. ${CAUSE[m.kind]}${m.figures.length ? ` (${m.figures.join('; ')})` : ''}.`;
+}

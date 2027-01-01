@@ -1,5 +1,5 @@
 // How the atlas works, in plain words. Numbers come from the data file, so this page cannot drift from the rules.
-import { day, DOWNLOAD, esc, reportLink } from './text.js';
+import { day, DOWNLOAD, esc, moveText, reportLink } from './text.js';
 
 const table = (heads, rows) => `<div class="scroll"><table><thead><tr>${heads.map((h) => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(([first, ...rest]) => `<tr><th scope="row">${first}</th>${rest.map((x) => `<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 
@@ -12,11 +12,18 @@ function tags(check) {
     <p>So the counts by area and modality are low, often because a trial names only a company code. Shares are safer to compare than counts.</p>`;
 }
 
-function bands({ taxonomy: tax, countries }) {
+// Why bands moved, newest first. A move says what changed in the evidence, which is rarely the country itself.
+function moves(names, countries, list) {
+  if (!list?.length) return '';
+  return `<h4>Bands that moved</h4><p>Checked at each monthly refresh. Most moves come from finding more evidence, not from a change in the country.</p>
+    <details><summary>${list.length} move${list.length === 1 ? '' : 's'} in the last two years</summary>${table(['Country', 'What happened'], list.map((m) => [esc(countries[m.iso3]?.name ?? m.iso3), esc(moveText(names, m))]))}</details>`;
+}
+
+function bands({ taxonomy: tax, countries, band_moves }) {
   const o = tax.overview;
   if (!o) return '';
   const held = Object.values(countries).map((c) => c.overview).filter((x) => x && x.band !== null);
-  const banded = held.length, relies = held.filter((x) => x.without_searches !== undefined).length;
+  const banded = held.length, unsure = held.filter((x) => x.provisional).length, relies = held.filter((x) => x.relies || x.without_searches !== undefined).length;
   const from = (list, unit = '') => list.map((x) => `${x.toLocaleString('en-GB')}${unit}`).join(', ');
   const s = o.steps;
   return `<h3>How the overview bands work</h3>
@@ -30,10 +37,10 @@ function bands({ taxonomy: tax, countries }) {
     <ul>
       <li>A country needs at least ${tax.coverage_min_trials} open trials and some manufacturing evidence. Without both it shows as “Not enough evidence”, never as weak.</li>
       ${o.per_million ? `<li>Counts favour large countries, so trials, articles and US-registered sites are also marked per million people (trials from ${from(o.per_million.trials)}; articles from ${from(o.per_million.articles)}; sites from ${from(o.per_million.sites)}). Where that is higher, the step rises halfway towards it. It never lowers a step. Small countries that join many international trials gain most, and Taiwan gains nothing because the World Bank gives no population for it.</li>
-      <li>Some countries have been searched by hand more than others. The band is worked out again using only manufacturing records from sources that refresh automatically and cover every country by the same rule. ${relies} of the ${banded} banded countries would change band, and the sidebar says so on each. Their records are kept, because they are genuine. The automated sources have a slant of their own: they favour makers that supply the US or global health programmes.</li>` : '<li>The steps measure size, so large countries tend to sit higher.</li>'}
-      <li>The weights and cut-offs are judgements. Countries near an edge could reasonably sit one band either side.</li>
+      <li>Some countries have been searched by hand more than others. The band is worked out again using only manufacturing records from sources that refresh automatically and cover every country by the same rule. ${relies} of the ${banded} banded countries would change band. Their records are kept, because they are genuine. The automated sources have a slant of their own: they favour makers that supply the US or global health programmes.</li>` : '<li>The steps measure size, so large countries tend to sit higher.</li>'}
+      <li><strong>Provisional bands.</strong> ${unsure} of the ${banded} bands are labelled provisional. Either the band would change without the extra searching, or it sits so close to a cut-off that a small change in the rules would move it. The weights and cut-offs are judgements, so read these as one band either side.</li>
       <li>Countries in one band are not placed in order. The article count can include an article under more than one modality.</li>
-    </ul>`;
+    </ul>${moves(o.bands, countries, band_moves)}`;
 }
 
 export function renderMethods(el, atlas, onBack) {

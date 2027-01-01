@@ -378,7 +378,7 @@ SHARED_KEYS = ("name", "region", "regulatory", "transitional", "activity", "tren
 def summary(c: dict) -> dict:
     """The part of a country that the globe, table and search need. Keep it small: every reader loads it for every country."""
     out = {k: c[k] for k in SHARED_KEYS if k in c}
-    out["overview"] = {k: c["overview"][k] for k in ("band", "without_searches") if k in c["overview"]}
+    out["overview"] = {k: c["overview"][k] for k in ("band", "provisional") if k in c["overview"]} | ({"relies": True} if "without_searches" in c["overview"] else {})
     out["profile"] = {q: {k: a[k] for k in ("headline", "status", "current", "older") if k in a} for q, a in c["profile"].items()}
     if "trials" in c:
         out["trials"] = {"total": c["trials"]["total"]}
@@ -507,6 +507,8 @@ def build(today: date) -> dict:
         c["coverage"] = coverage(c, tax["coverage_min_trials"])
         out[iso3] = c
 
+    path = REFRESHED / "bands.json"
+    moves = json.loads(path.read_text(encoding="utf-8"))["moves"] if path.exists() else []
     automated = {k for k, s in sources.items() if s["refresh_mode"] == "monthly automated"} | READ_WHOLE
     avg = insight.average(out)
     years = (refreshed["trends"] or {}).get("years", [])
@@ -515,6 +517,9 @@ def build(today: date) -> dict:
     for iso3, c in out.items():
         banded = [overview.band(iso3, x, tax["overview"], tax["coverage_min_trials"]) for x in (c, evenly_gathered(c, automated, today, tax["shelf_life_months"]))]
         c["overview"] = overview.rests_on_searching(*banded)
+        if moved := next((m for m in moves if m["iso3"] == iso3), None):  # the newest one; only while the band is still the one it led to
+            if moved["to"] == c["overview"]["band"]:
+                c["overview"]["moved"] = moved
         c["profile"] = insight.profile(c, avg, tax, ema.get(iso3), years, typ)
 
     as_of = {r["source_id"]: r["data_as_of"] for r in regulatory}
@@ -549,6 +554,7 @@ def build(today: date) -> dict:
         "average": avg,
         "typical": typ,
         "trend_years": years,
+        "band_moves": moves,
         "trade": trade and {k: trade[k] for k in ("years", "released", "other_places")},
         "highlights": insight.highlights(out, avg, tax, years),
         "countries": out,
