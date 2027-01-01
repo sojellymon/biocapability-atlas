@@ -1,0 +1,21 @@
+{
+ "countries": {
+  "MNE": {
+   "band": [
+    null,
+    null
+   ],
+   "themes": {
+    "manufacturing": [
+     null,
+     {
+      "modalities": 1,
+      "sites": 0,
+      "step": 1
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
