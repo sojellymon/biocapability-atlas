@@ -93,6 +93,7 @@ function choose(theme, item, axis) {
   menus();
   draw();
   if (selected) sidebar();
+  else if (narrow.matches) frame();
   if (reframe) turnTo(selected);
   share();
 }
@@ -220,7 +221,7 @@ function flows() {
 }
 
 function select(iso3) {
-  if (!selected) from.panel = mark();
+  if (!selected) { from.panel = mark(); stretch(false); }
   selected = iso3;
   $('miss').textContent = '';
   welcome(false);
@@ -234,17 +235,57 @@ function select(iso3) {
   turnTo(iso3);
 }
 
+// Below this width the country opens as a sheet over the lower part of the map, not as a side panel. Matches style.css.
+const narrow = matchMedia('(max-width: 900px)');
+// How much of the map the country panel and the key hide.
+const covered = () => (narrow.matches ? { left: 0, right: 0, bottom: Math.round($('map').clientHeight * 0.55) } : { left: $('legend').offsetWidth + 18, right: $('panel').offsetWidth, bottom: 0 });
+// The zoom at which the globe is this many pixels wide, at the opening latitude.
+const across = (px) => 2.3 + Math.log2(px / 690);
+
+// Without a country, the whole globe sits clear of the key and the welcome card, until the reader moves it.
+let moved = false;
+function frame() {
+  if (!map || selected || moved) return;
+  const key = $('legend').offsetHeight, w = $('map').clientWidth, h = $('map').clientHeight;
+  const bottom = narrow.matches && key ? key + 16 : 0;
+  map.jumpTo({ padding: { left: 0, right: 0, bottom }, zoom: Math.min(3, Math.max(0.3, across(Math.min(h - bottom, w - (narrow.matches ? 0 : 560)) * 0.9))) });
+}
+
+// On small screens the sheet has two heights. Tapping its grip, or dragging it, switches between them.
+function stretch(tall) {
+  document.body.classList.toggle('tall', tall);
+  $('grip').textContent = tall ? 'Show map' : 'Show more';
+  $('grip').setAttribute('aria-expanded', String(tall));
+}
+{
+  const grip = $('grip'), main = grip.parentElement;
+  let from = null, far = 0;
+  grip.onpointerdown = (e) => { from = e.clientY; far = 0; grip.setPointerCapture(e.pointerId); };
+  grip.onpointermove = (e) => {
+    if (from === null) return;
+    far = e.clientY - from;
+    if (Math.abs(far) > 6) main.style.setProperty('--drag', `${-far}px`);
+  };
+  grip.onpointerup = grip.onpointercancel = () => {
+    from = null;
+    main.style.removeProperty('--drag');
+    if (Math.abs(far) > 40) stretch(far < 0);
+  };
+  grip.onclick = () => { if (Math.abs(far) <= 40) stretch(!document.body.classList.contains('tall')); far = 0; };
+}
+narrow.onchange = () => { map?.resize(); if (selected) turnTo(selected); else frame(); };
+
 // Outlines and centres the country. The panel never waits for this.
 function turnTo(iso3) {
   const b = drawn && bounds(iso3);
   if (b) {
-    const wide = innerWidth > 720;
+    const cover = covered(), size = Math.min($('map').clientWidth - cover.left - cover.right, $('map').clientHeight - cover.bottom);
     map.setFilter('selected', ['==', ['get', 'iso3'], iso3]);
     // Stops short of zoom 4, where MapLibre 6.23 leaves out part of the map around Ireland.
     map.easeTo({
       center: [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2],
-      zoom: layer.theme === 'trade' ? (wide ? 1.7 : 0.6) : Math.min(3.9, Math.max(wide ? 1.6 : 0.6, Math.log2((wide ? 300 : 60) / Math.max(b[2] - b[0], b[3] - b[1], 1)))),
-      padding: { right: wide ? 500 : 0 },
+      zoom: layer.theme === 'trade' ? (narrow.matches ? across(size * 0.95) : 1.7) : Math.min(3.9, Math.max(narrow.matches ? 0.6 : 1.6, Math.log2((0.4 * size) / Math.max(b[2] - b[0], b[3] - b[1], 1)))),
+      padding: cover,
       duration: matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 900,
     });
   }
@@ -293,7 +334,10 @@ function close() {
   share();
   if (!drawn) return;
   map.setFilter('selected', ['==', ['get', 'iso3'], '-']);
-  map.easeTo({ padding: { right: 0 }, duration: 0 });
+  moved = false;
+  map.easeTo({ padding: { left: 0, right: 0, bottom: 0 }, duration: 0 });
+  if (narrow.matches) frame();
+  else moved = true; // a wide window keeps the place the reader was looking at
 }
 
 const searched = () => ['in', ['get', 'iso3'], ['literal', list.filter(([, c]) => layer.bin(c) === -2).map(([k]) => k)]];
@@ -355,6 +399,7 @@ function fillTable() {
   const filtered = Object.keys(FILTERS).filter((id) => id !== 'least' && $(id).value).length;
   $('least').parentElement.hidden = !$('makes').value;
   $('unfilter').hidden = !filtered;
+  $('fold').textContent = filtered ? `Filters (${filtered} on)` : 'Filters';
   const cols = [{ id: 'name', label: 'Country' }, ...extra, ...headings];
   const pick = cols.slice(1).map((x) => [x.id, x.label]);
   const columns = `${layer.id} ${made?.id ?? ''}`;
@@ -416,6 +461,7 @@ function welcome(on) {
   document.body.classList.toggle('hello', on);
   if (on) renderWelcome($('welcome'), atlas, { onClose: () => { welcome(false); $('to-globe').focus(); }, onFind: () => $('search').focus() });
   map?.resize();
+  frame();
 }
 
 function go(to) {
@@ -438,6 +484,7 @@ $('rows').onclick = (e) => {
 };
 for (const id of ['col', 'known', ...Object.keys(FILTERS)]) $(id).onchange = () => { fillTable(); share(); };
 $('download').href = DOWNLOAD;
+$('fold').onclick = () => $('fold').setAttribute('aria-expanded', String($('filters').classList.toggle('unfolded')));
 $('unfilter').onclick = () => { for (const id of Object.keys(FILTERS)) $(id).value = ''; fillTable(); share(); $('region').focus(); };
 addEventListener('keydown', (e) => e.key === 'Escape' && (page ? leave() : selected && close()));
 
@@ -499,11 +546,6 @@ function stripes() {
   g.stroke();
   return g.getImageData(0, 0, n, n);
 }
-// The opening zoom shows the whole globe between the key and the welcome card. At zoom 2.3 and this latitude it is 690 pixels wide.
-function fitted() {
-  const size = Math.min($('map').clientHeight, $('map').clientWidth - 560) * 0.88;
-  return Math.min(3, Math.max(1.2, 2.3 + Math.log2(size / 690)));
-}
 try {
   map = new GlobeMap({
     container: 'map',
@@ -519,12 +561,14 @@ try {
         { id: 'heads', type: 'symbol', source: 'flows', filter: ['==', ['get', 'kind'], 'head'], layout: { 'symbol-placement': 'line-center', 'icon-image': 'arrow', 'icon-allow-overlap': true, 'icon-size': ['+', 0.8, ['/', ['get', 'width'], 10]] } },
       ],
     },
-    center: [30, 28], zoom: innerWidth > 720 ? fitted() : 0.9, minZoom: 0.3, maxZoom: 6, attributionControl: false,
+    center: [30, 28], zoom: 1, minZoom: 0.3, maxZoom: 6, attributionControl: false,
     locale: { 'Map.Title': 'Globe. To open a country without a mouse, use the Find box or the table.' },
   });
   map.addControl(new NavigationControl({ showCompass: false }), 'top-left');
   map.on('styleimagemissing', (e) => e.id === 'stripes' && !map.hasImage('stripes') && map.addImage('stripes', stripes()));
   map.on('styleimagemissing', (e) => e.id === 'arrow' && !map.hasImage('arrow') && map.addImage('arrow', arrowhead(), { pixelRatio: 2 }));
+  for (const e of ['dragstart', 'zoomstart']) map.on(e, (x) => { if (x.originalEvent) moved = true; });
+  frame();
   map.on('load', () => {
     drawn = true;
     flows();
