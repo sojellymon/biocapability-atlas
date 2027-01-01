@@ -185,6 +185,22 @@ class Profile(unittest.TestCase):
         self.assertEqual(found(100, {"infect": 14}), [])  # 1.4 times
         self.assertEqual(found(19, {"infect": 19}), [])  # too few trials in all
 
+    def test_standing_out_also_needs_distance_from_peers(self):
+        rules = self.RULES | {"region_countries": 3}
+        places = {k: country(100, 0, {"infect": n}, region="R") for k, n in {"A": 30, "B": 31, "C": 32, "D": 60}.items()}
+        typ, avg = insight.typical(places, rules), {"area": {"infect": 0.1}, "modality": {}}
+        out = lambda k: insight.standouts(places[k]["trials"], avg, rules, insight.peer_shares(typ, places[k])[0])  # noqa: E731
+        self.assertEqual(typ["R"]["shares"]["area/infect"], 0.315)
+        self.assertEqual((out("A"), len(out("D"))), ([], 1), "three times the pooled share, but normal for the region")
+
+    def test_a_small_change_in_trials_is_not_a_trend(self):
+        self.assertFalse(insight.clear([10] * 7 + [12] * 3))  # 30 against 36
+        self.assertTrue(insight.clear([100] * 7 + [120] * 3))  # the same ratio on ten times as many
+        self.assertTrue(insight.clear([10] * 7 + [0] * 3))
+        got = insight.direction({"trends": {"started": [10] * 7 + [12] * 3}}, None, self.RULES, list(range(2016, 2026)))
+        self.assertEqual(got["headline"], "No clear change")
+        self.assertIn("chance", got["lines"][0][0])
+
     def test_no_percentages_below_the_minimum(self):
         answer = insight.research(country(19, 10), None, self.RULES)
         self.assertEqual(answer["status"], "thin")
