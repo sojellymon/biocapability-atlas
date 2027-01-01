@@ -39,8 +39,12 @@ function band(atlas, c) {
   const doubts = reasons.length ? `<p class="muted"><strong>Why provisional?</strong> ${reasons.join(' ')}</p>` : '';
   const moved = o.moved ? `<p class="muted">${esc(moveText(rules.bands, o.moved))}</p>` : '';
   const lines = Object.entries(rules.labels).map(([t, label]) => `<div><dt>${esc(label)}</dt><dd>${o.themes[t] ? `<strong>${level(o.themes[t].step)}</strong>: ${why[t](o.themes[t])}${credit(t, o.themes[t])}` : `<span class="muted">${t === 'regulator' ? (c.transitional ? 'On WHO’s transitional list only, so left out' : 'Not on a WHO list, so left out') : 'Not enough evidence'}</span>`}</dd></div>`).join('');
+  // The card shows the four levels in one line. The counts behind them fold away, because the headings below give most of them again.
+  const left = { regulator: 'left out' };
+  const steps = Object.entries(rules.labels).map(([t, label]) => `<span>${esc(label)} <strong>${o.themes[t] ? level(o.themes[t].step).toLowerCase() : left[t] ?? 'not enough evidence'}</strong></span>`).join(' ');
   return `<section class="band"><p class="headline${o.band == null ? ' quiet' : ''}">${esc(rules.bands[o.band] ?? 'Not enough evidence')}${o.provisional ? ', provisional' : ''}</p>
-    <p class="muted">${o.band == null ? `${esc(o.why)} This is a gap in the evidence, not a finding of weakness.` : `One of five broad bands, from ${esc(rules.bands[4])} to ${esc(rules.bands[0])}. What put it there:`}</p><dl>${lines}</dl>${doubts}${moved}
+    <p class="muted">${o.band == null ? `${esc(o.why)} This is a gap in the evidence, not a finding of weakness.` : `One of five broad bands, from ${esc(rules.bands[4])} to ${esc(rules.bands[0])}. What put it there:`}</p>
+    <p class="steps">${steps}</p>${doubts}${moved}<details><summary>The evidence behind each level</summary><dl>${lines}</dl></details>
     <p class="cite">Data as of ${esc(asOf(atlas, OVERVIEW))}. The Methods page gives the rules.</p></section>`;
 }
 
@@ -99,7 +103,7 @@ function evidence(atlas, c, layer, iso3) {
     <h3>Alongside</h3>
     <p>${active ? `${trials(active.trials)} here in this ${made ? 'modality' : 'area'}. Trials show research, not ${made ? 'manufacturing' : 'access to treatment'}.` : made && !items[item].tracked ? 'Trials are not tagged for this modality.' : `No open trial listed here in this ${made ? 'modality' : 'area'}.`}<span class="cite">ClinicalTrials.gov, data as of ${esc(asOf(atlas, ['ctgov']))}</span></p>
     ${made && c.decrs ? `<p>${n(c.decrs.sites)} site${c.decrs.sites === 1 ? '' : 's'} registered with FDA to supply the US. Registration names no modality and is not approval.<span class="cite">FDA registration, data as of ${esc(asOf(atlas, ['fda_decrs']))}</span></p>` : ''}
-    ${known.length ? `<h3>${made ? 'Other modalities' : 'Other areas'} with records here</h3><ul class="picks">${known.map((i) => `<li><button class="link" data-pick="${dim}/${esc(i)}">${esc(items[i].label)}</button></li>`).join('')}</ul>` : ''}`;
+    ${known.length ? `<h3>${made ? 'Other modalities' : 'Other areas'} with records here</h3><ul class="picks side">${known.map((i) => `<li><button class="link" data-pick="${dim}/${esc(i)}">${esc(items[i].label)}</button></li>`).join('')}</ul>` : ''}`;
 }
 
 // What the site knows about the country, theme by theme.
@@ -130,8 +134,8 @@ export function renderPanel(el, atlas, iso3, layer, { onClose, onProfile, onComp
   const stage = layer.axis && layer.axis !== 'any' ? `, ${layer.theme === 'treatment' ? layer.axisLabel.toLowerCase() : layer.axisLabel}` : '';
   const title = { regulatory: 'Regulatory standing', coverage: 'Evidence coverage', trials: layer.item === 'all' ? 'Drug and biologic trials' : `Trials: ${layer.itemLabel}`, manufacturing: `Manufacturing: ${layer.itemLabel}${stage}`, treatment: `Treatment: ${layer.itemLabel}${stage}`, trade: layer.label }[layer.theme];
   el.innerHTML = `<header><h2>${esc(c.name)}</h2><button id="close">Close</button></header>
+    <p class="actions"><button id="full">Full profile</button> <button id="versus">Compare</button></p>
     ${title ? `<p class="subject">${esc(title)}</p>` : ''}${detail(atlas, c, layer, iso3)}
-    <p class="actions"><button id="full">Full profile and records</button> <button id="versus">Compare</button></p>
     <p class="muted">Something wrong or missing? ${reportLink(title ? `${c.name}, ${title}` : c.name, [], 'Tell us on GitHub')}. Reports are public and need a free account.</p>`;
   el.hidden = false;
   el.scrollTop = 0;
