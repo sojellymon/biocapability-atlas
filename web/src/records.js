@@ -1,5 +1,5 @@
 // The records and counts behind a country's profile. They sit folded away on its full page.
-import { day, esc, reportLink } from './text.js';
+import { day, esc, reportLink, stagesOf } from './text.js';
 
 export const PHASES = { EARLY_PHASE1: 'Early phase 1', PHASE1: 'Phase 1', PHASE2: 'Phase 2', PHASE3: 'Phase 3', PHASE4: 'Phase 4', NA: 'No phase given' };
 
@@ -32,7 +32,7 @@ export function matrix(atlas, c, dimension, items, axes) {
   const what = dimension === 'modality' ? 'Modality' : 'Area';
   const body = assessed.map((i) => `<tr><th scope="row">${esc(items[i].label)}</th>${shown.map((a) => {
     const x = cell(i, a);
-    return `<td>${x ? chip(tax, x.tier, `${dimension}/${i}/${a}`, x.shared) : '<span class="muted">Not assessed</span>'}</td>`;
+    return `<td>${x ? chip(tax, x.tier, `${dimension}/${i}/${a}`, x.shared) : `<span class="muted">${a in stagesOf(tax, dimension, i) ? 'Not assessed' : 'Does not apply'}</span>`}</td>`;
   }).join('')}<td>${band(i)}</td></tr>`).join('');
   return `${assessed.length ? `<div class="scroll"><table class="cells"><thead><tr><th scope="col">${what}</th>${shown.map((a) => `<th scope="col">${esc(axes[a])}</th>`).join('')}<th scope="col">Research activity</th></tr></thead><tbody>${body}</tbody></table></div>
       ${hidden.length ? `<p class="muted">Not assessed for any ${what.toLowerCase()}: ${hidden.map((a) => esc(axes[a])).join(', ')}.</p>` : ''}`
@@ -54,12 +54,20 @@ export function bars(counts, label, total, order) {
   return list.map(([k, n]) => `<div class="bar"><span>${esc(label(k))}</span><b style="width:${(100 * n) / total}%"></b><span>${n.toLocaleString('en-GB')}</span></div>`).join('');
 }
 
+// A study comes out years after the care it describes, so show both.
+const covers = ({ years }) => {
+  if (years === undefined) return '';
+  if (!years) return ' Years covered not stated here.';
+  const [first, last] = years;
+  return ` Covers ${last === null ? `${first} onwards` : first === last ? first : `${first} to ${last}`}.`;
+};
+
 // The records behind one entry, or what the lack of them means.
 const FEW = 2; // with more than one left over, the rest fold away
 export function recordList(tax, x, where) {
   if (!x.evidence.length) return `<p>Searched ${esc(day(x.searched_on))}; nothing found. This is not proof of absence.</p>`;
   const list = (some) => `<ul>${some.map((e) => `<li>${esc(e.summary)} <a href="${esc(e.record_url)}" target="_blank" rel="noopener">Record</a>
-          <div class="muted">${e.record_date ? `Dated ${esc(day(e.record_date))}${e.lapsed ? ', past its shelf life' : ''}` : 'Undated'}. ${{ official: 'Official record', proxy: 'Indirect evidence', announcement: 'Announcement' }[e.evidence_class]}.${e.reviewed_on ? ` Checked by a person ${esc(day(e.reviewed_on))}.` : ''} ${reportLink(where, [`Record: ${e.record_url}`, `Says: ${e.summary}`])}</div></li>`).join('')}</ul>`;
+          <div class="muted">${e.record_date ? `${e.years === undefined ? 'Dated' : 'Published'} ${esc(day(e.record_date))}${e.lapsed ? ', past its shelf life' : ''}` : 'Undated'}.${covers(e)} ${{ official: 'Official record', proxy: 'Indirect evidence', announcement: 'Announcement' }[e.evidence_class]}.${e.reviewed_on ? ` Checked by a person ${esc(day(e.reviewed_on))}.` : ''} ${reportLink(where, [`Record: ${e.record_url}`, `Says: ${e.summary}`])}</div></li>`).join('')}</ul>`;
   if (x.evidence.length <= FEW + 1) return list(x.evidence);
   return `${list(x.evidence.slice(0, FEW))}<details><summary>${x.evidence.length - FEW} more records</summary>${list(x.evidence.slice(FEW))}</details>`;
 }

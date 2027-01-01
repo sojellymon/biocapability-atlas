@@ -59,7 +59,8 @@ countries.csv  One row per country or territory: overview band, whether it is pr
                An empty number means the source gives none.
 entries.csv    One row per country, topic and stage (or question) that has a record or a
                logged search, with its grade. Anything not listed is "Not assessed".
-evidence.csv   The records behind the grades, each with a link and a date.
+evidence.csv   The records behind the grades, each with a link and a date. For a study the date is
+               when it was published; the study years are those its summary states, if any.
 trade.csv      Pharma imports and exports, by product group. "All partners" rows give the total
                for each year. Named partners are the ten largest in the latest year only.
                Values are in thousands of US dollars, not adjusted for inflation. Empty
@@ -151,7 +152,7 @@ def tables(atlas: dict, terms: dict[str, str]) -> dict[str, list[list]]:
     entries = [["iso3", "country", "dimension", "topic", "stage_or_question", "grade", "confidence", "records",
                 "records_left_out", "shared_eu_eea", "searched_on"]]
     evidence = [["iso3", "country", "dimension", "topic", "stage_or_question", "kind_of_record", "summary", "source_id", "source",
-                 "link", "record_date", "past_shelf_life", "checked_by_owner_on", "shared_eu_eea"]]
+                 "link", "record_date", "study_first_year", "study_last_year", "past_shelf_life", "checked_by_owner_on", "shared_eu_eea"]]
     used = {"ctgov", "fda_decrs", "openalex"} | ({"baci"} if atlas.get("trade") else set())
     for iso3, c in sorted(atlas["countries"].items(), key=lambda x: x[1]["name"]):
         band = c["overview"]["band"]
@@ -170,7 +171,7 @@ def tables(atlas: dict, terms: dict[str, str]) -> dict[str, list[list]]:
             for e in kept:
                 used.add(e["source_id"])
                 evidence.append([*where, e["evidence_class"], e["summary"], e["source_id"], sources[e["source_id"]]["name"], e["record_url"],
-                                 e["record_date"], yes(e["lapsed"]), e["reviewed_on"], yes(cell.get("shared"))])
+                                 e["record_date"], *[y or "" for y in e.get("years") or ("", "")], yes(e["lapsed"]), e["reviewed_on"], yes(cell.get("shared"))])
     listed = [["source_id", "source", "link", "data_as_of", "terms_as_we_read_them"]]
     listed += [[k, sources[k]["name"], sources[k]["url"], sources[k]["data_as_of"], terms[k]] for k in sorted(used)]
     return {"countries.csv": countries, "entries.csv": entries, "evidence.csv": evidence, "trade.csv": trade_rows(atlas), "sources.csv": listed}

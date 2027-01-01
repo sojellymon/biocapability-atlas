@@ -7,6 +7,13 @@ export const reportLink = (subject, about, text = 'Report a problem') => `<a hre
 // Every spreadsheet, zipped. Built by pipelines/download.py.
 export const DOWNLOAD = `${import.meta.env.BASE_URL}data/download/biocapability-atlas.zip?v=${__DATA_VERSION__.download}`;
 export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (ch) => `&#${ch.charCodeAt(0)};`);
+// The stages a modality can have: an active ingredient has no drug product stage. Treatment questions always apply.
+export const stagesOf = (tax, dim, item) => {
+  const axes = dim === 'modality' ? tax.modality_axes : tax.treatment_axes;
+  const own = dim === 'modality' && tax.modalities[item]?.stages;
+  return own ? Object.fromEntries(Object.entries(axes).filter(([a]) => own.includes(a))) : axes;
+};
+
 // 2026-12-31 -> 31 Dec 2026; 2026-12 -> Dec 2026; anything else is left alone
 export const day = (s) => {
   const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(s ?? '');

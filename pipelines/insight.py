@@ -319,6 +319,12 @@ def treatment(c: dict, tax: dict, ema: dict | None) -> dict:
         if old:
             said += f" {len(old)} more {'rests' if len(old) == 1 else 'rest'} only on older records, {mostly}. Treat those as a picture of that time, not of today."
         lines.insert(0, (said, sorted({e["source_id"] for k, x in cells.items() if k.startswith("treatment/") for e in x["evidence"]})))
+    studies = {e["record_url"]: e for k, x in cells.items() if k.startswith("treatment/") for e in x["evidence"] if "years" in e}
+    if studies:
+        known = [e for e in studies.values() if e["years"]]
+        late = sum(bool(e["years"][1]) and int(e["record_date"][:4] or 0) - e["years"][1] >= 5 for e in known)
+        text = f"{len(studies)} of the records {'is a published study' if len(studies) == 1 else 'are published studies'}, dated by when they came out. The summaries give the years covered for {len(known) if known else 'none'} of them"
+        lines.append((text + (f", and {late} of those cover{'s' if late == 1 else ''} nothing from the five years before publication" if late else "") + ".", []))
     if ema:
         lines.append((f"Approved, EU-wide: EMA lists {ema['total']:,} centrally authorised medicines, valid in all 30 EU and EEA countries. This says nothing about local availability.", ["ema_medicines"]))
     if us := c.get("fda_approvals"):
@@ -346,9 +352,14 @@ def treatment(c: dict, tax: dict, ema: dict | None) -> dict:
             "note": "What this site holds, not how much patients can get." if items or ema else "A gap in this site, not a finding.", "lines": lines}
 
 
+def stages(tax: dict, item: str) -> list[str]:
+    """The stages a modality can have. An active ingredient has no drug product stage, and a finished medicine no drug substance stage."""
+    return tax["modalities"][item].get("stages", list(tax["modality_axes"]))
+
+
 def certainty(c: dict, tax: dict) -> dict:
     cells = {k: x for k, x in own(c).items() if x["evidence"]}
-    size = len(tax["modalities"]) * len(tax["modality_axes"]) + len(tax["areas"]) * len(tax["treatment_axes"])
+    size = sum(len(stages(tax, m)) for m in tax["modalities"]) + len(tax["areas"]) * len(tax["treatment_axes"])
     if not cells:
         return {"status": "none", "headline": f"Records on 0 of {size} topics", "note": "Nothing on manufacturing or treatment of its own yet.", "lines": [
             (f"None of the {size} manufacturing and treatment entries has a record particular to this country yet.", [])]}

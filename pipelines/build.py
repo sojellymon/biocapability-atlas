@@ -387,6 +387,8 @@ def validate(evidence: list[dict], searched: list[dict], regulatory: list[dict],
                 errors.append(f"{where}: unknown item {r['item']!r}")
             if r["axis"] not in axes[r["dimension"]]:
                 errors.append(f"{where}: unknown axis {r['axis']!r}")
+            elif r["dimension"] == "modality" and r["item"] in tax["modalities"] and r["axis"] not in insight.stages(tax, r["item"]):
+                errors.append(f"{where}: {r['item']!r} has no {r['axis']!r} stage")
     for r in evidence:
         where = row_label("evidence", r)
         if r["evidence_class"] not in tax["shelf_life_months"]:
@@ -405,6 +407,24 @@ def validate(evidence: list[dict], searched: list[dict], regulatory: list[dict],
                 errors.append(f"{row_label(name, r)}: source {r['source_id']!r} is {status or 'not listed'}, not live")
     if errors:
         raise SystemExit("\n".join(errors))
+
+
+PAPER = re.compile(r"^https://(doi\.org|pmc\.ncbi\.nlm\.nih\.gov|pubmed\.ncbi\.nlm\.nih\.gov)/")
+PUBLISHED = re.compile(r"\b(an?|the|this|published|published in) (19|20)\d\d\b", re.I)
+YEAR = re.compile(r"(?<![\d,.])(?:19|20)\d\d(?![\d,]\d)")
+
+
+def study_years(r: dict) -> list[int | None] | None:
+    """The first and last year a study covers, read from its one-sentence summary. None if the summary gives no year.
+
+    The last is None when the summary gives only a start, as in "since 2016". Years that say when the paper came out do not count."""
+    text = PUBLISHED.sub(" ", r["summary"])
+    years = sorted(y for y in map(int, YEAR.findall(text)) if y <= int(r["record_date"][:4] or 9999))
+    if not years:
+        return None
+    first = years[0]
+    started = years[0] == years[-1] and re.search(rf"\b(since|after|from)( \w+)? {first}\b", text, re.I)
+    return [first, None if started else years[-1]]
 
 
 def outline(items: list[dict]) -> dict:
@@ -555,7 +575,8 @@ def build(today: date) -> dict:
             for key, items in sorted(cells[iso3].items()):
                 cell = score(items, (iso3, key) in looked, today, tax["shelf_life_months"])
                 cell["evidence"] = [{k: e[k] for k in ("summary", "source_id", "record_url", "record_date", "evidence_class", "reviewed_on")}
-                                    | {"lapsed": lapsed(e, today, tax["shelf_life_months"])} for e in items]
+                                    | {"lapsed": lapsed(e, today, tax["shelf_life_months"])}
+                                    | ({"years": study_years(e)} if e["dimension"] == "treatment" and PAPER.match(e["record_url"]) else {}) for e in items]
                 if items and all(e["source_id"] in SHARED for e in items):
                     cell["shared"] = True  # says nothing particular to this country, so the table does not count it
                 cell |= outline(items)
