@@ -125,3 +125,38 @@ def analyse(countries: dict, trends: dict | None, trade: dict | None, tax: dict)
         if started:
             out[m] |= {"started": started, "clear": clear(started)}
     return {"headings": HEADINGS, "years": years, "all": (trends or {}).get("world", {}).get("all", []), "items": out}
+
+
+def findings(trends: dict | None, trade: dict | None, countries: dict, tax: dict) -> list[dict]:
+    """Two findings about the world for the opening view, each picked by the fixed rule printed in its basis."""
+    rules, out = tax["profile_rules"], []
+    world, years = (trends or {}).get("world", {}), (trends or {}).get("years", [])
+    least = rules["highlight_modality_starts"]
+    rising = {m: trend(world[m]) for m in tax["modalities"] if years and sum(world.get(m, [])[:3]) >= least and clear(world[m]) and trend(world[m]) > 1}
+    if rising:
+        m = max(rising, key=lambda k: (rising[k], k))
+        first, last = sum(world[m][:3]), sum(world[m][-3:])
+        pairs = {k: c["modality"][m] for k, c in trends["countries"].items() if m in c.get("modality", {}) and k in countries}
+        top = max(pairs, key=lambda k: (pairs[k][1], k))
+        amount, than = change(rising[m])
+        place = the(countries[top]["name"])
+        out.append({
+            "theme": "Modalities", "sources": ["ctgov"], "atlas": False, "link": f"view=modality&modality={m}", "see": "See the analysis",
+            "text": f"{amount[0].upper() + amount[1:]} trials of {low(tax['modalities'][m]['label'])} started from {years[-3]} to {years[-1]} {than} from {years[0]} to {years[2]}. {place[0].upper() + place[1:]} had a site in {pct(pairs[top][1] / last)} of them, against {pct(pairs[top][0] / first)} before.",
+            "basis": f"The largest rise among modalities with at least {least} trial starts from {years[0]} to {years[2]}, and the country with a site in most of the recent trials. Trials are matched by keyword. All drug and biologic trials: {signed(trend(world['all']))}.",
+        })
+    lead = []
+    for g, x in tax["trade_groups"].items():
+        rows = [c["reliance"][g] for c in countries.values() if g in c.get("reliance", {})]
+        if g != "all" and len(rows) >= rules["highlight_importers"]:
+            (seller, n), = Counter(r["supplier"] for r in rows).most_common(1)
+            lead.append((n / len(rows), g, seller, n, len(rows), x["label"]))
+    if trade and lead:
+        _, g, seller, n, of, label = max(lead)
+        name = the(countries[seller]["name"] if seller in countries else trade.get("other_places", {}).get(seller, seller))
+        out.append({
+            "theme": "Supply", "sources": ["baci"], "atlas": False, "link": f"layer=trade/{g}/imports", "see": "Choose a country to see its suppliers",
+            "text": f"{name[0].upper() + name[1:]} is the largest supplier of {low(label)} to {n} of the {of} countries that import them in quantity.",
+            "basis": f"The product group where one country is most often the largest supplier, among groups that at least {rules['highlight_importers']} countries import. Counts countries with at least $1 million of imports in {trade['years'][-1]}. Trade shows goods crossing a border, not where they were made.",
+        })
+    return out

@@ -233,9 +233,9 @@ A first visit shows four findings, one per theme. `insight.highlights` picks eac
 | Theme | Rule |
 |---|---|
 | Research trend | The largest rise and the largest fall in trial starts, among countries with at least 500 starts in the first three years (`highlight_starts`) |
-| Manufacturing | The modality with the most countries that have 10 open trials but no manufacturing evidence here |
+| Modalities | The largest clear rise in trial starts worldwide, among modalities with at least 100 starts in the first three years (`highlight_modality_starts`), and the country with a site in most of the recent ones |
+| Supply | The product group where one country is most often the largest supplier, among groups that at least 100 countries import (`highlight_importers`) |
 | Regulators | How many countries have a regulator on a WHO list |
-| This site | How many countries have data on all four themes |
 
 They describe change, gaps and coverage. None orders countries by capability.
 
