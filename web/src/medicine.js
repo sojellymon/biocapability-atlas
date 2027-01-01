@@ -47,7 +47,7 @@ function eu(atlas, x) {
 }
 
 // Shortages that regulators report. Each list covers its own market, and nothing here bears on where a medicine is made.
-const MARKETS = { fda_shortages: 'United States' };
+const MARKETS = { fda_shortages: 'United States', ema_shortages: 'EU and EEA' };
 function shortages(atlas, m) {
   const lists = (atlas.shortage_lists ?? []).filter((id) => MARKETS[id] && atlas.sources[id]);
   if (!lists.length) return '';
@@ -56,7 +56,7 @@ function shortages(atlas, m) {
   const none = lists.filter((id) => !held.some((x) => x.source_id === id));
   return `<section><h3>Reported shortages</h3>${held.length ? `<div class="scroll"><table><thead><tr><th scope="col">Market</th><th scope="col">Listed as</th><th scope="col">First posted</th><th scope="col">Last updated</th></tr></thead><tbody>${held.map(row).join('')}</tbody></table></div>` : ''}
     ${none.length ? `<p>No current shortage listed for ${none.map((id) => `the ${MARKETS[id]}`).join(' or ')}.</p>` : ''}
-    <p class="muted">Read once a month, so open the list for today’s position. Each list covers its own market, and other countries have their own. Not medical advice.</p>
+    <p class="muted">Read once a month, so open the list for today’s position. Each list covers its own market, and other countries have their own.${lists.includes('ema_shortages') ? ' The European list holds only shortages handled at EU level; each member country also keeps its own.' : ''} Not medical advice.</p>
     <p class="cite">${lists.map((id) => `<a href="${esc(atlas.sources[id].url)}" target="_blank" rel="noopener">${esc(atlas.sources[id].name)}</a>, data as of ${esc(day(atlas.sources[id].data_as_of))}`).join('; ')}</p></section>`;
 }
 

@@ -78,6 +78,9 @@ jobs:
       - id: fda_shortages
         continue-on-error: true
         run: python pipelines/shortages.py fda
+      - id: ema_shortages
+        continue-on-error: true
+        run: python pipelines/shortages.py ema
       - id: bands # after every source: logs which bands moved, and why
         continue-on-error: true
         run: python pipelines/bands.py

@@ -100,6 +100,15 @@ class Shortages(unittest.TestCase):
         medicines.add_shortages(made, [{"source_id": "fda_shortages", "shortages": shortages.fda([self.PACK, self.PACK | {"generic_name": "Streptozocin Powder, For Solution"}])}], NAMES)
         self.assertEqual([(list(made), x["source_id"]) for x in made["Pethidine"]["shortages"]], [(["Pethidine"], "fda_shortages")])
 
+    def test_an_eu_entry_reaches_every_substance_it_names(self):
+        row = {"category": "Human", "medicine_affected": "ADHD medicines", "supply_shortage_status": "Shortage ongoing", "international_non_proprietary_name_inn_or_common_name": "atomoxetine;methylphenidate",
+               "first_published_date": "18/12/2023", "last_updated_date": "", "shortage_url": "https://x"}
+        got = shortages.ema([row, row | {"supply_shortage_status": "Shortage resolved"}])
+        self.assertEqual([(x["since"], x["updated"]) for x in got], [("2023-12-18", "2023-12-18")])
+        made = {"Atomoxetine": {}, "Methylphenidate": {}, "Heparin": {}}
+        medicines.add_shortages(made, [{"source_id": "ema_shortages", "shortages": got}], NAMES)
+        self.assertEqual([k for k, m in made.items() if m], ["Atomoxetine", "Methylphenidate"])
+
 
 if __name__ == "__main__":
     unittest.main()

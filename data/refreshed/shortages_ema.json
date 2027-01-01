@@ -1,0 +1,247 @@
+{
+ "countries": {
+  "EU": {
+   "read": 87
+  }
+ },
+ "data_as_of": "2027-01-01",
+ "retrieved_at": "2027-01-01T11:25:53Z",
+ "shortages": [
+  {
+   "name": "ADHD medicines",
+   "since": "2023-12-18",
+   "substances": [
+    "atomoxetine",
+    "methylphenidate",
+    "lisdexamfetamine"
+   ],
+   "updated": "2025-11-20",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/adhd-medicines"
+  },
+  {
+   "name": "Azactam",
+   "since": "2026-07-10",
+   "substances": [
+    "aztreonam"
+   ],
+   "updated": "2026-07-10",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/azactam"
+  },
+  {
+   "name": "Beriglobin",
+   "since": "2025-11-11",
+   "substances": [
+    "human normal immunoglobulin"
+   ],
+   "updated": "2025-11-11",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/beriglobin"
+  },
+  {
+   "name": "Brevibloc",
+   "since": "2026-09-02",
+   "substances": [
+    "esmolol"
+   ],
+   "updated": "2026-09-02",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/brevibloc"
+  },
+  {
+   "name": "Bronchitol",
+   "since": "2025-11-14",
+   "substances": [
+    "mannitol"
+   ],
+   "updated": "2025-11-14",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/bronchitol"
+  },
+  {
+   "name": "Creon",
+   "since": "2024-04-29",
+   "substances": [
+    "pancreas powder",
+    "pancrelipase"
+   ],
+   "updated": "2026-04-14",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/creon"
+  },
+  {
+   "name": "Cyclophosphamide",
+   "since": "2026-02-24",
+   "substances": [
+    "cyclophosphamide"
+   ],
+   "updated": "2026-03-03",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/cyclophosphamide"
+  },
+  {
+   "name": "Eldisine",
+   "since": "2024-02-23",
+   "substances": [
+    "vindesine"
+   ],
+   "updated": "2025-11-03",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/eldisine"
+  },
+  {
+   "name": "Eli Lilly insulin (various forms)",
+   "since": "2026-03-23",
+   "substances": [],
+   "updated": "2026-03-23",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/eli-lilly-insulin-various-forms"
+  },
+  {
+   "name": "Emend",
+   "since": "2026-11-06",
+   "substances": [
+    "aprepitant"
+   ],
+   "updated": "2026-11-06",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/emend-0"
+  },
+  {
+   "name": "Eskazole / Zentel",
+   "since": "2026-09-09",
+   "substances": [
+    "albendazole"
+   ],
+   "updated": "2026-09-09",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/eskazole-zentel"
+  },
+  {
+   "name": "Fiasp PumpCart (insulin aspart)",
+   "since": "2025-05-12",
+   "substances": [
+    "insulin aspart"
+   ],
+   "updated": "2025-12-18",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/fiasp-pumpcart-insulin-aspart"
+  },
+  {
+   "name": "Fludarabine",
+   "since": "2024-03-11",
+   "substances": [
+    "fludarabine"
+   ],
+   "updated": "2026-01-22",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/fludarabine"
+  },
+  {
+   "name": "Human normal immunoglobulins",
+   "since": "2024-06-03",
+   "substances": [
+    "human normal immunoglobulins"
+   ],
+   "updated": "2026-09-22",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/human-normal-immunoglobulins"
+  },
+  {
+   "name": "Ifosfamide",
+   "since": "2026-02-13",
+   "substances": [
+    "ifosfamide"
+   ],
+   "updated": "2026-03-03",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/ifosfamide"
+  },
+  {
+   "name": "Insulin lispro Sanofi",
+   "since": "2025-12-08",
+   "substances": [
+    "insulin lispro"
+   ],
+   "updated": "2025-12-08",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/insulin-lispro-sanofi"
+  },
+  {
+   "name": "Insuman Rapid, Basal and Comb 25 (insulin human)",
+   "since": "2023-01-24",
+   "substances": [
+    "insulin human"
+   ],
+   "updated": "2023-07-19",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/insuman-rapid-basal-comb-25-insulin-human"
+  },
+  {
+   "name": "Lenzetto",
+   "since": "2026-11-20",
+   "substances": [
+    "estradiol"
+   ],
+   "updated": "2026-12-16",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/lenzetto"
+  },
+  {
+   "name": "NovoRapid PumpCart (insulin aspart)",
+   "since": "2025-05-12",
+   "substances": [
+    "insulin aspart"
+   ],
+   "updated": "2025-12-18",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/novorapid-pumpcart-insulin-aspart"
+  },
+  {
+   "name": "Paliperidone palmitate",
+   "since": "2026-08-27",
+   "substances": [
+    "paliperidone palmitate"
+   ],
+   "updated": "2026-08-27",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/paliperidone-palmitate"
+  },
+  {
+   "name": "Quetiapine",
+   "since": "2025-03-11",
+   "substances": [
+    "quetiapine"
+   ],
+   "updated": "2026-05-04",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/quetiapine"
+  },
+  {
+   "name": "Risperidone",
+   "since": "2025-11-19",
+   "substances": [
+    "risperidone"
+   ],
+   "updated": "2025-11-19",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/risperidone"
+  },
+  {
+   "name": "Tegsedi",
+   "since": "2026-07-03",
+   "substances": [
+    "inotersen"
+   ],
+   "updated": "2026-11-12",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/tegsedi"
+  },
+  {
+   "name": "Victoza",
+   "since": "2023-08-03",
+   "substances": [
+    "liraglutide"
+   ],
+   "updated": "2025-09-05",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/victoza"
+  },
+  {
+   "name": "Visudyne",
+   "since": "2021-11-08",
+   "substances": [
+    "verteporfin"
+   ],
+   "updated": "2026-09-04",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/visudyne"
+  },
+  {
+   "name": "Zypadhera",
+   "since": "2024-07-09",
+   "substances": [
+    "olanzapine"
+   ],
+   "updated": "2025-08-27",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/zypadhera"
+  }
+ ],
+ "source_id": "ema_shortages"
+}
