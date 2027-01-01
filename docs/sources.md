@@ -38,7 +38,8 @@
 | MHRA lists of marketing authorisations granted (UK) | That a UK national licence was granted since 2014; the area is inferred from the ingredient | Whether the licence still stands, older or EU-wide licences, combinations, availability or manufacturing |
 | HIRA medicine standard codes (South Korea) | Medicines with a current approval in South Korea, by area read from the ATC code | That sales are not suspended, availability, insurance cover or manufacturing |
 | PMDA list of approved products (Japan) | New medicines and new uses approved since April 2004, by area read from the use the list states | Whether the approval still stands, generics, older approvals, availability or manufacturing |
-| National approvals lists (Health Canada, Singapore's HSA, INVIMA in Colombia, Anvisa in Brazil) | Medicines approved in that country, by area read from the ATC code, or from the drug class for Brazil | Availability, supply or manufacturing; every use a medicine is approved for |
+| Ukraine's State Register of Medicines | Where the medicines sold in Ukraine are made, local or imported, when it states the production step | Scale, current output, makers that do not supply Ukraine, or who makes a biologic's active substance |
+| National approvals lists (Health Canada, Singapore's HSA, INVIMA in Colombia, Anvisa in Brazil, Ukraine's Ministry of Health) | Medicines approved in that country, by area read from the ATC code, or from the drug class for Brazil | Availability, supply or manufacturing; every use a medicine is approved for |
 | EFPIA W.A.I.T. | Availability of new medicines in Europe | Anything outside Europe |
 | Medicines regulators' review reports (Japan's PMDA) | Where an approved product is made, when the report says so | Scale or current output |
 | Company websites and trade press | That a company says it makes that type of product in the country | Independent confirmation |

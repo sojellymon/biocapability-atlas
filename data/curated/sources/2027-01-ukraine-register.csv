@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+ukraine_register,"Ukraine: State Register of Medicines (Ministry of Health, CC BY)",https://data.gov.ua/dataset/reestr_likarskyh_zasobiv_moz,quarterly,monthly automated,live,"CC BY on Ukraine's open data portal: any use, with credit to the Ministry of Health of Ukraine. Never publish addresses",

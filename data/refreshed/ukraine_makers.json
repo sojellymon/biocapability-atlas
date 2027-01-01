@@ -1,0 +1,1863 @@
+{
+ "countries": {
+  "ARG": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "erythropoietin",
+     "interferon alfa-2b"
+    ],
+    "medicines": 2,
+    "stated": false
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "flecainide",
+     "rasagiline",
+     "sildenafil"
+    ],
+    "medicines": 6,
+    "stated": true
+   }
+  },
+  "ARM": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "glycine",
+     "tetracycline",
+     "carbocisteine"
+    ],
+    "medicines": 5,
+    "stated": false
+   }
+  },
+  "AUS": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "albumin",
+     "caffeine",
+     "ropivacaine"
+    ],
+    "medicines": 3,
+    "stated": true
+   },
+   "plasma/commercial_dp": {
+    "examples": [
+     "albumin"
+    ],
+    "medicines": 1,
+    "stated": true
+   }
+  },
+  "AUT": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "albumin",
+     "urapidil",
+     "cisplatin"
+    ],
+    "medicines": 36,
+    "stated": true
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "adalimumab",
+     "basiliximab"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "oligo/commercial_dp": {
+    "examples": [
+     "inclisiran"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "octreotide"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "plasma/commercial_dp": {
+    "examples": [
+     "albumin",
+     "coagulation factor ix",
+     "coagulation factor viii"
+    ],
+    "medicines": 8,
+    "stated": true
+   },
+   "protein_micro/commercial_dp": {
+    "examples": [
+     "filgrastim",
+     "somatropin"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "ichthammol",
+     "amoxicillin",
+     "naphazoline"
+    ],
+    "medicines": 6,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "lactulose",
+     "naftifine",
+     "cefpodoxime"
+    ],
+    "medicines": 6,
+    "stated": true
+   }
+  },
+  "BEL": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "melphalan",
+     "rituximab",
+     "adalimumab"
+    ],
+    "medicines": 19,
+    "stated": true
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "rituximab",
+     "adalimumab",
+     "trastuzumab"
+    ],
+    "medicines": 3,
+    "stated": true
+   },
+   "plasma/commercial_dp": {
+    "examples": [
+     "immunoglobulins, normal human, for intravascular adm."
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "protein_micro/commercial_dp": {
+    "examples": [
+     "somatropin"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "estradiol",
+     "piracetam",
+     "lacosamide"
+    ],
+    "medicines": 11,
+    "stated": true
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "hepatitis b, purified antigen",
+     "hepatitis vaccines, combinations",
+     "encephalitis, tick borne, inactivated, whole virus"
+    ],
+    "medicines": 6,
+    "stated": true
+   }
+  },
+  "BGR": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "meldonium",
+     "ipidacrine"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "ambroxol",
+     "ketotifen",
+     "nebivolol"
+    ],
+    "medicines": 15,
+    "stated": true
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "tetanus toxoid",
+     "tuberculosis, live attenuated",
+     "tetanus toxoid, combinations with diphtheria toxoid"
+    ],
+    "medicines": 3,
+    "stated": false
+   }
+  },
+  "BIH": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "clemastine",
+     "azithromycin"
+    ],
+    "medicines": 2,
+    "stated": true
+   }
+  },
+  "BRA": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "insulin aspart",
+     "insulin (human)",
+     "insulin detemir"
+    ],
+    "medicines": 4,
+    "stated": true
+   },
+   "protein_micro/commercial_dp": {
+    "examples": [
+     "insulin aspart",
+     "insulin (human)",
+     "insulin detemir"
+    ],
+    "medicines": 3,
+    "stated": true
+   }
+  },
+  "CAN": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "busulfan",
+     "paclitaxel",
+     "liraglutide"
+    ],
+    "medicines": 4,
+    "stated": false
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "liraglutide"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "bosentan",
+     "dasatinib",
+     "tretinoin"
+    ],
+    "medicines": 20,
+    "stated": true
+   }
+  },
+  "CHE": {
+   "adc/commercial_dp": {
+    "examples": [
+     "polatuzumab vedotin",
+     "trastuzumab emtansine"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "albumin",
+     "faricimab",
+     "golimumab"
+    ],
+    "medicines": 30,
+    "stated": true
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "faricimab",
+     "golimumab",
+     "rituximab"
+    ],
+    "medicines": 13,
+    "stated": true
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "octreotide"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "plasma/commercial_dp": {
+    "examples": [
+     "albumin",
+     "coagulation factor viii",
+     "anti-d (rh) immunoglobulin"
+    ],
+    "medicines": 4,
+    "stated": true
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "lutein",
+     "ambroxol",
+     "propofol"
+    ],
+    "medicines": 20,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "ambroxol",
+     "imatinib",
+     "alpelisib"
+    ],
+    "medicines": 39,
+    "stated": true
+   }
+  },
+  "CHL": {
+   "peptide/commercial_dp": {
+    "examples": [
+     "glatiramer acetate"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "erlotinib",
+     "cinacalcet",
+     "everolimus"
+    ],
+    "medicines": 8,
+    "stated": true
+   }
+  },
+  "CHN": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "cefazolin",
+     "meropenem",
+     "cefotaxime"
+    ],
+    "medicines": 12,
+    "stated": true
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "trastuzumab"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "protein_micro/commercial_dp": {
+    "examples": [
+     "insulin aspart",
+     "insulin (human)"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "esmolol",
+     "fasudil",
+     "glucose"
+    ],
+    "medicines": 253,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "losartan",
+     "valsartan",
+     "gliclazide"
+    ],
+    "medicines": 8,
+    "stated": true
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "influenza, inactivated, split virus or surface antigen"
+    ],
+    "medicines": 1,
+    "stated": true
+   }
+  },
+  "CYP": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "cefepime",
+     "cefuroxime",
+     "ceftriaxone"
+    ],
+    "medicines": 5,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "itopride",
+     "ramipril",
+     "betaxolol"
+    ],
+    "medicines": 20,
+    "stated": true
+   }
+  },
+  "CZE": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "bortezomib",
+     "epirubicin",
+     "pemetrexed"
+    ],
+    "medicines": 8,
+    "stated": true
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "iohexol",
+     "nystatin",
+     "warfarin"
+    ],
+    "medicines": 22,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "itopride",
+     "losartan",
+     "metformin"
+    ],
+    "medicines": 13,
+    "stated": true
+   }
+  },
+  "DEU": {
+   "adc/commercial_dp": {
+    "examples": [
+     "enfortumab vedotin",
+     "trastuzumab deruxtecan"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "albumin",
+     "atosiban",
+     "propofol"
+    ],
+    "medicines": 102,
+    "stated": true
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "cetuximab",
+     "rituximab",
+     "adalimumab"
+    ],
+    "medicines": 17,
+    "stated": true
+   },
+   "oligo/commercial_dp": {
+    "examples": [
+     "nusinersen"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "ganirelix",
+     "cetrorelix",
+     "octreotide"
+    ],
+    "medicines": 3,
+    "stated": true
+   },
+   "plasma/commercial_dp": {
+    "examples": [
+     "albumin",
+     "coagulation factor ix",
+     "coagulation factor viii"
+    ],
+    "medicines": 4,
+    "stated": true
+   },
+   "protein_micro/commercial_dp": {
+    "examples": [
+     "filgrastim",
+     "somatropin"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "valine",
+     "alanine",
+     "glycine"
+    ],
+    "medicines": 68,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "biotin",
+     "cineole",
+     "estriol"
+    ],
+    "medicines": 158,
+    "stated": true
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "hepatitis b, purified antigen",
+     "hepatitis vaccines, combinations",
+     "measles, combinations with mumps and rubella, live attenuated"
+    ],
+    "medicines": 3,
+    "stated": true
+   }
+  },
+  "DNK": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "colistin",
+     "flupentixol",
+     "liraglutide"
+    ],
+    "medicines": 12,
+    "stated": true
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "liraglutide",
+     "semaglutide",
+     "insulin degludec and liraglutide"
+    ],
+    "medicines": 3,
+    "stated": true
+   },
+   "protein_micro/commercial_dp": {
+    "examples": [
+     "insulin aspart",
+     "insulin (human)",
+     "insulin detemir"
+    ],
+    "medicines": 5,
+    "stated": true
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "dextran",
+     "pramipexole",
+     "benzalkonium"
+    ],
+    "medicines": 5,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "citalopram",
+     "sertindole",
+     "flupentixol"
+    ],
+    "medicines": 8,
+    "stated": true
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "tuberculosis, live attenuated"
+    ],
+    "medicines": 1,
+    "stated": false
+   }
+  },
+  "ESP": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "colistin",
+     "bemiparin",
+     "iopromide"
+    ],
+    "medicines": 14,
+    "stated": true
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "glatiramer acetate"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "plasma/commercial_dp": {
+    "examples": [
+     "coagulation factor ix",
+     "coagulation factor viii"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "lysine",
+     "silver",
+     "tebain"
+    ],
+    "medicines": 75,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "13c-urea",
+     "ataluren",
+     "ebastine"
+    ],
+    "medicines": 80,
+    "stated": true
+   }
+  },
+  "EST": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "latanoprost",
+     "benzyl benzoate",
+     "silver sulfadiazine"
+    ],
+    "medicines": 3,
+    "stated": false
+   }
+  },
+  "FIN": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "levosimendan",
+     "dexmedetomidine"
+    ],
+    "medicines": 2,
+    "stated": false
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "flutamide",
+     "tetryzoline",
+     "dexmedetomidine"
+    ],
+    "medicines": 4,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "timolol",
+     "estradiol",
+     "tafluprost"
+    ],
+    "medicines": 13,
+    "stated": true
+   }
+  },
+  "FRA": {
+   "adc/commercial_dp": {
+    "examples": [
+     "brentuximab vedotin"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "albumin",
+     "nefopam",
+     "urapidil"
+    ],
+    "medicines": 43,
+    "stated": true
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "omalizumab",
+     "ramucirumab",
+     "trastuzumab"
+    ],
+    "medicines": 3,
+    "stated": true
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "cetrorelix",
+     "octreotide"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "plasma/commercial_dp": {
+    "examples": [
+     "albumin",
+     "coagulation factor ix",
+     "coagulation factor viii"
+    ],
+    "medicines": 5,
+    "stated": true
+   },
+   "protein_micro/commercial_dp": {
+    "examples": [
+     "insulin aspart",
+     "insulin lispro",
+     "insulin (human)"
+    ],
+    "medicines": 6,
+    "stated": true
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "biotin",
+     "lysine",
+     "codeine"
+    ],
+    "medicines": 32,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "oxeladin",
+     "pyrantel",
+     "estradiol"
+    ],
+    "medicines": 37,
+    "stated": true
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "yellow fever, live attenuated",
+     "typhoid, purified polysaccharide antigen",
+     "diphtheria-pertussis-poliomyelitis-tetanus"
+    ],
+    "medicines": 10,
+    "stated": true
+   }
+  },
+  "GBR": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "melphalan",
+     "cabotegravir",
+     "desmopressin"
+    ],
+    "medicines": 6,
+    "stated": true
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "glatiramer acetate"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "fentanyl",
+     "naloxone",
+     "sufentanil"
+    ],
+    "medicines": 7,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "aciclovir",
+     "ibuprofen",
+     "lapatinib"
+    ],
+    "medicines": 17,
+    "stated": true
+   }
+  },
+  "GEO": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "cefepime",
+     "meropenem",
+     "vancomycin"
+    ],
+    "medicines": 5,
+    "stated": false
+   }
+  },
+  "GRC": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "meropenem",
+     "omeprazole",
+     "caspofungin"
+    ],
+    "medicines": 11,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "linezolid",
+     "meloxicam",
+     "silodosin"
+    ],
+    "medicines": 33,
+    "stated": true
+   }
+  },
+  "HRV": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "filgrastim",
+     "zoledronic acid"
+    ],
+    "medicines": 2,
+    "stated": false
+   },
+   "protein_micro/commercial_dp": {
+    "examples": [
+     "filgrastim"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "azithromycin",
+     "zolmitriptan"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "imatinib",
+     "erlotinib",
+     "prasugrel"
+    ],
+    "medicines": 7,
+    "stated": true
+   }
+  },
+  "HUN": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "ganirelix",
+     "follitropin alfa"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "ganirelix"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "levodopa",
+     "atracurium",
+     "alprostadil"
+    ],
+    "medicines": 5,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "ramipril",
+     "amiodarone",
+     "carvedilol"
+    ],
+    "medicines": 13,
+    "stated": true
+   }
+  },
+  "IDN": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "dobutamine",
+     "fosfomycin",
+     "ondansetron"
+    ],
+    "medicines": 7,
+    "stated": false
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "tetanus toxoid"
+    ],
+    "medicines": 1,
+    "stated": false
+   }
+  },
+  "IND": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "busulfan",
+     "cisplatin",
+     "docetaxel"
+    ],
+    "medicines": 28,
+    "stated": true
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "trastuzumab"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "oxytocin",
+     "cetrorelix"
+    ],
+    "medicines": 2,
+    "stated": false
+   },
+   "protein_micro/commercial_dp": {
+    "examples": [
+     "filgrastim",
+     "pegfilgrastim"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "mesna",
+     "menthol",
+     "timolol"
+    ],
+    "medicines": 286,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "ambroxol",
+     "bosentan",
+     "imatinib"
+    ],
+    "medicines": 66,
+    "stated": true
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "tuberculosis, live attenuated",
+     "rabies, inactivated, whole virus",
+     "tetanus toxoid, combinations with diphtheria toxoid"
+    ],
+    "medicines": 3,
+    "stated": true
+   }
+  },
+  "IRL": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "letermovir",
+     "imiglucerase",
+     "pembrolizumab"
+    ],
+    "medicines": 9,
+    "stated": true
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "pembrolizumab"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "apixaban",
+     "ixazomib",
+     "modafinil"
+    ],
+    "medicines": 39,
+    "stated": true
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "papillomavirus (human types 6, 11, 16, 18, 31, 33, 45, 52, 58)"
+    ],
+    "medicines": 1,
+    "stated": true
+   }
+  },
+  "IRN": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "cefepime",
+     "meropenem",
+     "cefotaxime"
+    ],
+    "medicines": 5,
+    "stated": false
+   }
+  },
+  "ISR": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "filgrastim",
+     "glatiramer acetate"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "glatiramer acetate"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "plasma/commercial_dp": {
+    "examples": [
+     "rabies immunoglobulin"
+    ],
+    "medicines": 1,
+    "stated": false
+   },
+   "protein_micro/commercial_dp": {
+    "examples": [
+     "filgrastim"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "apixaban",
+     "gemcitabine"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "letrozole",
+     "metformin",
+     "nicorandil"
+    ],
+    "medicines": 6,
+    "stated": true
+   }
+  },
+  "ITA": {
+   "adc/commercial_dp": {
+    "examples": [
+     "brentuximab vedotin",
+     "polatuzumab vedotin"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "caffeine",
+     "colistin",
+     "propofol"
+    ],
+    "medicines": 48,
+    "stated": true
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "infliximab",
+     "ranibizumab",
+     "trastuzumab"
+    ],
+    "medicines": 4,
+    "stated": true
+   },
+   "oligo/commercial_dp": {
+    "examples": [
+     "inclisiran",
+     "nusinersen"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "plasma/commercial_dp": {
+    "examples": [
+     "albumin",
+     "coagulation factor ix",
+     "tetanus immunoglobulin"
+    ],
+    "medicines": 6,
+    "stated": false
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "sotalol",
+     "ambroxol",
+     "amikacin"
+    ],
+    "medicines": 112,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "glycerol",
+     "orlistat",
+     "bilastine"
+    ],
+    "medicines": 53,
+    "stated": true
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "papillomavirus (human types 6, 11, 16, 18)",
+     "measles, combinations with mumps and rubella, live attenuated",
+     "measles, combinations with mumps, rubella and varicella, live attenuated"
+    ],
+    "medicines": 3,
+    "stated": true
+   }
+  },
+  "JOR": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "cefixime",
+     "cefuroxime",
+     "lisinopril"
+    ],
+    "medicines": 8,
+    "stated": false
+   }
+  },
+  "JPN": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "meropenem",
+     "emicizumab",
+     "tocilizumab"
+    ],
+    "medicines": 4,
+    "stated": true
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "emicizumab",
+     "tocilizumab",
+     "vedolizumab"
+    ],
+    "medicines": 3,
+    "stated": true
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "lysine",
+     "valine",
+     "alanine"
+    ],
+    "medicines": 24,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "delamanid",
+     "diclofenac",
+     "tacrolimus"
+    ],
+    "medicines": 10,
+    "stated": true
+   }
+  },
+  "KOR": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "docetaxel",
+     "rituximab",
+     "adalimumab"
+    ],
+    "medicines": 10,
+    "stated": true
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "rituximab",
+     "adalimumab",
+     "emicizumab"
+    ],
+    "medicines": 6,
+    "stated": true
+   },
+   "protein_micro/commercial_dp": {
+    "examples": [
+     "somatropin"
+    ],
+    "medicines": 1,
+    "stated": false
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "erlotinib",
+     "gefitinib",
+     "voglibose"
+    ],
+    "medicines": 12,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "udenafil",
+     "aceclofenac",
+     "latanoprost"
+    ],
+    "medicines": 3,
+    "stated": false
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "influenza, purified antigen",
+     "hepatitis b, purified antigen",
+     "influenza, inactivated, split virus or surface antigen"
+    ],
+    "medicines": 3,
+    "stated": false
+   }
+  },
+  "LVA": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "atosiban",
+     "bortezomib",
+     "carbetocin"
+    ],
+    "medicines": 8,
+    "stated": false
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "demoxytocin"
+    ],
+    "medicines": 1,
+    "stated": false
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "fentanyl",
+     "thiopental",
+     "phenindione"
+    ],
+    "medicines": 5,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "tegafur",
+     "diazepam",
+     "imatinib"
+    ],
+    "medicines": 26,
+    "stated": false
+   }
+  },
+  "MDA": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "ethanol",
+     "metronidazole",
+     "povidone-iodine"
+    ],
+    "medicines": 3,
+    "stated": false
+   }
+  },
+  "MEX": {
+   "sm_api/commercial_ds": {
+    "examples": [
+     "metformin",
+     "budesonide",
+     "fosfomycin"
+    ],
+    "medicines": 12,
+    "stated": true
+   }
+  },
+  "MKD": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "cefixime",
+     "losartan",
+     "cefalexin"
+    ],
+    "medicines": 20,
+    "stated": false
+   }
+  },
+  "MLT": {
+   "sm_api/commercial_ds": {
+    "examples": [
+     "pramipexole",
+     "saxagliptin",
+     "terbinafine"
+    ],
+    "medicines": 3,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "edoxaban",
+     "ramipril",
+     "nebivolol"
+    ],
+    "medicines": 11,
+    "stated": true
+   }
+  },
+  "MYS": {
+   "sm_api/commercial_ds": {
+    "examples": [
+     "prednisolone",
+     "betamethasone",
+     "dexamethasone"
+    ],
+    "medicines": 5,
+    "stated": true
+   }
+  },
+  "NLD": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "cisplatin",
+     "octreotide",
+     "carboplatin"
+    ],
+    "medicines": 9,
+    "stated": true
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "octreotide"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "zinc oxide",
+     "paricalcitol",
+     "sulfacetamide"
+    ],
+    "medicines": 7,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "ibuprofen",
+     "trazodone",
+     "amoxicillin"
+    ],
+    "medicines": 7,
+    "stated": true
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "influenza, inactivated, split virus or surface antigen"
+    ],
+    "medicines": 1,
+    "stated": true
+   }
+  },
+  "NOR": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "linezolid",
+     "gadoteric acid"
+    ],
+    "medicines": 2,
+    "stated": false
+   }
+  },
+  "OMN": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "pregabalin",
+     "dabigatran etexilate"
+    ],
+    "medicines": 2,
+    "stated": true
+   }
+  },
+  "POL": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "ceftazidime",
+     "ceftriaxone",
+     "insulin (human)"
+    ],
+    "medicines": 4,
+    "stated": true
+   },
+   "protein_micro/commercial_dp": {
+    "examples": [
+     "insulin (human)"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "radio/commercial_dp": {
+    "examples": [
+     "sodium iodide (131i)",
+     "technetium (99mtc) sestamibi",
+     "technetium (99mtc) medronic acid"
+    ],
+    "medicines": 6,
+    "stated": false
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "nefopam",
+     "piracetam",
+     "carvedilol"
+    ],
+    "medicines": 11,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "imatinib",
+     "pyrantel",
+     "ramipril"
+    ],
+    "medicines": 53,
+    "stated": true
+   }
+  },
+  "PRI": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "celecoxib",
+     "amlodipine",
+     "rosuvastatin"
+    ],
+    "medicines": 3,
+    "stated": true
+   }
+  },
+  "PRT": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "esomeprazole",
+     "pantoprazole"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "mometasone",
+     "fluticasone"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "glycerol",
+     "doravirine",
+     "rasagiline"
+    ],
+    "medicines": 13,
+    "stated": true
+   }
+  },
+  "ROU": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "linezolid",
+     "meloxicam",
+     "lornoxicam"
+    ],
+    "medicines": 17,
+    "stated": true
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "octreotide"
+    ],
+    "medicines": 1,
+    "stated": false
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "nystatin",
+     "polystyrene sulfonate"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "cineole",
+     "lapatinib",
+     "silicones"
+    ],
+    "medicines": 14,
+    "stated": true
+   }
+  },
+  "SGP": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "ribociclib",
+     "raltegravir",
+     "metformin and sitagliptin"
+    ],
+    "medicines": 3,
+    "stated": true
+   }
+  },
+  "SRB": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "diclofenac",
+     "methylergometrine"
+    ],
+    "medicines": 2,
+    "stated": false
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "bupropion",
+     "azithromycin",
+     "ketoconazole"
+    ],
+    "medicines": 8,
+    "stated": true
+   }
+  },
+  "SVK": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "diazepam",
+     "fentanyl",
+     "morphine"
+    ],
+    "medicines": 19,
+    "stated": true
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "nalbuphine",
+     "polymyxin b",
+     "pentoxifylline"
+    ],
+    "medicines": 4,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "itopride",
+     "losartan",
+     "bilastine"
+    ],
+    "medicines": 7,
+    "stated": true
+   }
+  },
+  "SVN": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "rituximab",
+     "diclofenac",
+     "ketoprofen"
+    ],
+    "medicines": 7,
+    "stated": true
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "rituximab"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "losartan",
+     "naproxen",
+     "ramipril"
+    ],
+    "medicines": 77,
+    "stated": true
+   }
+  },
+  "SWE": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "albumin",
+     "durvalumab",
+     "esomeprazole"
+    ],
+    "medicines": 9,
+    "stated": true
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "durvalumab"
+    ],
+    "medicines": 1,
+    "stated": true
+   },
+   "plasma/commercial_dp": {
+    "examples": [
+     "albumin",
+     "coagulation factor viii",
+     "anti-d (rh) immunoglobulin"
+    ],
+    "medicines": 5,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "nicotine",
+     "olaparib",
+     "budesonide"
+    ],
+    "medicines": 11,
+    "stated": true
+   }
+  },
+  "THA": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "ibuprofen",
+     "flurbiprofen",
+     "isotretinoin"
+    ],
+    "medicines": 5,
+    "stated": false
+   }
+  },
+  "TUR": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "docetaxel",
+     "dobutamine",
+     "caspofungin"
+    ],
+    "medicines": 7,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "apixaban",
+     "losartan",
+     "nebivolol"
+    ],
+    "medicines": 15,
+    "stated": true
+   }
+  },
+  "TWN": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "icatibant",
+     "meropenem",
+     "azacitidine"
+    ],
+    "medicines": 5,
+    "stated": false
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "icatibant"
+    ],
+    "medicines": 1,
+    "stated": false
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "articaine",
+     "lapatinib",
+     "lidocaine"
+    ],
+    "medicines": 8,
+    "stated": true
+   }
+  },
+  "UKR": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "albumin",
+     "digoxin",
+     "iohexol"
+    ],
+    "medicines": 77,
+    "stated": true
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "oxytocin",
+     "octreotide",
+     "vasopressin"
+    ],
+    "medicines": 3,
+    "stated": false
+   },
+   "plasma/commercial_dp": {
+    "examples": [
+     "albumin",
+     "anti-d (rh) immunoglobulin",
+     "immunoglobulins, normal human, for intravascular adm."
+    ],
+    "medicines": 4,
+    "stated": true
+   },
+   "protein_micro/commercial_dp": {
+    "examples": [
+     "filgrastim",
+     "insulin (human)",
+     "insulin glargine"
+    ],
+    "medicines": 3,
+    "stated": false
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "antral",
+     "levana",
+     "lysine"
+    ],
+    "medicines": 86,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "iodine",
+     "oxolin",
+     "ethanol"
+    ],
+    "medicines": 177,
+    "stated": true
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "tetanus toxoid",
+     "diphtheria toxoid",
+     "tetanus toxoid, combinations with diphtheria toxoid"
+    ],
+    "medicines": 4,
+    "stated": false
+   }
+  },
+  "USA": {
+   "adc/commercial_dp": {
+    "examples": [
+     "gemtuzumab ozogamicin",
+     "inotuzumab ozogamicin"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "albumin",
+     "denosumab",
+     "golimumab"
+    ],
+    "medicines": 41,
+    "stated": true
+   },
+   "mab_mamm/commercial_dp": {
+    "examples": [
+     "denosumab",
+     "golimumab",
+     "rituximab"
+    ],
+    "medicines": 13,
+    "stated": true
+   },
+   "peptide/commercial_dp": {
+    "examples": [
+     "liraglutide",
+     "insulin degludec and liraglutide"
+    ],
+    "medicines": 2,
+    "stated": true
+   },
+   "plasma/commercial_dp": {
+    "examples": [
+     "albumin",
+     "coagulation factor ix",
+     "coagulation factor viii"
+    ],
+    "medicines": 3,
+    "stated": true
+   },
+   "sm_api/commercial_ds": {
+    "examples": [
+     "fentanyl",
+     "ibuprofen",
+     "nalbuphine"
+    ],
+    "medicines": 8,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "apixaban",
+     "ataluren",
+     "loxapine"
+    ],
+    "medicines": 32,
+    "stated": true
+   },
+   "vaccine/commercial_dp": {
+    "examples": [
+     "varicella, live attenuated",
+     "rota virus, pentavalent, live, reassorted",
+     "papillomavirus (human types 6, 11, 16, 18)"
+    ],
+    "medicines": 6,
+    "stated": true
+   },
+   "vector/commercial_dp": {
+    "examples": [
+     "onasemnogene abeparvovec"
+    ],
+    "medicines": 1,
+    "stated": true
+   }
+  },
+  "VNM": {
+   "fillfinish/commercial_dp": {
+    "examples": [
+     "cefuroxime",
+     "ceftriaxone",
+     "cefoperazone"
+    ],
+    "medicines": 4,
+    "stated": true
+   },
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "betaxolol",
+     "ibuprofen",
+     "irbesartan"
+    ],
+    "medicines": 5,
+    "stated": true
+   }
+  },
+  "ZAF": {
+   "sm_dp/commercial_dp": {
+    "examples": [
+     "azathioprine",
+     "mercaptopurine"
+    ],
+    "medicines": 2,
+    "stated": true
+   }
+  }
+ },
+ "data_as_of": "2026-01-21",
+ "retrieved_at": "2027-01-01T12:10:28Z",
+ "source_id": "ukraine_register"
+}

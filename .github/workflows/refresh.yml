@@ -45,6 +45,9 @@ jobs:
       - id: anvisa_gmp
         continue-on-error: true
         run: python pipelines/anvisa_gmp.py
+      - id: ukraine
+        continue-on-error: true
+        run: python pipelines/ukraine.py
       - id: who_ncd
         continue-on-error: true
         run: python pipelines/who_ncd.py

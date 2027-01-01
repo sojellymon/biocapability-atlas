@@ -31,6 +31,7 @@ import oecd
 import overview
 import reasons
 import recognition
+import ukraine
 import who_deaths
 import who_stats
 from common import REFRESHED, ROOT, now, rows, taxonomy
@@ -99,6 +100,9 @@ def scans() -> dict[str, list[str]]:
         out[f"modality/{key}"].append("who_pq")
     for key in ("sm_api/commercial_ds", "sm_dp/commercial_dp", "fillfinish/commercial_dp", "radio/commercial_dp"):
         out[f"modality/{key}"].append("anvisa_gmp")
+    for item in (*fda_labels.NAMES, "plasma", "vaccine", "mrna", "radio", "sm_dp", "fillfinish"):
+        out[f"modality/{item}/commercial_dp"].append("ukraine_register")
+    out["modality/sm_api/commercial_ds"].append("ukraine_register")
     return dict(sorted(out.items()))
 
 
@@ -343,6 +347,25 @@ def anvisa_evidence(snap: dict, today: date) -> list[dict]:
     } for (iso3, item, axis), names in sorted(held.items())]
 
 
+def ukraine_evidence(snap: dict) -> list[dict]:
+    """Manufacturing records from Ukraine's medicine register: official where it states a production step, proxy where it only names the maker."""
+    out = []
+    for iso3, cells in snap["countries"].items():
+        for cell, x in cells.items():
+            item, axis = cell.split("/")
+            n = x["medicines"]
+            what = f"active ingredient{'s' * (n != 1)}" if item == "sm_api" else f"medicine{'s' * (n != 1)} of this type"
+            step = ("The register does not say what the maker does, so it may only release batches." if not x["stated"]
+                    else "These are entries for the active ingredient itself." if item == "sm_api" else "The register says production is done here.")
+            out.append({
+                "iso3": iso3, "dimension": "modality", "item": item, "axis": axis, "evidence_class": "official" if x["stated"] else "proxy",
+                "source_id": snap["source_id"], "record_url": ukraine.PAGE, "record_date": snap["data_as_of"], "reviewed_on": "",
+                "summary": f"Ukraine's medicine register names a maker here for {n} {what}{', such as' if n > len(x['examples']) else ':'} {insight.join(x['examples'])}. "
+                           f"{step} It does not show current output.",
+            })
+    return out
+
+
 def who_api_site_evidence(makers: dict, lists: dict) -> list[dict]:
     """Official drug-substance records from WHO's medicine pages, which name the API sites of each finished product.
 
@@ -581,7 +604,7 @@ def build(today: date) -> dict:
         refreshed[key] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
     snapshots = dict(refreshed)
-    for name, to_evidence in (("ema", ema_evidence), ("who_pq", who_pq_evidence), ("who_ncd", who_ncd_evidence), ("who_stats", who_stats_evidence), ("eurostat", eurostat_evidence), ("fda_labels", fda_label_evidence), ("ema_sites", ema_site_evidence)):
+    for name, to_evidence in (("ema", ema_evidence), ("who_pq", who_pq_evidence), ("who_ncd", who_ncd_evidence), ("who_stats", who_stats_evidence), ("eurostat", eurostat_evidence), ("fda_labels", fda_label_evidence), ("ema_sites", ema_site_evidence), ("ukraine_makers", ukraine_evidence)):
         path = REFRESHED / f"{name}.json"
         if path.exists():
             snapshots[name] = json.loads(path.read_text(encoding="utf-8"))
