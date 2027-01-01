@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+ema_epar,EMA public assessment reports: where each step is made,https://www.ema.europa.eu/en/medicines,continuous,quarterly manual,live,"Same legal notice as the medicines list: reuse allowed if EMA is acknowledged. Company names and countries only, never addresses. EMA limits fast downloads",
