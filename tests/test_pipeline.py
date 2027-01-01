@@ -200,6 +200,17 @@ class Profile(unittest.TestCase):
         self.assertEqual(typ["R"]["shares"]["area/infect"], 0.315)
         self.assertEqual((out("A"), len(out("D"))), ([], 1), "three times the pooled share, but normal for the region")
 
+    def test_support_rates_the_evidence_with_a_reason(self):
+        cell = lambda t: {"tier": t, "evidence": [ev() | {"lapsed": False}]}  # noqa: E731
+        made = lambda *tiers: {f"modality/{m}/commercial_ds": cell(t) for m, t in zip(("adc", "mrna", "vector", "gene"), tiers)}  # noqa: E731
+        rate = lambda c: {q: a.get("support") for q, a in insight.profile(c, insight.average({"A": country(100, 50, {"infect": 5})}), self.TAX).items()}  # noqa: E731
+        self.assertEqual([rate(country(n))["research"] for n in (0, 19, 20, 100)], [None, "thin", "partly", "well"])
+        self.assertEqual([rate(country(cells=made(*t)))["manufacturing"] for t in ((), ("T3",), ("T1", "T3", "T3"), ("T1",), ("T1", "T1", "T2", "T3"))], [None, "thin", "partly", "partly", "well"])
+        approved = {f"treatment/{a}/approved": cell("T1") for a in self.TAX["areas"]}
+        self.assertEqual(rate(country(cells=approved))["treatment"], "thin", "approval lists are not access")
+        self.assertEqual(rate(country(cells={f"treatment/{a}/available": cell("T3") for a in self.TAX["areas"]}))["treatment"], "partly")
+        self.assertEqual(rate(country(cells={f"treatment/{a}/available": cell("T2") for a in self.TAX["areas"]}))["treatment"], "well")
+
     def test_a_small_change_in_trials_is_not_a_trend(self):
         self.assertFalse(insight.clear([10] * 7 + [12] * 3))  # 30 against 36
         self.assertTrue(insight.clear([100] * 7 + [120] * 3))  # the same ratio on ten times as many

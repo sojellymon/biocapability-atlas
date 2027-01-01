@@ -8,7 +8,8 @@
   },
   "activity_bands": [{"label": "Low", "from": 1}, {"label": "Medium", "from": 10}, {"label": "High", "from": 100}],
   "coverage_min_trials": 20,
-  "profile_rules": {"standout_trials": 10, "standout_times": 1.5, "highlight_starts": 500, "region_countries": 5},
+  "profile_rules": {"standout_trials": 10, "standout_times": 1.5, "highlight_starts": 500, "region_countries": 5, "well_trials": 100, "well_standout": 30, "well_modalities": 3,
+    "well_share": 0.5},
   "overview": {
     "bands": ["Early", "Developing", "Established", "Strong", "Leading"],
     "weights": {"research": 35, "manufacturing": 35, "regulator": 15, "health": 15},
@@ -46,7 +47,7 @@
     "trend": "Research trend",
     "manufacturing": "Manufacturing",
     "treatment": "Treatment evidence",
-    "certainty": "Evidence held"
+    "certainty": "How well supported"
   },
   "tag_check": {"date": "2026-12-31", "trials": 100, "areas": {"right": 77, "wrong": 0, "missed": 14}, "modalities": {"right": 32, "wrong": 1, "missed": 15}},
   "shelf_life_months": {"official": 36, "proxy": 24, "announcement": 12},

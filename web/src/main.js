@@ -396,7 +396,7 @@ const items = (c, dim) => new Set(Object.entries(c.cells ?? {}).filter(([k, x]) 
 const SORT = {
   regulator: (c) => layers.find((l) => l.id === 'regulatory').order(c), research: (c) => c.trials?.total ?? 0,
   trend: (c) => (started(c, 0) >= atlas.taxonomy.coverage_min_trials ? started(c, -3) / started(c, 0) : -1),
-  manufacturing: (c) => items(c, 'modality'), certainty: (c) => entries(c, ''), // treatment has three answers, so it sorts by its words
+  manufacturing: (c) => items(c, 'modality'), certainty: (c) => c.profile?.certainty.well ?? 0, // treatment has three answers, so it sorts by its words
 };
 const OLD = { regulatory: 'regulator', trials: 'research', made: 'manufacturing', treated: 'treatment' }; // sort names in older links
 const headings = Object.entries(atlas.taxonomy.profile_headings ?? {}).map(([q, label]) => ({

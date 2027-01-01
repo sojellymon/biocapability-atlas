@@ -357,6 +357,41 @@ def stages(tax: dict, item: str) -> list[str]:
     return tax["modalities"][item].get("stages", list(tax["modality_axes"]))
 
 
+SUPPORT = {"well": "Well supported", "partly": "Partly supported", "thin": "Thin"}
+
+
+def support(c: dict, tax: dict, rules: dict, answers: dict) -> dict[str, tuple[str, str]]:
+    """How far to trust each heading, with the reason. It rates the evidence, never the country. A heading with nothing to say gets no rating."""
+    out, trials, cells = {}, (c.get("trials") or {"total": 0})["total"], own(c)
+    said = lambda q: answers[q]["status"] != "none"  # noqa: E731
+    if said("regulator"):
+        out["regulator"] = ("well", "WHO publishes the list")
+    if said("research"):
+        out["research"] = ("well", "many trials, from one registry") if trials >= rules["well_trials"] else ("partly", "a modest number of trials") if trials >= rules["min_trials"] else ("thin", "few trials")
+    if said("focus"):
+        top = max((n for s in answers["focus"]["standouts"] if s.startswith("area/") for n in [c["trials"]["area"][s.split("/")[1]]]), default=0)
+        out["focus"] = ("thin", "few trials") if trials < rules["min_trials"] else ("well", "many trials behind the largest area") if top >= rules["well_standout"] else ("partly", "keyword tags miss some trials")
+    if said("trend"):
+        started = c["trends"]["started"]
+        out["trend"] = ("thin", "few trials") if sum(started[:3]) < rules["min_trials"] else ("well", "larger than chance would explain") if clear(started) else ("partly", "chance could explain the change")
+    if said("manufacturing"):
+        best: dict[str, str] = {}
+        for k, x in cells.items():
+            if k.startswith("modality/") and x["evidence"]:
+                item = k.split("/")[1]
+                best[item] = min(best.get(item, "T3"), x["tier"])
+        firm = sum(t in ("T1", "T2") for t in best.values())
+        out["manufacturing"] = ("thin", "no modality has more than a signal" if best else "site counts only") if not firm else ("well" if firm >= max(rules["well_modalities"], rules["well_share"] * len(best)) else "partly", f"{firm} of {plural(len(best), 'modality').replace('modalitys', 'modalities')} on record rest{'s' * (len(best) == 1)} on official or agreeing records")
+    if said("treatment"):
+        # Approval lists do not count: approval is not access.
+        fresh = {k.split("/")[1]: max(x["tier"] in ("T1", "T2") for j, x in cells.items() if j.startswith(k.rsplit("/", 1)[0] + "/") and not j.endswith("/approved"))
+                 for k, x in cells.items() if k.startswith("treatment/") and not k.endswith("/approved") and any(e["record_date"] and not e.get("lapsed") for e in x["evidence"])}
+        need = rules["well_share"] * len(tax["areas"])
+        level = "well" if sum(fresh.values()) >= need else "partly" if len(fresh) >= need else "thin"
+        out["treatment"] = (level, f"current records on availability or delivery in {len(fresh)} of {len(tax['areas'])} disease areas")
+    return out
+
+
 def certainty(c: dict, tax: dict) -> dict:
     cells = {k: x for k, x in own(c).items() if x["evidence"]}
     size = sum(len(stages(tax, m)) for m in tax["modalities"]) + len(tax["areas"]) * len(tax["treatment_axes"])
@@ -381,6 +416,18 @@ def certainty(c: dict, tax: dict) -> dict:
     return {"status": "ok", "headline": f"Records on {len(cells)} of {size} topics", "note": f"{short}.", "lines": lines}
 
 
+def overall(a: dict, rated: dict[str, tuple[str, str]], tax: dict) -> dict:
+    """The last heading sums up the ratings above it. The topic counts move into its lines."""
+    heads = [q for q in tax["profile_headings"] if q != "certainty"]
+    names = lambda level: join([low(tax["profile_headings"][q]) for q in heads if rated.get(q, ("",))[0] == level])  # noqa: E731
+    well = sum(level == "well" for level, _ in rated.values())
+    rest = [f"{SUPPORT[level]}: {names(level)}." for level in ("partly", "thin") if any(x[0] == level for x in rated.values())]
+    empty = [low(tax["profile_headings"][q]) for q in heads if q not in rated]
+    note = " ".join(rest + ([f"Nothing held: {join(empty)}."] if empty else [])) or "Every heading is well supported."
+    lines = [(f"{tax['profile_headings'][q]}: {SUPPORT[rated[q][0]].lower()}, {rated[q][1]}.", []) for q in heads if q in rated]
+    return {"status": "ok" if well else "thin" if rated else "none", "well": well, "headline": f"{well} of {len(heads)} headings well supported", "note": note, "lines": lines + a["lines"]}
+
+
 def profile(c: dict, avg: dict, tax: dict, ema: dict | None = None, years: list[int] = (), typ: dict | None = None) -> dict:
     rules = tax["profile_rules"] | {"min_trials": tax["coverage_min_trials"]}
     answers = {
@@ -389,6 +436,10 @@ def profile(c: dict, avg: dict, tax: dict, ema: dict | None = None, years: list[
         "manufacturing": manufacturing(c, tax), "treatment": treatment(c, tax, ema), "certainty": certainty(c, tax),
     }
     answers["focus"]["standouts"] = [f"{s['group']}/{s['key']}" for s in standouts(c["trials"], avg, rules, peer_shares(typ, c)[0])] if c.get("trials") else []
+    rated = support(c, tax, rules, answers)
+    for q, (level, why) in rated.items():
+        answers[q] |= {"support": level, "why": why}
+    answers["certainty"] = overall(answers["certainty"], rated, tax)
     return {q: a | {"lines": [{"text": text, "sources": s} for text, s in a["lines"]]} for q, a in answers.items()}
 
 
