@@ -15,6 +15,7 @@
     "passes_on": 0.5,
     "mostly_one_kind": 0.1},
   "overview": {
+    "started_trials": 20,
     "bands": ["Early", "Developing", "Established", "Strong", "Leading"],
     "weights": {"research": 35, "manufacturing": 35, "regulator": 15, "health": 15},
     "labels": {"research": "R&D", "manufacturing": "Manufacturing", "regulator": "Regulator", "health": "Health service coverage"},

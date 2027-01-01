@@ -38,7 +38,10 @@ def cause(old: dict, new: dict, same_rules: bool) -> dict:
             continue
         if theme == "regulator":
             figures.append("the regulator's place on WHO's lists changed")
-        moved = [f"{WORDS[k]}: {a.get(k, 0):,} to {b.get(k, 0):,}" for k in WORDS if a.get(k, 0) != b.get(k, 0)]
+        if a and b:
+            moved = [f"{WORDS[k]}: {a.get(k, 0):,} to {b.get(k, 0):,}" for k in WORDS if a.get(k, 0) != b.get(k, 0)]
+        else:  # a theme that did not count before has no earlier figure: it is unknown here, not zero
+            moved = [f"{WORDS[k]}: {x[k]:,}, {'now' if b else 'no longer'} enough to count" for x in (a or b,) for k in WORDS if x.get(k)][:1]
         # The same number of modalities can rest on better records, which the count does not show.
         figures += moved or ([stronger if b["step"] > a["step"] else "weaker or older manufacturing records"] if theme == "manufacturing" and a and b else [])
     if not same_rules:

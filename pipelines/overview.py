@@ -31,6 +31,11 @@ def credit(plain: float, by_rate: float) -> dict:
     return {"step": raised, "raised": True} if raised > plain else {"step": plain}
 
 
+def researched(c: dict, min_open: int, min_started: int) -> bool:
+    """Enough trials to describe research: open now, or started over the last ten full years. Few open trials after many starts is a finding, not a gap."""
+    return (c.get("trials") or {"total": 0})["total"] >= min_open or sum((c.get("trends") or {}).get("started", [])) >= min_started
+
+
 def themes(c: dict, rules: dict, min_trials: int) -> dict[str, dict]:
     """The step from 0 to 4 on each theme that has enough evidence, with the figures behind it."""
     out, floors, rates = {}, rules["steps"], rules["per_million"]
@@ -41,9 +46,11 @@ def themes(c: dict, rules: dict, min_trials: int) -> dict[str, dict]:
 
     trials = (c.get("trials") or {"total": 0})["total"]
     articles = sum((c.get("openalex", {}).get("modality") or {}).values())
-    if trials >= min_trials:
+    if researched(c, min_trials, rules["started_trials"]):
         out["research"] = credit((step(trials, floors["trials"]) + step(articles, floors["articles"])) / 2,
                                  (per_million(trials, "trials") + per_million(articles, "articles")) / 2) | {"trials": trials, "articles": articles}
+        if trials < min_trials:
+            out["research"]["started"] = sum(c["trends"]["started"])
     held, sites = modalities(c.get("cells", {})), c.get("decrs", {}).get("sites", 0)
     if held or sites:
         # The higher of the two: a maker that does not supply the US is not registered there, and records are still being gathered.
@@ -62,7 +69,7 @@ def band(iso3: str, c: dict, rules: dict, min_trials: int) -> dict:
     found = themes(c, rules, min_trials)
     if iso3 in rules["unbanded"]:
         return {"band": None, "why": rules["unbanded"][iso3], "themes": found}
-    lacking = [text for theme, text in (("research", f"at least {min_trials} open trials"), ("manufacturing", "a manufacturing record or US-registered site")) if theme not in found]
+    lacking = [text for theme, text in (("research", f"at least {min_trials} open trials, or {rules['started_trials']} started in ten years,"), ("manufacturing", "a manufacturing record or US-registered site")) if theme not in found]
     if lacking:
         return {"band": None, "why": f"A band needs {' and '.join(lacking)}.", "themes": found}
     weights = rules["weights"]
@@ -80,8 +87,8 @@ def band(iso3: str, c: dict, rules: dict, min_trials: int) -> dict:
 def rests_on_searching(found: dict, evenly: dict) -> dict:
     """Mark a band that changes when only automated sources count. They cover every country by the same rule; searches by hand do not.
 
-    A band marked here, or near a cut-off, is provisional.
+    A band marked here, near a cut-off, or resting on trials started rather than trials open, is provisional.
     """
     if found["band"] is not None and found["band"] != evenly["band"]:
         found = found | {"without_searches": evenly["band"]}
-    return found | {"provisional": True} if "near" in found or "without_searches" in found else found
+    return found | {"provisional": True} if found["band"] is not None and ("near" in found or "without_searches" in found or "started" in found["themes"]["research"]) else found

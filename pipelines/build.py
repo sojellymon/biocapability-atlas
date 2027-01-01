@@ -65,12 +65,12 @@ TRADE = {"baci"}  # goods crossing a border: never evidence of where they were m
 THEMES = ("regulator", "research", "manufacturing", "treatment")
 
 
-def coverage(c: dict, min_trials: int) -> list[str]:
+def coverage(c: dict, min_trials: int, min_started: int) -> list[str]:
     """Themes with enough data to describe. Measures how much is known, never how capable a country is."""
     recorded = {key.split("/")[0] for key, cell in c.get("cells", {}).items() if cell["evidence"]}
     has = {
         "regulator": bool(c["regulatory"] or c.get("transitional")),
-        "research": c.get("trials", {}).get("total", 0) >= min_trials,
+        "research": overview.researched(c, min_trials, min_started),
         "manufacturing": "modality" in recorded or bool(c.get("decrs", {}).get("sites")),
         "treatment": "treatment" in recorded,
     }
@@ -679,7 +679,7 @@ def build(today: date) -> dict:
         if iso3 in published:
             c["reasons"] = published[iso3]
         c["recognition"] = recognised[iso3]
-        c["coverage"] = coverage(c, tax["coverage_min_trials"])
+        c["coverage"] = coverage(c, tax["coverage_min_trials"], tax["overview"]["started_trials"])
         out[iso3] = c
 
     for iso3, found in insight.dependents(out, tax["profile_rules"]["reliance_half"]).items():

@@ -174,7 +174,7 @@ export function makeLayers(atlas) {
       unsure: (c) => Boolean(c.overview?.provisional),
       bin: (c) => c.overview?.band ?? -1, order: (c) => (c.overview?.band ?? -1) + 1, text: (c) => (bands[c.overview?.band] ? `${bands[c.overview.band]}${c.overview.provisional ? ', provisional' : ''}` : 'Not enough evidence'),
       legend: [...[4, 3, 2, 1, 0].map((b) => [b, `${bands[b]}${unsure(b)}`]), ['unsure', 'Striped: provisional'], [-1, 'Not enough evidence']],
-      note: 'A provisional band could change with a small change in the rules, or rests on extra searching. Broad bands from evidence on R&amp;D, manufacturing, regulator and health services. Not a ranking: countries in one band are not placed in order. Open a country to see why it is there.',
+      note: 'A provisional band could change with a small change in the rules, or rests on extra searching or on few open trials. Broad bands from evidence on R&amp;D, manufacturing, regulator and health services. Not a ranking: countries in one band are not placed in order. Open a country to see why it is there.',
     } : { ...standing, id: 'overview', theme: 'overview', label: 'Overview, coloured by regulatory standing' },
     standing,
     {
