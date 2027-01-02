@@ -2,6 +2,7 @@
 import { contents } from './contents.js';
 import { flatKey, flatMap } from './flat.js';
 import { colour } from './layers.js';
+import { font, INK, keyOf, mapsPicture, SAVE, savable, swatch } from './picture.js';
 import { asOf, citing } from './profile.js';
 import { esc } from './text.js';
 import { hover } from './visuals.js';
@@ -77,14 +78,39 @@ function renderPlate(el, atlas, { shapes, analysis, onPick, onBack, onGrid }) {
     ${madeKey(tax)}<div class="plate">${items.map(card).join('')}</div>
     <p class="muted">“${esc(tax.tiers.NA.label)}” is a gap in this site, not a finding about the country. Tested means at least ${least} open trials with a site in the country. Trials never count as evidence of making.</p>
     <p class="cite">Manufacturing records: data as of ${esc(asOf(atlas, sources))}. Trials: ClinicalTrials.gov, data as of ${esc(asOf(atlas, ['ctgov']))}.</p>
-    <p><button id="togrid">See all countries and modalities on one grid</button></p><div id="analysis"></div></div>`;
+    ${SAVE.replace('<button', '<button id="togrid">See all countries and modalities on one grid</button> <button')}<div id="analysis"></div></div>`;
   el.querySelector('#back').onclick = onBack;
   el.querySelector('#togrid').onclick = onGrid;
   hover(el.firstElementChild);
   for (const x of el.querySelectorAll('[data-plate]')) drawMade(x, atlas, shapes, x.dataset.plate, () => onPick(x.dataset.plate));
+  savable(el, atlas, 'where-each-modality-is-made', () => ({
+    title: 'Where is each modality made?', sub: 'The best manufacturing grade held, for drug substance or drug product', key: keyOf(el.querySelector('.flatkey')),
+    note: `“${tax.tiers.NA.label}” is a gap in the atlas, not a finding about the country.`, source: `Manufacturing records: data as of ${asOf(atlas, sources)}.`,
+    ...mapsPicture([...el.querySelectorAll('[data-plate]')], 4, items.map(([, x]) => x.label), items.map(([m]) => `Made in ${say(counts(atlas, m).made)}, on record`)),
+  }));
   const wire = () => { for (const b of el.querySelectorAll('[data-modality]')) b.onclick = () => onPick(b.dataset.modality); };
   wire();
   analysis().then((found) => { const box = el.querySelector('#analysis'); if (!box) return; box.innerHTML = sideBySide(atlas, found); wire(); }, () => {});
+}
+
+// The two maps side by side, each with its own key beneath.
+function pairPicture(el) {
+  const maps = mapsPicture([...el.querySelectorAll('.pair canvas')], 2, ['Made, on record', 'Tested in open trials']), keys = [...el.querySelectorAll('.pair .flatkey')].map(keyOf);
+  return { high: maps.high + 64, draw(c, x0, y0, wide) {
+    maps.draw(c, x0, y0);
+    keys.forEach((key, i) => {
+      const from = x0 + i * (wide / 2 + 14);
+      let x = from, y = y0 + maps.high + 14;
+      c.font = font(16);
+      for (const k of key) {
+        const w = 24 + c.measureText(k.label).width;
+        if (x > from && x + w > from + wide / 2 - 14) { x = from; y += 26; }
+        swatch(c, k, x, y - 13, 15);
+        c.fillStyle = INK; c.fillText(k.label, x + 22, y);
+        x += w + 16;
+      }
+    });
+  } };
 }
 
 export function renderModality(el, atlas, item, on) {
@@ -118,7 +144,7 @@ export function renderModality(el, atlas, item, on) {
     <p><label>Modality <select id="pick"><option value="">All modalities</option>${Object.entries(items).map(([k, v]) => `<option value="${esc(k)}" ${k === item ? 'selected' : ''}>${esc(v.label)}</option>`).join('')}</select></label> <button id="togrid">See all countries and modalities on one grid</button></p>
     <div class="pair"><div><h3>Made, on record</h3><canvas class="flat" id="mademap" role="img" aria-label="World map of manufacturing evidence. The tables below give the same by country."></canvas>${madeKey(tax)}</div>
     ${tracked ? `<div><h3>Tested in open trials</h3><canvas class="flat" id="testmap" role="img" aria-label="World map of open trials. The tables below give the same by country."></canvas>${flatKey([...[2, 1, 0].map((b) => [colour(b), `${tax.activity_bands[b].from}${tax.activity_bands[b + 1] ? ` to ${tax.activity_bands[b + 1].from - 1}` : ' or more'} trials`]), [null, 'None listed']])}</div>` : ''}</div>
-    <p class="muted">Trials show where products are tested, never where they are made. Trade shows goods crossing a border, not who made them.</p></div>
+    <p class="muted">Trials show where products are tested, never where they are made. Trade shows goods crossing a border, not who made them.</p>${SAVE}</div>
     <div id="analysis"><p role="status">Loading…</p></div>
     <h3>Country by country</h3><p class="muted">Research and manufacturing evidence side by side, to show where evidence is missing. Countries are listed by name.</p>
     ${tracked ? `${group('Research and manufacturing evidence', `At least ${least} open trials, and at least one manufacturing record.`, both)}
@@ -134,6 +160,11 @@ export function renderModality(el, atlas, item, on) {
   const open = (k) => atlas.countries[k] && onCountry(k), here = (k) => atlas.countries[k]?.activity?.[`modality/${item}`];
   drawMade(el.querySelector('#mademap'), atlas, shapes, item, open);
   if (tracked) flatMap(el.querySelector('#testmap'), shapes, { fill: (k) => (here(k) ? colour(here(k).band) : null), say: (k) => `${n(here(k)?.trials ?? 0)} open trial${here(k)?.trials === 1 ? '' : 's'}`, onPick: open });
+  savable(el, atlas, label, () => ({
+    title: tracked ? `${label}: where it is made and tested` : `${label}: where it is made`, key: tracked ? [] : keyOf(el.querySelector('.flatkey')),
+    note: `${tracked ? 'Trials show where products are tested, never where they are made. ' : ''}“${tax.tiers.NA.label}” is a gap in the atlas, not a finding about the country.`, source: el.querySelector('.spread > .cite').textContent.replace(' Open a country to read them.', ''),
+    ...(tracked ? pairPicture(el) : mapsPicture([el.querySelector('#mademap')], 1)),
+  }));
   const box = el.querySelector('#analysis');
   analysis().then((found) => {
     box.innerHTML = found.items[item] ? answers(atlas, found, item) + sideBySide(atlas, found) : '';

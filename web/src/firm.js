@@ -1,6 +1,7 @@
 // One company across countries: the map of where records name it as a maker, and its page. Countries only, never sites.
 import { BASIS, capacity, KIND, NOTE, products } from './companies.js';
 import { drawPlaces, placesMap } from './flat.js';
+import { keyOf, mapsPicture, SAVE, savable } from './picture.js';
 import { asOf } from './profile.js';
 import { STAGES } from './records.js';
 import { esc, reportLink } from './text.js';
@@ -30,7 +31,7 @@ export function renderFirm(el, atlas, { name, held }, { shapes, onBack, onMap, o
   el.innerHTML = `<div><button id="back">Back</button><h2>${esc(name)}</h2>
     <p>Public records name this company as a maker in ${number(held)}, across ${makes.size} type${makes.size === 1 ? '' : 's'} of product.</p>
     <p class="muted">${NOTE} Countries are listed by name. ${STAGES}</p>
-    ${placesMap(layer)}${onMap ? '<p class="actions"><button id="onmap">Show on the globe</button></p>' : ''}
+    ${placesMap(layer)}${SAVE.replace('<button', `${onMap ? '<button id="onmap">Show on the globe</button> ' : ''}<button`)}
     ${held.map((r) => `<section><h3>${place(atlas, r.iso3)}</h3><div class="scroll"><table class="made"><thead><tr><th scope="col">Type of product</th><th scope="col">Named for</th><th scope="col">Evidence</th></tr></thead><tbody>${r.makes.map(row).join('')}</tbody></table></div>${capacity(tax, r)}</section>`).join('')}
     <h3>Sources</h3><p class="cite">${sources(held).map((id) => `<a href="${esc(atlas.sources[id].url)}" target="_blank" rel="noopener">${esc(atlas.sources[id].name)}</a>, data as of ${esc(asOf(atlas, [id]))}`).join('; ')}</p>
     <p class="muted">${BASIS} Names are matched by spelling, so one group can appear under several names.</p>
@@ -38,6 +39,10 @@ export function renderFirm(el, atlas, { name, held }, { shapes, onBack, onMap, o
   el.querySelector('#back').onclick = onBack;
   hover(el.firstElementChild);
   drawPlaces(el, atlas, shapes, layer, onCountry);
+  savable(el, atlas, name, () => ({
+    title: `Countries where public records name ${name} as a maker`, key: keyOf(el.querySelector('.flatkey')), note: 'Being named does not show that a plant is running now, how much it makes, or who owns the company. A country without a colour can still have a plant that the sources do not name.',
+    source: `${(sources(held)).map((id) => atlas.sources[id].name).join('; ')}, data as of ${asOf(atlas, sources(held))}.`, ...mapsPicture([el.querySelector('.flat')], 1),
+  }));
   if (onMap) el.querySelector('#onmap').onclick = onMap;
   for (const b of el.querySelectorAll('[data-iso]')) b.onclick = () => onCountry(b.dataset.iso);
 }

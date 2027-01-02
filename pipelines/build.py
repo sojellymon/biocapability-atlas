@@ -760,6 +760,7 @@ def build(today: date) -> dict:
     years = (refreshed["trends"] or {}).get("years", [])
     typ = insight.typical(out, tax["profile_rules"] | {"min_trials": tax["coverage_min_trials"]})
     ema = (snapshots.get("ema") or {"countries": {}})["countries"]
+    usual = insight.official(out, tax)
     for iso3, c in out.items():
         banded = [overview.band(iso3, x, tax["overview"], tax["coverage_min_trials"]) for x in (c, evenly_gathered(c, automated, today, tax["shelf_life_months"]))]
         c["overview"] = overview.rests_on_searching(*banded)
@@ -767,7 +768,7 @@ def build(today: date) -> dict:
             if moved["to"] == c["overview"]["band"]:
                 c["overview"]["moved"] = moved
         c["profile"] = insight.profile(c, avg, tax, ema.get(iso3), years, typ)
-        c["conclusion"] = insight.conclusion(c, c["profile"], trade, tax, years, countries | (trade or {}).get("other_places", {}), (refreshed["trends"] or {}).get("world"))
+        c["conclusion"] = insight.conclusion(c, c["profile"], trade, tax, years, countries | (trade or {}).get("other_places", {}), (refreshed["trends"] or {}).get("world"), usual)
 
     as_of = {r["source_id"]: r["data_as_of"] for r in [*regulatory, *rows("recognition.csv")]}
     as_of |= {r["source_id"]: r["data_as_of"] for r in listed_interim if interim}

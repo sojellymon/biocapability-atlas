@@ -47,9 +47,7 @@ function pattern(c, kind, ratio) {
 // `fill` gives a country's colour, or nothing for no data. `over` names a pattern on top, `say` the words the pointer reads out.
 export function flatMap(canvas, shapes, { fill, over = () => null, say, mark, onPick }) {
   land ??= trace(shapes);
-  const draw = () => {
-    const wide = canvas.clientWidth, ratio = devicePixelRatio || 1;
-    if (!wide) return;
+  const paint = (canvas, wide, ratio) => {
     canvas.width = Math.round(wide * ratio);
     canvas.height = Math.round((canvas.width * H) / W);
     const c = canvas.getContext('2d'), px = W / wide; // one screen pixel in the map's units
@@ -77,6 +75,8 @@ export function flatMap(canvas, shapes, { fill, over = () => null, say, mark, on
       if (here.area < 200 * px * px) { c.beginPath(); c.arc(here.x, here.y, 9 * px, 0, 7); c.stroke(); }
     }
   };
+  const draw = () => canvas.clientWidth && paint(canvas, canvas.clientWidth, devicePixelRatio || 1);
+  canvas.again = (wide, ratio) => { const copy = document.createElement('canvas'); paint(copy, wide, ratio); return copy; }; // for saving as a picture
   const at = (e) => {
     const r = canvas.getBoundingClientRect(), x = ((e.clientX - r.left) * W) / r.width, y = ((e.clientY - r.top) * W) / r.width, px = W / r.width;
     const c = canvas.getContext('2d');
