@@ -1,0 +1,73 @@
+iso3,company,item,axis,covers,evidence_class,source_id,record_url,record_date
+BGD,ACME Laboratories,sm_dp,commercial_dp,Diclofenac,proxy,wiley_oa,https://doi.org/10.1002/fsn3.72221,2026-08-16
+BGD,Aristopharma,sm_dp,commercial_dp,Indomethacin,proxy,wiley_oa,https://doi.org/10.1002/fsn3.72221,2026-08-16
+BGD,Beacon Pharmaceuticals,sm_dp,commercial_dp,Thalidomide,proxy,cureus,https://doi.org/10.7759/cureus.86211,2025-06-17
+BGD,Eskayef,sm_dp,clinical_dp,Vitamin capsules for a trial,proxy,elsevier_oa,https://doi.org/10.1016/j.tjnut.2026.101672,2026-06-17
+BGD,Opsonin Pharma,sm_dp,commercial_dp,Sulfasalazine,proxy,cureus,https://doi.org/10.7759/cureus.86211,2025-06-17
+BGD,Opsonin Pharma,sm_dp,commercial_dp,Ursodeoxycholic acid suspension,proxy,elsevier_oa,https://doi.org/10.1016/j.eclinm.2026.104110,2026-08-15
+BGD,Popular Pharmaceuticals,sm_dp,commercial_dp,Thiopental injection,proxy,npj_vaccines,https://doi.org/10.1038/s41541-025-01212-y,2025-07-23
+BGD,Square Pharmaceuticals,sm_dp,commercial_dp,Benzathine penicillin G,proxy,who_bulletin,https://doi.org/10.2471/blt.25.295053,2026-06-03
+BGD,Square Pharmaceuticals,sm_dp,commercial_dp,Glibenclamide,proxy,wiley_oa,https://doi.org/10.1002/fsn3.72221,2026-08-16
+CHL,Laboratorio Chile,sm_dp,commercial_dp,Phentermine,proxy,frontiers,https://doi.org/10.3389/fphar.2026.1801283,2026-04-29
+CHL,Maver,sm_dp,commercial_dp,Bismuth subsalicylate,proxy,elsevier_oa,https://doi.org/10.1016/j.lana.2025.101312,2025-11-22
+CHL,Pharma Investi,sm_dp,commercial_dp,Meloxicam,proxy,mdpi,https://doi.org/10.3390/biomimetics10110789,2025-11-20
+DZA,Frater-Razes,sm_dp,commercial_dp,Vitamin B12 solution,proxy,taylor_francis_oa,https://doi.org/10.1080/07853890.2026.2653307,2026-04-26
+ETH,Addis Pharmaceutical Factory,sm_dp,commercial_dp,Metformin tablets,proxy,bmc,https://doi.org/10.1186/s40360-026-01123-1,2026-03-12
+ETH,Addis Pharmaceutical Factory,sm_dp,commercial_dp,"Tablets, capsules, syrups and ointments",proxy,ahri_et,https://ahri.gov.et/storage/2025/08/Company-Profile-for-Local-Pharmaceutical-Manufacturs-in-Ethiopia.pdf,2025-08-01
+ETH,Africure Pharmaceuticals,sm_dp,commercial_dp,Tablets and capsules,proxy,ahri_et,https://ahri.gov.et/storage/2025/08/Company-Profile-for-Local-Pharmaceutical-Manufacturs-in-Ethiopia.pdf,2025-08-01
+ETH,Cadila Pharmaceuticals,sm_dp,commercial_dp,Finished medicines,proxy,nature_oa,https://doi.org/10.1038/s41598-025-03467-w,2025-07-15
+ETH,Cadila Pharmaceuticals,sm_dp,commercial_dp,"Tablets, capsules and syrups",proxy,ahri_et,https://ahri.gov.et/storage/2025/08/Company-Profile-for-Local-Pharmaceutical-Manufacturs-in-Ethiopia.pdf,2025-08-01
+ETH,East African Pharmaceuticals,sm_dp,commercial_dp,Tablets and capsules,proxy,ahri_et,https://ahri.gov.et/storage/2025/08/Company-Profile-for-Local-Pharmaceutical-Manufacturs-in-Ethiopia.pdf,2025-08-01
+ETH,Ethiopian Pharmaceuticals Manufacturing,sm_dp,commercial_dp,Aspirin tablets,proxy,springer_oa,https://doi.org/10.1007/s10995-026-04270-3,2026-06-03
+ETH,Ethiopian Pharmaceuticals Manufacturing,sm_dp,commercial_dp,"Tablets, liquids, capsules and ointments",proxy,ahri_et,https://ahri.gov.et/storage/2025/08/Company-Profile-for-Local-Pharmaceutical-Manufacturs-in-Ethiopia.pdf,2025-08-01
+ETH,Glocare Pharma Manufacturing,sm_dp,commercial_dp,Metformin tablets,proxy,bmc,https://doi.org/10.1186/s40360-026-01123-1,2026-03-12
+ETH,Glocare Pharma Manufacturing,sm_dp,commercial_dp,Tablets and oral suspensions,proxy,ahri_et,https://ahri.gov.et/storage/2025/08/Company-Profile-for-Local-Pharmaceutical-Manufacturs-in-Ethiopia.pdf,2025-08-01
+ETH,Humanwell Pharmaceutical,sm_dp,commercial_dp,Metformin tablets,proxy,bmc,https://doi.org/10.1186/s40360-026-01123-1,2026-03-12
+ETH,Humanwell Pharmaceutical,sm_dp,commercial_dp,"Tablets, capsules, syrups and ampoules",proxy,ahri_et,https://ahri.gov.et/storage/2025/08/Company-Profile-for-Local-Pharmaceutical-Manufacturs-in-Ethiopia.pdf,2025-08-01
+ETH,Julphar Pharmaceuticals,sm_dp,commercial_dp,"Tablets, capsules and syrups",proxy,ahri_et,https://ahri.gov.et/storage/2025/08/Company-Profile-for-Local-Pharmaceutical-Manufacturs-in-Ethiopia.pdf,2025-08-01
+ETH,Kilitch Estro Biotech,sm_dp,commercial_dp,"Capsules, powders and injection vials",proxy,ahri_et,https://ahri.gov.et/storage/2025/08/Company-Profile-for-Local-Pharmaceutical-Manufacturs-in-Ethiopia.pdf,2025-08-01
+ETH,Pharmacure,fillfinish,commercial_dp,Intravenous fluids,proxy,ahri_et,https://ahri.gov.et/storage/2025/08/Company-Profile-for-Local-Pharmaceutical-Manufacturs-in-Ethiopia.pdf,2025-08-01
+ETH,Sansheng Pharmaceutical,sm_dp,commercial_dp,Aspirin tablets,proxy,springer_oa,https://doi.org/10.1007/s10995-026-04270-3,2026-06-03
+ETH,Sansheng Pharmaceutical,sm_dp,commercial_dp,"Tablets, capsules, infusions and ampoules",proxy,ahri_et,https://ahri.gov.et/storage/2025/08/Company-Profile-for-Local-Pharmaceutical-Manufacturs-in-Ethiopia.pdf,2025-08-01
+IND,Hindustan Antibiotics,sm_dp,commercial_dp,Penicillin V tablets,proxy,who_bulletin,https://doi.org/10.2471/blt.25.295053,2026-06-03
+IND,Karnataka Antibiotics & Pharmaceuticals,sm_dp,commercial_dp,Benzathine penicillin G and penicillin G,proxy,who_bulletin,https://doi.org/10.2471/blt.25.295053,2026-06-03
+IRN,Aburaihan,sm_dp,commercial_dp,"Etomidate, fentanyl and midazolam injections",proxy,nature_oa,https://doi.org/10.1038/s41598-026-59790-3,2026-06-29
+IRN,Aburaihan,sm_dp,commercial_dp,Medroxyprogesterone tablets,proxy,bmc,https://doi.org/10.1186/s12905-026-04738-y,2026-08-21
+IRN,Darou Pakhsh,sm_dp,commercial_dp,Lidocaine with epinephrine injection,proxy,nature_oa,https://doi.org/10.1038/s41598-026-59790-3,2026-06-29
+IRN,Iran Hormone,sm_dp,commercial_dp,Lidocaine injection,proxy,lww_oa,https://doi.org/10.4103/idoj.idoj_1017_24,2026-10-19
+IRN,Nano Daru,sm_dp,commercial_dp,Extended-release naltrexone injection,proxy,frontiers,https://doi.org/10.3389/fpsyt.2026.1933443,2026-10-07
+IRN,Sina Darou,sm_dp,commercial_dp,Triamcinolone injection,proxy,lww_oa,https://doi.org/10.4103/idoj.idoj_1017_24,2026-10-19
+IRQ,Awamedica,sm_dp,commercial_dp,Ferrous sulfate tablets,proxy,rsc_oa,https://doi.org/10.1039/d5ra08467a,2026-01-14
+IRQ,SDI,sm_dp,commercial_dp,Paracetamol tablets,proxy,elsevier_oa,https://doi.org/10.1016/j.jtumed.2026.01.003,2026-01-21
+JOR,Hikma,sm_dp,commercial_dp,Ketamine injection,proxy,mdpi,https://doi.org/10.3390/biomedicines14040900,2026-04-15
+LKA,Navesta,sm_dp,commercial_dp,Benzathine penicillin G and penicillin G,proxy,who_bulletin,https://doi.org/10.2471/blt.25.295053,2026-06-03
+LKA,State Pharmaceuticals Manufacturing Corporation,sm_dp,commercial_dp,Penicillin V tablets,proxy,who_bulletin,https://doi.org/10.2471/blt.25.295053,2026-06-03
+MAR,Sothema,sm_dp,commercial_dp,Fenofibrate,proxy,mdpi,https://doi.org/10.3390/metabo15040234,2025-03-28
+MEX,DLP Pharmaceutical Mexico,sm_dp,clinical_dp,Ivermectin tablets,proxy,mdpi,https://doi.org/10.3390/ph18081193,2025-08-13
+MEX,Instituto Bioclon,plasma,commercial_dp,Snake antivenom,proxy,plos,https://doi.org/10.1371/journal.pntd.0014873,2026-11-10
+MEX,Laboratorios Liomont,sm_dp,commercial_dp,Naproxen tablets,proxy,mdpi,https://doi.org/10.3390/jcm14124327,2025-06-17
+MEX,Laboratorios Silanes,sm_dp,clinical_dp,Ticagrelor and aspirin capsules,proxy,wiley_oa,https://doi.org/10.1002/cpdd.70084,2026-07-01
+MEX,Laboratorios Sophia,sm_dp,commercial_dp,"Timolol, dorzolamide and brimonidine eye drops",proxy,dovepress,https://doi.org/10.2147/opth.s580973,2026-02-19
+MEX,Probiomed,peptide,commercial_dp,Glatiramer,proxy,sage_oa,https://doi.org/10.1177/20406223251377965,2025-10-18
+MMR,Myanmar Pharmaceutical Industrial Enterprise,sm_dp,commercial_dp,Penicillin V tablets,proxy,who_bulletin,https://doi.org/10.2471/blt.25.295053,2026-06-03
+NGA,Chi Pharmaceuticals,sm_dp,commercial_dp,Finished medicines,proxy,taylor_francis_oa,https://doi.org/10.1080/20523211.2025.2597561,2026-01-14
+NGA,Juhel Pharmaceuticals,sm_dp,commercial_dp,Aspirin tablets,proxy,springer_oa,https://doi.org/10.1007/s10995-026-04270-3,2026-06-03
+NGA,Swiss Pharma Nigeria,sm_dp,commercial_dp,Zinc sulfate dispersible tablets,proxy,taylor_francis_oa,https://doi.org/10.1080/20523211.2025.2597561,2026-01-14
+NPL,National Health Care,sm_dp,commercial_dp,Benzathine penicillin G,proxy,who_bulletin,https://doi.org/10.2471/blt.25.295053,2026-06-03
+NPL,Nepal Pharmaceutical Laboratories,sm_dp,commercial_dp,Penicillin V tablets,proxy,who_bulletin,https://doi.org/10.2471/blt.25.295053,2026-06-03
+PAK,ATCO Laboratories,sm_dp,commercial_dp,Aspirin tablets,proxy,springer_oa,https://doi.org/10.1007/s10995-026-04270-3,2026-06-03
+PAK,Highnoon,sm_dp,commercial_dp,Aspirin tablets,proxy,springer_oa,https://doi.org/10.1007/s10995-026-04270-3,2026-06-03
+SYR,Iron Oshar Pharma,sm_dp,commercial_dp,Ferrous sulfate tablets,proxy,rsc_oa,https://doi.org/10.1039/d5ra08467a,2026-01-14
+THA,General Drugs House,sm_dp,commercial_dp,Penicillin G,proxy,who_bulletin,https://doi.org/10.2471/blt.25.295053,2026-06-03
+THA,Medicpharma,sm_dp,commercial_dp,Penicillin V tablets,proxy,who_bulletin,https://doi.org/10.2471/blt.25.295053,2026-06-03
+TUN,Medis,sm_dp,commercial_dp,Esomeprazole tablets,proxy,nature_oa,https://doi.org/10.1038/s41598-025-17532-x,2025-10-21
+TUN,SAIPH,sm_dp,clinical_dp,Vildagliptin and metformin tablets,proxy,nature_oa,https://doi.org/10.1038/s41598-025-34082-4,2026-02-06
+TZA,Kairuki Pharmaceuticals Industry,sm_dp,commercial_dp,Antimicrobials,proxy,oup_oa,https://doi.org/10.1093/jacamr/dlaf026,2025-03-04
+TZA,Keko Pharmaceutical Industries,sm_dp,commercial_dp,Antimicrobials,proxy,oup_oa,https://doi.org/10.1093/jacamr/dlaf026,2025-03-04
+TZA,Prince Pharmaceuticals,sm_dp,commercial_dp,Antimicrobials,proxy,oup_oa,https://doi.org/10.1093/jacamr/dlaf026,2025-03-04
+TZA,Shelys Pharmaceuticals,sm_dp,commercial_dp,Antimicrobials,proxy,oup_oa,https://doi.org/10.1093/jacamr/dlaf026,2025-03-04
+TZA,Zenufa Laboratories,sm_dp,commercial_dp,Antimicrobials,proxy,oup_oa,https://doi.org/10.1093/jacamr/dlaf026,2025-03-04
+UGA,Kampala Pharmaceutical Industries,sm_dp,commercial_dp,Metformin tablets,proxy,plos,https://doi.org/10.1371/journal.pone.0326806,2025-06-25
+UGA,Rene Industries,sm_dp,commercial_dp,Metformin and glibenclamide tablets,proxy,plos,https://doi.org/10.1371/journal.pone.0326806,2025-06-25
+VNM,Domesco,sm_dp,commercial_dp,Acetazolamide tablets,proxy,dovepress,https://doi.org/10.2147/opth.s541643,2025-09-11
+VNM,VABIOTECH,vaccine,commercial_dp,Japanese encephalitis vaccine,proxy,plos,https://doi.org/10.1371/journal.pntd.0014641,2026-08-18
