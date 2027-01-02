@@ -11,7 +11,7 @@ const few = (x, d = 1) => x.toLocaleString('en-GB', { maximumFractionDigits: x <
 export const money = (v) => (v >= 999500 ? `$${few(v / 1e6)} billion` : v >= 999.5 ? `$${few(v / 1e3)} million` : v >= 1 ? `$${n(Math.round(v) * 1000)}` : 'under $1,000');
 const weight = (t) => (t == null ? 'Not known' : t < 1 ? 'under 1' : n(Math.round(t)));
 
-const place = (atlas, k) => atlas.countries[k]?.name ?? atlas.trade.other_places[k] ?? k;
+export const place = (atlas, k) => atlas.countries[k]?.name ?? atlas.trade.other_places[k] ?? k;
 const source = (atlas) => `<span class="cite"><a href="${esc(atlas.sources.baci.url)}" target="_blank" rel="noopener">${esc(atlas.sources.baci.name)}</a>, data as of ${esc(atlas.sources.baci.data_as_of)}. A yearly estimate that reconciles what both countries report, so official figures can differ.</span>`;
 
 // The latest year for one product group and direction, or nothing.

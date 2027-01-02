@@ -3,7 +3,7 @@ import { esc } from './text.js';
 
 const FEWEST = 4;
 export function contents(page) {
-  const heads = [...page.querySelectorAll('h3')];
+  const heads = [...page.querySelectorAll('h3:not(.glance h3)')];
   page.querySelector('.contents')?.remove();
   if (heads.length < FEWEST) return;
   const nav = document.createElement('nav');

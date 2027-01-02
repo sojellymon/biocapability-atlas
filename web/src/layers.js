@@ -5,7 +5,7 @@ import { WAYS, WIDTHS } from './trade.js';
 // Each layer maps a country to a colour, a legend, a plain-words value and a sort key for the table (`order`).
 // The darkest means most. Steps are evenly spaced to the eye, also with red-green colour blindness. All stand apart from NONE.
 const RAMP = ['#8bb54e', '#377a39', '#0a3d23'];
-const BANDS = ['#adc04f', '#70a240', '#3d813a', '#1c5f31', '#0a3d23']; // five overview bands; each has a label in the legend, sidebar and table
+export const BANDS = ['#adc04f', '#70a240', '#3d813a', '#1c5f31', '#0a3d23']; // five overview bands; each has a label in the legend, sidebar and table
 export const OVERVIEW = ['ctgov', 'openalex', 'fda_decrs', 'wb_population', 'who_wla', 'who_ml', 'who_uhc']; // plus the site's own records
 const NONE = '#e2d3c0';
 export const SPOT = '#8a7f74'; // dots over NONE: searched, nothing found

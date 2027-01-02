@@ -1,6 +1,6 @@
 // The country profile: the same questions for every country. The sentences come from pipelines/insight.py.
 import { bars, chip, matrix, missed, openRecords, PHASES, terms } from './records.js';
-import { chainSection } from './chain.js';
+import { drawGlance, glance } from './glance.js';
 import { companyList } from './companies.js';
 import { allTrials } from './registry.js';
 import { strips } from './strips.js';
@@ -16,6 +16,12 @@ export function asOf(atlas, ids) {
 }
 const used = (s) => s.lines.flatMap((l) => l.sources);
 // The research headline rests on its first line only; later lines add population and articles.
+// Sources under a statement. More than two fold into a line that still gives the count and the date.
+export function citing(atlas, ids) {
+  if (!ids.length) return `<span class="cite">Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}</span>`;
+  const all = ids.map((id) => `<a href="${esc(atlas.sources[id].url)}" target="_blank" rel="noopener">${esc(atlas.sources[id].name)}</a>, data as of ${esc(day(atlas.sources[id].data_as_of))}`);
+  return ids.length < 3 ? `<span class="cite">${all.join('; ')}</span>` : `<details class="cite"><summary>${ids.length} sources, data as of ${esc(asOf(atlas, ids))}</summary>${all.join('; ')}</details>`;
+}
 export const headlineSources = (q, s) => (q === 'research' ? s.lines[0].sources : used(s));
 
 // Every area and modality with enough trials, so the reader can see what falls short of standing out.
@@ -175,9 +181,9 @@ export const headline = (s) => (s.parts?.length ? `<ul class="parts">${s.parts.m
 export function answer(atlas, c, q) {
   const s = c.profile[q];
   const why = s.reasons?.length ? `<h4>Published reasons</h4>${s.reasons.map((r) => `<p>${esc(r.summary)}<span class="cite"><a href="${esc(r.record_url)}" target="_blank" rel="noopener">${esc(atlas.sources[r.source_id].name)}</a>, data as of ${esc(day(r.record_date))}</span></p>`).join('')}<p class="muted">Each is one source’s account, not proof of cause. Other reasons may apply.</p>` : '';
-  const cites = s.lines.map((l) => (l.sources.length ? cite(atlas, l.sources) : `Atlas records, data as of ${esc(day(atlas.built_at.slice(0, 10)))}`));
+  const cites = s.lines.map((l) => citing(atlas, l.sources));
   // Neighbouring lines with the same source share one citation, under the last of them.
-  return `${s.parts?.length ? headline(s) : `<p class="headline">${esc(s.headline)}</p>`}${supported(s)}${s.lines.map((l, i) => `<p>${esc(l.text)}${cites[i] === cites[i + 1] ? '' : `<span class="cite">${cites[i]}</span>`}</p>`).join('')}${why}${behind(atlas, c, q)}`;
+  return `${s.parts?.length ? headline(s) : `<p class="headline">${esc(s.headline)}</p>`}${supported(s)}${s.lines.map((l, i) => `<p class="${cites[i] === cites[i + 1] ? '' : 'sourced'}">${esc(l.text)}</p>${cites[i] === cites[i + 1] ? '' : cites[i]}`).join('')}${why}${behind(atlas, c, q)}`;
 }
 
 // What the headings add up to, in the same order for every country. Written by the pipeline's fixed rules.
@@ -190,16 +196,16 @@ export function conclusion(atlas, c) {
 // To the chart of EU biologics that rest on this country, where EMA documents name a maker here.
 const rests = (c, iso3) => (c.companies?.some((x) => x.makes.some((m) => m.source_id === 'ema_sites')) ? `<p><a href="#view=charts&off=${iso3}">Which EU biologics rest on ${esc(the(c.name))}?</a></p>` : '');
 
-export function renderProfile(el, atlas, iso3, onBack, { onTrade, onCountry }) {
+export function renderProfile(el, atlas, iso3, onBack, { shapes, onTrade, onCountry }) {
   const c = atlas.countries[iso3];
   const { taxonomy: tax } = atlas;
   const sections = c.profile && tax.profile_questions ? Object.entries(tax.profile_questions).map(([q, label]) => `<section><h3>${esc(label)}</h3>${answer(atlas, c, q)}${q === 'manufacturing' ? rests(c, iso3) : ''}</section>`).join('') : '<p>The profile arrives with the next data build.</p>';
   const ids = [...new Set([...Object.values(c.profile ?? {}).flatMap(used), ...Object.values(c.cells ?? {}).flatMap((x) => x.evidence.map((e) => e.source_id)), ...(c.trade ? ['baci'] : []), ...(c.profile?.trend?.reasons ?? []).map((r) => r.source_id)])];
   const every = ids.length ? `<h3>Sources</h3><details><summary>${ids.length} source${ids.length === 1 ? '' : 's'} used for this country</summary><ul>${ids.map((id) => `<li>${cite(atlas, [id])}</li>`).join('')}</ul></details>` : '';
-  el.innerHTML = `<div><button id="back">Back</button><h2>${esc(c.name)}</h2>
-    <p class="muted">Every country gets the same questions, answered by fixed rules from public sources. This is an indicative picture, with no scores or positions. It sharpens as sources are added.</p>${conclusion(atlas, c)}${chainSection(atlas, c)}${sections}${strips(atlas, iso3)}${tradeProfile(atlas, c)}${every}</div>`;
+  el.innerHTML = `<div class="wide country"><button id="back">Back</button>${glance(atlas, iso3)}${conclusion(atlas, c)}<p class="muted">Every country gets the same questions, answered by fixed rules from public sources. This is an indicative picture, with no scores or positions. It sharpens as sources are added.</p>${sections}${strips(atlas, iso3)}${tradeProfile(atlas, c)}${every}</div>`;
   el.querySelector('#back').onclick = onBack;
   hover(el.firstElementChild);
+  drawGlance(el, atlas, shapes, iso3, onCountry);
   for (const b of el.querySelectorAll('[data-trade]')) b.onclick = () => onTrade(b.dataset.trade);
   for (const b of el.querySelectorAll('[data-iso]')) b.onclick = () => onCountry(b.dataset.iso);
   openRecords(el, atlas, c);
