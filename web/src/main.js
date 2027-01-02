@@ -384,6 +384,7 @@ function showPage(kind) {
     renderCharts($('page'), atlas, { off: charts.off || selected, line: charts.line || selected }, {
       products: () => load('index/products.json'), onBack: back,
       onOff: (k) => { charts.off = k; share(); }, onLine: (k) => { charts.line = k; share(); },
+      onModality: (m) => { modality = m; showPage('modality'); },
     });
   }
   if (kind === 'methods') renderMethods($('page'), atlas, back);
@@ -583,7 +584,15 @@ function welcome(on) {
   if (on === !$('welcome').hidden) return;
   $('welcome').hidden = !on;
   document.body.classList.toggle('hello', on);
-  if (on) renderWelcome($('welcome'), atlas, { onClose: () => { welcome(false); $('to-globe').focus(); }, onFind: () => $('search').focus() });
+  if (on) renderWelcome($('welcome'), atlas, { onClose: () => { welcome(false); $('to-globe').focus(); }, onFind: () => $('search').focus(),
+    // A finding shows the map it describes, and the card stays open.
+    onTurn: ({ layer: id, at }) => {
+      const to = layers.find((l) => l.id === id && l.ready);
+      if (!to) return false;
+      layer = to;
+      menus(); draw(); share(); face(at);
+      return true;
+    } });
   map?.resize();
   frame();
 }

@@ -56,13 +56,18 @@ function drawMade(canvas, atlas, shapes, item, onPick) {
   flatMap(canvas, shapes, { fill: (k) => GRADE[t(k)], over: (k) => (t(k) === 'T0' ? 'spots' : null), say: (k) => atlas.taxonomy.tiers[t(k) ?? 'NA'].label, onPick });
 }
 
+// How many countries test a modality, and how many have a record of making it. Two separate facts with different thresholds.
+export function counts(atlas, m) {
+  const all = Object.values(atlas.countries), least = atlas.taxonomy.profile_rules?.standout_trials ?? 10, grades = all.map((c) => best(c, m));
+  return { made: grades.filter((t) => t && t !== 'T0').length, official: grades.filter((t) => t === 'T1').length, tested: all.filter((c) => (c.activity?.[`modality/${m}`]?.trials ?? 0) >= least).length };
+}
+
 // Where the page opens: every modality at once, in the usual order, so none reads as first.
 function renderPlate(el, atlas, { shapes, analysis, onPick, onBack, onGrid }) {
   const { taxonomy: tax } = atlas, items = Object.entries(tax.modalities), least = tax.profile_rules?.standout_trials ?? 10, all = Object.values(atlas.countries);
   const say = (k) => `${k === 1 ? '1 country' : `${n(k)} countries`}`;
   const card = ([m, { label, tracked }]) => {
-    const grades = all.map((c) => best(c, m)), made = grades.filter((t) => t && t !== 'T0').length, official = grades.filter((t) => t === 'T1').length;
-    const tested = all.filter((c) => (c.activity?.[`modality/${m}`]?.trials ?? 0) >= least).length;
+    const { made, official, tested } = counts(atlas, m);
     return `<section><h3><button class="link" data-modality="${esc(m)}">${esc(label)}</button></h3><canvas class="flat" data-plate="${esc(m)}" role="img" aria-label="${esc(`World map of manufacturing evidence for ${label}: ${say(made)} on record`)}"></canvas>
       <p><b>Made in ${say(made)}</b>, on record. Official in ${n(official)}.<br>${tracked ? `Tested in ${say(tested)}.` : 'Trials not counted.'}</p></section>`;
   };

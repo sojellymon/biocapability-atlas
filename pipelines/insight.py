@@ -700,13 +700,16 @@ def highlights(countries: dict, avg: dict, tax: dict, years: list[int], more: li
         amount, than = change(rise)
         out.append({
             "theme": "Research trend", "sources": ["ctgov"], "atlas": False, "link": f"country={up}&view=compare&with={down}", "see": "Compare the two",
+            "turn": {"layer": f"starts/{years[-1]}", "at": [up, down]},
             "text": f"{amount[0].upper() + amount[1:]} trials started in {countries[up]['name']} from {years[-3]} to {years[-1]} {than} from {years[0]} to {years[2]}. In {countries[down]['name']}, {change(fall)[0]} did.",
             "basis": f"The largest rise and fall among the {len(moves)} countries with at least {least} trial starts from {years[0]} to {years[2]}. All countries pooled: {change(avg['trend'])[0]}.",
         })
-    out += more
+    # The finding that joins trials with manufacturing leads: holding both is what this site adds.
+    out = [h for h in more if h["theme"] == "Testing and making"] + out + [h for h in more if h["theme"] != "Testing and making"]
     listed = sum(bool(c["regulatory"]) for c in countries.values())
     out.append({
-        "theme": "Regulators", "sources": ["who_wla", "who_ml"], "atlas": False, "link": "layer=regulatory", "see": "See the globe",
+        "theme": "Regulators", "sources": ["who_wla", "who_ml"], "atlas": False, "link": "layer=regulatory&view=table", "see": "See the list",
+        "turn": {"layer": "regulatory", "at": []},
         "text": f"{listed} of {len(countries)} countries and territories have a regulator on a WHO list of mature authorities.",
         "basis": "WHO-Listed Authorities, or maturity level 3 or 4. Absence is not a finding of weakness.",
     })

@@ -1,4 +1,5 @@
 // The charts page: what rests on one country for the EU's biologics, and ten years of trials across countries.
+import { counts } from './modality.js';
 import { asOf } from './profile.js';
 import { esc } from './text.js';
 import { dark, hover, link, list, mid, num, quiet, red, the, upper } from './visuals.js';
@@ -6,6 +7,24 @@ import { dark, hover, link, list, mid, num, quiet, red, the, upper } from './vis
 const sum = (a) => a.reduce((x, y) => x + y, 0);
 const choices = (atlas, keys, now) => keys.map((k) => `<option value="${esc(k)}" ${k === now ? 'selected' : ''}>${esc(atlas.countries[k].name)}</option>`).join('');
 const byName = (atlas, keys) => [...keys].sort((a, b) => atlas.countries[a].name.localeCompare(atlas.countries[b].name));
+
+// Each modality's two counts on one line: countries that test it and countries with a record of making it.
+function gaps(el, atlas, onModality) {
+  const { modalities, profile_rules: rules } = atlas.taxonomy, least = rules?.standout_trials ?? 10;
+  const rows = Object.entries(modalities).filter(([, x]) => x.tracked).map(([m, { label }]) => ({ m, label, ...counts(atlas, m) }));
+  const top = Math.max(1, ...rows.flatMap((r) => [r.tested, r.made])), at = (v) => (3 + (88 * v) / top).toFixed(2);
+  const told = (atlas.highlights ?? []).find((h) => h.theme === 'Testing and making')?.text;
+  const made = [...new Set(Object.values(atlas.countries).flatMap((c) => Object.entries(c.cells ?? {}).filter(([k]) => k.startsWith('modality/')).flatMap(([, x]) => x.sources ?? [])))];
+  const line = ({ m, label, tested, made: on }) => { const lo = Math.min(tested, on), hi = Math.max(tested, on); return `<li><button class="link" data-modality="${esc(m)}">${esc(label)}</button>
+    <span class="rail" data-t="${esc(`${label}. Tested in ${tested}, made in ${on}, on record.`)}"><s style="left:${at(lo)}%;right:${100 - at(hi)}%"></s><i style="left:${at(tested)}%"></i><i class="on" style="left:${at(on)}%"></i><b style="right:${100 - at(lo)}%">${lo === hi ? '' : lo}</b><b style="left:${at(hi)}%">${hi}</b></span></li>`; };
+  el.innerHTML = `${told ? `<p class="say">${esc(told)}</p>` : ''}
+    <ul class="marks gapkey"><li><i></i>Tested: countries with at least ${least} open trials</li><li><i class="on"></i>Made: countries with any record of making</li></ul>
+    <ul class="gaps">${rows.map(line).join('')}</ul>
+    <p class="muted">Modalities are in the atlas’s usual order. The two counts have different thresholds, and one record is enough to count as made, including for trials. Trials never count as evidence of making. A missing record can be a gap in this site. The other ${Object.keys(modalities).length - rows.length} modalities are left out because their trials are not tagged.</p>
+    <details><summary>The figures</summary><div class="scroll"><table><thead><tr><th scope="col">Modality</th><th scope="col" class="n">Countries testing</th><th scope="col" class="n">Countries making, on record</th><th scope="col" class="n">With an official record</th></tr></thead><tbody>${rows.map((r) => `<tr><th scope="row">${esc(r.label)}</th><td class="n">${r.tested}</td><td class="n">${r.made}</td><td class="n">${r.official}</td></tr>`).join('')}</tbody></table></div></details>
+    <p class="cite">Trials: ${link(atlas, 'ctgov')}, data as of ${esc(asOf(atlas, ['ctgov']))}. Manufacturing records: data as of ${esc(asOf(atlas, made))}.</p>`;
+  for (const b of el.querySelectorAll('[data-modality]')) b.onclick = () => onModality(b.dataset.modality);
+}
 
 // One square for each EU-authorised biologic. The documents name every authorised maker, so a product with none left has none at all.
 function without(el, atlas, products, chosen, onOff) {
@@ -76,13 +95,15 @@ function decade(el, atlas, chosen, onLine) {
   new ResizeObserver(() => { if (svg.clientWidth !== was) { was = svg.clientWidth; draw(); } }).observe(svg);
 }
 
-export function renderCharts(el, atlas, { off, line }, { products, onBack, onOff, onLine }) {
+export function renderCharts(el, atlas, { off, line }, { products, onBack, onOff, onLine, onModality }) {
   el.innerHTML = `<div class="wide"><button id="back">Back</button><h2>Charts</h2>
-    <p>Two questions across countries, each drawn from the same records as the rest of the atlas. Neither is a score or a ranking.</p>
+    <p>Three questions across countries, each drawn from the same records as the rest of the atlas. None is a score or a ranking.</p>
+    <section><h3>Tested here, made where?</h3><div id="gaps"></div></section>
     <section><h3>What if one country stopped making?</h3><div id="without"><p role="status">Loading…</p></div></section>
     <section><h3>Ten years of trials</h3><div id="decade"></div></section></div>`;
   el.querySelector('#back').onclick = onBack;
   hover(el.firstElementChild);
+  gaps(el.querySelector('#gaps'), atlas, onModality);
   const box = el.querySelector('#without');
   decade(el.querySelector('#decade'), atlas, line, onLine);
   products().then((found) => { if (found.length) without(box, atlas, found, off, onOff); else box.innerHTML = '<p>No product list in this data build.</p>'; })

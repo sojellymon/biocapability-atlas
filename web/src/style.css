@@ -420,3 +420,17 @@ details.cite summary { padding: 2px 0; width: fit-content; }
 #page .plate p { margin: 4px 0 0; font-size: var(--s13); line-height: 1.4; }
 .plate canvas { cursor: pointer; }
 @media (max-width: 900px) { .plate { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 14px; } }
+
+/* Countries that test a modality beside countries with a record of making it */
+#page .gaps { list-style: none; margin: 14px 0; padding: 0; }
+.gaps li { display: grid; grid-template-columns: minmax(0, 250px) minmax(0, 1fr); gap: 0 14px; align-items: center; }
+.gaps .link { text-align: left; line-height: 1.2; }
+.rail { position: relative; height: 36px; border-bottom: 1px dotted var(--line); }
+.rail s { position: absolute; top: 17px; height: 3px; background: #cbbba8; }
+.rail i, #page .gapkey i { width: 15px; height: 15px; border-radius: 50%; border: 3px solid #b8651b; background: var(--bg); box-sizing: border-box; }
+.rail i { position: absolute; top: 11px; margin-left: -7.5px; }
+.rail i.on, #page .gapkey i.on { background: #0a3d23; border-color: #0a3d23; }
+.rail b { position: absolute; top: 9px; margin: 0 13px; font-size: var(--s15); line-height: 19px; }
+#welcome .does { display: flex; flex-wrap: wrap; gap: 2px 16px; }
+#welcome .does [aria-pressed=true] { font-weight: 700; text-decoration: none; }
+@media (max-width: 720px) { .gaps li { grid-template-columns: minmax(0, 1fr); margin-top: 10px; } }
