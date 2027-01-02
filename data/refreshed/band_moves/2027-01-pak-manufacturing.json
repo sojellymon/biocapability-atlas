@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "PAK": {
+   "band": [
+    2,
+    2
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 5,
+      "sites": 7,
+      "step": 3
+     },
+     {
+      "modalities": 6,
+      "sites": 7,
+      "step": 3
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
