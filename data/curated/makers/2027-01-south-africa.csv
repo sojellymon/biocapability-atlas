@@ -1,0 +1,5 @@
+iso3,company,item,axis,covers,evidence_class,source_id,record_url,record_date
+ZAF,Fine Chemicals Corporation,sm_api,commercial_ds,"Active ingredients, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,LACSA,sm_api,commercial_ds,"Active ingredients, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,NTP Radioisotopes,radio,commercial_ds,"Lutetium-177, molybdenum-99 and iodine-131",official,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,PET Labs Pharmaceuticals,radio,commercial_ds,"Active ingredients, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01

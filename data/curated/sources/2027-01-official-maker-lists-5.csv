@@ -1,0 +1,3 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+infarmed,Portugal INFARMED: entities authorised to manufacture medicines,https://www.sahpra.org.za/approved-licences/,ad hoc,quarterly manual,live,"Reproduction allowed with credit to INFARMED, not for profit. The owner supplied the file on 2 January 2027. Company names only, with a link, kept out of the download",2027-01-02
+sahpra_licences,South Africa SAHPRA: active licensed establishments,https://www.sahpra.org.za/approved-licences/,monthly,quarterly manual,live,"All rights reserved. The owner supplied the page on 2 January 2027, which was the agreed way to approve naming makers from it: company names only, with a link, kept out of the download",2027-01-02
