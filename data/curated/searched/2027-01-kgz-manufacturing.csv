@@ -1,0 +1,9 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+KGZ,modality,vaccine,clinical_ds,2027-01-02,"Web searches in Russian: a vaccine plant is planned, no batch found"
+KGZ,modality,vaccine,commercial_ds,2027-01-02,"Web searches in Russian: a vaccine plant is planned, no batch found"
+KGZ,modality,vaccine,clinical_dp,2027-01-02,"Web searches in Russian: a vaccine plant is planned, no batch found"
+KGZ,modality,vaccine,commercial_dp,2027-01-02,"Web searches in Russian: a vaccine plant is planned, no batch found"
+KGZ,modality,radio,clinical_ds,2027-01-02,"Web searches in Russian for radiopharmaceuticals made there, none found"
+KGZ,modality,radio,commercial_ds,2027-01-02,"Web searches in Russian for radiopharmaceuticals made there, none found"
+KGZ,modality,radio,clinical_dp,2027-01-02,"Web searches in Russian for radiopharmaceuticals made there, none found"
+KGZ,modality,radio,commercial_dp,2027-01-02,"Web searches in Russian for radiopharmaceuticals made there, none found"
