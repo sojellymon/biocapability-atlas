@@ -79,6 +79,14 @@ The owner approved three more lists the same day. None gives dosage forms, so th
 - **Philippines**, licence pages that show no update date. Only part of the list could be read. Firms are named when the licence shown was still in date on 2 January 2027 and the name clearly suggests medicines, because the same licence covers gases, cosmetics and herbal products. `covers` gives the licence's last day, so take a line out when it has passed.
 - Where an unrelated firm elsewhere has the same name, the country is added ("Apex Pharmaceuticals Nepal"), so their pages do not merge.
 
+The owner approved six more lists later the same day. Chile's could not be downloaded, so five are used.
+
+- **Nigeria**, the regulator's inspection list for finished medicines: local makers with a satisfactory outcome, and makers whose inspection follow-up was still open. Official evidence, with the forms the list states. The list is undated. Its latest inspections are from late August 2024, so 31 August 2024 stands as the date. Left out: unsatisfactory, suspended, closed and idle makers, antiseptic and external-liquid firms, one firm that also makes veterinary products, and rows with no stated form.
+- **El Salvador**, certified laboratories: certificates still in date on 2 January 2027. The file was posted in February 2025 and that date is used. Most other certificates on it have run out and may have been renewed. Two end on 31 January 2027: check them at the next review.
+- **Belarus**, register of GMP certificates: indirect evidence, type not stated, as for Algeria. Left out: gas and industrial firms, antiseptics, veterinary and herbal firms, and names we could not match to medicines.
+- **Tanzania**, an undated page of domestic makers: indirect evidence with the forms it states. Left out: veterinary firms and plants under construction.
+- **Ecuador**, GMP certificates, cut-off 15 December 2026: medicine makers whose certificate was still in date on 2 January 2027. Official evidence. Forms come from the production part of each certificate. Left out: gases, firms certified only for packaging, one soap and cosmetics firm, and one sole trader. Never copy tax numbers or addresses.
+
 ## Malaysia's open register, January 2027
 
 `data/curated/makers/2027-01-malaysia.csv` joins two open files from Malaysia's regulator (CC BY 4.0) on the company code both carry: registered products and licensed manufacturers. A firm is named when it holds a current manufacturing licence and the register names it as maker of a prescription medicine, a biological or a PET tracer. Traditional, veterinary and over-the-counter products do not count, nor do medical gases, and one distributor is left out. The register does not say which step the maker does. Read again each quarter.
