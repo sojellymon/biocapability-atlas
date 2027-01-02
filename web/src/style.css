@@ -434,3 +434,19 @@ details.cite summary { padding: 2px 0; width: fit-content; }
 #welcome .does { display: flex; flex-wrap: wrap; gap: 2px 16px; }
 #welcome .does [aria-pressed=true] { font-weight: 700; text-decoration: none; }
 @media (max-width: 720px) { .gaps li { grid-template-columns: minmax(0, 1fr); margin-top: 10px; } }
+
+/* What differs: each country named under its own mark */
+.lanes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 40px; margin: 16px 0 10px; }
+#page .many :is(h4, p) { margin: 0; }
+.track { position: relative; height: calc(34px + var(--rows) * 21px); margin-top: 6px; font-size: var(--s15); line-height: 20px; }
+.track :is(i, u) { position: absolute; top: 0; margin-left: -1px; width: 2px; height: 22px; }
+.track i { background: #3d813a; opacity: .4; }
+.track u { width: 4px; margin-left: -2px; height: calc(41px + var(--row) * 21px); background: var(--ink); }
+.track span { position: absolute; top: calc(30px + var(--row) * 21px); padding: 0 8px; white-space: nowrap; background: var(--bg); background-clip: content-box; }
+.grade { display: inline-block; padding: 1px 7px; margin: 1px 0; white-space: nowrap; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+.grade.T1 { background: #0a3d23; color: #fff; }
+.grade.T2 { background: #377a39; color: #fff; }
+.grade.T3 { background: #cfe0ad; }
+.grade.T0 { border: 1px dotted #8a7f74; color: var(--muted); }
+@media (max-width: 720px) { .lanes { grid-template-columns: minmax(0, 1fr); } }
+#page .differs > h4 { margin: 18px 0 8px; }
