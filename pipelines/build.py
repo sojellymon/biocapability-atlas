@@ -633,6 +633,7 @@ SNAPSHOTS = (
     "income",
     "industry_eurostat",
     "industry_oecd",
+    "korea_trials",
     "openalex",
     "patents",
     "population",
