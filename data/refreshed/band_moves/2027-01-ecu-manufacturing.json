@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "ECU": {
+   "band": [
+    null,
+    null
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 1,
+      "sites": 2,
+      "step": 1
+     },
+     {
+      "modalities": 3,
+      "sites": 2,
+      "step": 2
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
