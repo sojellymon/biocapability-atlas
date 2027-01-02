@@ -5,7 +5,7 @@ export const KIND = { official: 'Official record', proxy: 'Indirect evidence', a
 const FEW = 12; // more than this folds away
 
 export const NOTE = 'Being named does not show that a plant is running now, how much it makes, or who owns the company.';
-export const BASIS = 'The sources are EMA documents (biological active substances only), WHO’s prequalification lists, US medicine labels, Brazil’s GMP certificates, the medicine registers of Singapore, Azerbaijan, Moldova, Ukraine and Colombia, and the licence lists of Ghana and Rwanda. Where a register does not say what a firm does, the firm is shown as indirect evidence and may only release batches. US labels rarely name who makes the active ingredient. Some firms listed may only pack. Makers that sell only at home are mostly missing.';
+export const BASIS = 'The sources are EMA documents (biological active substances only), WHO’s prequalification lists, US medicine labels, Brazil’s GMP certificates, the medicine registers of Singapore, Azerbaijan, Moldova, Ukraine and Colombia, the licence lists of Ghana and Rwanda, and single records found by hand, such as papers and company reports. Where a register does not say what a firm does, the firm is shown as indirect evidence and may only release batches. US labels rarely name who makes the active ingredient. Some firms listed may only pack. Makers that sell only at home are mostly missing.';
 
 // The products a record names, as links to it.
 export const products = (m) => `${m.examples.map(([p, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(p)}</a>`).join(', ')}${m.products > m.examples.length ? ` and ${m.products - m.examples.length} more` : ''}`;

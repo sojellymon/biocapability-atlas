@@ -69,6 +69,22 @@ class ByCountry(unittest.TestCase):
                 self.assertNotRegex(companies.tidy(maker), r"@|\d{4,}|\b(Street|Road|Avenue|Lane)\b", maker)
 
 
+class HandRecords(unittest.TestCase):
+    ROW = {"iso3": "NLD", "company": "Alpha", "item": "vaccine", "axis": "clinical_ds", "covers": "Polio vaccine", "evidence_class": "proxy", "source_id": "s", "record_url": "https://a.org", "record_date": "2026-01-01"}
+    TAX = json.loads((common.CURATED / "taxonomy.json").read_text(encoding="utf-8"))
+
+    def read(self, **changes):
+        return list(companies.hand_records([self.ROW | changes], self.TAX, {"NLD"}, {"s": {"status": "live"}, "t": {"status": "next"}}))
+
+    def test_a_record_names_its_maker(self):
+        self.assertEqual(self.read(), [("NLD", "Alpha", "vaccine", "clinical_ds", "proxy", "s", ("Polio vaccine", "https://a.org"))])
+
+    def test_a_faulty_line_stops_the_build(self):
+        for changes in ({"iso3": "XXX"}, {"item": "x"}, {"evidence_class": "x"}, {"source_id": "t"}, {"record_url": "http://a.org"}, {"record_date": "2026"}, {"covers": ""}, {"company": " "}):
+            with self.subTest(changes), self.assertRaises(SystemExit):
+                self.read(**changes)
+
+
 class EmaMakers(unittest.TestCase):
     def makers(self, text):
         return ema_sites.makers_in(text, LOOKUP | ema_sites.SPELLINGS)

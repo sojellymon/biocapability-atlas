@@ -14,6 +14,7 @@ The atlas names companies that official records list as makers in a country. Cou
 | Medicine registers of Azerbaijan and Moldova | The only firm listed for a medicine, in any country | Indirect: the register does not say what the firm does, which may be only releasing batches |
 | Colombia's list of medicine codes | The only maker listed for a product licensed to be made in Colombia | Official: finished medicines |
 | Licence lists from the regulators of Ghana and Rwanda | Companies licensed to make medicines there | Official: finished medicines |
+| Single records found by hand: papers, regulators' pages, companies' own reports | Makers the record names, with the product | As the record: official, indirect or announcement |
 | WHO prequalification, vaccine pages | The manufacturer. The country is its address or, failing that, its regulator's | Indirect: drug product |
 
 A record shows that a company is **named** as a maker for a product. It does not show that a plant is running now, how much it makes, or who owns the company. WHO's finished-product sites can include firms that only pack or test. Those we recognised are left out, as are sites WHO marks as suspended, intermediate only or diluent only.
@@ -50,6 +51,16 @@ Anvisa certifies plants in Brazil and plants abroad that supply Brazil. `anvisa_
 - Ukrainian names are shown in the country's official Latin spelling unless `company_names.csv` gives the firm's own.
 - Registers keep entries for years, so a firm may since have been renamed, sold or closed.
 - Packers and distilleries we recognised are left out with a blank company.
+
+## Single records found by hand
+
+`data/curated/makers.csv`, with a file per batch or country in `data/curated/makers/`, holds makers named in one record: a paper that says who made the trial product, a regulator's page, a company's annual report.
+
+- One line per company, modality and stage. `covers` is what the record names the company for, and the site links it to the record.
+- `evidence_class` and `record_date` follow the rules for `evidence.csv`. A line drops off the site when the same record would lapse as evidence.
+- Add only names the record itself prints, with the country stated in it or plain from the company's address in it. Say nothing about what the record leaves out.
+- These lines never feed a grade. If the record also fills an empty entry, that needs its own row in `evidence.csv`.
+- A source whose terms restrict reuse needs the owner's approval for the record, as for evidence.
 
 ## National licence lists
 
