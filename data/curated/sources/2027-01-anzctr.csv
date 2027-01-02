@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+anzctr,Australian New Zealand Clinical Trials Registry (ANZCTR),https://www.anzctr.org.au/Support/Terms.aspx,daily,quarterly manual,live,"Free reuse with credit, if kept current, with the processing date and any changes stated. Software needs its approval, so a person downloads the file from the search page. Counts only: the file holds contact details",
