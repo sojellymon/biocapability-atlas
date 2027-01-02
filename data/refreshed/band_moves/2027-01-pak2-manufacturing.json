@@ -1,0 +1,36 @@
+{
+ "countries": {
+  "PAK": {
+   "band": [
+    2,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 6,
+      "sites": 7,
+      "step": 3
+     },
+     {
+      "modalities": 8,
+      "sites": 7,
+      "step": 4
+     }
+    ]
+   }
+  }
+ },
+ "moves": [
+  {
+   "date": "2027-01-02",
+   "figures": [
+    "modalities with a manufacturing record: 6 to 8"
+   ],
+   "from": 2,
+   "iso3": "PAK",
+   "kind": "evidence",
+   "to": 3
+  }
+ ]
+}
