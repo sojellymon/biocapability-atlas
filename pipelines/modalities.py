@@ -48,6 +48,9 @@ def tested(m: str, trends: dict, years: list[int], countries: dict, rules: dict)
             (f"{pct(home)} of these trials have sites in one country only.", ["ctgov"])]
 
 
+MAKING = ("clinical_ds", "commercial_ds", "clinical_dp", "commercial_dp")
+
+
 def made(m: str, tax: dict, countries: dict) -> tuple[list[tuple[str, list[str]]], dict]:
     def held(axes: tuple, tier: str | None = None) -> dict[str, set]:
         out = {}
@@ -156,8 +159,25 @@ def analyse(countries: dict, trends: dict | None, trade: dict | None, tax: dict,
 
 
 def findings(trends: dict | None, trade: dict | None, countries: dict, tax: dict) -> list[dict]:
-    """Two findings about the world for the opening view, each picked by the fixed rule printed in its basis."""
+    """Findings about the world for the opening view, each picked by the fixed rule printed in its basis.
+
+    `turn` names the map a finding describes and the countries to face, so the opening view can show it on the globe.
+    """
     rules, out = tax["profile_rules"], []
+    gaps = []
+    for m, x in tax["modalities"].items():
+        if x.get("match"):  # its trials are tagged
+            tested = {k for k, c in countries.items() if c.get("activity", {}).get(f"modality/{m}", {}).get("trials", 0) >= rules["standout_trials"]}
+            on_record = {k for k, c in countries.items() if any(c.get("cells", {}).get(f"modality/{m}/{a}", {}).get("evidence") for a in MAKING)}
+            gaps.append((len(tested) - len(on_record), m, len(tested), len(on_record)))
+    if gaps and max(gaps)[0] > 0:
+        _, m, tested, on_record = max(gaps)
+        out.append({
+            "theme": "Testing and making", "sources": ["ctgov"], "atlas": True, "link": "view=charts", "see": "See every modality",
+            "turn": {"layer": f"both/{m}", "at": []},
+            "text": f"{tested} countries have at least {rules['standout_trials']} open trials of {low(tax['modalities'][m]['label'])}. Records show making in {on_record or 'none'}.",
+            "basis": f"The widest gap between the two counts, among the {len(gaps)} modalities whose trials are tagged. Making means any record of drug substance or drug product, including for trials. Trials never count as evidence of making, and a missing record can be a gap in this site.",
+        })
     world, years = (trends or {}).get("world", {}), (trends or {}).get("years", [])
     least = rules["highlight_modality_starts"]
     rising = {m: trend(world[m]) for m in tax["modalities"] if years and sum(world.get(m, [])[:3]) >= least and clear(world[m]) and trend(world[m]) > 1}
@@ -170,6 +190,7 @@ def findings(trends: dict | None, trade: dict | None, countries: dict, tax: dict
         place = the(countries[top]["name"])
         out.append({
             "theme": "Modalities", "sources": ["ctgov"], "atlas": False, "link": f"view=modality&modality={m}", "see": "See the analysis",
+            "turn": {"layer": f"research/modality/{m}", "at": [top]},
             "text": f"{amount[0].upper() + amount[1:]} trials of {low(tax['modalities'][m]['label'])} started from {years[-3]} to {years[-1]} {than} from {years[0]} to {years[2]}. {place[0].upper() + place[1:]} had a site in {pct(pairs[top][1] / last)} of them, against {pct(pairs[top][0] / first)} before.",
             "basis": f"The largest rise among modalities with at least {least} trial starts from {years[0]} to {years[2]}, and the country with a site in most of the recent trials. Trials are matched by keyword. All drug and biologic trials: {signed(trend(world['all']))}.",
         })
@@ -183,7 +204,7 @@ def findings(trends: dict | None, trade: dict | None, countries: dict, tax: dict
         _, g, seller, n, of, label = max(lead)
         name = the(countries[seller]["name"] if seller in countries else trade.get("other_places", {}).get(seller, seller))
         out.append({
-            "theme": "Supply", "sources": ["baci"], "atlas": False, "link": f"layer=trade/{g}/imports", "see": "Choose a country to see its suppliers",
+            "theme": "Supply", "sources": ["baci"], "atlas": False, "link": f"country={seller}&layer=trade/{g}/exports" if seller in countries else f"layer=trade/{g}/imports", "see": "Draw its exports on the globe" if seller in countries else "Choose a country to see its suppliers",
             "text": f"{name[0].upper() + name[1:]} is the largest supplier of {low(label)} to {n} of the {of} countries that import them in quantity.",
             "basis": f"The product group where one country is most often the largest supplier, among groups that at least {rules['highlight_importers']} countries import. Counts countries with at least $1 million of imports in {trade['years'][-1]}. Trade shows goods crossing a border, not where they were made.",
         })

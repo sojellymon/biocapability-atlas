@@ -258,23 +258,25 @@ The Modalities page opens with one small flat map per modality, coloured by the 
 
 ## Charts
 
-The Charts page answers two questions by fixed rules, and neither orders countries.
+The Charts page answers three questions by fixed rules, and none orders countries.
 
+- **Tested here, made where?** For each modality with tagged trials, the number of countries with at least 10 open trials (`standout_trials`) and the number with any record of drug substance or drug product. The counts have different thresholds and stay separate facts: trials feed no grade.
 - **What if one country stopped making?** One square for each EU-authorised biologic whose EMA document names its active substance makers (`medicines.places`, published as `index/products.json`). A product counts as having no maker left when every maker named is in the chosen country. It says nothing about stock, volume or likelihood, so never word it as a risk score.
 - **Ten years of trials.** Trial starts by year from `trends.json`. The two countries with the most starts in the latest year are always drawn, the reader picks a third, and the small charts show every country with at least 500 starts in the first three years, A to Z, each on its own scale.
 
 ## Opening view
 
-A first visit shows four findings, one per theme. `insight.highlights` picks each by a fixed rule and prints the rule beside it, with its source and date.
+A first visit shows five findings, one per theme. `insight.highlights` and `modalities.findings` pick each by a fixed rule and print the rule beside it, with its source and date.
 
 | Theme | Rule |
 |---|---|
 | Research trend | The largest rise and the largest fall in trial starts, among countries with at least 500 starts in the first three years (`highlight_starts`) |
+| Testing and making | The modality with the widest gap between the number of countries testing it and the number with a record of making it, as on the Charts page |
 | Modalities | The largest clear rise in trial starts worldwide, among modalities with at least 100 starts in the first three years (`highlight_modality_starts`), and the country with a site in most of the recent ones |
 | Supply | The product group where one country is most often the largest supplier, among groups that at least 100 countries import (`highlight_importers`) |
 | Regulators | How many countries have a regulator on a WHO list |
 
-They describe change, gaps and coverage. None orders countries by capability.
+They describe change, gaps and coverage. None orders countries by capability. "Show on the globe" turns the map to what a finding describes (`turn`) and leaves the findings open.
 
 The manufacturing and treatment maps open on the entry where the most countries have records of their own, unless the reader has already chosen a modality or area.
 

@@ -561,7 +561,19 @@ class Highlights(unittest.TestCase):
         rise, supply = modalities.findings(found, {"years": ["2024"]}, countries, tax)
         self.assertEqual(rise["text"], "4.0 times as many trials of peptides started from 2023 to 2025 as from 2016 to 2018. Up had a site in 50% of them, against 10% before.")
         self.assertEqual(supply["text"], "Down is the largest supplier of antibiotics in bulk to 2 of the 2 countries that import them in quantity.")
+        self.assertEqual(rise["turn"], {"layer": "research/modality/a", "at": ["UPP"]})
+        self.assertEqual(supply["link"], "country=DWN&layer=trade/x/exports")
         self.assertEqual(modalities.findings(None, None, countries, tax), [])
+
+    def test_testing_and_making_finding_takes_the_widest_gap(self):
+        tax = {"profile_rules": {"standout_trials": 10, "highlight_modality_starts": 100}, "modalities": {"a": {"label": "Peptides", "match": ["x"]}, "b": {"label": "Vaccines", "match": ["y"]}, "c": {"label": "Fill"}}, "trade_groups": {}}
+        c = lambda a, b, *made: {"activity": {"modality/a": {"trials": a}, "modality/b": {"trials": b}}, "cells": {f"modality/{k}": {"evidence": [{}] if k != "b/clinical_ds" else []} for k in made}}  # noqa: E731
+        countries = {"X": c(10, 10, "a/clinical_ds"), "Y": c(50, 9, "a/commercial_dp", "b/clinical_ds"), "Z": c(12, 10)}
+        (gap,) = modalities.findings(None, None, countries, tax)  # a: 3 tested, 2 made. b: 2 tested, none made, as an empty cell is not a record
+        self.assertEqual(gap["text"], "2 countries have at least 10 open trials of vaccines. Records show making in none.")
+        self.assertEqual(gap["turn"], {"layer": "both/b", "at": []})
+        self.assertIn("among the 2 modalities", gap["basis"])
+        self.assertEqual(modalities.findings(None, None, {"Y": countries["Y"] | {"activity": {}}}, tax), [])
 
     def test_no_trend_finding_without_both_directions(self):
         tax = {"profile_rules": {"standout_trials": 10, "highlight_starts": 1}, "modalities": {"a": {"label": "Vaccine"}}}
