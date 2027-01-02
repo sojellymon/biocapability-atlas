@@ -1,0 +1,3 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+hikma,Hikma country factsheets,https://www.hikma.com/investors/corporate-factsheets/,continuous,quarterly manual,live,No reuse terms stated for the factsheets and none found on the site; single facts in our own words with a link; market data in them belongs to IQVIA and is not used,2027-01-02
+imexpharm,Imexpharm annual report,https://www.imexpharm.com/,yearly,quarterly manual,live,No reuse terms stated in the report; short quotes of stated capacity with a link,2027-01-02
