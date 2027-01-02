@@ -87,6 +87,14 @@ The owner approved six more lists later the same day. Chile's could not be downl
 - **Tanzania**, an undated page of domestic makers: indirect evidence with the forms it states. Left out: veterinary firms and plants under construction.
 - **Ecuador**, GMP certificates, cut-off 15 December 2026: medicine makers whose certificate was still in date on 2 January 2027. Official evidence. Forms come from the production part of each certificate. Left out: gases, firms certified only for packaging, one soap and cosmetics firm, and one sole trader. Never copy tax numbers or addresses.
 
+The owner approved five European lists the same day. Four are used.
+
+- **Romania**, an undated list with the scope of each maker: indirect evidence, because it carries no date. Left out: gases, testing laboratories, active ingredients, homeopathic firms, and firms listed only for packaging or batch release.
+- **Czechia**, authorisation holders on 3 February 2025 with EU scope codes: official evidence. Named when a code for making sterile (1.1.1, 1.1.2) or non-sterile (1.2.1) medicines is listed. Left out: gases, herbal and homeopathic firms, external liquids alone, "other" forms alone, packaging, testing and batch release. Codes for cell and gene therapy trial medicines are left out because the list does not say whose cells are used.
+- **Bosnia and Herzegovina**, makers' register of 13 March 2026: indirect evidence, type not stated. Left out: gas firms, and one firm we could not match to medicines.
+- **Slovenia**, licence holders on 30 November 2026: indirect evidence, type not stated. The list mixes makers with wholesalers, laboratories and gas firms, so only firms whose name says they make medicines, or that the atlas already names as makers there, are included.
+- **Malta** is not used. Its list of 2 July 2026 puts firms that make medicines and firms that only pack or release them under one heading, and release does not count as making.
+
 ## Malaysia's open register, January 2027
 
 `data/curated/makers/2027-01-malaysia.csv` joins two open files from Malaysia's regulator (CC BY 4.0) on the company code both carry: registered products and licensed manufacturers. A firm is named when it holds a current manufacturing licence and the register names it as maker of a prescription medicine, a biological or a PET tracer. Traditional, veterinary and over-the-counter products do not count, nor do medical gases, and one distributor is left out. The register does not say which step the maker does. Read again each quarter.
