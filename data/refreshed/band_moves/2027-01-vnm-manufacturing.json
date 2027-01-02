@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "VNM": {
+   "band": [
+    2,
+    2
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 5,
+      "sites": 7,
+      "step": 3
+     },
+     {
+      "modalities": 7,
+      "sites": 7,
+      "step": 3
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
