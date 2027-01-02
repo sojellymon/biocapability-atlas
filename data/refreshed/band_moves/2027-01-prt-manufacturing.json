@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "PRT": {
+   "band": [
+    3,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 4,
+      "sites": 14,
+      "step": 3
+     },
+     {
+      "modalities": 5,
+      "sites": 14,
+      "step": 3
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
