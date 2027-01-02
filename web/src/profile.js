@@ -63,7 +63,7 @@ function umin(atlas, c) {
   const u = atlas.sources.umin && c.umin, years = atlas.umin_years, tax = atlas.taxonomy;
   if (!u || !years?.length) return '';
   const top = Math.max(...u.started);
-  return `<details><summary>Trials found only on Japan’s UMIN register</summary>${years.map((y, i) => `<div class="bar years"><span>${y}</span><b style="width:${(100 * u.started[i]) / top}%"></b><span>${u.started[i].toLocaleString('en-GB')}</span></div>`).join('')}
+  return `<details><summary>Trials on Japan’s UMIN register, not found on ClinicalTrials.gov</summary>${years.map((y, i) => `<div class="bar years"><span>${y}</span><b style="width:${(100 * u.started[i]) / top}%"></b><span>${u.started[i].toLocaleString('en-GB')}</span></div>`).join('')}
     <h4>Area</h4>${bars(u.area, (k) => tax.areas[k].label, u.total)}<h4>Modality</h4>${bars(u.modality, (k) => tax.modalities[k].label, u.total)}
     <p class="muted">Trials of a medicine or vaccine in Japan, by planned start, that we could not find on ClinicalTrials.gov. The type of trial is what the sponsor chose, and area and modality are keyword matches. The fall does not by itself mean less research: since 2018 many trials must go on another register, jRCT, which is not counted here. We picked out, matched and counted these trials; UMIN did not. Some are also among the published trials under Clinical research, so do not add the two. They count towards no grade, band or trend.</p>
     <p class="cite">${cite(atlas, ['umin'])}</p></details>`;
