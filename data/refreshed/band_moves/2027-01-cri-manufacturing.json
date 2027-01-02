@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "CRI": {
+   "band": [
+    1,
+    1
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 2,
+      "sites": 3,
+      "step": 2
+     },
+     {
+      "modalities": 3,
+      "sites": 3,
+      "step": 2
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
