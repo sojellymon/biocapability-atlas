@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "SVN": {
+   "band": [
+    4,
+    4
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 5,
+      "sites": 5,
+      "step": 4
+     },
+     {
+      "modalities": 7,
+      "sites": 5,
+      "step": 4
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
