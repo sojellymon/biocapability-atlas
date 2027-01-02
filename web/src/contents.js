@@ -3,7 +3,7 @@ import { esc } from './text.js';
 
 const FEWEST = 4;
 export function contents(page) {
-  const heads = [...page.querySelectorAll('h3:not(.glance h3)')];
+  const heads = [...page.querySelectorAll('h3:not(:is(.glance, .plate) h3)')];
   page.querySelector('.contents')?.remove();
   if (heads.length < FEWEST) return;
   const nav = document.createElement('nav');
@@ -17,6 +17,6 @@ export function contents(page) {
       heads[i].scrollIntoView();
     };
   });
-  const first = heads[0].closest('section') ?? heads[0];
+  const first = heads[0].closest('#analysis') ?? heads[0].closest('section') ?? heads[0];
   first.before(nav);
 }

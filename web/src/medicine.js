@@ -1,7 +1,9 @@
 // One medicine across countries: the map of where records name a maker of it, and its page. Countries only, never sites.
 import { KIND, NOTE, products } from './companies.js';
+import { drawPlaces, placesMap } from './flat.js';
 import { asOf } from './profile.js';
 import { day, esc, reportLink } from './text.js';
+import { hover } from './visuals.js';
 
 const STEPS = { commercial_ds: 'Active substance', commercial_dp: 'Finished medicine' };
 const FEW = 6; // more companies than this in one country fold away
@@ -60,7 +62,8 @@ function shortages(atlas, m) {
     <p class="cite">${lists.map((id) => `<a href="${esc(atlas.sources[id].url)}" target="_blank" rel="noopener">${esc(atlas.sources[id].name)}</a>, data as of ${esc(day(atlas.sources[id].data_as_of))}`).join('; ')}</p></section>`;
 }
 
-export function renderMedicine(el, atlas, m, { onBack, onMap, onCountry }) {
+export function renderMedicine(el, atlas, m, { shapes, onBack, onMap, onCountry }) {
+  const layer = medicineLayer(atlas, m);
   const kinds = m.items.map((k) => atlas.taxonomy.modalities[k].label).join('; ');
   const names = [m.also.length ? `Also called ${esc(m.also.join(', '))}.` : '', m.brands.length ? `EU brand names include ${esc(m.brands.slice(0, 12).join(', '))}${m.brands.length > 12 ? ` and ${m.brands.length - 12} more` : ''}.` : ''].filter(Boolean).join(' ');
   const part = (step) => { const n = where(m, step).length; return n ? count(n) : 'no country'; };
@@ -68,13 +71,15 @@ export function renderMedicine(el, atlas, m, { onBack, onMap, onCountry }) {
     <p class="headline">Records name makers of the active substance in ${part('commercial_ds')}, and of the finished medicine in ${part('commercial_dp')}.</p>
     ${names ? `<p>${names}</p>` : ''}<p class="muted">Counted under: ${esc(kinds)}.</p>
     <p>${m.made.length === 1 ? 'One country on record does not mean this medicine is made only there. ' : ''}${LIMITS} ${NOTE}</p>
-    ${onMap ? '<p class="actions"><button id="onmap">Show on the map</button></p>' : ''}
+    ${placesMap(layer)}${onMap ? '<p class="actions"><button id="onmap">Show on the globe</button></p>' : ''}
     ${Object.entries(STEPS).map(([step, label]) => `<section><h3>${label}</h3>${step === 'commercial_ds' ? eu(atlas, m.eu) : ''}${table(atlas, m, step)}</section>`).join('')}
     ${shortages(atlas, m)}
     <h3>Sources</h3><p class="cite">${sources(m).map((id) => `<a href="${esc(atlas.sources[id].url)}" target="_blank" rel="noopener">${esc(atlas.sources[id].name)}</a>, data as of ${esc(asOf(atlas, [id]))}`).join('; ')}</p>
     <p class="muted">Salts, strengths and forms of one medicine are grouped by name, so a tablet and an injection can share a page. Names are matched by spelling, and a few may be missed. Where a medicine is made does not show where it is approved or available. Not medical advice.</p>
     <p class="muted">Something wrong or missing? ${reportLink(m.name, [], 'Tell us on GitHub')}. Reports are public and need a free account.</p></div>`;
   el.querySelector('#back').onclick = onBack;
+  hover(el.firstElementChild);
+  drawPlaces(el, atlas, shapes, layer, onCountry);
   if (onMap) el.querySelector('#onmap').onclick = onMap;
   for (const b of el.querySelectorAll('[data-iso]')) b.onclick = () => onCountry(b.dataset.iso);
 }
