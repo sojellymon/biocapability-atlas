@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "CHL": {
+   "band": [
+    2,
+    2
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 3,
+      "sites": 2,
+      "step": 2
+     },
+     {
+      "modalities": 4,
+      "sites": 2,
+      "step": 3
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
