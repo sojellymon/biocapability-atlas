@@ -1,0 +1,9 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+PHL,modality,vaccine,clinical_ds,2027-01-02,"Web searches: a human vaccine plant was still being discussed in August 2026, no batch found"
+PHL,modality,vaccine,commercial_ds,2027-01-02,"Web searches: a human vaccine plant was still being discussed in August 2026, no batch found"
+PHL,modality,vaccine,clinical_dp,2027-01-02,"Web searches: a human vaccine plant was still being discussed in August 2026, no batch found"
+PHL,modality,vaccine,commercial_dp,2027-01-02,"Web searches: a human vaccine plant was still being discussed in August 2026, no batch found"
+PHL,modality,cell_auto,clinical_ds,2027-01-02,"Web searches: a December 2026 agreement brings a foreign company's CAR-T therapy to the Philippines, no local production found"
+PHL,modality,cell_auto,commercial_ds,2027-01-02,"Web searches: a December 2026 agreement brings a foreign company's CAR-T therapy to the Philippines, no local production found"
+PHL,modality,cell_auto,clinical_dp,2027-01-02,"Web searches: a December 2026 agreement brings a foreign company's CAR-T therapy to the Philippines, no local production found"
+PHL,modality,cell_auto,commercial_dp,2027-01-02,"Web searches: a December 2026 agreement brings a foreign company's CAR-T therapy to the Philippines, no local production found"
