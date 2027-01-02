@@ -95,6 +95,11 @@ The owner approved five European lists the same day. Four are used.
 - **Slovenia**, licence holders on 30 November 2026: indirect evidence, type not stated. The list mixes makers with wholesalers, laboratories and gas firms, so only firms whose name says they make medicines, or that the atlas already names as makers there, are included.
 - **Malta** is not used. Its list of 2 July 2026 puts firms that make medicines and firms that only pack or release them under one heading, and release does not count as making.
 
+The owner then supplied two more files by hand.
+
+- **Portugal**, authorised entities, file dated 9 January 2026: indirect evidence, type not stated. Named when authorised to manufacture (F) human medicines (H), plus one antibiotic ingredient maker. Left out: gases, cannabis, logistics firms, quality control, import and batch certification alone, one suspended firm, a training institute, and biological, cell, radiopharmaceutical or trial-only firms whose product the list does not state.
+- **South Africa**, active licences signed off by 1 December 2026. Only the active-ingredient table was supplied, so makers of finished medicines are still missing. Left out: cannabis firms, and one enzyme maker whose product type is not stated. Never copy addresses, phone numbers, emails or pharmacists' names from this page.
+
 ## Malaysia's open register, January 2027
 
 `data/curated/makers/2027-01-malaysia.csv` joins two open files from Malaysia's regulator (CC BY 4.0) on the company code both carry: registered products and licensed manufacturers. A firm is named when it holds a current manufacturing licence and the register names it as maker of a prescription medicine, a biological or a PET tracer. Traditional, veterinary and over-the-counter products do not count, nor do medical gases, and one distributor is left out. The register does not say which step the maker does. Read again each quarter.
