@@ -1,0 +1,9 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+BHR,modality,radio,clinical_ds,2027-01-02,"Web searches for a cyclotron or PET tracers made there, no batch found"
+BHR,modality,radio,commercial_ds,2027-01-02,"Web searches for a cyclotron or PET tracers made there, no batch found"
+BHR,modality,radio,clinical_dp,2027-01-02,"Web searches for a cyclotron or PET tracers made there, no batch found"
+BHR,modality,radio,commercial_dp,2027-01-02,"Web searches for a cyclotron or PET tracers made there, no batch found"
+BHR,modality,cell_auto,clinical_ds,2027-01-02,"Web searches for cell therapies made to GMP in Bahrain, none found"
+BHR,modality,cell_auto,commercial_ds,2027-01-02,"Web searches for cell therapies made to GMP in Bahrain, none found"
+BHR,modality,cell_auto,clinical_dp,2027-01-02,"Web searches for cell therapies made to GMP in Bahrain, none found"
+BHR,modality,cell_auto,commercial_dp,2027-01-02,"Web searches for cell therapies made to GMP in Bahrain, none found"
