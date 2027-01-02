@@ -1256,6 +1256,8462 @@
   }
  },
  "data_as_of": "2025-07-09",
- "retrieved_at": "2027-01-01T15:35:18Z",
+ "makers": {
+  "ALB": {
+   "Profarma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "diltiazem hydrochloride"
+     ]
+    }
+   }
+  },
+  "ARG": {
+   "Biosidus S.A.U": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "somatropin"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "somatropin"
+     ]
+    }
+   },
+   "Dr.Lazar y Cia": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "levofloxacin hemihydrate"
+     ]
+    }
+   },
+   "GEMABIOTECH S. A. U": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "recombinant follitropin alpha"
+     ]
+    }
+   },
+   "INSTITUTO BIOLOGICO ARGENTINO": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clindamycin"
+     ]
+    }
+   },
+   "LAFEDAR S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "metronidazole"
+     ]
+    }
+   },
+   "Laboratorio Eczane Farma S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cilostazol"
+     ]
+    }
+   },
+   "Laboratorios Casasco": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "esomeprazole",
+      "mesalazine",
+      "potassium citrate",
+      "sodium diclofenac"
+     ]
+    }
+   },
+   "Roemmers": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "levofloxacin"
+     ]
+    }
+   }
+  },
+  "AUT": {
+   "EBEWE Pharma GmbH Nfg KG": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "gemcitabine hydrochloride",
+      "oxaliplatin"
+     ]
+    }
+   },
+   "Ebewe Pharma Ges.m.b.H. Nfg.KG": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "paclitaxel"
+     ]
+    }
+   },
+   "Ebewe Pharma Ges.m.b.H.Nfg.KG": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "carboplatin",
+      "cisplatin"
+     ]
+    }
+   },
+   "Fresenius Kabi Austria": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "propofol",
+      "rocuronium bromide"
+     ]
+    }
+   },
+   "G.L. Farma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylsalicylic acid"
+     ]
+    }
+   },
+   "Gebro Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dexibuprofen"
+     ]
+    }
+   },
+   "Genericon Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cetirizine dihydrochloride",
+      "clopidogrel besilate",
+      "tamsulosin hydrochloride"
+     ]
+    }
+   },
+   "Novartis Pharmaceutical Manufacturing": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "filgrastim"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "filgrastim"
+     ]
+    }
+   },
+   "Octapharma Pharmazeutika Produktionsges.m.b.H": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "human normal immunoglobulin"
+     ]
+    },
+    "plasma/commercial_dp": {
+     "named": [
+      "human normal immunoglobulin"
+     ]
+    }
+   },
+   "Sanochemia Pharmazeutika": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "gadoteric acid"
+     ]
+    }
+   },
+   "Takeda Manufacturing Austria AG": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "feiba factor viii inhibitor bypassing activity"
+     ]
+    },
+    "plasma/commercial_dp": {
+     "named": [
+      "feiba factor viii inhibitor bypassing activity"
+     ]
+    }
+   }
+  },
+  "AZE": {
+   "Diamed Development Group": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "mannitol",
+      "metronidazole",
+      "paracetamol",
+      "sodium chloride"
+     ]
+    }
+   },
+   "IODICO": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "iodine"
+     ]
+    }
+   }
+  },
+  "BEL": {
+   "Alcon Couvreur NV": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "nepafenac"
+     ]
+    }
+   },
+   "Alcon-Couvreur N.V": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "brinzolamide",
+      "dexamethasone",
+      "moxifloxacin hydrochloride",
+      "olopatadine hydrochloride",
+      "tobramycin"
+     ]
+    }
+   },
+   "GlaxoSmithKline Biologicals S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "purified hbsag"
+     ]
+    },
+    "vaccine/commercial_dp": {
+     "named": [
+      "purified hbsag"
+     ]
+    }
+   },
+   "Janssen Pharmaceutica N.V": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ketoconazole",
+      "tetryzoline hydrochloride"
+     ]
+    }
+   },
+   "Laboratories STEROP NV": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "phenazopyridine hydrochloride"
+     ]
+    }
+   },
+   "Organon Heist bv": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "betamethasone",
+      "betamethasone dipropionate",
+      "betamethasone valerate",
+      "mometasone furoate",
+      "mometasone furoate monohydrate"
+     ]
+    }
+   },
+   "Pfizer Manufacturing Belgium": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "latanoprost"
+     ]
+    }
+   },
+   "Pfizer Manufacturing Belgium N.V": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "methylprednisolone"
+     ]
+    }
+   },
+   "S.M.B. Technology S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "isotretinoin"
+     ]
+    }
+   },
+   "SMB Technology S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "febuxostat hemihydrate"
+     ]
+    }
+   },
+   "Schering-Plough Labo N.V": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "desloratadine",
+      "loratadine"
+     ]
+    }
+   }
+  },
+  "BGD": {
+   "ACME Laboratories Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "etoricoxib",
+      "losartan potassium",
+      "vonoprazan fumarate"
+     ]
+    }
+   },
+   "ARISTOPHARMA LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "alcaftadine",
+      "homatropine hydrobromide"
+     ]
+    }
+   },
+   "Aristopharma Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "azithromycin dihydrate",
+      "brinzolamide",
+      "bromfenac sodium",
+      "difluprednate",
+      "levofloxacin hemihydrate",
+      "loteprednol etabonate",
+      "moxifloxacin hydrochloride",
+      "natamycin",
+      "nepafenac",
+      "prednisolone acetate",
+      "tropicamide"
+     ]
+    }
+   },
+   "Beacon Pharmaceuticals LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "brigatinib",
+      "crizotinib",
+      "lapatinib ditosylate",
+      "neratinib maleate",
+      "nilonitib hydrochloride monohydrate",
+      "obeticholic acid inn",
+      "olaparib",
+      "palbociclib"
+     ]
+    }
+   },
+   "Beacon Pharmaceuticals Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "baricitinib",
+      "brigatinib",
+      "eltrombopag",
+      "lenvatinib mesylate",
+      "osimertinib",
+      "regorafenib monohydrate",
+      "sofosbuvir",
+      "sorafenib"
+     ]
+    }
+   },
+   "Beximco Pharmaceuticals Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "salmeterol"
+     ]
+    }
+   },
+   "Eskayef Pharmaceuticals Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "remdesivir inn"
+     ]
+    }
+   },
+   "Incepta Pharmaceuticals Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cefepime",
+      "ceftriaxone sodium",
+      "meropenem",
+      "vancomycin hydrochloride"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "allylestrenol",
+      "azithromycin dihydrate",
+      "cabergoline",
+      "danazol",
+      "fluconazole",
+      "letrazole",
+      "mifepristone"
+     ]
+    }
+   },
+   "Opsonin Pharma Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "linezolid",
+      "moxifloxacin"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acyclovir",
+      "cilnidipine",
+      "empagliflozin",
+      "ketorolac tromethamine",
+      "levofloxacin",
+      "linezolid",
+      "rabeprazole sodium enteric coated pellets"
+     ]
+    }
+   },
+   "Square Pharmaceuticals": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cefixime trihydrate",
+      "ketotifen fumarate",
+      "loperamide hydrochloride",
+      "obeticholic acid"
+     ]
+    }
+   },
+   "Square Pharmaceuticals Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clobetasol propionate",
+      "miconazole",
+      "omeprazole"
+     ]
+    }
+   }
+  },
+  "BGR": {
+   "Adifarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "levofloxacin",
+      "metamizole sodium"
+     ]
+    }
+   },
+   "Balkanfarma-Razgrad": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aciclovir",
+      "cyclopentolate hydrochloride",
+      "ketorolac trometamol",
+      "moxifloxacin hydrochloride",
+      "olopatadine hydrochloride",
+      "phenylephrine hydrochloride",
+      "tobramycin as sulfate",
+      "tobramycin sulfate"
+     ]
+    }
+   },
+   "Balkanfarma-Troyan": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "troxerutin"
+     ]
+    }
+   },
+   "Fortex Nutraceuticals LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dexketoprofen",
+      "flurbiprofen",
+      "glucosamine sulfate sodium chloride",
+      "loperamide hydrochloride",
+      "piracetam",
+      "sodium picosulfate monohydrate"
+     ]
+    }
+   },
+   "Sofarma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ketotifen hydrogen fumarate",
+      "paracetamol",
+      "trimetazidine dihydrochloride"
+     ]
+    }
+   },
+   "Sopharma": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "galantamine hydrobromide"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambroxol hydrochloride",
+      "cetirizine dihydrochloride",
+      "cinnarizine",
+      "cytisine",
+      "diclofenac sodium",
+      "hyoscine butylbromide",
+      "indapamide",
+      "indometacin",
+      "mebeverine hydrochloride",
+      "metamizole sodium monohydrate",
+      "omeprazole",
+      "paracetamol",
+      "pyridoxine hydrochloride",
+      "troxerutin"
+     ]
+    }
+   },
+   "Vetprom": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambroxol hydrochloride",
+      "butamirate citrate",
+      "desloratadine",
+      "inosine acedoben dimepranol",
+      "troxerutin"
+     ]
+    }
+   }
+  },
+  "BIH": {
+   "Bosnalijek Pharmaceutical and Chemical Industry": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "lisinopril dihydrate",
+      "lysozyme hydrochloride",
+      "nifuroxazide",
+      "rivaroxaban"
+     ]
+    }
+   }
+  },
+  "BLR": {
+   "Belmedpreparati": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "atropine sulfate",
+      "cattle and porcine brain hydrolyzate",
+      "chondroitin sulfate sodium",
+      "cyclophosphamide",
+      "droperidol",
+      "enoxaparin sodium",
+      "heparin",
+      "levofloxacin",
+      "meldonium dihydrate",
+      "methylethylpiridinol hydrochloride",
+      "pantoprazole sodium sesquihydrate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amlodipine",
+      "ampicillin",
+      "dexamethasone",
+      "hydrogen peroxide",
+      "levofloxacin",
+      "losartan potassium",
+      "methylethylpyridinol hydrochloride",
+      "nimesulide",
+      "phenibut",
+      "piracetam",
+      "sulfacetamide sodium",
+      "tetracycline hydrochloride",
+      "timolol"
+     ]
+    }
+   },
+   "Borisovsky Pharmaceutical": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amiodarone hydrochloride",
+      "drotaverine hydrochloride"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "fluconazole",
+      "vinpocetine"
+     ]
+    }
+   },
+   "Ekzon": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dioctahedral smectite"
+     ]
+    }
+   },
+   "Farmtexnologiya": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "azithromycin"
+     ]
+    }
+   },
+   "Lekfarm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "chondroitin sulfate",
+      "essential phospholipids in terms of phosphatidylcholine",
+      "ethylmethylhydroxypyridine succinate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "molsidomine",
+      "nimesulide",
+      "phenibut",
+      "sumatriptan",
+      "umifenovir hydrochloride"
+     ]
+    }
+   },
+   "Minskinterkaps": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "alpha-tocopherol acetate",
+      "alpha-tocopheryl acetate"
+     ]
+    }
+   },
+   "Rubikon": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "diosmin",
+      "moxonidine",
+      "natamycin",
+      "nimesulide",
+      "ornidazole",
+      "sertaconazole nitrate"
+     ]
+    }
+   },
+   "TrayplFarm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "colistimethate sodium"
+     ]
+    }
+   }
+  },
+  "CAN": {
+   "Apoteks Inc": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "deferiprone",
+      "lenalidomide"
+     ]
+    }
+   },
+   "Apotex Inc": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "deferiprone"
+     ]
+    }
+   },
+   "Delpharm Boucherville Canada Inc": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ondansetron"
+     ]
+    }
+   },
+   "Delpharm Montreal Inc": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "mometasone furoate"
+     ]
+    }
+   }
+  },
+  "CHE": {
+   "Acino Pharma AG": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "medicinal yeast"
+     ]
+    }
+   },
+   "B.Braun Medical AG": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "succinylated gelatine"
+     ]
+    }
+   },
+   "F. Hoffmann-La Roche Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "faricimab",
+      "trastuzumab"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "faricimab",
+      "trastuzumab"
+     ]
+    }
+   },
+   "F.Hoffmann-La Roche Ltd": {
+    "adc/commercial_dp": {
+     "named": [
+      "trastuzumab emtansine"
+     ]
+    },
+    "fillfinish/commercial_dp": {
+     "named": [
+      "trastuzumab emtansine"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "risdiplam"
+     ]
+    }
+   },
+   "Ferring International Center SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "mesalazine"
+     ]
+    }
+   },
+   "GSK Consumer Healthcare SARL": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "diclofenac diethylamine",
+      "xylometazoline hydrochloride"
+     ]
+    }
+   },
+   "Haleon CH SARL": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dimetindene maleate"
+     ]
+    }
+   },
+   "Lipomed AG": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "deferiprone"
+     ]
+    }
+   },
+   "Novartis Farma Şteyn AQ": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ofatumumab"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "ofatumumab"
+     ]
+    }
+   },
+   "Novartis Pharma Stein AG": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "brolucizumab",
+      "ocreotide",
+      "secukinumab"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "brolucizumab",
+      "secukinumab"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "deferasirox",
+      "deferoxamine mesylate",
+      "everolimus",
+      "ruxolitinib"
+     ]
+    }
+   },
+   "Rivofarm S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "desloratadine",
+      "moxifloxacin"
+     ]
+    }
+   },
+   "Rivopharm S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "gabapentin"
+     ]
+    }
+   }
+  },
+  "CHN": {
+   "Anhui Welman Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "fructose sodium diphosphate"
+     ]
+    }
+   },
+   "CSPC Ouyi Pharmaceutical Co.,Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "meropenem trihydrate"
+     ]
+    }
+   },
+   "CSPC Zhongnuo Pharmaceutical": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ampicillin sodium",
+      "benzatin benzilpenisilin tetrahidrat lesitin bp",
+      "benzylpenicillin sodium",
+      "cefazolin sodium",
+      "ceftazidime with sodium carbonate",
+      "ceftriaxone sodium"
+     ]
+    }
+   },
+   "China National Medicines Guorui Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ceftazidime"
+     ]
+    }
+   },
+   "Cisen Pharmaceutical Co. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "citicoline sodium",
+      "heparin sodium",
+      "nimodipine"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aspirin",
+      "esomeprazole magnesium trihydrate"
+     ]
+    }
+   },
+   "Cisen Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cysteine hydrochloride",
+      "isoleucine"
+     ]
+    }
+   },
+   "Cisen Pharmaceutical Co.Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "citicoline sodium",
+      "creatine phosphate sodium",
+      "fdp-fructose",
+      "fluconazole",
+      "metronidazole",
+      "ofloxacine",
+      "pantoprazole sodium",
+      "piracetam",
+      "proline",
+      "sodium bicarbonate",
+      "sodium chloride",
+      "sodium fructose diphosphate",
+      "soybean oil"
+     ]
+    }
+   },
+   "FRONT PHARMACEUTICAL": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "adapalene",
+      "clotrimazole",
+      "fluocinonide",
+      "glycerol",
+      "ketoconazole",
+      "miconazole nitrate",
+      "terbinafine hydrochloride"
+     ]
+    }
+   },
+   "Frontier Biotechnologies Inc": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "albuvirtide"
+     ]
+    }
+   },
+   "Guizhou Tiandi Pharmacutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "l-arginine hydrochloride",
+      "metamizole sodium"
+     ]
+    }
+   },
+   "HAIKOU QILI PHARMACEUTICAL CO., LTD": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "creatine phosphate sodium",
+      "fructose sodium diphosphate"
+     ]
+    }
+   },
+   "Hainan Hualon Pharmaceutical Co.Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "fructose sodium diphosphate"
+     ]
+    }
+   },
+   "Hebei Tiancheng Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "calcium gluconate",
+      "metronidazole"
+     ]
+    }
+   },
+   "Huazhong Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "dexamethasone phosphate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amoxicillin trihydrate",
+      "loperamide"
+     ]
+    }
+   },
+   "Hunan Wuzhoutong Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "deproteinized calf blood extractives"
+     ]
+    }
+   },
+   "Kaifeng Mingren Pharmaceutical Co.,Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "creatine phosphate sodium"
+     ]
+    }
+   },
+   "Lunan Better Pharmaceutical Co. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "isoflurane"
+     ]
+    }
+   },
+   "Maanshan BBCA Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "oxytocin"
+     ]
+    },
+    "peptide/commercial_dp": {
+     "named": [
+      "oxytocin"
+     ]
+    }
+   },
+   "NCPC Hebei Huamin Pharmaceutical Co. LTD": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cefepime"
+     ]
+    }
+   },
+   "Reyoung Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amikacin",
+      "ascorbic acid",
+      "benzathine benzylpenicillin",
+      "benzylpenicillin sodium",
+      "calcium gluconate",
+      "cefotaxime sodium",
+      "ceftriaxone sodium",
+      "cyanocobalamin",
+      "dexamethasone sodium phosphate",
+      "diclofenac sodium",
+      "gentamicin",
+      "lidocaine hydrochloride",
+      "metoclopramide hydrochloride",
+      "pantoprazole sodium equivalent to pantoprazole",
+      "pyridoxine hydrochloride",
+      "streptomycin sulfate",
+      "thiamine hydrochloride",
+      "vancomycin hydrochloride"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amoxicillin",
+      "azithromycin",
+      "ibuprofen",
+      "naproxen sodium",
+      "omeprazole pellets"
+     ]
+    }
+   },
+   "Shandong Qidu Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "glucose",
+      "isoleucine",
+      "levofloxacin hydrocloride",
+      "mannitol",
+      "metronidazole",
+      "sodium chlorid"
+     ]
+    }
+   },
+   "Shanghai Dahua Pharmaceutical Co. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "levonorgestrel"
+     ]
+    }
+   },
+   "Shanghai Hengrui Pharmaceutical Co. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sevoflurane usp"
+     ]
+    }
+   },
+   "Sinopharm Weiqida Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ceftriaxon sodium"
+     ]
+    }
+   },
+   "Sinovac Biotech Co. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "inactivated hepatitis a virus antigen"
+     ]
+    },
+    "vaccine/commercial_dp": {
+     "named": [
+      "inactivated hepatitis a virus antigen"
+     ]
+    }
+   },
+   "TianJin KingYork Group HuBei TianYao Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "aminoohylline",
+      "aminophylline",
+      "ascorbic acid",
+      "cyanocobalamin",
+      "gentamicin sulfate",
+      "inosine",
+      "pyridoxine hydrochloride",
+      "thiamine hydrochloride"
+     ]
+    }
+   },
+   "Tonghua Huikang Biological Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "deproteinized calf blood extractives"
+     ]
+    }
+   },
+   "ZhongShan Lean&Leap Pharmaceutical Co., Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amoxicillin trihydrate"
+     ]
+    }
+   },
+   "Zhuhai Tongyuan Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "fructose sodium diphosphate"
+     ]
+    }
+   }
+  },
+  "COL": {
+   "Laboratorios Legrand S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "fenoverine"
+     ]
+    }
+   }
+  },
+  "CYP": {
+   "Delorbis Pharmaceuticals Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "fluconazole",
+      "levofloxacin",
+      "tadalafil"
+     ]
+    }
+   },
+   "Medochemie Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amikacin",
+      "cefazolin",
+      "cefepime",
+      "diclofenac sodium",
+      "meropenem trihydrate",
+      "tramadol hydrochloride",
+      "tranexamic acid"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambroxol hydrochloride",
+      "betamethasone",
+      "cefaclor",
+      "clarithromycin",
+      "domperidone",
+      "doxycycline hyclate",
+      "fluconazole",
+      "itopride hcl",
+      "lamotrigine",
+      "levofloxacin",
+      "loperamide hydrochloride",
+      "meloxicam",
+      "moxifloxacin",
+      "ofloxacin",
+      "paracetamol",
+      "rosuvastatin",
+      "simvastatin",
+      "spironolactone"
+     ]
+    }
+   },
+   "Remedica Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "anastrozole",
+      "clomifene citrate",
+      "doxycycline hyclate",
+      "lapatinib ditosylate monohydrate",
+      "ofloxacin",
+      "sitagliptin hydrochloride monohydrate"
+     ]
+    }
+   }
+  },
+  "CZE": {
+   "PRO.MED.CS Praha a.s": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "indapamide",
+      "ursodeoxycholic acid"
+     ]
+    }
+   },
+   "Zentiva": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "atorvastatin"
+     ]
+    }
+   }
+  },
+  "DEU": {
+   "A.Nattermann & Cie": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "phospholipids from soya-beans"
+     ]
+    }
+   },
+   "Advance Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ebastine"
+     ]
+    }
+   },
+   "Aeropharm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "salmeterol xinafoate"
+     ]
+    }
+   },
+   "Allphamed Pharbil Arzneimittel": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ciprofloxacin hydrochloride"
+     ]
+    }
+   },
+   "Artesan Farma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "carvedilol",
+      "cyanocobalamin",
+      "doxycycline hyclate"
+     ]
+    }
+   },
+   "Artesan Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "azithromycin monohydrate",
+      "clopidogrel besylate"
+     ]
+    }
+   },
+   "B.Braun Melsungen AG": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "propofol"
+     ]
+    }
+   },
+   "BSV BioScience": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "human chorionic gonadotrophin"
+     ]
+    }
+   },
+   "Baxter Oncology": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cyclophosphamide",
+      "ifosfamide",
+      "mesna"
+     ]
+    }
+   },
+   "Bayer AG": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "gadobutrol",
+      "iopromide"
+     ]
+    }
+   },
+   "Bayer Bitterfeld": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylsalicylic acid",
+      "desloratadine",
+      "loratadine"
+     ]
+    }
+   },
+   "Berlin-Chemie AG": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bilastine",
+      "bromhexin hydrochloride",
+      "levothyroxine sodium",
+      "nebivolol hydrochloride",
+      "simeticone",
+      "torasemide"
+     ]
+    }
+   },
+   "Biotest Pharma": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "human coagulation factor ix",
+      "human coagulation factor viii"
+     ]
+    },
+    "plasma/commercial_dp": {
+     "named": [
+      "human coagulation factor ix",
+      "human coagulation factor viii"
+     ]
+    }
+   },
+   "Boehringer Ingelheim Pharma": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "alteplase"
+     ]
+    }
+   },
+   "CSL Behring": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "human coagulation factor viii",
+      "lonoctocog alfa"
+     ]
+    },
+    "plasma/commercial_dp": {
+     "named": [
+      "human coagulation factor viii"
+     ]
+    }
+   },
+   "DELTAMEDICA": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "metronidazole",
+      "sodium hydrogen carbonate"
+     ]
+    }
+   },
+   "Denk Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aciclovir",
+      "amlodipine mesilate monohydrate",
+      "desloratadine",
+      "diclofenac sodium",
+      "fluconazole",
+      "furosemid",
+      "ibuprofen",
+      "losartan potassium",
+      "metformin hydrochloride",
+      "montelukast sodium",
+      "ondansetron",
+      "torasemide"
+     ]
+    }
+   },
+   "Dr. B. Scheffler Nachf": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ascorbic acid"
+     ]
+    }
+   },
+   "Dr. Pfleger Arzneimittel": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylsalicylic acid"
+     ]
+    }
+   },
+   "EVER Pharma Jena": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "atosiban",
+      "bortezomib",
+      "cabazitaxel",
+      "fulvestrant",
+      "pemetrexed",
+      "terlipressin acetate"
+     ]
+    }
+   },
+   "Engelhard Arzneimittel": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tyrothricin"
+     ]
+    }
+   },
+   "Excella": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "alectinib"
+     ]
+    }
+   },
+   "G.Pohl-Boskamp": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "distillate of a mixture of rectified essential oils of eucalyptus"
+     ]
+    }
+   },
+   "GP Grenzach Productions": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dexpanthenol"
+     ]
+    }
+   },
+   "Haupt Farma Wulfing": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "diclofenac sodium"
+     ]
+    }
+   },
+   "Haupt Pharma Amareg": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "colchicine"
+     ]
+    }
+   },
+   "Haupt Pharma Münster": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "anastrozole",
+      "dienogest",
+      "letrozole"
+     ]
+    }
+   },
+   "Krevel Meuselbach": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sodium picosulfate monohygrate"
+     ]
+    }
+   },
+   "Madaus": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clozapine"
+     ]
+    }
+   },
+   "Mauermann-Arzneimittel KG": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "magnesium orotate dihydrate"
+     ]
+    }
+   },
+   "Menarini-Von Heyden": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bilastine",
+      "dapoxetine hydrochloride"
+     ]
+    }
+   },
+   "Merck Healthcare KGaA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bisoprolol fumarate",
+      "levothyroxine sodium",
+      "metformin hydrochloride",
+      "thiamazole"
+     ]
+    }
+   },
+   "Merckle": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ambroxol hydrochloride"
+     ]
+    }
+   },
+   "Neovii Biotech": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "anti-human t"
+     ]
+    }
+   },
+   "PenCef Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amoxicillin trihydrate"
+     ]
+    }
+   },
+   "Pfizer Manufacturing Deutschland": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "doxazosin",
+      "palbociclib",
+      "pregabalin",
+      "sertraline"
+     ]
+    }
+   },
+   "Pharma Stulln": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sodium cromoglicate"
+     ]
+    }
+   },
+   "Pharma-Zentrale": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bacterial culture of escherichia coli strain nissle",
+      "dry yeast of saccharomyces boulardii"
+     ]
+    }
+   },
+   "Roche Diagnostics": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "bevacizumab",
+      "pertuzumab",
+      "rituximab"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "bevacizumab",
+      "pertuzumab",
+      "rituximab"
+     ]
+    }
+   },
+   "Rottendorf Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "levofloxacin hemihydrate",
+      "meloxicam"
+     ]
+    }
+   },
+   "Rubie Farm Arzneimittel": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aciclovir"
+     ]
+    }
+   },
+   "SANUM-Kehlbeck": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "folliculi lymphatici aggregati"
+     ]
+    }
+   },
+   "STADA Arzneimittel AG": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "nebivolol hydrochloride"
+     ]
+    }
+   },
+   "Salutas Farma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "esomeprazole magnesium dihydrate",
+      "ketoprofen"
+     ]
+    }
+   },
+   "Salutas Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylcysteine",
+      "bacitracin zinc",
+      "diclofenac sodium",
+      "ketoprofen",
+      "silver sulfadiazine"
+     ]
+    }
+   },
+   "Sanofi-Aventis Deutschland": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "insulin glargin",
+      "insulin glargine",
+      "insulin glulisine",
+      "levofloxacin hemihydrate"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "insulin glargin",
+      "insulin glargine",
+      "insulin glulisine"
+     ]
+    }
+   },
+   "Solupharm Pharmazeutische Erzeugnisse": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "granisetron hydrochloride",
+      "thioctic acid and ethylenebis"
+     ]
+    }
+   },
+   "Takeda": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylsalicylic acid",
+      "lornoxicam"
+     ]
+    }
+   },
+   "Trommsdorff GmbH & Co. KGa": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sertaconazole nitrate"
+     ]
+    }
+   },
+   "Vetter Pharma-Fertigung": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "natalizumab"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "natalizumab"
+     ]
+    }
+   },
+   "Wasserburger Arzneimitelwerk": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "deferoxamine mesylate"
+     ]
+    }
+   },
+   "allphamed PHARBIL Arzneimittel": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "pantoprazole sodium sesquihydrate"
+     ]
+    }
+   }
+  },
+  "DNK": {
+   "H. Lundbeck A/S": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "zuclopenthixol decanoate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "chlorprothixene hydrochloride",
+      "escitalopram oxalate",
+      "vortioxetine hydrobromide",
+      "zuclopenthixol"
+     ]
+    }
+   },
+   "Novo Nordisk A.S": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "insulin detemir"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "insulin detemir"
+     ]
+    }
+   },
+   "Novo Nordisk A/S": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "liraglutide",
+      "semaglutide"
+     ]
+    },
+    "peptide/commercial_dp": {
+     "named": [
+      "liraglutide",
+      "semaglutide"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "repaglinide"
+     ]
+    }
+   }
+  },
+  "EGY": {
+   "Al Andalous For Pharmaceutical Industries": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "daclatasvir dihydrochloride",
+      "nitazoxanide",
+      "sildenafil citrate"
+     ]
+    }
+   },
+   "Amoun Pharmaceutical Co": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "trypsin-chymotrypsin mix"
+     ]
+    }
+   },
+   "Amoun Pharmaceutical Company": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tranexamic acid"
+     ]
+    }
+   },
+   "Amriya Pharmaceutical Ind": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ketoprofen",
+      "ketorolac tromethamine"
+     ]
+    }
+   },
+   "Amriya Pharmaceutical Industries": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "meloxicam"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "azithromycin dihydrate"
+     ]
+    }
+   },
+   "EIPICO International Pharmaceutical Industries": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ceftriaxone sodium"
+     ]
+    }
+   },
+   "Egyptian Group for Pharmaceutical Industries": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "nitazoxanide"
+     ]
+    }
+   },
+   "Egyptian group for pharmaceutical industries": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "metformin hydrochloride",
+      "nitazoxanide"
+     ]
+    }
+   },
+   "European Egyptian Pharmaceutical Industries": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cetirizine dihydrochloride",
+      "daclatasvir",
+      "sofosbuvir"
+     ]
+    }
+   },
+   "Eva Pharma for Pharmaceuticals and Medical Appliances": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "daclatasvir",
+      "empagliflozin",
+      "sofosbuvir"
+     ]
+    }
+   },
+   "Global Napi Pharmaceuticals": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "daclatasvir",
+      "sofosbuvir"
+     ]
+    }
+   },
+   "Global Pharmaceutical Industries": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "remdesivir"
+     ]
+    }
+   },
+   "Marcyrl Pharmaceutical Industries": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "progesterone"
+     ]
+    }
+   },
+   "Medical Union Pharmaceuticals-MUP": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "budesonide"
+     ]
+    }
+   },
+   "Medizen Pharmaceutical Industries": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "rebamipide",
+      "sildenafil citrate"
+     ]
+    }
+   },
+   "October Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "vincamine"
+     ]
+    }
+   },
+   "Orchidia Pharmaceutical Industries": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "difluprednate",
+      "ganciclovir",
+      "gatifloxacin sesquihydrate",
+      "moxifloxacin hydrochloride",
+      "nepafenac",
+      "prednisolone acetate",
+      "tobramycin"
+     ]
+    }
+   },
+   "Pharco B International": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cefotaxime sodium",
+      "ketorolac tromethamine"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cefadroxil monohydrate"
+     ]
+    }
+   },
+   "Pharco Pharmaceuticals": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambroxol hydrochloride",
+      "miconazole base",
+      "tolterodine tartarate"
+     ]
+    }
+   },
+   "Safe Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "miconazole nitrate"
+     ]
+    }
+   },
+   "Sunny Pharmaceutical": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "l-ornithine-l-aspartate"
+     ]
+    }
+   },
+   "Tenth of Ramadan for Pharmaceutical industries and diagnostic reagents": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "azithromycin"
+     ]
+    }
+   }
+  },
+  "ESP": {
+   "Altan Pharmaceuticals S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "aciclovir",
+      "azithromycin",
+      "dexmedetomidine hydrochloride",
+      "folinic acid",
+      "levetiracetam"
+     ]
+    }
+   },
+   "Arafarma Group SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "levofloxacin"
+     ]
+    }
+   },
+   "B.Braun Medikal S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "heparin sodium",
+      "paracetamol"
+     ]
+    }
+   },
+   "Boehringer Ingelheim Espana S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "meloxicam"
+     ]
+    }
+   },
+   "COVEX, S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "vinpocetine"
+     ]
+    }
+   },
+   "Cyndea Pharma S.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dutasteride"
+     ]
+    }
+   },
+   "Edefarm, S.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sildenafil"
+     ]
+    }
+   },
+   "FAES FARMA. S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "methocarbamol"
+     ]
+    }
+   },
+   "Faes Farma S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bilastine",
+      "carbocysteine"
+     ]
+    }
+   },
+   "Faes Farma, S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "citicoline",
+      "diclofenac",
+      "hidrosmin",
+      "mesalazine"
+     ]
+    }
+   },
+   "Famar Health Care Services Madrid, S.A.U": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "rocuronium bromide"
+     ]
+    }
+   },
+   "Ferrer Internacional S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "citicoline"
+     ]
+    }
+   },
+   "Ferrer Internacional, S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "citicoline"
+     ]
+    }
+   },
+   "Glaxo Wellcome S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aciclovir",
+      "fluticasone furoate",
+      "fluticasone propionate",
+      "valaciclovir"
+     ]
+    }
+   },
+   "Indastrial Farmaseutika Kantabriya, S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "minoxidil"
+     ]
+    }
+   },
+   "Industrias Farmaceuticas Almirall, S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aclidinium bromide",
+      "ebastine"
+     ]
+    }
+   },
+   "LABORATORIOS NORMON": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "linezolid"
+     ]
+    }
+   },
+   "LABORATORIOS NORMON S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sildenafil"
+     ]
+    }
+   },
+   "Laboratorio Aldo Union S.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofen",
+      "salbutamol"
+     ]
+    }
+   },
+   "Laboratorio Aldo-Unión, S.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "salbutamol sulphate"
+     ]
+    }
+   },
+   "Laboratorio Estedi S.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ursodeoxycholic acid"
+     ]
+    }
+   },
+   "Laboratorio Reig Jofre S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "pantoprazole"
+     ]
+    }
+   },
+   "Laboratorios Leon Farma, S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "progesterone",
+      "progesterone micronized"
+     ]
+    }
+   },
+   "Laboratorios Lesvi S.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "fluconazole"
+     ]
+    }
+   },
+   "Laboratorios Liconsa, S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "candesartan cilexetil",
+      "itraconazole",
+      "lansoprazole",
+      "metformin hydrochloride",
+      "rabeprazole sodium",
+      "tiotropium"
+     ]
+    }
+   },
+   "Laboratorios Medicamentos Internacionales, S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ebastine",
+      "potassium hydrocarbonate"
+     ]
+    }
+   },
+   "Laboratorios Menarini S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dexketoprofen"
+     ]
+    }
+   },
+   "Laboratorios Normon S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amikacin",
+      "ceftriaxone",
+      "ketorolac trometamol"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cilostazol",
+      "dexketoprofen",
+      "entecavir",
+      "escitalopram",
+      "etoricoxib",
+      "ibuprofen",
+      "pantoprazole",
+      "tadalafil",
+      "vardenafil hydrochloride trihydrate"
+     ]
+    }
+   },
+   "Lacer S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "deflazacort"
+     ]
+    }
+   },
+   "Lainco S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "povidone iodide"
+     ]
+    }
+   },
+   "Neuraxpharm Pharmaceuticals S.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "prasugrel",
+      "solifenacin succinate"
+     ]
+    }
+   },
+   "Neuraxpharm Pharmaceuticals, S.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sulpiride"
+     ]
+    }
+   },
+   "Sag Manufacturing S.L.U": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "almotriptan d"
+     ]
+    }
+   },
+   "Serra Pamies S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ketorolac trometamol"
+     ]
+    }
+   },
+   "Siegfried Barbera S.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "eltrombopag olamine",
+      "vildagliptin"
+     ]
+    }
+   },
+   "SmithKline Beecham S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clemastine fumarate"
+     ]
+    }
+   },
+   "Synthon Hispania S.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "axitinib"
+     ]
+    }
+   },
+   "Teva Pharma S.L.U": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "omeprazole"
+     ]
+    }
+   }
+  },
+  "FIN": {
+   "Orion Corporation": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "methotrexate",
+      "methylprednisolone",
+      "simethicone",
+      "toremifene citrate"
+     ]
+    }
+   },
+   "Orion Corporation Orion Pharma": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "levosimendan"
+     ]
+    }
+   }
+  },
+  "FRA": {
+   "Aspen Notre Dame de Bondeville": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "fondaparinux sodium"
+     ]
+    }
+   },
+   "Astrea Fontaine": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "oxybutynin hydrochloride"
+     ]
+    }
+   },
+   "Beaufour Ipsen Industrie": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "diosmectite"
+     ]
+    }
+   },
+   "Delfarm Reims S.A.S": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "hyoscine n-butylbromide"
+     ]
+    }
+   },
+   "Delpharm Dijon": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ocreotide"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sulpiride"
+     ]
+    }
+   },
+   "Delpharm Huningue S.A.S": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cyclosporin"
+     ]
+    }
+   },
+   "Delpharm Lille S.A.S": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "estradiol valerate"
+     ]
+    }
+   },
+   "Delpharm Reims": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambroxol hydrochloride"
+     ]
+    }
+   },
+   "Fareva Amboise": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "fluconazole",
+      "sildenafil"
+     ]
+    }
+   },
+   "Farmea": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "mometasone furoate monohydrate"
+     ]
+    }
+   },
+   "Glaxo Wellcome Production": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "salbutamol sulphate"
+     ]
+    }
+   },
+   "INNOTHERA CHOUZY": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "diosmin",
+      "myristalkonium chloride",
+      "pyrantel emboate"
+     ]
+    }
+   },
+   "Laboratoire Unither": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cyanocobalamin"
+     ]
+    }
+   },
+   "Laboratoires Besins International": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "testosterone"
+     ]
+    }
+   },
+   "Laboratoires Galderma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ivermectin"
+     ]
+    }
+   },
+   "Laboratoires Servier Industrie": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "indapamide",
+      "ivabradine hydrochloride"
+     ]
+    }
+   },
+   "Laboratories Galderma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "trifarotene"
+     ]
+    }
+   },
+   "Laboratories Servier Industrie": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "perindopril arginine"
+     ]
+    }
+   },
+   "Le Laboratuar Servye Indastri": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bisoprolol fumarate"
+     ]
+    }
+   },
+   "Meda Manufacturing": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "pimecrolimus"
+     ]
+    }
+   },
+   "Merck Sante s.a.s": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "metformin hydrochloride"
+     ]
+    }
+   },
+   "Mylan Laboratories SAS": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "betahistine dihydrochloride",
+      "fluvoxamine maleate",
+      "mebeverine hydrochloride",
+      "moxonidine"
+     ]
+    }
+   },
+   "Novo Nordisk Production SAS": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "human insulin"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "human insulin"
+     ]
+    }
+   },
+   "Octapharma S.A.S": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "human normal immunoglobulin"
+     ]
+    },
+    "plasma/commercial_dp": {
+     "named": [
+      "human normal immunoglobulin"
+     ]
+    }
+   },
+   "Opella Healthcare International SAS": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "levofloxacin hemihydrate"
+     ]
+    }
+   },
+   "Pharmaster": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "rifamycin sodium"
+     ]
+    }
+   },
+   "Sanofi Winthrop Industrie": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "enoxaparin sodium"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clopidogrel"
+     ]
+    }
+   },
+   "Septodont": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "mepivacaine hydrochloride"
+     ]
+    }
+   },
+   "Sophartex": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "framycetin sulfate",
+      "racecadotril"
+     ]
+    }
+   },
+   "UPSA SAS": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylsalicylic acid",
+      "doxylamine succinate",
+      "paracetamol"
+     ]
+    }
+   },
+   "Unither Liquid Manufacturing": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sodium valproate"
+     ]
+    }
+   }
+  },
+  "GBR": {
+   "Accord-UK Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "progesterone"
+     ]
+    }
+   },
+   "Glaxo Operations UK LTD trading as Glaxo Wellcome Operations": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aciclovir"
+     ]
+    }
+   },
+   "Glaxo Operations UK Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "fluticasone furoate"
+     ]
+    }
+   },
+   "Piramal Healthcare UK Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "misoprostol"
+     ]
+    }
+   },
+   "Reckitt Benckiser Healthcare": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofen"
+     ]
+    }
+   },
+   "Reckitt Benckiser Healthcare International Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amylmetacresol",
+      "flurbiprofen",
+      "ibuprofen"
+     ]
+    }
+   }
+  },
+  "GEO": {
+   "Biofarm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "hexestrol",
+      "lidocaine hydrochloride"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "desmopressin"
+     ]
+    }
+   },
+   "Biopharm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "alpha-tocopherol acetate",
+      "lydase",
+      "meglumine acridonacetate"
+     ]
+    }
+   },
+   "Biopolus": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "aminophylline",
+      "ascorbic acid",
+      "choline alfoscerate",
+      "cocarboxylase hydrochloride",
+      "cyanocobalamin",
+      "diclofenac sodium",
+      "ethyl methyl hydroxypyridine succinate",
+      "l-lysine",
+      "meldonium dihydrate",
+      "platyphylline hydrotartrate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ademetionine",
+      "centaury herb",
+      "dutasterid",
+      "ethyl methyl hydroxypyridine succinate"
+     ]
+    }
+   },
+   "Bioximfarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "a mixture of sterile filtrate phagolysates bacteria",
+      "a mixture of sterile filtrates of bacterial phagolysates of staphylococcus aureus",
+      "streptococcus"
+     ]
+    }
+   },
+   "GM Pharmaceuticals": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "orlistat"
+     ]
+    }
+   }
+  },
+  "GRC": {
+   "Anfarm Hellas S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amikacin sulfate",
+      "ceftriaxone sodium",
+      "linezolid",
+      "meropenem trihydrate",
+      "moxifloxacin hydrochloride"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clomifene citrate",
+      "nimodipine"
+     ]
+    }
+   },
+   "Boehringer Ingelheim Hellas Single Member S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "gliquidone"
+     ]
+    }
+   },
+   "Cooper S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "brimonidine tartrate",
+      "dexamethasone sodium phosphate",
+      "prednisolone sodium phosphate",
+      "tetracaine hydrochloride",
+      "tobramycin"
+     ]
+    }
+   },
+   "DEMO S.A. Pharmaceutical Industry": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ceftazidime pentahydrate",
+      "levocarnitine",
+      "levofloxacin hemihydrate",
+      "moxifloxacin",
+      "pantoprazole",
+      "potassium chloride"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "levocarnitine"
+     ]
+    }
+   },
+   "Famar": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofen"
+     ]
+    }
+   },
+   "Famar S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "benzocaine",
+      "phenol",
+      "phenylephrine hydrochloride"
+     ]
+    }
+   },
+   "GALENICA PHARMACEUTICAL INDUSTRY S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "trimebutine maleate"
+     ]
+    }
+   },
+   "Help S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amikacin sulfate",
+      "levocarnitine"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cetirizine hydrochloride",
+      "ciprofloxacin hydrochloride",
+      "clindamycin phosphate",
+      "levocarnitine",
+      "progesterone",
+      "risperidone"
+     ]
+    }
+   },
+   "Kleva Pharmaceuticals S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "budesonide",
+      "diclofenac diethylammonium",
+      "levocarnitine",
+      "terbinafine hydrochloride"
+     ]
+    }
+   },
+   "Kleva S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "fluticasone propionate"
+     ]
+    }
+   },
+   "Medicair Bioscience Laboratories S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "alfacalcidol",
+      "azithromycin dihydrate",
+      "budesonide",
+      "fluconazole",
+      "fluticasone propionate",
+      "ketoconazole"
+     ]
+    }
+   },
+   "One Pharma Industrial Pharmaceutical Company Societe Anonyme": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "azithromycin dihydrate"
+     ]
+    }
+   },
+   "PharmaPath S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "nebivolol hydrochloride"
+     ]
+    }
+   },
+   "Pharmathen S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amikacin sulfate",
+      "moxifloxacin hydrochloride anhydrous",
+      "ondansetron"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clopidogrel besylate",
+      "finasteride",
+      "fluconazole",
+      "moxifloxacin hydrochloride"
+     ]
+    }
+   },
+   "RAFARM S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "levocarnitine"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "budesonide",
+      "lidocaine"
+     ]
+    }
+   },
+   "UNI-PHARMA KLEON TSETIS PHARMACEUTICAL LABORATORIES S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "paracetamol"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "prednisolone sodium phosphate"
+     ]
+    }
+   },
+   "Viofar LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "budesonide"
+     ]
+    }
+   }
+  },
+  "HRV": {
+   "Jadran-Galenski Laboratorij": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dimenhydrinate",
+      "latanoprost",
+      "metronidazole",
+      "xylometazoline hydrochloride"
+     ]
+    }
+   },
+   "Pliva Hrvatska d.o.o": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "azithromycin dihydrate",
+      "metoclopramide hydrochloride monohydrate",
+      "nifedipine"
+     ]
+    }
+   }
+  },
+  "HUN": {
+   "CHINOIN Pharmaceutical and Chemical Works Private Co. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "drotaverine hydrochloride"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "drotaverine hydrochloride"
+     ]
+    }
+   },
+   "Chinoin Pharmaceutical and Chemical Works Private Co.Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "hydrochlorothiazide"
+     ]
+    }
+   },
+   "EGIS Pharmaceuticals": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amlodipine besylate",
+      "aripiprazole",
+      "buspirone hydrochloride",
+      "methyldopa sesquihydrate",
+      "rosuvastatin zinc",
+      "trimetazidine dihydrochloride"
+     ]
+    }
+   },
+   "Egis Pharmaceuticals": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "chloropyramine hydrochloride"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambroxol hydrochloride",
+      "amlodipine besylate",
+      "atorvastatin calcium trihydrate",
+      "chloropyramine hydrochloride",
+      "clomifene citrate",
+      "donepezil hydrochloride",
+      "levocetirizine dihydrochloride",
+      "lidocaine",
+      "metoprolol tartrate",
+      "olanzapine dihydrochloride trihydrate",
+      "povidone iodinated",
+      "povidone iodine",
+      "risperidone",
+      "rosuvastatin zinc",
+      "tamsulosin hydrochloride",
+      "tofisopam"
+     ]
+    }
+   },
+   "ExtractumPharma Co. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "drotaverine hydrochloride",
+      "micronized flavonoids"
+     ]
+    }
+   },
+   "Gedeon Richter": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cinnarizine",
+      "dienogest",
+      "levonorgestrel",
+      "spironolactone",
+      "tolperisone hydrochloride",
+      "triamcinolone acetonide",
+      "vinpocetine"
+     ]
+    }
+   },
+   "Gedeon Rixter": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "haloperidol",
+      "haloperidol decanoate",
+      "ketamine",
+      "oxytocin",
+      "vinpocetin"
+     ]
+    },
+    "peptide/commercial_dp": {
+     "named": [
+      "oxytocin"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aceclofenac",
+      "famotidine",
+      "lisinopril dihydrate",
+      "norethisterone",
+      "rosuvastatin calcium"
+     ]
+    }
+   },
+   "MEDITOP Pharmaceutical Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bismuth subsalicylate",
+      "levetiracetam"
+     ]
+    }
+   },
+   "Opella Healthcare Hungary LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amiodarone hydrochloride",
+      "drotaverine hydrochloride"
+     ]
+    }
+   },
+   "Teva Pharmaceutical Works Private Limited Company": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "fluconazole"
+     ]
+    }
+   }
+  },
+  "IDN": {
+   "PT. Novell Pharmaceutical Laboratories": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "l-ornithine l-aspartate"
+     ]
+    }
+   }
+  },
+  "IND": {
+   "4 Care Lifescience Private Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dapagliflozin propanediol monohydrate"
+     ]
+    }
+   },
+   "ASOJ SOFT CAPS PVT. LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cholecalciferol",
+      "progesterone"
+     ]
+    }
+   },
+   "Aarge Healthcraft": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ceftazidime pentahydrate",
+      "pantoprazole sodium"
+     ]
+    }
+   },
+   "Abaris Healthcare Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "fluconazole",
+      "linezolid",
+      "metronidazole"
+     ]
+    }
+   },
+   "Accent Pharmaceuticals & Diagnostics": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "estradiol valerate"
+     ]
+    }
+   },
+   "Acies Pharmaceutical Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "iron sucrose complex",
+      "l-ornithine l-aspartate",
+      "meloxicam"
+     ]
+    }
+   },
+   "Aculife Healthcare Private Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "bupivacaine hydrochloride",
+      "ciprofloxacin",
+      "heparin sodium",
+      "iron sucrose complex",
+      "levofloxacin hemihydrate",
+      "metronidazole",
+      "oxytocin"
+     ]
+    },
+    "peptide/commercial_dp": {
+     "named": [
+      "oxytocin"
+     ]
+    }
+   },
+   "Adnova Healthcare Pvt. Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "glimepiride"
+     ]
+    }
+   },
+   "Agio Pharmaceuticals Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "levocarnitine"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clobetasol propionate",
+      "fluocinolone acetonide"
+     ]
+    }
+   },
+   "Agio Pharmaceuticals Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "mometasone furoate usp"
+     ]
+    }
+   },
+   "Aishwarya Healthcare": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "fluconazole",
+      "metronidazole",
+      "remdesivir",
+      "tirofiban hydrochloride"
+     ]
+    }
+   },
+   "Aishwarya Healthcare Baddi": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ciprofloxacin usp",
+      "levofloxacin"
+     ]
+    }
+   },
+   "Aishwarya Lifesciences": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "linezolid",
+      "moxifloxacin"
+     ]
+    }
+   },
+   "Ajanta Pharma Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sildenafil"
+     ]
+    }
+   },
+   "Akriti Pharmaceuticals Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ceftriaxone sodium"
+     ]
+    }
+   },
+   "Aksharam Pharma Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tramadol hydrochloride"
+     ]
+    }
+   },
+   "Amanta Healthcare Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "levofloxacin hemihydrate"
+     ]
+    }
+   },
+   "Ang Lifesciences India Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cocarboxylase hydrochloride"
+     ]
+    }
+   },
+   "Annora Pharma Private Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "deferasirox",
+      "empagliflozin",
+      "ticagrelor",
+      "zafirlukast"
+     ]
+    }
+   },
+   "Aqua Parentral": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clindamycin",
+      "micronised and natural progesterone"
+     ]
+    }
+   },
+   "Artura Pharmaceuticals PVT LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "desloratadine",
+      "metformin hydrochloride"
+     ]
+    }
+   },
+   "Aspiro Pharma Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "colistimethate sodium",
+      "fosaprepitant dimeglumine",
+      "levetiracetam",
+      "ondansetron",
+      "palonosetron hydrochloride",
+      "propofol",
+      "remdesivir",
+      "sugammadex sodium",
+      "vancomycin hydrochloride"
+     ]
+    }
+   },
+   "BKRS Pharma Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "paracetamol"
+     ]
+    }
+   },
+   "Bafna Pharmaceuticals Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tadalafil"
+     ]
+    }
+   },
+   "Baroque Pharmaceuticals PVT. LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "rosuvastatin calcium eq to rosuvastatin"
+     ]
+    }
+   },
+   "BioMatrix Healthcare Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "rivaroxaban",
+      "ticagrelor"
+     ]
+    }
+   },
+   "Biocon Biologics Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "human insulin",
+      "insulin"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "human insulin",
+      "insulin"
+     ]
+    }
+   },
+   "Biodeal Pharmaceuticals Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cetirizine hydrochloride",
+      "desmopressin acetate",
+      "fluconazole",
+      "levocetirizine dihydrochloride",
+      "omeprazole"
+     ]
+    }
+   },
+   "Biozenta Lifescience PVT. LTD": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "enoxaparin sodium",
+      "l-asparaginase",
+      "zolendronic acid"
+     ]
+    }
+   },
+   "Brassica Pharma Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clotrimazole"
+     ]
+    }
+   },
+   "Brawn Laboratories Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ceftriaxone",
+      "iron sucrose",
+      "steril meropenem trihydrate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amoxicillin trihydrate",
+      "azithromycin",
+      "omeprazole",
+      "tadalafil"
+     ]
+    }
+   },
+   "Briyosis Soft Caps Pvt.Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofen",
+      "progesterone"
+     ]
+    }
+   },
+   "Cadila Pharmaceuticals Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "rabeprazole sodium",
+      "rupatadine fumarate"
+     ]
+    }
+   },
+   "Cadila Pharmaceuticals Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "rabeprazole sodium"
+     ]
+    }
+   },
+   "Caplin Point Laboratories Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "enoxaparin sodium",
+      "micafungin sodium"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "omeprazole"
+     ]
+    }
+   },
+   "Celogen Generics PVT LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "levofloxacin hemihydrate",
+      "sildenafil citrate"
+     ]
+    }
+   },
+   "Celogen Generics Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "rivaroxaban",
+      "tadalafil"
+     ]
+    }
+   },
+   "Centurion Healthcare Pvt Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "diclofenac sodium",
+      "rabeprazole sodium",
+      "sodium bicarbonate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "a-tablet",
+      "albendazole",
+      "colchicine",
+      "hydroxyzine hydrochloride",
+      "mebeverine hydrochloride",
+      "tretinoin"
+     ]
+    }
+   },
+   "Cipla Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "remdesivir"
+     ]
+    }
+   },
+   "Concord Biotech Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "mycophenolate mofetil",
+      "tacrolimus"
+     ]
+    }
+   },
+   "Cubit Lifesciences": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "itraconazole",
+      "tacrolimus"
+     ]
+    }
+   },
+   "DCI Pharmaceuticals Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "diclofenac sodium"
+     ]
+    }
+   },
+   "DIVINE LABORATORIES PVT. LTD": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "nandrolone decanoate"
+     ]
+    }
+   },
+   "Dial Pharmaceuticals Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "metoprolol tartrate"
+     ]
+    }
+   },
+   "Divine Laboratories Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acetylcysteine",
+      "colecalciferol",
+      "tramadol hydrochloride",
+      "vitamin a"
+     ]
+    }
+   },
+   "Drug International Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "enoxaparin sodium",
+      "heparin sodium"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aciclovir",
+      "albendazole",
+      "domperidone maleate",
+      "esomeprazole magnesium trihydrate",
+      "fluconazole",
+      "lansoprazole usp",
+      "levofloxacin hemihydrate",
+      "loratadine",
+      "moxifloxacin hydrochloride",
+      "ornidazole",
+      "salbutamol sulphate",
+      "xylometazoline hydrochloride"
+     ]
+    }
+   },
+   "EMIL Pharmaceutical Industries PVT. LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "atorvastatin calcium trihydrate",
+      "enalapril maleate",
+      "lansoprazole",
+      "losartan potassium"
+     ]
+    }
+   },
+   "East African (India) Overseas": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ketorolac tromethamine",
+      "thiamine hydrochloride"
+     ]
+    }
+   },
+   "Emcure Pharmaceuticals LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sevelamer carbonate"
+     ]
+    }
+   },
+   "Farbe Firma Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "propofol",
+      "rabeprazole sodium"
+     ]
+    }
+   },
+   "Flagship Biotech International PVT.LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "atenolol"
+     ]
+    }
+   },
+   "Flagship Biotech International Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cetirizine hydrochloride",
+      "ibuprofen",
+      "omeprazole"
+     ]
+    }
+   },
+   "GENETEK LIFESCIENCES PVT. LTD": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "propofol usp"
+     ]
+    }
+   },
+   "GSS Pharma Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "etoricoxib",
+      "levofloxacin hemihydrate"
+     ]
+    }
+   },
+   "Gland Pharma Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "caspofungin acetate",
+      "dexmedetomidine hydrochloride",
+      "heparin sodium"
+     ]
+    }
+   },
+   "Glenmark Pharmaceuticals Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sertaconazole nitrate"
+     ]
+    }
+   },
+   "Glenmark Pharmaceuticals Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "favipiravir"
+     ]
+    }
+   },
+   "Gufic Biosciences Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "remdesivir"
+     ]
+    }
+   },
+   "Hanuchem Laboratories": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tetracycline hydrochloride"
+     ]
+    }
+   },
+   "Health Biotech Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "remdesivir"
+     ]
+    }
+   },
+   "Hetero Biopharma Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "darbepoetin alfa",
+      "rituximab"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "rituximab"
+     ]
+    }
+   },
+   "Hetero Labs Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "azacitidine",
+      "doxorubicin hydrochloride",
+      "paclitaxel"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "abiraterone acetate",
+      "acyclovir",
+      "alogliptin benzoate",
+      "anastrozole",
+      "apixaban",
+      "celecoxib",
+      "clopidogrel bisulfate",
+      "dabigatran etexilate",
+      "daclatasvir",
+      "dapagliflozin",
+      "dimethyl fumarate",
+      "dolutegravir sodium",
+      "entecavir monohydrate",
+      "etoricoxib",
+      "ezetimibe",
+      "fenofibrate",
+      "fingolimod hydrochloride",
+      "lacosamide",
+      "lenalidomide",
+      "letrozole",
+      "linezolid",
+      "moxifloxacin hydrochloride",
+      "mycophenolate mofetil",
+      "nebivolol hydrochloride",
+      "nilotinib",
+      "omeprazole",
+      "oseltamivir",
+      "palbociclib",
+      "praziquantel",
+      "ranolazine",
+      "ritonavir premix",
+      "rivaroxaban",
+      "rosuvastatin",
+      "salmeterol",
+      "sildenafil citrate",
+      "sofosbuvir",
+      "tacrolimus monohydrate",
+      "tadalafil",
+      "telmisartan",
+      "tenofovir disoproxil fumarate",
+      "valacyclovir hydrochloride"
+     ]
+    }
+   },
+   "Hiral Labs LTD": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "citicoline sodium"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sildenafil citrate"
+     ]
+    }
+   },
+   "Hiral Labs Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "albendazole",
+      "clobetasol propionate",
+      "rabeprazole sodium"
+     ]
+    }
+   },
+   "Hiral Labs Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ketorolac tromethamine"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "terbinafine hydrochloride"
+     ]
+    }
+   },
+   "Holden Medical Laboratories Private Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "azithromycin dihydrate",
+      "metformin hydrochloride"
+     ]
+    }
+   },
+   "IVM Pharmacia": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "fluconazole"
+     ]
+    }
+   },
+   "Ind-Swift Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "azithromycin as dihydrate",
+      "fluconazole"
+     ]
+    }
+   },
+   "Indasi Lifescience PVT. LTD": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "pantoprazole sodium",
+      "tigecycline"
+     ]
+    }
+   },
+   "Innova Captab": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "lansoprazole",
+      "levofloxacin hemihydrate"
+     ]
+    }
+   },
+   "Jedux Parenteral Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "metronidazole"
+     ]
+    }
+   },
+   "Jubilant Generics Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "remdesivir"
+     ]
+    }
+   },
+   "Kausikh Therapeutics (P) Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dapagliflozin propanediol monohydrate",
+      "empagliflozin"
+     ]
+    }
+   },
+   "Kwality Pharmaceuticals Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "vitamin a"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clindamycin phosphate"
+     ]
+    }
+   },
+   "Lark Laboratories (India) Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sildenafil citrate"
+     ]
+    }
+   },
+   "Lesanto Laboratories": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sildenafil citrate"
+     ]
+    }
+   },
+   "Life Pharma Chem": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "povidone iodine"
+     ]
+    }
+   },
+   "Livealth Biopharma PVT": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "diclofenac sodium"
+     ]
+    }
+   },
+   "Logos Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "apixaban",
+      "obeticholic acid"
+     ]
+    }
+   },
+   "Lucent Biotech Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tadalafil",
+      "vardenafil"
+     ]
+    }
+   },
+   "MMC Healthcare Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sildenafil citrate"
+     ]
+    }
+   },
+   "Macleods Pharmaceuticals Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "pyrazinamide"
+     ]
+    }
+   },
+   "Macleods Pharmaceuticals Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amlodipine besilate",
+      "aripiprazole",
+      "empagliflozin",
+      "ethambutol hydrochloride",
+      "isoniazid",
+      "levodropropizine",
+      "levofloxacin hemihydrate",
+      "rifampicin"
+     ]
+    }
+   },
+   "Makcur Laboratories Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ceftazidime base as ceftazidime pentahydrate"
+     ]
+    }
+   },
+   "Medibios Laboratories Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amlodipine"
+     ]
+    }
+   },
+   "Meridian Enterprises Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "hyoscine butylbromide",
+      "mesalazine",
+      "metronidazole"
+     ]
+    }
+   },
+   "Merit Organics Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "erythromycin stearate",
+      "ibuprofen",
+      "omeprazole"
+     ]
+    }
+   },
+   "Milan Laboratories (India) Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "metformin hydrochloride"
+     ]
+    }
+   },
+   "Montage laboratories PVT. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "l-ornithine-l-aspartate"
+     ]
+    }
+   },
+   "Mylan Laboratories Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dolutegravir sodium",
+      "isoniazid",
+      "pretomanid",
+      "tenofovir alafenamide"
+     ]
+    }
+   },
+   "Naari Pharma Private Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "levonorgestrel",
+      "misoprostol"
+     ]
+    }
+   },
+   "Nabros Pharma Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofen"
+     ]
+    }
+   },
+   "Nandani Medical Laboratories Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "phytomenadione"
+     ]
+    }
+   },
+   "Nanz Med Science Pharma Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "povidone-iodine"
+     ]
+    }
+   },
+   "Next Wave (India)": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tadalafil"
+     ]
+    }
+   },
+   "Nixi Laboratories Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acyclovir sodium",
+      "creatine phosphate sodium"
+     ]
+    }
+   },
+   "Nuclotec Remedies Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "citicoline",
+      "diclofenac sodium",
+      "meloxicam"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "paracetamol",
+      "terbutaline sulphate"
+     ]
+    }
+   },
+   "Ocean Healthcare Private Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofen"
+     ]
+    }
+   },
+   "Ocean Healthcare Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "calcitriol",
+      "colecalciferol"
+     ]
+    }
+   },
+   "Opes Healthcare Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "citicoline sodium",
+      "diazepam",
+      "diclofenac potassium",
+      "diclofenac sodium",
+      "ferric hydroxide in complex with sucrose",
+      "ketorolac tromethamine",
+      "levocarnitine",
+      "moxifloxacin hydrochloride",
+      "tranexamic acid"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "azithromycin dihydrate",
+      "betamethasone dipropionate",
+      "cefixime as",
+      "clobetasol propionate",
+      "colecalciferol",
+      "ibuprofen",
+      "loteprednol etabonate",
+      "metronidazole",
+      "prednisolone acetate",
+      "tramadol hydrochloride"
+     ]
+    }
+   },
+   "Optimus Pharma Private Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "molnupiravir"
+     ]
+    }
+   },
+   "Orison Pharma International": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ofloxacin",
+      "omeprazole",
+      "trimethoprim"
+     ]
+    }
+   },
+   "Otsuka Pharmaceutical India Private Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ciprofloxacin",
+      "metronidazole"
+     ]
+    }
+   },
+   "Oxford Laboratories Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tamsulosin hydrochloride"
+     ]
+    }
+   },
+   "Panacea Biotec Pharma Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "alfacalcidol"
+     ]
+    }
+   },
+   "Piramal Pharma Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "halothane bp",
+      "isoflurane"
+     ]
+    }
+   },
+   "Protech Biosystems Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "dexketoprofen trometamol"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "omeprazole"
+     ]
+    }
+   },
+   "Radiant Parenterals Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "elemental iron"
+     ]
+    }
+   },
+   "Ratnaris Farmasyutikals Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "alpha lipoic acid"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "etoricoxib",
+      "etorixocib"
+     ]
+    }
+   },
+   "Ratnatris Pharmaceuticals Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ferric carboxymaltose"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "apixaban",
+      "irbesartan",
+      "levofloxacin hemihydrate",
+      "metformin hydrochloride",
+      "ornidazole",
+      "vildagliptin"
+     ]
+    }
+   },
+   "Reckitt Benckiser Healthcare India Private Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofen"
+     ]
+    }
+   },
+   "Rescuers Life Sciences Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "favipiravir"
+     ]
+    }
+   },
+   "Rhombus Pharma Pvt.Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ketorolac tromethamine"
+     ]
+    }
+   },
+   "Rivpra Formulation Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amlodipine besilate",
+      "azithromycin dihydrate",
+      "dapoxetine hydrochloride",
+      "paracetamol",
+      "sucralfate usp"
+     ]
+    }
+   },
+   "Rusan Pharma Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "methadone hydrochloride"
+     ]
+    }
+   },
+   "SG Healthcare Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sofosbuvir"
+     ]
+    }
+   },
+   "SR Medicare Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "levocarnitine"
+     ]
+    }
+   },
+   "SURMOUNT LABORATORIES Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "metamizole sodium"
+     ]
+    }
+   },
+   "Saga Lifesciences Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "paracetamol"
+     ]
+    }
+   },
+   "Sakar Healthcare Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "adrenaline tartrate",
+      "rabeprazole sodium",
+      "tranexamic acid"
+     ]
+    }
+   },
+   "Samson Laboratories PVT. LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofen"
+     ]
+    }
+   },
+   "Sance Laboratories Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "sterile ceftriaxone sodium"
+     ]
+    }
+   },
+   "Sandoz Private Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sildenafil citrate"
+     ]
+    }
+   },
+   "Sanjivani Parenteral Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "dexmedetomidine hydrochloride",
+      "ketorolac tromethamine",
+      "paracetamol"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "omeprazole"
+     ]
+    }
+   },
+   "Sanofi India Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "metamizole sodium",
+      "pentoxifylline"
+     ]
+    }
+   },
+   "Sanpras Healthcare Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofen"
+     ]
+    }
+   },
+   "Sava Healthcare Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "desmopressin acetate"
+     ]
+    }
+   },
+   "Scott Edil Pharmacia Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "rabeprazole sodium"
+     ]
+    }
+   },
+   "Serum Institute of India Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "diphtheria toxoid",
+      "rabies human monoclonal antibody",
+      "tetanus antitoxin"
+     ]
+    },
+    "vaccine/commercial_dp": {
+     "named": [
+      "diphtheria toxoid"
+     ]
+    }
+   },
+   "Shri Hari Pharmaceuticals": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "albendazole"
+     ]
+    }
+   },
+   "Signature Phytochemical Industries": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tadalafil"
+     ]
+    }
+   },
+   "Simpex Pharma Pvt.Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ciprofloxacin hydrochloride"
+     ]
+    }
+   },
+   "Stallion Laboratories Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "levocetirizine dihydrochloride",
+      "levocetrizine dihydrochloride",
+      "trimetazidine dihydrochloride"
+     ]
+    }
+   },
+   "Steril-Gene Life Sciences (P) Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "dexketoprofen",
+      "esomeprazole sodium",
+      "nalbufine hydrochloride",
+      "tranexamic acid"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "progesterone"
+     ]
+    }
+   },
+   "Svizera Labs Pvt. LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ethambutol hydrochloride",
+      "rifampicin"
+     ]
+    }
+   },
+   "Swiss Parenterals Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "enoxaparin sodium usp",
+      "polymyxin b sulfate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "isoflurane"
+     ]
+    }
+   },
+   "Sydler Remedies Pvt.Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "fluconazole",
+      "paracetamol",
+      "tadalafil"
+     ]
+    }
+   },
+   "Synokem Pharmaceuticals Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "favipiravir",
+      "progesterone"
+     ]
+    }
+   },
+   "Troikaa Pharmaceuticals Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "diclofenac sodium"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "diclofenac diethylamine",
+      "sevoflurane"
+     ]
+    }
+   },
+   "UNIJULES LIFE SCIENCES LTD": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "gadobutrol"
+     ]
+    }
+   },
+   "Unichem Laboratories Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "secnidazole"
+     ]
+    }
+   },
+   "Unique Pharmaceutical Laboratories": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "metronidazole"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "metronidazole"
+     ]
+    }
+   },
+   "Vega Biotec Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "montelukast sodium"
+     ]
+    }
+   },
+   "Vellinton Healthcare": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "rabeprazole sodium eq to rabeprazole"
+     ]
+    }
+   },
+   "Venus Remedica Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "enoxaparin sodium"
+     ]
+    }
+   },
+   "Venus Remedies Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "enoxaparin sodium"
+     ]
+    }
+   },
+   "Vim Meditech Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "enoxaparin sodium"
+     ]
+    }
+   },
+   "Vins Bioproducts Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "tetanus antitoxin concentrated bulk"
+     ]
+    }
+   },
+   "Vista Pharm Production": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "voriconazole"
+     ]
+    }
+   },
+   "Vista Pharma Production": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "lyophilisate"
+     ]
+    }
+   },
+   "Vivimed Labs Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ornidazole"
+     ]
+    }
+   },
+   "West-Coast Pharmaceutical works LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dydrogesterone"
+     ]
+    }
+   },
+   "Zee Laboratories": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "metformin hydrochloride"
+     ]
+    }
+   },
+   "Zee Laboratories Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "albendazole",
+      "metformin hydrochloride",
+      "paracetamol"
+     ]
+    }
+   },
+   "Zenon Lifesciences PVT. LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "levofloxacin hemihydrate usp",
+      "metformin hydrochloride",
+      "paracetamol"
+     ]
+    }
+   },
+   "Zenon Lifesciences Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amlodipine besylate",
+      "cyanocobalamin",
+      "esomeprazole magnesium trihydrate",
+      "ketorolac tromethamine"
+     ]
+    }
+   },
+   "Zentiva Private Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "pentoxifylline"
+     ]
+    }
+   },
+   "Zim Laboratories Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "albendazole",
+      "etoricoxib",
+      "linezolid"
+     ]
+    }
+   }
+  },
+  "IRL": {
+   "Allergan Pharmaceuticals Ireland": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "botulinum toxin type a"
+     ]
+    }
+   },
+   "Astellas lreland Cо. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tacrolimus"
+     ]
+    }
+   },
+   "Chanelle Medical": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clindamycin hydrochloride"
+     ]
+    }
+   },
+   "GE Healthcare Ireland Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "iodixanol",
+      "iohexol"
+     ]
+    }
+   },
+   "Norton": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "salbutamol sulphate"
+     ]
+    }
+   },
+   "Rottapharm Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "thioctic acid"
+     ]
+    }
+   },
+   "Servier": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "perindopril arginine"
+     ]
+    }
+   }
+  },
+  "IRN": {
+   "Amin Pharmaceutical Co": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetaminophen",
+      "fluconazole",
+      "metronidazole"
+     ]
+    }
+   },
+   "AryoGen Pharmed": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "eptacog alfa"
+     ]
+    }
+   },
+   "CinnaGen Co": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "somatropin"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "somatropin"
+     ]
+    }
+   },
+   "Cinnagen Co": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "liraglutide",
+      "somatropin"
+     ]
+    },
+    "peptide/commercial_dp": {
+     "named": [
+      "liraglutide"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "somatropin"
+     ]
+    }
+   },
+   "Dorsa Pharmaceutical Co": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sildenafil",
+      "tamsulosin hydrochloride"
+     ]
+    }
+   },
+   "Nano Daru Pajuhan Pardis Pharmaceutical Company": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "paclitaxel"
+     ]
+    }
+   },
+   "SamanDaroo 8 Co": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "moroctocog alfa"
+     ]
+    }
+   }
+  },
+  "ISR": {
+   "TRIMA, Israel Pharmaceutical Products Maabarot Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cabergoline",
+      "celecoxib",
+      "desloratadine",
+      "eletriptan",
+      "solifenacin succinate"
+     ]
+    }
+   },
+   "Trima Israel Pharmaceutical Products Maabarot Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "montelukast"
+     ]
+    }
+   }
+  },
+  "ITA": {
+   "A.C.S. Dobfar S.p.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "meropenem trihydrate"
+     ]
+    }
+   },
+   "A.Menarini Manufacturing Logistics and Services S.r.l": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "torasemide"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bilastine"
+     ]
+    }
+   },
+   "ABC Farmaceutici S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambroxol hydrochloride",
+      "carbocisteine",
+      "cetirizine dihydrochloride",
+      "doxofylline",
+      "fluconazole",
+      "ibuprofen",
+      "pipethanate ethobromide"
+     ]
+    }
+   },
+   "ACS DOBFAR S.p.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "meropenem trihydrate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cefaclor monohydrate"
+     ]
+    }
+   },
+   "ACS Dobfar S.p.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cefazolin sodium",
+      "ceftriaxone disodium hemiheptahydrate",
+      "meropenem trihydrate"
+     ]
+    }
+   },
+   "AbbVie": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ademetionine",
+      "sevoflurane"
+     ]
+    }
+   },
+   "AbbVie S.r.l": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clarithromycin"
+     ]
+    }
+   },
+   "Alfa Intes Industria Terapeutica Splendore S.R.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "lidocaine hydrochloride"
+     ]
+    }
+   },
+   "Alfasigma S.p.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "l-carnitine inner salt"
+     ]
+    }
+   },
+   "Biologici Italia Laboratories s.r.l": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ampoule a"
+     ]
+    }
+   },
+   "Biondustria Laboratorio Italiano Medicinali S.P.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "sodium hydrogen carbonate"
+     ]
+    }
+   },
+   "Catalent Italy S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sulodexide"
+     ]
+    }
+   },
+   "Delpharm Milano S.r.l": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "mycophenolate mofetil"
+     ]
+    }
+   },
+   "Esseti Pharmaceutici S.r.l": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ketorolac trometamol",
+      "sulodexide"
+     ]
+    }
+   },
+   "Farmigea S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dexamethasone sodium phosphate",
+      "diclofenac sodium",
+      "norfloxacin",
+      "ofloxacin"
+     ]
+    }
+   },
+   "Fidia Farmaceutici S.p.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "hypothalamic phospholipids",
+      "sodium hyaluronate"
+     ]
+    }
+   },
+   "Fine Foods & Pharmaceuticals NTM S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "nimesulide",
+      "yodine"
+     ]
+    }
+   },
+   "Fisiopharma S.r.l": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amicacine sulphate",
+      "nitroglycerin"
+     ]
+    }
+   },
+   "Fulton Medicinali S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "levofloxacin hemihydrate"
+     ]
+    }
+   },
+   "GlaxoSmithKline Manufacturing S.p.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "aciclovir"
+     ]
+    }
+   },
+   "IBSA Farmaceutici Italia S.r.l": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "diclofenac sodium"
+     ]
+    }
+   },
+   "IDI FARMACEUTICI": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "erythromycin",
+      "levo-cystine"
+     ]
+    }
+   },
+   "Istituto de Angeli S.r.l": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambroxol hydrochloride",
+      "ipratropium bromide anhydrous",
+      "oxymetazoline hydrochloride",
+      "phenylephrine hydrochloride",
+      "sodium picosulfate monohydrate"
+     ]
+    }
+   },
+   "Italfarmaco S.p.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "choline alphoscerate",
+      "enoxaparin sodium"
+     ]
+    }
+   },
+   "La.Fa.Re S.r.l": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "fosfomycin trometamol"
+     ]
+    }
+   },
+   "Laboratorio Chimico Farmaceutico A. Sella S.r.l": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofen isobutanolammonium"
+     ]
+    }
+   },
+   "Laboratorio Farmaceutico C.T": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "fluconazole"
+     ]
+    }
+   },
+   "Laboratorio Farmaceutico C.T. S.R.L": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "citicoline",
+      "glutathione sodium"
+     ]
+    }
+   },
+   "Laboratorio Farmacologico Milanese S.R.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "doxycycline hyclate"
+     ]
+    }
+   },
+   "Laboratorio Italiano Biochimico Farmaceutico Lisapharma S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sucralfate"
+     ]
+    }
+   },
+   "Lachifarma S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clobetasol"
+     ]
+    }
+   },
+   "Marco Viti Farmaceutici S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "l-cloperastine fendizoate"
+     ]
+    }
+   },
+   "NerPharma S.R.L": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "thiotepa"
+     ]
+    }
+   },
+   "New. Fa. Dem. S.r.l": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "glycerol",
+      "sodium phosphate monobasic dihydrate an alternative to sodium phosphate monobasic monohydrate"
+     ]
+    }
+   },
+   "Novartis Farma S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "valsartan"
+     ]
+    }
+   },
+   "Pfizer Italia S.r.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cabergoline"
+     ]
+    }
+   },
+   "Pfizer Italia S.r.l": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "methylprednisolone",
+      "nicergoline"
+     ]
+    }
+   },
+   "Recordati Industria Chimica e Farmaceutica S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "silodosin"
+     ]
+    }
+   },
+   "S.A.L.F. S.p.A. Laboratorio Farmacologico": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "citicoline"
+     ]
+    }
+   },
+   "SIFI S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dexamethasone disodium phosphate",
+      "netilmicin sulfate"
+     ]
+    }
+   },
+   "Sanofi S.P.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambroxol hydrochloride",
+      "glimepiride"
+     ]
+    }
+   },
+   "Sofar S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "mesalazine"
+     ]
+    }
+   },
+   "Special Product's Line S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "azithromycin dihydrate",
+      "carbocysteine",
+      "cetirizine dihydrochloride",
+      "ciclopirox-olamine",
+      "colchicine",
+      "escitalopram",
+      "fosfomycin trometamol"
+     ]
+    }
+   },
+   "Special Product`s Line S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ketotifen hydrogen fumarate",
+      "rabeprazole sodium"
+     ]
+    }
+   },
+   "Tubilux Pharma S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "pirenoxine sodium"
+     ]
+    }
+   }
+  },
+  "JOR": {
+   "Jordan River Pharmaceutical Industries L.L.C": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "progesterone"
+     ]
+    }
+   },
+   "Jordanian Pharmceutical Manufacturing Company": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "secnidazole"
+     ]
+    }
+   }
+  },
+  "JPN": {
+   "Chugai Pharma Manufacturing Co., Ltd": {
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "tocilizumab"
+     ]
+    }
+   },
+   "Chungai Farma Manufakturing Ko. Ltd": {
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "tocilizumab"
+     ]
+    }
+   }
+  },
+  "KAZ": {
+   "Dospharm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "iodine"
+     ]
+    }
+   }
+  },
+  "KOR": {
+   "Aju Pharm Co., Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "eperisone hydrochloride"
+     ]
+    }
+   },
+   "Chong Kun Dang Pharmaceutical Corp": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "darbepoetin alfa"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "everolimus",
+      "mycophenolate mofetil",
+      "tacrolimus monohydrate"
+     ]
+    }
+   },
+   "DALIM BIOTECH CO., Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "carbimazole"
+     ]
+    }
+   },
+   "DaeHan NewPharm Co. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ascorbic acid"
+     ]
+    }
+   },
+   "DongKoo Bio & Pharma Co. LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tacrolimus"
+     ]
+    }
+   },
+   "Dongkoo Bio&Pharma Co., LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "adapalene"
+     ]
+    }
+   },
+   "Hanlim Pharm. Co., Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "diclofenac sodium",
+      "fluorometholone",
+      "solcoseryl"
+     ]
+    }
+   },
+   "Hugel, Inc": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "clostridium botulinum toxin type a"
+     ]
+    }
+   },
+   "Huons Ko.Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "l-carnitine"
+     ]
+    }
+   },
+   "ILDONG PHARMACEUTICAL CO., LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tadalafil"
+     ]
+    }
+   },
+   "Ildong Pharmaceutical Co., LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "entecavir"
+     ]
+    }
+   },
+   "JW Pharmaceutical Corporation": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "meropenem"
+     ]
+    }
+   },
+   "Jeil Pharmaceutical Co Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "meropenem hydrate"
+     ]
+    }
+   },
+   "Jeil Pharmaceutical Co., Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "rivaroxaban"
+     ]
+    }
+   },
+   "LG Chem, Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "somatropin"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "somatropin"
+     ]
+    }
+   },
+   "Medytox Inc": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "clostridium botulinum toxin type a complex"
+     ]
+    }
+   },
+   "Myungmoon Farmaseutikal Ko. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "bupivacaine hydrochloride"
+     ]
+    }
+   },
+   "Myunq In Farm Ko. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "l-ornithine l-aspartate"
+     ]
+    }
+   },
+   "Nexpharm Korea Co., LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "rebamipide"
+     ]
+    }
+   },
+   "Samchundang Pharm. Co. LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "fluorometholone"
+     ]
+    }
+   },
+   "Samjin Pharmaceutical Co., Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "apixaban"
+     ]
+    }
+   },
+   "Samyang Holdings Corporation": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "bortezomib trimer"
+     ]
+    }
+   },
+   "Sinil Pharmaceutical Co., Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ketoprofen"
+     ]
+    }
+   },
+   "Theragen ETEX Co. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "albendazole"
+     ]
+    }
+   }
+  },
+  "LVA": {
+   "Grindeks": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amitriptyline hydrochloride",
+      "bisacodyl",
+      "bromhexine hydrochloride",
+      "carvedilol",
+      "diazepam",
+      "dimetindene maleate",
+      "ipidacrine hydrochloride",
+      "lisinopril",
+      "loperamide hydrochloride",
+      "mebendazole",
+      "meldonium dihydrate",
+      "memantine hydrochloride",
+      "risperidone",
+      "sitagliptin hydrochloride monohydrate",
+      "trihexyphenidyl hydrochloride",
+      "venlafaxine",
+      "zopiclone"
+     ]
+    }
+   },
+   "Grindex": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ursodeoxycholic acid"
+     ]
+    }
+   },
+   "LMP": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "diphenhydramine hydrochloride",
+      "permethrin",
+      "undecylenic acid monoethanolamide"
+     ]
+    }
+   },
+   "Olainfarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "quifenadine hydrochloride"
+     ]
+    }
+   },
+   "Olpha": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ethacizine",
+      "furagin soluble",
+      "ipidacrine hydrochloride",
+      "p-aminosalicylic acid sodium salt dihydrate",
+      "phenibut",
+      "temgicoluril"
+     ]
+    }
+   }
+  },
+  "MDA": {
+   "FARMAPRIM": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "mesalazine"
+     ]
+    }
+   },
+   "Farmaprim": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "active complex adenoprosin",
+      "betamethasone",
+      "bysacodyl",
+      "clindamycin",
+      "clotrimazole",
+      "diclofenac sodium",
+      "drotaverine hydrochloride",
+      "hippophae oil",
+      "indometacin",
+      "metronidazole",
+      "natamycin",
+      "progesterone"
+     ]
+    }
+   },
+   "Farmaprim LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "progesterone"
+     ]
+    }
+   },
+   "Flumed-Farm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "benzydaminum hydrochloridum",
+      "lidocaine hydrochloride"
+     ]
+    }
+   },
+   "Flumed-Farm LLC": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "xylometazoline hydrochloride"
+     ]
+    }
+   }
+  },
+  "MKD": {
+   "REPLEK FARM Ltd. Skopje": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "atorvastatin calcium trihydrate",
+      "azithromycin",
+      "bisoprolol fumarate",
+      "cetirizine dihydrochloride",
+      "clopidogrel bisulfate",
+      "fluconazole",
+      "ketoconazole",
+      "loratadine",
+      "nimesulide",
+      "paracetamol"
+     ]
+    }
+   }
+  },
+  "MLT": {
+   "Actavis Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "olmesartan medoxomil"
+     ]
+    }
+   },
+   "Combino Pharm Malta, Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "apixaban"
+     ]
+    }
+   },
+   "PharOS MT Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "lapatinib ditosylate monohydrate"
+     ]
+    }
+   }
+  },
+  "MYS": {
+   "HOE Pharmaceuticals Sdn. Bhd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "adapalene"
+     ]
+    }
+   },
+   "Hovid": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cetirizine hydrochloride",
+      "fluconazole",
+      "loperamide hydrochloride"
+     ]
+    }
+   },
+   "Hovid Bhd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amoxicillin trihydrate",
+      "ibuprofen",
+      "itraconazole",
+      "ketoconazole"
+     ]
+    }
+   }
+  },
+  "NLD": {
+   "Abbott Biologicals B.V": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dydrogesterone micronized",
+      "lactulose"
+     ]
+    }
+   },
+   "N.V. Organon": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "etonogestrel"
+     ]
+    }
+   },
+   "Synthon Hispania S.L., Ispaniya / Synthon B.V": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "pomalidomide"
+     ]
+    }
+   }
+  },
+  "OMN": {
+   "National Pharmaceutical Industries CO": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "domperidone",
+      "ibuprofen"
+     ]
+    }
+   },
+   "National Pharmaceutical Industries Co": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ciprofloxacin hydrochloride monohydrate",
+      "clarithromycin",
+      "diclofenac potassium",
+      "fluconazole",
+      "omeprazole"
+     ]
+    }
+   }
+  },
+  "PAK": {
+   "GETZ PHARMA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "etoricoxib",
+      "omeprazole"
+     ]
+    }
+   },
+   "Genix Pharma (Pvt.), Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "iron as ferric carboxymaltose",
+      "ketorolac tromethamine",
+      "mecobalamin"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clomiphene citrate"
+     ]
+    }
+   },
+   "Getz Pharma (Pvt.) Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "moxifloxacin"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "apixaban",
+      "azithromycin",
+      "empagliflozin",
+      "montelukast",
+      "moxifloxacin hydrochloride",
+      "rosuvastatin"
+     ]
+    }
+   },
+   "Getz Pharma Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "candesartan cilexetil"
+     ]
+    }
+   },
+   "Herbion Pakistan (Pvt) Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "adhatoda vasica nees"
+     ]
+    }
+   },
+   "Herbion Pakistan (Pvt.) Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "adhatoda vasica nees"
+     ]
+    }
+   },
+   "Nabiqasim Industries (Pvt.) Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "pantoprazole sodium"
+     ]
+    }
+   },
+   "PharmEvo (Pvt.) Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "alendronate sodium",
+      "rivaroxaban"
+     ]
+    }
+   },
+   "Pharmatec Pakistan (Pvt.) Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "empagliflozin"
+     ]
+    }
+   },
+   "Reign Pharmaceuticals PCSIR-KLC (Pvt.) Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dapagliflozin",
+      "empagliflozin",
+      "finerenone",
+      "sodium bicarbonate",
+      "telmisartan"
+     ]
+    }
+   },
+   "SAMI Pharmaceuticals (Pvt.) Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "lornoxicam"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "desloratadine",
+      "nitazoxanide",
+      "rifaximin"
+     ]
+    }
+   },
+   "Saffron Pharmaceuticals Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amikacin sulphate"
+     ]
+    }
+   },
+   "Surge Laboratories (Pvt.) Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ciprofloxacin"
+     ]
+    }
+   }
+  },
+  "POL": {
+   "Adamed Pharma S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amlodipine besilate",
+      "azithromycin",
+      "cilostazol",
+      "clopidogrel bisulphate",
+      "duloxetine hydrochloride",
+      "eplerenone",
+      "mianserin hydrochloride",
+      "olanzapine",
+      "prednisone",
+      "progesterone",
+      "risedronate sodium",
+      "rosuvastatin calcium",
+      "sildenafil",
+      "sulfamethoxazole",
+      "triamcinolone"
+     ]
+    }
+   },
+   "Aflofarm Farmacja Polska Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clotrimazole"
+     ]
+    }
+   },
+   "Biofarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cetirizine dihydrochloride",
+      "levocetirizine dihydrochloride",
+      "meloxicam"
+     ]
+    }
+   },
+   "Bioton SA": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "recombinant biphasic human insulin",
+      "recombinant isophane human insulin",
+      "recombinant soluble human insulin"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "recombinant biphasic human insulin",
+      "recombinant isophane human insulin",
+      "recombinant soluble human insulin"
+     ]
+    }
+   },
+   "Delpharm Poznan S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clobetasol propionate",
+      "clotrimazole",
+      "lidocaine hydrochloride",
+      "paroxetine hydrochloride hemihydrate"
+     ]
+    }
+   },
+   "Gedeon Richter Polska": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "inosine pranobex",
+      "rivaroxaban",
+      "ticagrelor"
+     ]
+    }
+   },
+   "Gedeon Rixter Poland": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "inosine pranobex"
+     ]
+    }
+   },
+   "Grand Medical Poland": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tamsulosin hydrochloride"
+     ]
+    }
+   },
+   "Lek S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "torasemide"
+     ]
+    }
+   },
+   "Orifarm Manufacturing Poland": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "warfarin sodium"
+     ]
+    }
+   },
+   "P.P.F. Hasco-Lek S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acyclovir",
+      "hydroxyzine hydrochloride"
+     ]
+    }
+   },
+   "PPF HASKO-LEK S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ascorbic acid"
+     ]
+    }
+   },
+   "Pharmaceutical Works Jelfa S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "captopril",
+      "clobetasol propionate",
+      "fluocinolone acetonide",
+      "hydrocortisone acetate",
+      "hydrocortisone butyrate"
+     ]
+    }
+   },
+   "Pharmaceutical Works POLPHARMA S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "diazepam",
+      "midazolam"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aripiprazole",
+      "betahistine dihydrochloride",
+      "carbamazepine",
+      "clotrimazole",
+      "fluconazole",
+      "ibuprofen",
+      "metronidazole",
+      "rosuvastatin calcium",
+      "simethicone"
+     ]
+    }
+   },
+   "Pharmaceutical Works POLPHARMA S.A. Medana": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cholecalciferol",
+      "ibuprofen",
+      "pyrantel",
+      "xylometazoline hydrochloride"
+     ]
+    }
+   },
+   "Pharmaceutical Works Polpharma S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cefotaxime",
+      "ceftazidime",
+      "ceftriaxone",
+      "metoclopramide hydrochloride"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetazolamide",
+      "acetylsalicylic acid",
+      "eplerenone",
+      "ketoprofen lysine salt",
+      "memantine hydrochloride",
+      "metoclopramide hydrochloride",
+      "olanzapine",
+      "tinidazole"
+     ]
+    }
+   },
+   "Pharmaceutical Works Polpharma S.A.Medana": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ascorbic acid"
+     ]
+    }
+   },
+   "Polfarma SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "pyrantel"
+     ]
+    }
+   },
+   "Polfarmex S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "hydroxyzine hydrochloride",
+      "sildenafil citrate",
+      "ursodeoxycholic acid"
+     ]
+    }
+   },
+   "Poznan Herbal Company Herbapol S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "silymarin-phospholipid complex"
+     ]
+    }
+   },
+   "Tarchomin Pharmaceutical Works Polfa S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "biosynthetic highly purified human insulin"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "biosynthetic highly purified human insulin"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "azithromycin",
+      "clonazepam",
+      "doxycycline",
+      "erythromycin"
+     ]
+    }
+   },
+   "Teva Operations Poland": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "carbamazepine"
+     ]
+    }
+   }
+  },
+  "PRT": {
+   "Atlantic Pharma - Produções Farmacêuticas, S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "apixaban",
+      "ibandronate sodium monohydrate",
+      "rasagiline tartrate"
+     ]
+    }
+   },
+   "Atlantic Pharma S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "pioglitazone hydrochloride"
+     ]
+    }
+   },
+   "Atlantic Pharma- Producoes Farmaceuticas S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "escitalopram",
+      "etoricoxib",
+      "irbesartan",
+      "solifenacin succinate"
+     ]
+    }
+   },
+   "Bial-Portela & C S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "mexazolam"
+     ]
+    }
+   },
+   "Farmalabor-Produtos Farmaceuticos S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "deflazacort",
+      "fluconazole",
+      "nimesulide",
+      "pantoprazole sodium sesquihydrate",
+      "paracetamol",
+      "paroxetine hydrochloride"
+     ]
+    }
+   },
+   "Generis Farmaceutica S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "rabeprazole sodium"
+     ]
+    }
+   },
+   "Laboratorio Edol - Produtos Farmaceuticos S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "brimonidine tartrate",
+      "cyclopentolate hydrochloride",
+      "dexamethasone phosphate",
+      "ketorolac tromethamine",
+      "ketotifen hydrogen fumarate",
+      "moxifloxacin hydrochloride",
+      "ofloxacin",
+      "prednisolone acetate",
+      "timolol maleate"
+     ]
+    }
+   },
+   "Laboratorio Edol-Produtos Farmaceuticos S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ofloxacin",
+      "tropicamide"
+     ]
+    }
+   },
+   "Laboratorios Atral, S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cefixime"
+     ]
+    }
+   },
+   "Laboratorios Basi-Industria Farmaceutica S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clotrimazole",
+      "diclofenac sodium",
+      "paracetamol",
+      "terbinafine hydrochloride"
+     ]
+    }
+   },
+   "Laboratórios Atral S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "allopurinol"
+     ]
+    }
+   },
+   "Lusomedicamenta Sociedade Tecnica Farmaceutica S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sodium valproate"
+     ]
+    }
+   },
+   "Medinfar Manufacturing S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "domperidone",
+      "ibuprofen",
+      "minoxidil",
+      "mirtazapine",
+      "omeprazole"
+     ]
+    }
+   },
+   "Sofarimeks - Industriya Quimisa e Farmaseutika, S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "pantaprazole sodium sesqiuhydrate",
+      "pantoprazole sodium sesquihydrate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "olanzapine",
+      "tadalafil"
+     ]
+    }
+   },
+   "Sofarimex-Industria Quimica Farmaceutica S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "galantamine hydrobromide",
+      "rabeprazole sodium"
+     ]
+    }
+   },
+   "Sofarimex-Industria Quimica e Farmaceutica, S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sertraline"
+     ]
+    }
+   }
+  },
+  "PRY": {
+   "Laboratorio de Productos Eticos C.E.I.S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "prednisolone acetate"
+     ]
+    }
+   },
+   "Swiss Pharma Group S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "meloxicam"
+     ]
+    }
+   }
+  },
+  "PSE": {
+   "Jerusalem Pharmaceuticals Co.Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "progesterone"
+     ]
+    }
+   }
+  },
+  "ROU": {
+   "Antibiotice S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylsalicylic acid",
+      "amlodipine besilate",
+      "bisoprolol fumarate",
+      "rosuvastatin calcium"
+     ]
+    }
+   },
+   "Antibiotice SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amlodipine besilate"
+     ]
+    }
+   },
+   "Arena Group S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amoxicillin anhydrous as compacted amoxicillin trihydrate",
+      "doxycycline",
+      "micronized aciclovir"
+     ]
+    }
+   },
+   "Fiterman Pharma S.R.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "diclofenac sodium",
+      "diphenhydramine hydrochloride",
+      "piroxicam"
+     ]
+    }
+   },
+   "Gedeon Richter": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "mebendazole"
+     ]
+    }
+   },
+   "Gedeon Rixter": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "inosine pranobex"
+     ]
+    }
+   },
+   "Rompharm Company": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bimatoprost",
+      "dexamethasone"
+     ]
+    }
+   },
+   "Rompharm Company S.R.L": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "choline alfoscerate",
+      "citicoline monosodium salt",
+      "dexketoprofen trometamol",
+      "ketorolac trometamol",
+      "levofloxacin",
+      "pantoprazole sodium sesquihydrate",
+      "phosphatidylcholine",
+      "thioctic acid"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ciprofloxacin as ciprofloxacin hydrochloride",
+      "dexamethasone",
+      "diacerein",
+      "diclofenac sodium",
+      "fluconazole",
+      "hypromellose",
+      "moxifloxacin",
+      "sodium cromoglicate",
+      "tetryzoline hydrochloride",
+      "tobramycin",
+      "vincamine"
+     ]
+    }
+   },
+   "SLAVIA PHARM S.R.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aciclovir",
+      "itraconazole"
+     ]
+    }
+   },
+   "Sandoz S.R.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "everolimus",
+      "roxithromycin"
+     ]
+    }
+   },
+   "Terapia S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambazone monohydrate"
+     ]
+    }
+   }
+  },
+  "RUS": {
+   "ALIUM": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofen",
+      "trimebutine maleate"
+     ]
+    }
+   },
+   "AVVA RUS": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bismuth tripotassium dicitrate",
+      "natamycin",
+      "nimesulide"
+     ]
+    }
+   },
+   "Alium": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "atorvastatin calcium",
+      "dexketoprofen trometamol",
+      "erdosteine",
+      "fluconazole",
+      "furazidine sodium",
+      "lisinopril dihydrate",
+      "nimesulide",
+      "ursodeoxycholic acid"
+     ]
+    }
+   },
+   "Altayvitamini": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "prednisolone",
+      "retinol palmitate",
+      "sodium mesulfamide"
+     ]
+    }
+   },
+   "Aveksima Sibir": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "metformin hydrochloride"
+     ]
+    }
+   },
+   "B-FARM": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amiodarone hydrochloride",
+      "tranexamic acid"
+     ]
+    }
+   },
+   "BIOKAD": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "rituximab"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "rituximab"
+     ]
+    }
+   },
+   "Binnofarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "beclometasone dipropionate"
+     ]
+    }
+   },
+   "Biokom": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bisoprolol fumarate",
+      "trimetazidine dihydrochloride"
+     ]
+    }
+   },
+   "Biosintez": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ascorbic acid",
+      "cefotaxime sodium in terms of cefotaxime",
+      "dextrose",
+      "diphenhydramine hydrochloride",
+      "inosine",
+      "meldonium dihydrate",
+      "menadione sodium bisulfite",
+      "methylethylpiridinol hydrochloride",
+      "metronidazole",
+      "pyridoxine hydrochloride",
+      "sodium chloride"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dry bile",
+      "erythromycin",
+      "glibenclamide",
+      "nystatin",
+      "papaverine hydrochloride",
+      "prednisolone",
+      "rimantadine hydrochloride",
+      "tetracycline hydrochloride calculated as active substance"
+     ]
+    }
+   },
+   "Bioximik": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "aminocaproic acid",
+      "cefepime hydrochloride monohydrate",
+      "cefoperazone",
+      "ketoprofen",
+      "mannitol",
+      "meropenem trihydrate",
+      "procaine hydrochloride",
+      "sodium chloride",
+      "vinpocetine"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "azithromycin dihydrate",
+      "etoricoxib"
+     ]
+    }
+   },
+   "Chemical-pharmaceutical combine AKRIKHIN": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "fluoxetine hydrochloride"
+     ]
+    }
+   },
+   "Dalximfarm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "atropine sulfate",
+      "bendazol hydrochloride",
+      "calcium chloride hexahydrate",
+      "cyanocobalamin",
+      "diphenhydramine hydrochloride",
+      "inosine",
+      "metamizole sodium monohydrate",
+      "oxytocin",
+      "phenylephrine hydrochloride",
+      "platyphylline hydrotartrate",
+      "procaine hydrochloride",
+      "thiamine hydrochloride"
+     ]
+    },
+    "peptide/commercial_dp": {
+     "named": [
+      "oxytocin"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "isoniazid",
+      "triftazine hydrochloride"
+     ]
+    }
+   },
+   "ESKOM": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "aminocaproic acid",
+      "ascorbic acid",
+      "bupivacaine hydrochloride monohydrate",
+      "calcium gluconate",
+      "choline alfoscerate hydrate",
+      "citicoline sodium",
+      "dexamethasone sodium phosphate",
+      "dextran",
+      "dextrose monohydrate",
+      "diclofenac sodium",
+      "diphenhydramine hydrochloride",
+      "etamsylate",
+      "fluconazole",
+      "inosine",
+      "ketoprofen",
+      "ketorolac trometamol in terms of ketorolac trometamin",
+      "lidocaine hydrochloride",
+      "linezolid",
+      "magnesium sulfate",
+      "mannitol",
+      "meldonium dihydrate",
+      "metronidazole",
+      "moxifloxacin hydrochloride",
+      "paracetamol",
+      "piracetam",
+      "potassium chloride",
+      "procaine hydrochloride",
+      "pyridoxine hydrochloride",
+      "sodium acetate trihydrate",
+      "sodium chloride",
+      "sodium hydrocarbonate",
+      "sodium thiosulfate pentahydrate",
+      "thiamine hydrochloride",
+      "tranexamic acid"
+     ]
+    }
+   },
+   "EkoFarmPlus": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ethylmethylhydroxypyridine succinate"
+     ]
+    }
+   },
+   "EkoFarmPlyus": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "choline alfoscerate"
+     ]
+    }
+   },
+   "Ellara": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "chondroitin sulfate sodium salt"
+     ]
+    }
+   },
+   "FarmFirma Soteks": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "meldonium dihydrate without adsorbed moisture"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "choline alfoscerate"
+     ]
+    }
+   },
+   "Farmasintez": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amikacin sulphate",
+      "dexmedetomidine hydrochloride",
+      "tigecycline",
+      "vancomycin hydrochloride"
+     ]
+    }
+   },
+   "Farmasintez-Nord": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "capecitabine"
+     ]
+    }
+   },
+   "Farmstandart-Leksredstva": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "butamirate citrate",
+      "disulfiram",
+      "fabomatizole",
+      "fabomotizole dihydrochloride",
+      "hexetidine",
+      "naftifine hydrochloride",
+      "umifenovir hydrochloride monohydrate"
+     ]
+    }
+   },
+   "Farmstandart-UfaVITA": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "thioctic acid"
+     ]
+    }
+   },
+   "Farmvilar": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "lactitol"
+     ]
+    }
+   },
+   "GEROFARM": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cortexin",
+      "human insulin biphasic",
+      "insulin aspart",
+      "insulin aspart biphasic",
+      "insulin glargine",
+      "insulin lispro",
+      "insulin lispro biphasic",
+      "semaglutide"
+     ]
+    },
+    "peptide/commercial_dp": {
+     "named": [
+      "semaglutide"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "human insulin biphasic",
+      "insulin aspart",
+      "insulin aspart biphasic",
+      "insulin glargine",
+      "insulin lispro",
+      "insulin lispro biphasic"
+     ]
+    }
+   },
+   "GEROPHARM": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "retinalamin"
+     ]
+    }
+   },
+   "Grotex": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "hydroxymethylquinoxalinedioxide"
+     ]
+    }
+   },
+   "Hemofarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amlodipine besylate",
+      "bisoprolol fumarate",
+      "chondroitin sulfate sodium",
+      "enalapril maleate",
+      "melatonin",
+      "tilorone dihydrochloride"
+     ]
+    }
+   },
+   "Hippokrat": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ethanol"
+     ]
+    }
+   },
+   "Izvarino Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "etoricoxib",
+      "rivaroxaban",
+      "rosuvastatin calcium"
+     ]
+    }
+   },
+   "KRKA-RUS": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "nifuroxazide"
+     ]
+    }
+   },
+   "Krasfarma PSC": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "fosfomycin disodium",
+      "levofloxacin",
+      "meropenem trihydrate in terms of meropenem",
+      "teicoplanin"
+     ]
+    }
+   },
+   "Lekko": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "naftifine hydrochloride"
+     ]
+    }
+   },
+   "Marbiofarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ascorbic acid",
+      "lipoic acid"
+     ]
+    }
+   },
+   "Materia Medica Holding": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "affinity purified antibodies to prostate specific antigen"
+     ]
+    }
+   },
+   "Microgen Scientific Industrial Company for Immunobiological Medicines": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sterile purified filtrates of phagolisates"
+     ]
+    }
+   },
+   "NPO Petrovax Pharm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "bovhyaluronidase azoximer"
+     ]
+    }
+   },
+   "Nijfarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bisacodyl",
+      "butamirate citrate",
+      "chondroitin sodium sulfate",
+      "chondroitin sulfate sodium",
+      "dioxotetrahydroxytetrahydronaphthalene",
+      "diphenhydramine hydrochloride",
+      "fluocinolone acetonide",
+      "ketoconazole",
+      "naftifine hydrochloride",
+      "papaverine hydrochloride",
+      "sodium alginate",
+      "sodium mesulfamide",
+      "terbinafine hydrochloride"
+     ]
+    }
+   },
+   "Nizhpharm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "paracetamol"
+     ]
+    }
+   },
+   "OZON": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tadalafil"
+     ]
+    }
+   },
+   "PIK-FARMA LEK": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "calcium hopantenate"
+     ]
+    }
+   },
+   "PharmFirm Sotex": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "dexketoprofen trometamol"
+     ]
+    }
+   },
+   "Pharmstandard-Leksredstva": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "butamirate citrate",
+      "umifenovir hydrochloride monohydrate"
+     ]
+    }
+   },
+   "Qroteks": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "chondroitin sodium sulfate",
+      "ethylmethylhydroxypyridine succinate",
+      "levofloxacin hemihydrate",
+      "meldonium dihydrate",
+      "meloxicam"
+     ]
+    }
+   },
+   "R-Farm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "bevacizumab",
+      "rituximab"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "bevacizumab",
+      "rituximab"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cinacalcet hydrochloride",
+      "emtricitabine",
+      "gefitinib",
+      "narlaprevir",
+      "saquinavir mesylate",
+      "tenofovir disoproxil fumarate"
+     ]
+    }
+   },
+   "Rafarma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ethylmethylhydroxypyridine succinate",
+      "fluvoxamine maleate"
+     ]
+    }
+   },
+   "Ruzfarma": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cefotaxime sodium"
+     ]
+    }
+   },
+   "Selvim": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "sodium aminodihydrophthalasinedione"
+     ]
+    }
+   },
+   "Sotex PharmFirm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "choline alfoscerate polyhydrate",
+      "chondroitin sulfate sodium",
+      "ethylmethylhydroxypyridine succinate",
+      "meglumine thioctate",
+      "ornitin aspartat"
+     ]
+    }
+   },
+   "TEIK BIOTIKI": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "glycine"
+     ]
+    }
+   },
+   "Takeda Pharmaceuticals": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylsalicylic acid"
+     ]
+    }
+   },
+   "Tatximfarmpreparati": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acyclovir",
+      "benzobarbital",
+      "caffeine-benzoate sodium",
+      "calcium gluconate",
+      "diclofenac sodium",
+      "dimethyl sulfoxide",
+      "disulfiram",
+      "erythromycin",
+      "glutamic acid",
+      "nikethamide",
+      "nitroxoline",
+      "paracetamol",
+      "thermopsis lanceolata grass",
+      "urea peroxide"
+     ]
+    }
+   },
+   "Tula pharmaceutical": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "iodine"
+     ]
+    }
+   },
+   "Uralbiofarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "nitroxoline"
+     ]
+    }
+   },
+   "VEROFARM": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "choline alfoscerate"
+     ]
+    }
+   },
+   "Valenta Farm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bromdihydrochlorphenylbenzodiazepine",
+      "buspirone hydrochloride",
+      "folic acid",
+      "fonturasetam",
+      "hydroxymethyl quinoxaline dioxide",
+      "inosine pranobex",
+      "magaldrate",
+      "melatonin",
+      "trimebutine maleate"
+     ]
+    }
+   },
+   "Valenta Pharm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "alimemazine tartrate",
+      "fonturasetam",
+      "hopantenic acid",
+      "imidazolyl ethanamide pentandioic acid"
+     ]
+    }
+   },
+   "Velfarm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "meldonium dihydrate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bismuth tripotassium dicitrate"
+     ]
+    }
+   },
+   "Vifiteh": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "fresh folia aloes arborescentis",
+      "ginseng root",
+      "kalanchoe shoots fresh",
+      "lespedez bicolor shoots"
+     ]
+    }
+   },
+   "ZiO-Zdorovie": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ethylmethylhydroxypyridine succinate"
+     ]
+    }
+   }
+  },
+  "SRB": {
+   "Galenika": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "desloratadine"
+     ]
+    }
+   },
+   "Galenika AD Beograd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "rivaroxaban"
+     ]
+    }
+   },
+   "Hemofarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "azithromycin",
+      "bisacodyl",
+      "butamirate citrate"
+     ]
+    }
+   },
+   "Hemofarm A.D. Vrsac": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amoxicilline"
+     ]
+    }
+   },
+   "Hemofarm A.D., Vrsac": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "diclofenac sodium"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amoxicillin",
+      "diclofenac sodium"
+     ]
+    }
+   }
+  },
+  "SVK": {
+   "Farmacia Martin a.s": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "all-rac-alpha-tocopheryl acetate",
+      "progesterone"
+     ]
+    }
+   },
+   "HBM Farma": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ipidacrine hydrochloride",
+      "oxytocin"
+     ]
+    },
+    "peptide/commercial_dp": {
+     "named": [
+      "oxytocin"
+     ]
+    }
+   },
+   "HBM Pharma": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "midazolam"
+     ]
+    }
+   },
+   "Saneca Pharmaceuticals a.s": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "losartan potassium"
+     ]
+    }
+   },
+   "Unimed Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "azelastine hydrochloride",
+      "brimonidine tartrate",
+      "latanoprost",
+      "ofloxacin",
+      "oxybuprocaine chloride",
+      "tropicamide"
+     ]
+    }
+   }
+  },
+  "SVN": {
+   "KRKA": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "fluphenazine decanoate",
+      "levofloxacin hemihydrate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aripiprazole",
+      "gliclazide",
+      "ivabradine hydrochloride",
+      "theophylline anhydrous"
+     ]
+    }
+   },
+   "KRKA d.d., Novo mesto": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "dexamethasone sodium phosphate",
+      "dexketoprofen tromethamol",
+      "linezolid",
+      "tramadol hydrochloride",
+      "triamcinolone acetonide"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amiodarone hydrochloride",
+      "atorvastatin calcium",
+      "azithromycin dihydrate",
+      "capecitabine",
+      "ciprofloxacin hydrochloride monohydrate",
+      "clarithromycin",
+      "clopidogrel hydrogensulphate",
+      "donepezil hydrochloride monohydrate",
+      "enalapril maleate",
+      "escitalopram oxalate",
+      "esomeprazole magnesium dihydrate",
+      "ezetimibe",
+      "letrozole",
+      "levofloxacin hemihydrate",
+      "linezolid",
+      "losartan potassium",
+      "memantine hydrochloride",
+      "perindopril arginine",
+      "perindopril erbumine",
+      "ramipril",
+      "risperidone",
+      "rivaroxaban",
+      "tramadol hydrochloride",
+      "tripotassium dicitratobismuthate"
+     ]
+    }
+   },
+   "KRKA, d.d., Novo mesto": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "gentamicin"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "duloxetine hydrochloride",
+      "pantoprazole sodium sesquihydrate",
+      "pregabalin",
+      "ramipril",
+      "rivaroxaban",
+      "sitagliptin"
+     ]
+    }
+   },
+   "Lek Pharmaceuticals": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "etamsylate",
+      "iron",
+      "ketoprofen"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "echinacea purpurea dried pressed juice",
+      "iron",
+      "ketoprofen",
+      "mycophenolate mofetil",
+      "rosuvastatin"
+     ]
+    }
+   },
+   "Novartis Pharmaceutical Manufacturing LLC": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "eltrombopag olamine",
+      "ribociclib succinate",
+      "vildagliptin"
+     ]
+    }
+   }
+  },
+  "THA": {
+   "M&H Manufacturing Co. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "doxofylline"
+     ]
+    }
+   },
+   "Mega Lifesciences Public Company Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofen",
+      "vitamin e"
+     ]
+    }
+   },
+   "Osoth Inter Laboratories Co., Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "levodropropizine"
+     ]
+    }
+   },
+   "Reckitt Benckiser Healthcare Manufacturing": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "flurbiprofen"
+     ]
+    }
+   }
+  },
+  "TUR": {
+   "Abdi İbrahim İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "abiraterone acetate",
+      "atomoxetine hydrochloride",
+      "benzydamine hydrochloride",
+      "betahistine dihydrochloride",
+      "bosentan monohydrate",
+      "candesartan cilexetil",
+      "deferasirox",
+      "entecavir monohydrate",
+      "escitalopram",
+      "levetiracetam",
+      "levothyroxine sodium",
+      "memantine hydrochloride",
+      "montelukast sodium",
+      "moxifloxacine hydrochloride",
+      "nebivolol hydrochloride",
+      "olanzapine",
+      "ornidazole",
+      "oseltamivir phosphate",
+      "pramipexole dihydrochloride monohydrate",
+      "pregabaline",
+      "retinoic acide",
+      "rivaroxaban",
+      "rosuvastatin calcium",
+      "ticagrelor",
+      "tiotropium bromide methanol solvate"
+     ]
+    }
+   },
+   "Ali Raif İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "atorvastatine calcium",
+      "carvedilol",
+      "cetirizine dihydrochloride",
+      "clopidogrel bisulphate",
+      "escitalopram oxalate",
+      "fexofenadine hydrochloride",
+      "glimepiride",
+      "levetiracetam",
+      "metformin hydrochloride",
+      "naproxen sodium",
+      "oseltamivir posphate",
+      "rasagiline mesylate",
+      "ticagrelor",
+      "vildagliptin"
+     ]
+    }
+   },
+   "Argis İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "nimesulide",
+      "sevelamer hydrochloride"
+     ]
+    }
+   },
+   "Aroma İlaç": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acetylcysteine",
+      "bupivacaine hydrochloride",
+      "ciprofloxacin lactate",
+      "fluconazole",
+      "paracetamol",
+      "teicoplanin"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "budesonide"
+     ]
+    }
+   },
+   "Arven İlaç": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "filgrastim"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "filgrastim"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "salmeterol"
+     ]
+    }
+   },
+   "Arımed İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tiotropium bromide"
+     ]
+    }
+   },
+   "Atabay Kimya": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "paracetamol"
+     ]
+    }
+   },
+   "Atabay İlaç Fabrikası": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "enoxaparin sodium"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "desloratadine",
+      "dexketoprofen trometamol",
+      "favipiravir",
+      "ibuprofen",
+      "levofloxacin hemihydrate",
+      "paracetamol",
+      "trimethoprim"
+     ]
+    }
+   },
+   "Berko İlaç ve Kimya": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "butenafin hydrochloride",
+      "capsaicin",
+      "cholecalciferol",
+      "moxifloxacin hydrochloride"
+     ]
+    }
+   },
+   "Bilim İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambroxol hydrochloride",
+      "clarithromycin",
+      "clopidogrel bisulphate",
+      "dexketoprofen",
+      "mesalazine",
+      "mometasone furoate",
+      "montelukast sodium",
+      "pinaverium bromide",
+      "thiocolchicoside"
+     ]
+    }
+   },
+   "Biofarma İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "albendazole",
+      "ambroxol hydrochloride",
+      "atorvastatin calcium trihydrate",
+      "azithromycin dihydrate",
+      "clarithromycin",
+      "desloratadine",
+      "escitalopram oxalate",
+      "etodolac",
+      "finasteride",
+      "fluconazole",
+      "fluoxetine hydrochloride",
+      "gabapentin",
+      "levofloxacin hemihydrate",
+      "loratadine",
+      "meloxicam",
+      "montelukast sodium",
+      "nimesulide",
+      "olanzapine",
+      "solifenacin succinate",
+      "tolterodine tartrate"
+     ]
+    }
+   },
+   "Centurion İlaç": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "colistimethate sodium"
+     ]
+    }
+   },
+   "Dem İlaç": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "levocarnitine"
+     ]
+    }
+   },
+   "Deva Holding": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "carboplatin",
+      "ceftriaxone sodium",
+      "cyanocobalamin",
+      "dexmedetomidine hydrochloride",
+      "diclofenac sodium",
+      "metamizole sodium monohydrate",
+      "pantoprazole",
+      "pantoprazole sodium sesquihydrate",
+      "thiocolchicoside"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "apixaban",
+      "atorvastatin calcium trihydrate",
+      "azithromycin dihydrate",
+      "benidipine hydrochloride",
+      "candesartan cilexetil",
+      "cefuroxime axetil",
+      "cholecalciferol",
+      "desloratadine",
+      "dexamethasone",
+      "diclofenac diethylamine",
+      "diclofenac sodium",
+      "flurbiprofen",
+      "lenalidomide",
+      "montelukast sodium",
+      "moxifloxacin hydrochloride",
+      "mupirocin",
+      "naproxen sodium",
+      "nimesulide",
+      "pantoprazole sodium sesquihydrate",
+      "silver sulfadiazine",
+      "sodium alginate",
+      "sunitinib base",
+      "tobramycin"
+     ]
+    }
+   },
+   "Deva Holding A.S": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ampicillin sodium",
+      "bendamustine hydrochloride",
+      "bortezomib",
+      "carboplatin",
+      "cholecalciferol",
+      "dexketoprofen",
+      "dexketoprofen trometamol",
+      "diclofenac sodium",
+      "doxorubicin hydrochloride",
+      "etoposide",
+      "oxaliplatin",
+      "paclitaxel",
+      "zoledronic acid"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amlodipine besilate",
+      "azelastine hydrochloride",
+      "azithromycin dihydrate",
+      "candesartan cilexetil",
+      "cefixime",
+      "cefixime trihydrate",
+      "cholecalciferol",
+      "clarithromycin",
+      "cyclosporine",
+      "dapagliflozin",
+      "desloratadine",
+      "dexketoprofen trometamol",
+      "doxycycline hyclate",
+      "fusidic acid hemihydrate",
+      "hydroxycarbamide",
+      "ketorolac trometamol",
+      "ketotifen hydrogen fumarate",
+      "lansoprazole micropellets",
+      "letrozole",
+      "meloxicam",
+      "mometasone furoate",
+      "montelukast sodium",
+      "moxifloxacin hydrochloride",
+      "ornidazole",
+      "pantoprazole",
+      "sildenafil",
+      "ticagrelor"
+     ]
+    }
+   },
+   "Drogsan İlaçları": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "butamirate citrate",
+      "flurbiprofen",
+      "fluticasone propionate",
+      "levofloxacin hemihydrate",
+      "mometasone furoate monohydrate",
+      "pantoprazole sodium sesquihydrate",
+      "rifaximin",
+      "sodium bicarbonate",
+      "urea"
+     ]
+    }
+   },
+   "Exeltis İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "miconazole nitrate"
+     ]
+    }
+   },
+   "Farma Vision": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cefdinir"
+     ]
+    }
+   },
+   "Farma-Tek İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "asitretin",
+      "deferasirox",
+      "deferiprone",
+      "entecavir monohydrate",
+      "methylprednisolone aceponate",
+      "sevelamer carbonate",
+      "solifenacin succinate",
+      "tacrolimus",
+      "tazarotene"
+     ]
+    }
+   },
+   "Farmamag": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cholecalsiferol"
+     ]
+    }
+   },
+   "Gen İlac ve Sağlık Ürünleri": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "iloprost trometamol"
+     ]
+    }
+   },
+   "Gen İlaç ve Sağlık Ürünleri": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ibuprofen"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clopidogrel bisulfate",
+      "hydrocortisone",
+      "iloprost",
+      "rosuvastatin calcium",
+      "spironolactone",
+      "trientine hydrochloride"
+     ]
+    }
+   },
+   "Haver Trakya İlaç": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "anidulafungin",
+      "daptomycin"
+     ]
+    }
+   },
+   "Helba İlaç İç Dış": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ornidazole"
+     ]
+    }
+   },
+   "Helba İlaç İç ve Dış": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "betahistine dihydrochloride",
+      "escitalopram oxalate",
+      "nimesulide",
+      "ornidazole",
+      "pantoprazole",
+      "sevelamer hydrochloride"
+     ]
+    }
+   },
+   "Humanis Saglik A.S": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "desloratadine",
+      "montelukast sodium",
+      "ornidazole",
+      "otilonium bromide",
+      "sildenafil citrate"
+     ]
+    }
+   },
+   "Humanis Saglık A.S": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tenofovir disoproxil fumarate"
+     ]
+    }
+   },
+   "Humanis Sağlık": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylcysteine",
+      "entecavir monohydrate",
+      "fusidic acid",
+      "pantoprazole sodium sesquihydrate"
+     ]
+    }
+   },
+   "MYFARMA İLAÇ": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "diclofenac sodium",
+      "lansoprazole pellets",
+      "nimesulide"
+     ]
+    }
+   },
+   "Mefar İlaç": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amikacin",
+      "chondroitin sulphate sodium",
+      "citicoline sodium",
+      "clarithromycin",
+      "colistimethate sodium",
+      "elementary iron",
+      "etofenamate",
+      "fluconazole",
+      "glutathione",
+      "heparin sodium",
+      "iron",
+      "iron sucrose",
+      "levocarnitine",
+      "levofloxacin",
+      "levofloxacin hemihydrate",
+      "linezolid",
+      "lornoxicam",
+      "meldonium dihydrate",
+      "moxifloxacin",
+      "pantoprazole sodium sesquihydrate",
+      "pentoxifylline",
+      "thiocolchicoside",
+      "thioctic",
+      "thioctic acid",
+      "vancomycin"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ofloxacin"
+     ]
+    }
+   },
+   "Merkez Laboratuarı İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "betahistine dihydrochloride",
+      "escitalopram",
+      "escitalopram oxalate",
+      "memantine hydrochloride",
+      "pantoprazole",
+      "quetiapine",
+      "rosuvastatin calcium",
+      "spiramycin",
+      "ursodeoxycholic acid"
+     ]
+    }
+   },
+   "Neutec İlac": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylcysteine",
+      "levocetirizine dihydrochloride",
+      "tadalafil"
+     ]
+    }
+   },
+   "Neutec İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylcysteine",
+      "alpha lipoic acid",
+      "ascorbic acid granular",
+      "budesonide",
+      "ceftibuten dihydrate",
+      "desloratadine",
+      "favipiravir",
+      "fosfomycin trometamol"
+     ]
+    }
+   },
+   "Neutec İnhaler İlac": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "salbutamol sulfate",
+      "tiotropium bromide anhydrous"
+     ]
+    }
+   },
+   "Nobel İlaç": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "esomeprazole sodium"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambroxol hydrochloride",
+      "apixaban",
+      "aripiprazole",
+      "azithromycin dihydrate",
+      "candesartan cilexetil",
+      "cefprozil monohydrate",
+      "cefuroxime axetil",
+      "cinacalcet hydrochloride",
+      "cinnarizine",
+      "cytisine",
+      "deferasirox",
+      "desloratadine",
+      "donepezil hydrochloride",
+      "duloxetine hydrochloride",
+      "eltrombopag olamine",
+      "enalapril maleate",
+      "entecavir monohydrate",
+      "erlotinib hydrochloride",
+      "escitalopram oxalate",
+      "esomeprazole magnesium dihydrate",
+      "etodolac dc",
+      "etodolac micronized",
+      "fenofibrate",
+      "fluconazole",
+      "flurbiprofen",
+      "ibuprofen",
+      "imatinib mesylate",
+      "irbesartan",
+      "lansoprazole",
+      "levetiracetam",
+      "linagliptin",
+      "meloxicam",
+      "montelukast sodium",
+      "nitisinone",
+      "nystatin",
+      "olanzapine",
+      "omeprazole",
+      "pantoprazole sodium sesquihydrate",
+      "paracetamol",
+      "pitavastatin calcium",
+      "pramipexole dihydrochloride monohydrate",
+      "quetiapine fumarate",
+      "rosuvastatin calcium",
+      "sildenafil citrate",
+      "sunitinib malate",
+      "tadalafil",
+      "theophylline anhydrous",
+      "thiocolchicoside",
+      "ticagrelor"
+     ]
+    }
+   },
+   "Novartis Sağlık Gida ve Tarım Ürünleri": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tizanidine base"
+     ]
+    }
+   },
+   "Onko İlaç": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "carboplatin",
+      "cisplatin",
+      "docetaxel",
+      "doxorubicin hydrochloride",
+      "epirubicin hydrochloride",
+      "gadobutrol monohydrate",
+      "gemcitabine hydrochloride",
+      "irinotecan hydrochloride trihydrate",
+      "methotrexate",
+      "mitomycin",
+      "oxaliplatin",
+      "paclitaxel",
+      "pemetrexed disodium hemipentahydrate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "imatinib",
+      "lenalidomide",
+      "letrozole"
+     ]
+    }
+   },
+   "Osel İlaç": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amikacin sulphate",
+      "bupivacaine hydrochloride",
+      "dexketoprofen trometamol",
+      "dopamine hydrochloride",
+      "levofloxacin",
+      "linezolid",
+      "metronidazole",
+      "milrinone",
+      "paricalcitol",
+      "sugammadex sodium"
+     ]
+    }
+   },
+   "Parmactive İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ursodeoxycholic acid"
+     ]
+    }
+   },
+   "Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cetirizine dihydrochloride",
+      "lidocaine",
+      "ornidazole"
+     ]
+    }
+   },
+   "Pharma Vision": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ferric iii hydroxide polymaltose complex"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cefdinir"
+     ]
+    }
+   },
+   "PharmaVision": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ceftriaxone",
+      "ketorolac trometamol"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cefdinir"
+     ]
+    }
+   },
+   "Pharmactive İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clobetasol propionate",
+      "desloratadine",
+      "mupirocin"
+     ]
+    }
+   },
+   "Polifarma İlaç": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "dextrose anhydrous",
+      "esmolol hydrochloride",
+      "levofloxacin hemihydrate",
+      "linezolid",
+      "mannitol",
+      "metronidazole",
+      "moxifloxacin hydrochloride",
+      "rocuronium bromide",
+      "sodium chloride",
+      "theophylline anhydrous"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sevoflurane"
+     ]
+    }
+   },
+   "Recordati İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "betahistine dihydrochloride",
+      "butamirate citrate",
+      "ciprofloxacin hydrochloride monohydrate",
+      "clarithromycin",
+      "colchicine",
+      "isotretinoin",
+      "lercanidipine hydrochloride",
+      "levofloxacin hemihydrate",
+      "meloxicam",
+      "montelukast sodium",
+      "olanzapine",
+      "phenyramidol hydrochloride",
+      "terbinafine hydrochloride"
+     ]
+    }
+   },
+   "Rompharm İlaç": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "iron",
+      "levocarnitine"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "moxifloxacin"
+     ]
+    }
+   },
+   "Sanofi İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "azithromycin"
+     ]
+    }
+   },
+   "Sanovel İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amlodipine",
+      "atorvastatine calcium",
+      "candesartan cilexetil",
+      "ciprofloxacin hydrochloride",
+      "clarithromycin",
+      "clopidogrel hydrogen sulphate",
+      "dapagliflozin",
+      "deferasirox",
+      "dimethyl fumarate",
+      "donepezil hydrochloride",
+      "fexofenadine hydrochloride",
+      "fluconazole",
+      "flurbiprofen",
+      "indapamide",
+      "lansoprazole",
+      "levetiracetam",
+      "levofloxacin",
+      "lisinopril dihydrate",
+      "losartan potassium",
+      "meloxicam",
+      "nebivolol hydrochloride",
+      "rosuvastatin calcium",
+      "sertraline",
+      "ticagrelor"
+     ]
+    }
+   },
+   "Santa Farma Ilaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "butamirate citrate",
+      "carvedilol",
+      "levetiracetam",
+      "mometasone furoate",
+      "montelukast sodium",
+      "quetiapine fumarate",
+      "terbinafine hydrochloride"
+     ]
+    }
+   },
+   "Santa Farma İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambroxol hydrochloride",
+      "cetirizine dihydrochloride",
+      "dexketoprofen trometamol",
+      "duloxetine hydrochloride",
+      "elementary iron",
+      "escitalopram oxalate",
+      "etofenamate",
+      "flurbiprofen",
+      "gliclazide",
+      "isoconazole nitrate",
+      "levetiracetam",
+      "levocetirizine dihydrochloride",
+      "mometasone furoate",
+      "otilonium bromide",
+      "pentoxifylline",
+      "terbinafine hydrochloride",
+      "thiocolchicoside",
+      "trimebutine",
+      "trimebutine maleate"
+     ]
+    }
+   },
+   "Turktipsan Sağlık Turizm Eğitim ve Tic": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "diclofenac sodium",
+      "furosemide",
+      "gentamicin as gentamicin sulphate",
+      "metoclopramide hydrochloride",
+      "neostigmine methyl sulphate",
+      "vitamin c"
+     ]
+    }
+   },
+   "Tüm Ekip İlaç": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ertapenem sodium",
+      "metoclopramide hydrochloride",
+      "teicoplanin",
+      "tigecycline"
+     ]
+    }
+   },
+   "VEFA İLAC": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ornidazole"
+     ]
+    }
+   },
+   "VEM İlaç": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acetylcysteine",
+      "acyclovir",
+      "atracurium besylate",
+      "baclofen",
+      "ciprofloxacin lactate",
+      "dopamine hydrochloride",
+      "enoxaparin sodium",
+      "epinephrine",
+      "ibuprofen",
+      "levetiracetam",
+      "levofloxacin hemihydrate",
+      "milrinone",
+      "moxifloxacin",
+      "noradrenalin tartrate",
+      "noradrenaline tartrate",
+      "palonosetron hydrochloride",
+      "pantoprazole sodium sesquihydrate",
+      "progesterone",
+      "tenoxicam",
+      "urapidil",
+      "vancomycin hydrochloride",
+      "zoledronic acid monohydrate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "budesonide micronized",
+      "etofenamate",
+      "fluticasone propionate",
+      "isoconazole nitrate",
+      "levofloxacin hemihydrate",
+      "moxifloxacin",
+      "salbutamol"
+     ]
+    }
+   },
+   "Vefa İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "albendazole",
+      "alitretinoin",
+      "ambroxol hydrochloride",
+      "biotin",
+      "clobetasol propionate",
+      "d-alpha tocopheryl acetate",
+      "desloratadine",
+      "diclofenac sodium",
+      "dimetindene maleate",
+      "doxofylline",
+      "dutasteride",
+      "fenticonazole nitrate",
+      "folic acid",
+      "ibuprofen",
+      "lansoprazole pellets",
+      "macrogol type",
+      "melatonin",
+      "metformin hydrochloride",
+      "methylcobalamin",
+      "metronidazole",
+      "naftifine hydrochloride",
+      "polaprezinc",
+      "sodium picosulfate monohydrate",
+      "tadalafil",
+      "tenofovir disoproxil fumarate",
+      "ursodeoxycholic acid",
+      "vitamin e",
+      "zinc sulphate monohydrate"
+     ]
+    }
+   },
+   "Vem İlac": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "caffeine citrate",
+      "dexketoprofen",
+      "dobutamine hydrochloride",
+      "epinephrine",
+      "etofenamate",
+      "fluconazole",
+      "flumazenil",
+      "glyceryl trinitrate",
+      "ibuprofen",
+      "levofloxacin hemihydrate",
+      "linezolid",
+      "paricalcitol",
+      "thiocolchicoside",
+      "tigecycline",
+      "tranexamic acid",
+      "zoledronic acid monohydrate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "butamirate citrate",
+      "cyclosporine",
+      "levodropropizine",
+      "levofloxacin hemihydrate"
+     ]
+    }
+   },
+   "World Medicine Ophtalmics İlaçları": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "diclofenac sodium"
+     ]
+    }
+   },
+   "World Medicine İlaç": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acetylcysteine",
+      "ademethionine",
+      "alpha lipoic acid",
+      "amikacin sulphate",
+      "chondroitin sulfate sodium",
+      "clarithromycin",
+      "dexketoprofen trometamol",
+      "diclofenac sodium",
+      "esomeprazole sodium",
+      "ethylmethylhydroxypyridine succinate",
+      "ferric",
+      "ferric carboxymaltose",
+      "fluconazole",
+      "ganciclovir",
+      "glutathione",
+      "iron",
+      "ketoprofen",
+      "ketorolac trometamol",
+      "l-arginine hydrochloride",
+      "levocarnitine",
+      "levofloxacin",
+      "linezolid",
+      "lornoxicam",
+      "meldonium dihydrate",
+      "meloxicam",
+      "ofloxacin",
+      "ofloxacin hydrochloride as ofloxacin",
+      "pantoprazole sodium sesquihydrate",
+      "paracetamol",
+      "phospholipids",
+      "teicoplanin",
+      "tenoxicam",
+      "thiocolchicoside",
+      "thioctic",
+      "thioctic acid",
+      "vancomycin"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylsalicylic acid",
+      "ademethionine",
+      "ademetionine",
+      "albendazole",
+      "alpha lipoic acid",
+      "ambroxol hydrochloride",
+      "apixaban",
+      "atorvastatin calcium trihydrate",
+      "azapentacene polysulfonate sodium",
+      "azithromycin",
+      "azithromycin dihydrate",
+      "beclometasone dipropionate anhydrous",
+      "benfotiamine",
+      "bimatoprost",
+      "bisoprolol fumarate",
+      "brimonidine tartrate",
+      "brinzolamide",
+      "celecoxib",
+      "cetirizine dihydrochloride",
+      "choline alfoscerate",
+      "ciprofloxacin",
+      "ciprofloxacin hydrochloride",
+      "citicoline sodium",
+      "clarithromycin",
+      "clobetasol propionate",
+      "clopidogrel bisulphate",
+      "cyclopentolate hydrochloride",
+      "cyclosporine",
+      "desloratadine",
+      "dexamethasone",
+      "dexamethasone sodium phosphate",
+      "dexketoprofen trometamol",
+      "dexpanthenol",
+      "diclofenac sodium",
+      "diosmin",
+      "dorzolamide",
+      "doxycycline",
+      "doxycycline monohydrate",
+      "duloxetine hydrochloride",
+      "dutasteride",
+      "empagliflozin",
+      "eplerenone",
+      "erdosteine",
+      "escitalopram",
+      "eszopiclone",
+      "favipiravir",
+      "fenoterol hydrobromide",
+      "fenticonazole nitrate",
+      "fexofenadine hydrochloride",
+      "fluconazol",
+      "fluconazole",
+      "fluorometholone acetate",
+      "fluticasone furoate micronized",
+      "fluticasone propionate",
+      "formoterol fumarate",
+      "fosfomycin trometamol",
+      "fusidic acid",
+      "gliclazide",
+      "glimepiride",
+      "hydroxychloroquine sulfate",
+      "ibuprofen",
+      "inosine pranobex",
+      "ipratropium bromide",
+      "iron",
+      "ivermectin",
+      "ketoprofen",
+      "ketorolac trometamol",
+      "ketorolac tromethamine",
+      "lactulose",
+      "lansoprazole",
+      "latanoprost",
+      "leflunomide",
+      "levocarnitine",
+      "levocetirizine dihydrochloride",
+      "levofloxacin",
+      "levofloxacin hemihydrate",
+      "levothyroxine sodium",
+      "linezolid",
+      "lornoxicam",
+      "meldonium dehydrate",
+      "meloxicam",
+      "mesalazine",
+      "metformin hydrochloride",
+      "methylethylpiridinol hydrochloride",
+      "metoprolol tartrate",
+      "metronidazole",
+      "molnupiravir",
+      "mometasone furoate",
+      "montelukast",
+      "montelukast sodium",
+      "moxifloxacin",
+      "moxifloxacin hydrochloride",
+      "mycophenolic acid",
+      "naftifine hydrochloride",
+      "naphazoline hydrochloride",
+      "naproxen sodium",
+      "nebivolol",
+      "nepafenac",
+      "nifuratel",
+      "nifuroxazide",
+      "ofloxacin",
+      "olopatadine",
+      "olopatadine hydrochloride",
+      "orlistat",
+      "paracetamol",
+      "phenazone",
+      "phenylephrine hydrochloride",
+      "pregabalin",
+      "risperidone",
+      "rivaroxaban",
+      "rosuvastatin calcium",
+      "salbutamol",
+      "secnidazole",
+      "silymarin",
+      "simethicone",
+      "sitagliptin",
+      "sitagliptin phosphate anhydrous",
+      "sodium hyaluronate",
+      "spiramycin",
+      "spironolactone",
+      "tadalafil",
+      "tamsulosin hydrochloride pellets",
+      "taurine",
+      "tenoxicam",
+      "terbinafine",
+      "terbinafine hydrochloride",
+      "thiamazole",
+      "thiocolchicoside",
+      "thiocolchisoside",
+      "thioctic",
+      "thioctic acid",
+      "ticagrelor",
+      "timolol maleate",
+      "tiotropium bromide anhydrous",
+      "tizanidine hydrochloride",
+      "tofacitinib",
+      "tolperisone hydrochloride",
+      "torasemide anhydrous",
+      "trazodone hydrochloride",
+      "trimetazidine dihydrochloride",
+      "tropicamide",
+      "ursodeoxycholic acid",
+      "valaciclovir",
+      "valaciclovir hydrochloride",
+      "valganciclovir hydrochloride",
+      "vincamine",
+      "voriconazole"
+     ]
+    }
+   },
+   "İdol İlac Dolum": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "colistimethate sodium",
+      "thiocolchicoside"
+     ]
+    }
+   },
+   "İdol İlaç Dolum": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acetylcysteine",
+      "caffeine citrate",
+      "ciprofloxacin",
+      "dexketoprofen",
+      "dexketoprofen trometamol",
+      "iopamidol",
+      "levofloxacin hemihydrate",
+      "meloxicam",
+      "thiocolchicoside",
+      "zoledronic acid"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ketotifen",
+      "olopatadine hydrochloride"
+     ]
+    }
+   },
+   "İlko İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "deferasirox",
+      "desloratadine",
+      "dexketoprofen trometamol",
+      "duloxetine hydrochloride",
+      "lansoprazole pellets",
+      "levocetirizine dihydrochloride",
+      "levofloxacin hemihydrate",
+      "montelukast",
+      "moxifloxacin hydrochloride",
+      "pantoprazole sodium sesquihydrate",
+      "pregabalin",
+      "rabeprazole sodium",
+      "racecadotril",
+      "rifaximin",
+      "rosuvastatin",
+      "rosuvastatin calcium"
+     ]
+    }
+   },
+   "Şifa Kimya İlaç Kozmetik": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "mesalazine"
+     ]
+    }
+   }
+  },
+  "UKR": {
+   "Agrofarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "potassium orotate"
+     ]
+    }
+   },
+   "Aqrofarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sulfadimidine"
+     ]
+    }
+   },
+   "Astrafarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "azithromycin",
+      "ciprofloxacin",
+      "fluconazole",
+      "phenibut",
+      "zopiclone"
+     ]
+    }
+   },
+   "Biofarma Plasma": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "human albumin"
+     ]
+    },
+    "plasma/commercial_dp": {
+     "named": [
+      "human albumin"
+     ]
+    }
+   },
+   "Biofarma Plazma": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "human normal immnunoglobulin",
+      "human normal immunoglobulin"
+     ]
+    },
+    "plasma/commercial_dp": {
+     "named": [
+      "human normal immnunoglobulin",
+      "human normal immunoglobulin"
+     ]
+    }
+   },
+   "Borshchahivskiy Chemical-Pharmaceutical": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "activated charcoal",
+      "erythromycin",
+      "isosorbide dinitrate"
+     ]
+    }
+   },
+   "DKP Farmasevtik Fabrika": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ammonia",
+      "brilliant green"
+     ]
+    }
+   },
+   "Farma Start": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "lamotrigine"
+     ]
+    }
+   },
+   "Farmak": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "calcium gluconate",
+      "choline alfoscerate",
+      "dexketoprofen trometamol",
+      "enoxaparin sodium",
+      "glucosamine sulfate sodium chloride",
+      "l-ornithine l-aspartate",
+      "meglumin salt of alpha-lipoic acid",
+      "phosphatidylcholine from soybeans",
+      "testosterone propionate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "benfotiamine",
+      "betahistine dihydrochloride",
+      "desloratadine",
+      "dexketoprofen trometamole",
+      "dioxydine",
+      "enisamium iodide",
+      "hexetidine",
+      "l-arginine aspartate",
+      "mebhydrolin",
+      "meloxicam",
+      "sodium picosulfate",
+      "taurin",
+      "torasemide",
+      "xylomethazoline hydrochloride",
+      "zolmitriptan"
+     ]
+    }
+   },
+   "Fitofarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ammonia",
+      "brilliant green",
+      "iodine"
+     ]
+    }
+   },
+   "Halychpharm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "diphenhydramine hydrochloride",
+      "inosine",
+      "ipidacrine hydrochloride monohydrate",
+      "lidocaine hydrochloride",
+      "morpholinium salt of thiazotic acid in terms of"
+     ]
+    }
+   },
+   "INFUZIYA": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "glucose",
+      "moxifloxacin hydrochloride"
+     ]
+    }
+   },
+   "ISC Monfarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "paracetamol"
+     ]
+    }
+   },
+   "Infuzia": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "moxifloxacin hydrochloride"
+     ]
+    }
+   },
+   "Infuziya": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "aminocaproic acid",
+      "arginine hydrochloride",
+      "levofloxacin hemihydrate",
+      "sodium chloride"
+     ]
+    }
+   },
+   "Kharkiv Pharmaceutical Enterprise Zdorovye narodu": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tramadol hydrochloride"
+     ]
+    }
+   },
+   "Kievmedpreparat": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ipidacrine hydrochloride monohydrate in terms of anhydrous substance",
+      "rebamipide"
+     ]
+    }
+   },
+   "Kiyevmedpreparat": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ceftriaxone sodium sterile"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "citicoline monosodium salt"
+     ]
+    }
+   },
+   "Lekxim-Xarkov": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ascorbic acid",
+      "diclofenac sodium",
+      "ethylmethylhydroxypyridine succinate",
+      "procaine hydrochloride",
+      "vinpocetine"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "loperamide hydrochloride",
+      "povidone iodine"
+     ]
+    }
+   },
+   "Lubnifarm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "pyridoxine hydrochloride"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylsalicylic acid",
+      "chloramphenicol",
+      "nystatin",
+      "sulfanilamide"
+     ]
+    }
+   },
+   "MIKROXIM": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "isosorbide dinitrate"
+     ]
+    }
+   },
+   "Mikrofarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "propolis",
+      "xylometazoline hydrochloride"
+     ]
+    }
+   },
+   "Novofarm-Biosintez Firma": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "atracurium besylate",
+      "chondroitin sodium sulfate",
+      "levofloxacin hemihydrate in terms of levofloxacin",
+      "propofol",
+      "thioctic"
+     ]
+    }
+   },
+   "Pharma Start": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "phenibut",
+      "rizatriptan benzoate"
+     ]
+    }
+   },
+   "Pharmaceutical": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "sodium chondroitin sulfate"
+     ]
+    }
+   },
+   "Pharmaceutical company Zdorovye": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "arginine glutamate",
+      "ascorbic acid"
+     ]
+    }
+   },
+   "Pharmex Group": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "heparin sodium"
+     ]
+    }
+   },
+   "Ternofarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "albendazole",
+      "ambroxol hydrochloride",
+      "diosmectite",
+      "nifuroxazide",
+      "oxolin",
+      "sulfanilamide"
+     ]
+    }
+   },
+   "Ternopharm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "nifuroxazide"
+     ]
+    }
+   },
+   "Texnoloq": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "carbamazepine",
+      "ciprofloxacin hydrochloride",
+      "fluconazole",
+      "folic acid",
+      "glibenclamide",
+      "nicotinic acid",
+      "vitamin-e-acetate"
+     ]
+    }
+   },
+   "Yuriya-Farm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "aminocaproic acid",
+      "bupivacaine hydrochloride anhydrous",
+      "ciprofloxacin hydrochloride",
+      "citicoline sodium",
+      "dextran",
+      "ethambutol hydrochloride",
+      "glucose monohydrate",
+      "iron",
+      "l-arginine hydrochloride",
+      "levofloxacin hemihydrate",
+      "magnesium sulfate heptahydrate",
+      "metronidazole",
+      "paracetamol",
+      "sodium chloride",
+      "sodium hydrocarbonate",
+      "tranexamic acid"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "decamethoxin",
+      "fluticasone propionate",
+      "isoniazid",
+      "l-arginine l-aspartate",
+      "salbutamol sulphate"
+     ]
+    }
+   },
+   "Yuriya-Pharm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "pentoxifylline"
+     ]
+    }
+   }
+  },
+  "USA": {
+   "Genentek,Ink": {
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "trastuzumab"
+     ]
+    }
+   },
+   "ONY Biotech Inc": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "calfactant"
+     ]
+    }
+   }
+  },
+  "UZB": {
+   "JV Ltd Samarkand England Eco-Medical": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "mannitol",
+      "sodium acetate"
+     ]
+    }
+   },
+   "Jurabek Laboratories": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acetylcysteine",
+      "ascorbic acid",
+      "bendazol hydrochloride",
+      "calcium chloride",
+      "ciprofloxacine",
+      "cyanocobalamin",
+      "fluconazole",
+      "glucose in terms of anhydrous",
+      "heparin sodium",
+      "l-arginine hydrochloride",
+      "levofloxacin hemyhidrate",
+      "lidocaine hydrochloride",
+      "magnesium sulfate",
+      "mannitol",
+      "metamizole sodium",
+      "moxifloxacine hydrochloride",
+      "nicotinic acid",
+      "novocaine",
+      "paracetamole",
+      "potassium chloride",
+      "pyridoxine hydrochloride",
+      "riboxine",
+      "sodium chloride",
+      "suxamethonium chloride",
+      "thiamine hydrochloride"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "glucose in terms of anhydrous",
+      "naphazoline nitrate",
+      "paracetamol",
+      "taurine"
+     ]
+    }
+   }
+  },
+  "VNM": {
+   "Danapha Pharmaceutical": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "benzydamine hydrochloride"
+     ]
+    }
+   },
+   "HA NOI CPC1 PHARMACEUTICAL JOINT STOCK COMPANY": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "atropine sulfate",
+      "proparacaine hydrochloride"
+     ]
+    }
+   },
+   "Ha Noi CPC1 Pharmaceutical Joint Stock Company": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "moxifloxacin"
+     ]
+    }
+   },
+   "Medipharco Pharmaceutical": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aciclovir",
+      "azithromycin as azithromycin dihydrate",
+      "erythromycin",
+      "fluconazole",
+      "fluocinolone acetonide",
+      "nystatin",
+      "omeprazole magnesium",
+      "paracetamol",
+      "tadalafil",
+      "tetracycline hydrochloride"
+     ]
+    }
+   },
+   "Stellapharm J.V CO., LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "molnupiravir"
+     ]
+    }
+   },
+   "Vinh Phuc Pharmaceutical": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cyanocobalamin",
+      "lidocaine hydrochloride anhydrous",
+      "nicotinamide",
+      "thiamine hydrochloride"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cinnarizine"
+     ]
+    }
+   },
+   "Vinh Phuc Pharmaceutical Company": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "adrenaline tartrate",
+      "amikacin",
+      "dexamethasone phosphate",
+      "diclofenac sodium",
+      "diphenhydramine hydrochloride",
+      "prednisolone"
+     ]
+    }
+   }
+  }
+ },
+ "retrieved_at": "2027-01-02T01:41:15Z",
  "source_id": "azerbaijan_register"
 }

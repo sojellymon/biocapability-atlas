@@ -5,18 +5,19 @@ brackets. The list of countries is not in the makers' order, so a maker's countr
 one country, or when that firm's other entries all give the same single country.
 
 A maker counts in two cases: the list states a production step for it ("stated"), or it is the only one left once
-packers, sterilisers and makers of diluents or intermediates are set aside ("named"). Only counts of medicines and
-a few medicine names are kept, never makers.
+packers, sterilisers and makers of diluents or intermediates are set aside ("named"). The names of makers that count
+are kept with their medicines; register_names.py makes them ready to show.
 """
 from __future__ import annotations
 
 import re
 from collections import defaultdict
-from collections.abc import Iterable
+from collections.abc import Iterable, Iterator
 
 from common import country_lookup, now, save_refreshed
 from kinds import codes, kinds, medicine, summarise
 from national_approvals import singapore_register
+from register_names import clean, gather
 
 FRAGMENTS = {"methyl", "tetrakis"}  # what is left of a long chemical name once brackets go
 SPELLINGS = {"indonesia rep of": "IDN", "slovak republic": "SVK", "vietnam soc rep of": "VNM", "hongkong, china": "HKG"}
@@ -88,12 +89,26 @@ def tally(rows: list[dict], lookup: dict[str, str]) -> dict[str, dict]:
                      for r in rows for iso3, how in makers(r, lookup, home).items() for item in items(r))
 
 
+def named(rows: list[dict], lookup: dict[str, str]) -> Iterator[tuple]:
+    """Each maker that counts, by name. In an entry with several firms, only one with a stated step is named."""
+    home = homes(rows, lookup)
+    for r in rows:
+        where = places(r, lookup)
+        printed = [(m.strip(), how) for m in (r["Manufacturer"] or "").split("&&") if m.strip() and (how := role(m.strip().lower()))]
+        alone = len({firm(m) for m, _ in printed}) == 1
+        for maker, how in printed:
+            iso3 = next(iter(where)) if len(where) == 1 else home.get(firm(maker))
+            if iso3 in where and (how == "stated" or alone):
+                for item in items(r):
+                    yield iso3, clean(re.split(r"[(\[](?!p\)|india)", maker, flags=re.I)[0], lookup), f"{item}/commercial_dp", how, name_of(r)
+
+
 def main() -> None:
     as_of, rows = singapore_register()
     lookup = country_lookup()
     strange = {p for r in rows for p in listed(r["Countryofmanufacturer"])} - set(lookup) - set(SPELLINGS) - VAGUE
     print("singapore: places not recognised:", sorted(strange))
-    save_refreshed("singapore_makers.json", {"source_id": "hsa_products", "data_as_of": as_of, "retrieved_at": now(), "countries": tally(rows, lookup)},
+    save_refreshed("singapore_makers.json", {"source_id": "hsa_products", "data_as_of": as_of, "retrieved_at": now(), "countries": (counted := tally(rows, lookup)), "makers": gather(named(rows, lookup), counted)},
                    size=lambda cs: sum(x["medicines"] for c in cs.values() for x in c.values()))
 
 

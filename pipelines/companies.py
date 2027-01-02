@@ -35,7 +35,7 @@ LABEL = "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid="
 
 def fold(name: str) -> str:
     """Lower case, no accents or punctuation, for comparing names."""
-    plain = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower().replace("&", " and ")
+    plain = unicodedata.normalize("NFKD", name.replace("ı", "i")).encode("ascii", "ignore").decode().lower().replace("&", " and ")
     return " ".join(re.sub(r"[^a-z0-9]+", " ", plain).split())
 
 
@@ -117,6 +117,16 @@ def us_records(snap: dict) -> Iterator[tuple]:
                 item, step = cell.split("/")
                 for medicine, label in medicines.items():
                     yield iso3, name, item, step, "proxy", snap["source_id"], (medicine.capitalize(), LABEL + label)
+
+
+def register_records(snap: dict, page: str) -> Iterator[tuple]:
+    """Makers a national medicine register names. Where it states the production step for some medicines, only those count."""
+    for iso3, firms in snap.get("makers", {}).items():
+        for name, cells in firms.items():
+            for cell, found in cells.items():
+                item, step = cell.split("/")
+                for medicine in found.get("stated") or found["named"]:
+                    yield iso3, name, item, step, "official" if "stated" in found else "proxy", snap["source_id"], (medicine.capitalize(), page)
 
 
 def anvisa_records(snap: dict) -> Iterator[tuple]:
