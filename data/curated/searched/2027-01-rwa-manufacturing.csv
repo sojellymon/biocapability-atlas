@@ -1,0 +1,13 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+RWA,modality,mrna,clinical_ds,2027-01-02,"Web searches: an mRNA site opened in 2023 and planned test batches, none reported as made"
+RWA,modality,mrna,commercial_ds,2027-01-02,"Web searches: an mRNA site opened in 2023 and planned test batches, none reported as made"
+RWA,modality,mrna,clinical_dp,2027-01-02,"Web searches: an mRNA site opened in 2023 and planned test batches, none reported as made"
+RWA,modality,mrna,commercial_dp,2027-01-02,"Web searches: an mRNA site opened in 2023 and planned test batches, none reported as made"
+RWA,modality,vaccine,clinical_ds,2027-01-02,"Web searches for vaccines made in Rwanda, no batch found"
+RWA,modality,vaccine,commercial_ds,2027-01-02,"Web searches for vaccines made in Rwanda, no batch found"
+RWA,modality,vaccine,clinical_dp,2027-01-02,"Web searches for vaccines made in Rwanda, no batch found"
+RWA,modality,vaccine,commercial_dp,2027-01-02,"Web searches for vaccines made in Rwanda, no batch found"
+RWA,modality,radio,clinical_ds,2027-01-02,"Web searches: isotope production was announced for 2026, no batch reported as made"
+RWA,modality,radio,commercial_ds,2027-01-02,"Web searches: isotope production was announced for 2026, no batch reported as made"
+RWA,modality,radio,clinical_dp,2027-01-02,"Web searches: isotope production was announced for 2026, no batch reported as made"
+RWA,modality,radio,commercial_dp,2027-01-02,"Web searches: isotope production was announced for 2026, no batch reported as made"
