@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "RUS": {
+   "band": [
+    3,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 10,
+      "sites": 0,
+      "step": 4
+     },
+     {
+      "modalities": 13,
+      "sites": 0,
+      "step": 4
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
