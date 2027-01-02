@@ -1,0 +1,5 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+ARG,modality,cell_auto,clinical_dp,2027-01-02,"Europe PMC, government portal and web news in Spanish: CAR-T trials found, but the one report that says where the cells are made places it abroad"
+ARG,modality,cell_auto,commercial_dp,2027-01-02,"Europe PMC, government portal and web news in Spanish: CAR-T trials found, but the one report that says where the cells are made places it abroad"
+ARG,modality,mrna,clinical_ds,2027-01-02,"Europe PMC, PAHO, government portal and web news in Spanish: a local mRNA plant is under construction; no clinical batch found"
+ARG,modality,mrna,clinical_dp,2027-01-02,"Europe PMC, PAHO, government portal and web news in Spanish: a local mRNA plant is under construction; no clinical batch found"
