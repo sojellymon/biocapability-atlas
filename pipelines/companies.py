@@ -35,7 +35,7 @@ LABEL = "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid="
 
 def fold(name: str) -> str:
     """Lower case, no accents or punctuation, for comparing names."""
-    plain = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower().replace("&", " and ")
+    plain = unicodedata.normalize("NFKD", name.replace("ı", "i")).encode("ascii", "ignore").decode().lower().replace("&", " and ")
     return " ".join(re.sub(r"[^a-z0-9]+", " ", plain).split())
 
 
@@ -110,6 +110,18 @@ def licensed_records(table: Iterable[dict[str, str]], tax: dict, known: set[str]
         yield r["iso3"], r["company"], r["item"], r["axis"], "official", r["source_id"], (f"Licence for {r['covers']}, valid to {day.day} {day:%b %Y}", r["record_url"])
 
 
+def hand_records(table: Iterable[dict[str, str]], tax: dict, known: set[str], sources: dict[str, dict]) -> Iterator[tuple]:
+    """Makers named in a single record found by hand: a paper, a regulator's page, a company's own report."""
+    for r in table:
+        problem = ("unknown country" if r["iso3"] not in known else "unknown modality or stage" if r["item"] not in tax["modalities"] or r["axis"] not in tax["modality_axes"]
+                   else "unknown evidence class" if r["evidence_class"] not in tax["shelf_life_months"] else "source not live" if sources.get(r["source_id"], {}).get("status") != "live"
+                   else "record_url must be an https link" if not r["record_url"].startswith("https://") else "record_date must be YYYY-MM-DD" if not re.fullmatch(r"\d{4}-\d\d-\d\d", r["record_date"])
+                   else "company or covers is missing" if not (r["company"].strip() and r["covers"].strip()) else "")
+        if problem:
+            raise SystemExit(f"makers.csv, {r['company'] or 'unnamed'}, {r['iso3']}: {problem}")
+        yield r["iso3"], r["company"], r["item"], r["axis"], r["evidence_class"], r["source_id"], (r["covers"], r["record_url"])
+
+
 def us_records(snap: dict) -> Iterator[tuple]:
     for iso3, firms in snap["countries"].items():
         for name, makes in firms.items():
@@ -117,6 +129,16 @@ def us_records(snap: dict) -> Iterator[tuple]:
                 item, step = cell.split("/")
                 for medicine, label in medicines.items():
                     yield iso3, name, item, step, "proxy", snap["source_id"], (medicine.capitalize(), LABEL + label)
+
+
+def register_records(snap: dict, page: str) -> Iterator[tuple]:
+    """Makers a national medicine register names. Where it states the production step for some medicines, only those count."""
+    for iso3, firms in snap.get("makers", {}).items():
+        for name, cells in firms.items():
+            for cell, found in cells.items():
+                item, step = cell.split("/")
+                for medicine in found.get("stated") or found["named"]:
+                    yield iso3, name, item, step, "official" if "stated" in found else "proxy", snap["source_id"], (medicine.capitalize(), page)
 
 
 def anvisa_records(snap: dict) -> Iterator[tuple]:

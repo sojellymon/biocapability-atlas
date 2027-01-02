@@ -1858,6 +1858,2716 @@
   }
  },
  "data_as_of": "2026-01-21",
- "retrieved_at": "2027-01-01T12:10:28Z",
+ "makers": {
+  "UKR": {
+   "Ahrofarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clonidine",
+      "metamizole sodium",
+      "sulfadimethoxine",
+      "sulfadimidine"
+     ],
+     "stated": [
+      "allopurinol",
+      "ambroxol",
+      "bisoprolol",
+      "cefixime",
+      "hydrochlorothiazide",
+      "isosorbide mononitrate",
+      "lisinopril",
+      "lisinopril and diuretics",
+      "montelukast",
+      "pyrazinamide"
+     ]
+    }
+   },
+   "Astrafarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylcysteine",
+      "aciclovir",
+      "ambroxol",
+      "amlodipine",
+      "atenolol",
+      "azithromycin",
+      "bisoprolol",
+      "captopril",
+      "carbamazepine",
+      "cetirizine",
+      "ciprofloxacin",
+      "clarithromycin",
+      "decamethoxine",
+      "desloratadine",
+      "dexketoprofen",
+      "doxylamine",
+      "enalapril",
+      "fluconazole",
+      "folic acid",
+      "fosfomycin",
+      "indapamide",
+      "inosine pranobex",
+      "letrozole",
+      "levocetirizine",
+      "levofloxacin",
+      "lisinopril",
+      "lisinopril and diuretics",
+      "loratadine",
+      "meloxicam",
+      "metformin",
+      "moxifloxacin",
+      "nimesulide",
+      "omeprazole",
+      "ornidazole",
+      "paracetamol, combinations excl. psycholeptics",
+      "phenibut",
+      "ramipril",
+      "ribavirin",
+      "sildenafil",
+      "sumatriptan",
+      "trimetazidine",
+      "vinpocetine",
+      "zopiclone"
+     ],
+     "stated": [
+      "ribavirin"
+     ]
+    }
+   },
+   "Bio-Farma Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ethanol"
+     ]
+    }
+   },
+   "Biofarma": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "hydroxyprogesterone",
+      "interferon alfa-2b"
+     ]
+    }
+   },
+   "Biofarma Plazma": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "albumin",
+      "anti-d (rh) immunoglobulin",
+      "immunoglobulins, normal human, for intravascular adm.",
+      "von willebrand factor and coagulation factor viii in combination"
+     ]
+    },
+    "plasma/commercial_dp": {
+     "stated": [
+      "albumin",
+      "anti-d (rh) immunoglobulin",
+      "immunoglobulins, normal human, for intravascular adm.",
+      "von willebrand factor and coagulation factor viii in combination"
+     ]
+    }
+   },
+   "Biolik": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "diphtheria toxoid",
+      "immunoglobulins, normal human, for extravascular adm.",
+      "pertussis, inactivated, whole cell, combinations with toxoids",
+      "tetanus toxoid, combinations with diphtheria toxoid"
+     ]
+    },
+    "plasma/commercial_dp": {
+     "named": [
+      "immunoglobulins, normal human, for extravascular adm."
+     ]
+    },
+    "sm_api/commercial_ds": {
+     "stated": [
+      "hydrogen peroxide"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "chlorhexidine",
+      "ethanol",
+      "hydrogen peroxide",
+      "saccharated iron oxide",
+      "silicium dioxide"
+     ],
+     "stated": [
+      "nalbuphine"
+     ]
+    },
+    "vaccine/commercial_dp": {
+     "named": [
+      "diphtheria toxoid",
+      "pertussis, inactivated, whole cell, combinations with toxoids",
+      "tetanus toxoid, combinations with diphtheria toxoid"
+     ]
+    }
+   },
+   "Biolik Farma": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cytochrom c",
+      "dalargin",
+      "diclofenac",
+      "encad",
+      "glucosamine",
+      "heparin",
+      "hyaluronidase",
+      "hydrocortisone",
+      "meldonium",
+      "oxytocin",
+      "pipecuronium bromide",
+      "rabies immunoglobulin",
+      "rocuronium bromide",
+      "suxamethonium",
+      "tetanus toxoid",
+      "thiosulfate",
+      "tropisetron",
+      "tuberculin"
+     ]
+    },
+    "peptide/commercial_dp": {
+     "named": [
+      "oxytocin"
+     ]
+    },
+    "plasma/commercial_dp": {
+     "named": [
+      "rabies immunoglobulin"
+     ]
+    },
+    "vaccine/commercial_dp": {
+     "named": [
+      "tetanus toxoid"
+     ]
+    }
+   },
+   "Borshchahivskyi Khfz": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "silicium dioxide"
+     ]
+    }
+   },
+   "Chervona Zirka": {
+    "sm_api/commercial_ds": {
+     "stated": [
+      "boric acid",
+      "chloramphenicol",
+      "magnesium (different salts in combination)",
+      "pyridoxal phosphate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylsalicylic acid, combinations excl. psycholeptics",
+      "ambroxol",
+      "ascorbic acid (vit c)",
+      "azithromycin",
+      "benzydamine",
+      "boric acid",
+      "calcium gluconate",
+      "carbocisteine",
+      "chloramphenicol",
+      "chlorhexidine",
+      "dexketoprofen",
+      "diclofenac",
+      "doxylamine",
+      "drotaverine",
+      "enalapril",
+      "ethanol",
+      "fluconazole",
+      "fosfomycin",
+      "glycine",
+      "hydrocortisone and antibiotics",
+      "hydrocortisone butyrate",
+      "ichthammol",
+      "iodine",
+      "ketoprofen",
+      "magnesium (different salts in combination)",
+      "metamizole sodium",
+      "naftifine",
+      "nimesulide",
+      "oxolin",
+      "oxymetazoline",
+      "paracetamol",
+      "paracetamol, combinations excl. psycholeptics",
+      "phenibut",
+      "phthalylsulfathiazole",
+      "piracetam",
+      "piroxicam",
+      "pitofenone and analgesics",
+      "prednisolone",
+      "progesterone",
+      "rimantadine",
+      "sulfadimethoxine",
+      "tiazotic acid",
+      "vinpocetine",
+      "xylometazoline"
+     ]
+    }
+   },
+   "Darnytsia": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "adenosine",
+      "aloe",
+      "aminocaproic acid",
+      "aqua pro injectioni",
+      "arginine glutamate",
+      "arginine hydrochloride",
+      "ascorbic acid (vit c)",
+      "atracurium",
+      "atropine",
+      "bendazol",
+      "caffeine and sodium benzoate",
+      "calcium chloride",
+      "calcium gluconate",
+      "cefazolin",
+      "cefotaxime",
+      "ceftriaxone",
+      "cefuroxime",
+      "choline alfoscerate",
+      "citicoline",
+      "cyanocobalamin",
+      "dexamethasone",
+      "dexketoprofen",
+      "dexmedetomidine",
+      "diclofenac",
+      "diphenhydramine",
+      "dopamine",
+      "drotaverine",
+      "electrolytes",
+      "electrolytes in combination with other drugs",
+      "epinephrine",
+      "etamsylate",
+      "fluconazole",
+      "furosemide",
+      "g-strophanthin",
+      "gentamicin",
+      "glucose",
+      "inosine",
+      "isoniazid",
+      "ketorolac",
+      "levofloxacin",
+      "lidocaine",
+      "lincomycin",
+      "magnesium sulfate",
+      "meldonium",
+      "meloxicam",
+      "menadione",
+      "metamizole sodium",
+      "metoclopramide",
+      "metronidazole",
+      "moxifloxacin",
+      "nalbuphine",
+      "neostigmine",
+      "nicotinic acid",
+      "nikethamide",
+      "ornidazole",
+      "papaverine",
+      "pentoxifylline",
+      "piracetam",
+      "pitofenone and analgesics",
+      "platyphylline",
+      "prednisolone",
+      "procaine",
+      "pyridoxine (vit b6)",
+      "sodium chloride",
+      "sulfocamphocain",
+      "suxamethonium",
+      "theophylline",
+      "thiamine (vit b1)",
+      "thioctic acid",
+      "thiosulfate",
+      "tiazotic acid",
+      "torasemide",
+      "trifluoperazine",
+      "verapamil",
+      "vinpocetine"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylcysteine",
+      "acetylsalicylic acid",
+      "acetylsalicylic acid, combinations excl. psycholeptics",
+      "aciclovir",
+      "ambroxol",
+      "amiodarone",
+      "amlodipine",
+      "arginine aspartate",
+      "atenolol and other antihypertensives",
+      "atenolol and other diuretics",
+      "atorvastatin",
+      "azithromycin",
+      "bendazol",
+      "benzydamine",
+      "benzyl benzoate",
+      "betamethasone and antiseptics",
+      "bisacodyl",
+      "bromhexine",
+      "calcium gluconate",
+      "captopril and diuretics",
+      "carbamazepine",
+      "carbamide",
+      "chloramphenicol",
+      "choline alfoscerate",
+      "clarithromycin",
+      "clonidine",
+      "decamethoxine",
+      "desloratadine",
+      "dexamethasone",
+      "dexketoprofen",
+      "diclofenac",
+      "diphenhydramine",
+      "doxycycline",
+      "doxylamine",
+      "drotaverine",
+      "enalapril",
+      "eplerenone",
+      "ethambutol",
+      "etoricoxib",
+      "famotidine",
+      "fluconazole",
+      "fluocinolone acetonide",
+      "furosemide",
+      "glycine",
+      "ibuprofen",
+      "inosine",
+      "isoniazid",
+      "ketoconazole",
+      "ketoprofen",
+      "ketorolac",
+      "levofloxacin",
+      "loratadine",
+      "mebhydrolin",
+      "mefenamic acid",
+      "meldonium",
+      "meloxicam",
+      "metamizole sodium",
+      "metoclopramide",
+      "miconazole",
+      "misoprostol",
+      "myramistin",
+      "nebivolol",
+      "nifedipine",
+      "nimesulide",
+      "ofloxacin",
+      "omeprazole",
+      "oxolin",
+      "oxymetazoline",
+      "paracetamol",
+      "paracetamol, combinations excl. psycholeptics",
+      "pentoxifylline",
+      "perindopril",
+      "perindopril and amlodipine",
+      "perindopril and diuretics",
+      "perindopril, amlodipine and indapamide",
+      "phthalylsulfathiazole",
+      "piperazine",
+      "piracetam",
+      "pitofenone and analgesics",
+      "potassium iodide",
+      "prednisolone",
+      "pregabalin",
+      "pyrazinamide",
+      "ramipril",
+      "ranitidine",
+      "rimantadine",
+      "rosuvastatin",
+      "sodium picosulfate",
+      "spironolactone",
+      "sulfadimethoxine",
+      "sulfanilamide",
+      "taurine",
+      "theophylline",
+      "thioctic acid",
+      "timolol",
+      "torasemide",
+      "triamcinolone",
+      "triamcinolone and antiseptics",
+      "trimetazidine",
+      "umifenovir",
+      "ursodeoxycholic acid",
+      "validol",
+      "valsartan",
+      "valsartan and diuretics",
+      "valsartan, amlodipine and hydrochlorothiazide",
+      "verapamil",
+      "vinpocetine",
+      "xylometazoline"
+     ],
+     "stated": [
+      "lactulose"
+     ]
+    }
+   },
+   "Enzym": {
+    "sm_api/commercial_ds": {
+     "stated": [
+      "cridanimod"
+     ]
+    }
+   },
+   "Farkos": {
+    "sm_api/commercial_ds": {
+     "stated": [
+      "adenosine"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "adenosine",
+      "mefenamic acid",
+      "paracetamol, combinations excl. psycholeptics",
+      "sildenafil",
+      "temgicoluril"
+     ]
+    }
+   },
+   "Farma Cherkas": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "boric acid",
+      "chlorhexidine",
+      "ethanol",
+      "hydrogen peroxide",
+      "salicylic acid"
+     ],
+     "stated": [
+      "chlorhexidine",
+      "hydrogen peroxide"
+     ]
+    }
+   },
+   "Farma Laif": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "itraconazole"
+     ]
+    }
+   },
+   "Farma Start": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylcysteine",
+      "amantadine",
+      "amisulpride",
+      "aripiprazole",
+      "betahistine",
+      "carbamazepine",
+      "chlortalidone",
+      "escitalopram",
+      "gabapentin",
+      "itraconazole",
+      "lamotrigine",
+      "levetiracetam",
+      "levofloxacin",
+      "methylprednisolone",
+      "paroxetine",
+      "phenibut",
+      "pramipexole",
+      "pregabalin",
+      "quetiapine",
+      "rizatriptan",
+      "rosuvastatin",
+      "topiramate",
+      "trimetazidine",
+      "valproic acid",
+      "valsartan",
+      "valsartan and amlodipine",
+      "valsartan and diuretics",
+      "vincamine"
+     ]
+    }
+   },
+   "Farmak": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ademetionine",
+      "arginine hydrochloride",
+      "atracurium",
+      "betamethasone",
+      "calcium gluconate",
+      "carbetocin",
+      "choline alfoscerate",
+      "citicoline",
+      "cyproterone",
+      "dexamethasone",
+      "dexketoprofen",
+      "dexmedetomidine",
+      "diatrizoic acid",
+      "diazepam",
+      "edaravone",
+      "enoxaparin",
+      "fentanyl",
+      "fondaparinux",
+      "gadobutrol",
+      "gadoteric acid",
+      "glucosamine",
+      "glucose",
+      "hydrocortisone",
+      "hydroxyprogesterone",
+      "insulin (human)",
+      "insulin glargine",
+      "iohexol",
+      "ketamine",
+      "ketorolac",
+      "levosimendan",
+      "lysine",
+      "magnesium (different salts in combination)",
+      "mebifon",
+      "meldonium",
+      "meloxicam",
+      "nalbuphine",
+      "nefopam",
+      "octreotide",
+      "ornithine",
+      "paracetamol",
+      "piracetam",
+      "progesterone",
+      "propofol",
+      "sodium oxybate",
+      "terlipressin",
+      "testosterone",
+      "theophylline",
+      "thioctic acid",
+      "torasemide",
+      "tramadol",
+      "tranexamic acid",
+      "vasopressin",
+      "vinpocetine",
+      "vitamin b1 in combination with vitamin b6 and/or vitamin b12"
+     ],
+     "stated": [
+      "electrolytes in combination with other drugs",
+      "esomeprazole",
+      "iohexol",
+      "mexidol",
+      "moxifloxacin",
+      "omeprazole"
+     ]
+    },
+    "peptide/commercial_dp": {
+     "named": [
+      "octreotide",
+      "vasopressin"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "insulin (human)",
+      "insulin glargine"
+     ]
+    },
+    "sm_api/commercial_ds": {
+     "stated": [
+      "antral",
+      "bismuth subcitrate",
+      "desloratadine",
+      "dimetindene",
+      "edaravone",
+      "enisamium iodide",
+      "inosine pranobex",
+      "isodibut",
+      "letrozole",
+      "lysine",
+      "mebifon",
+      "mefenamic acid",
+      "meldonium",
+      "mexidol",
+      "naphazoline",
+      "nefopam",
+      "phenylephrine",
+      "sodium oxybate",
+      "validol",
+      "xylometazoline"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylcysteine",
+      "acetylsalicylic acid",
+      "acetylsalicylic acid, combinations excl. psycholeptics",
+      "aciclovir",
+      "ademetionine",
+      "ambroxol",
+      "amlodipine",
+      "antral",
+      "apixaban",
+      "arginine aspartate",
+      "aripiprazole",
+      "atorvastatin",
+      "barbiturates in combination with other drugs",
+      "benzydamine",
+      "benzyl benzoate",
+      "betahistine",
+      "betaxolol",
+      "bismuth subcitrate",
+      "bisoprolol",
+      "boric acid",
+      "brimonidine",
+      "brinzolamide",
+      "budesonide",
+      "choline alfoscerate",
+      "ciprofloxacin",
+      "clopidogrel",
+      "cough suppressants and expectorants",
+      "cromoglicic acid",
+      "cyproterone",
+      "desloratadine",
+      "desmopressin",
+      "dexamethasone",
+      "dexamethasone and antiinfectives",
+      "dexketoprofen",
+      "diclofenac",
+      "dimetindene",
+      "diosmectite",
+      "dioxydine",
+      "domperidone",
+      "dydrogesterone",
+      "enalapril",
+      "enalapril and diuretics",
+      "enisamium iodide",
+      "fenoterol and ipratropium bromide",
+      "flurbiprofen",
+      "flutamide",
+      "gabapentin",
+      "glibenclamide",
+      "gliclazide",
+      "glimepiride",
+      "glucose",
+      "hydroxychloroquine",
+      "ibuprofen",
+      "inosine pranobex",
+      "iodine",
+      "ipratropium bromide",
+      "isodibut",
+      "itraconazole",
+      "ketoprofen",
+      "ketorolac",
+      "lamotrigine",
+      "latanoprost",
+      "lercanidipine",
+      "letrozole",
+      "levothyroxine sodium",
+      "loratadine",
+      "macrogol",
+      "mebeverine",
+      "mebhydrolin",
+      "meldonium",
+      "meloxicam",
+      "metformin",
+      "metoprolol",
+      "mometasone",
+      "moxifloxacin",
+      "naftifine",
+      "naphazoline",
+      "nefopam",
+      "nifedipine",
+      "nimesulide",
+      "olanzapine",
+      "omeprazole",
+      "ornithine",
+      "oxymetazoline",
+      "paracetamol, combinations excl. psycholeptics",
+      "perindopril",
+      "perindopril and amlodipine",
+      "perindopril and diuretics",
+      "perindopril, amlodipine and indapamide",
+      "piracetam",
+      "potassium iodide",
+      "pregabalin",
+      "progesterone",
+      "ramipril",
+      "ramipril and diuretics",
+      "ranolazine",
+      "rupatadine",
+      "salicylic acid",
+      "sitagliptin",
+      "sodium chloride",
+      "sodium picosulfate",
+      "sulfacetamide",
+      "sulfamethoxazole and trimethoprim",
+      "taurine",
+      "terbinafine",
+      "tetryzoline",
+      "thioctic acid",
+      "ticagrelor",
+      "timolol",
+      "timolol, combinations",
+      "tolperisone",
+      "torasemide",
+      "tramadol",
+      "tranexamic acid",
+      "travoprost",
+      "tropicamide",
+      "valaciclovir",
+      "validol",
+      "valsartan",
+      "valsartan and amlodipine",
+      "valsartan and diuretics",
+      "valsartan and sacubitril",
+      "valsartan, amlodipine and hydrochlorothiazide",
+      "vonoprazan",
+      "xylometazoline",
+      "zolmitriptan"
+     ],
+     "stated": [
+      "agomelatine",
+      "amlodipine and diuretics",
+      "aripiprazole",
+      "dimethyl fumarate",
+      "duloxetine",
+      "esomeprazole",
+      "febuxostat",
+      "isosorbide dinitrate",
+      "myramistin",
+      "nalbuphine",
+      "perindopril",
+      "perindopril and amlodipine",
+      "perindopril and bisoprolol",
+      "perindopril and diuretics",
+      "perindopril, amlodipine and indapamide",
+      "posaconazole",
+      "rosuvastatin",
+      "sevoflurane",
+      "vildagliptin"
+     ]
+    }
+   },
+   "Farmasel": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ambroxol",
+      "bupivacaine",
+      "chloropyramine",
+      "dexketoprofen",
+      "diclofenac, combinations",
+      "levocarnitine",
+      "lidocaine",
+      "magnesium sulfate",
+      "meloxicam",
+      "nalbuphine",
+      "ondansetron",
+      "papaverine",
+      "piracetam",
+      "procaine",
+      "sodium chloride",
+      "sulfocamphocain",
+      "theophylline",
+      "tiazotic acid"
+     ],
+     "stated": [
+      "citicoline",
+      "meldonium",
+      "ornithine",
+      "pentoxifylline",
+      "tranexamic acid"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambroxol",
+      "aqua pro injectioni",
+      "salbutamol"
+     ]
+    }
+   },
+   "Farmatreid": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "arginine hydrochloride",
+      "ciprofloxacin",
+      "electrolytes",
+      "electrolytes with carbohydrates",
+      "fluconazole",
+      "furosemide",
+      "glucose",
+      "levofloxacin",
+      "metronidazole",
+      "moxifloxacin",
+      "ondansetron",
+      "paracetamol",
+      "pentoxifylline",
+      "sodium chloride",
+      "tiazotic acid"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aqua pro injectioni"
+     ]
+    }
+   },
+   "Farmatsevtychna Fabryka": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aciclovir",
+      "albendazole",
+      "ambroxol",
+      "ammonia",
+      "barbiturates in combination with other drugs",
+      "benzyl benzoate",
+      "boric acid",
+      "chlorhexidine",
+      "dimethyl sulfoxide",
+      "docusate sodium",
+      "ethanol",
+      "fluocinolone acetonide",
+      "formic acid",
+      "hydrogen peroxide",
+      "inosine pranobex",
+      "iodine",
+      "lactulose",
+      "loratadine",
+      "mupirocin",
+      "naftifine",
+      "nifuroxazide",
+      "oxolin",
+      "paracetamol",
+      "penciclovir",
+      "povidone-iodine",
+      "protargol",
+      "pyrantel",
+      "salicylic acid",
+      "sodium picosulfate, combinations",
+      "sulfamethoxazole and trimethoprim",
+      "viride nitens"
+     ]
+    }
+   },
+   "Farmatsevtychna Kompaniia Farkos": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "phenibut"
+     ]
+    }
+   },
+   "Farmeks Hrup": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ademetionine",
+      "azithromycin",
+      "docetaxel",
+      "enoxaparin",
+      "esomeprazole",
+      "famotidine",
+      "fluorouracil",
+      "ganciclovir",
+      "gemcitabine",
+      "heparin",
+      "ibandronic acid",
+      "nadroparin",
+      "nicergoline",
+      "omeprazole",
+      "ornithine",
+      "paclitaxel",
+      "pantoprazole",
+      "phentolamine",
+      "teicoplanin",
+      "thioctic acid",
+      "vancomycin",
+      "zoledronic acid"
+     ],
+     "stated": [
+      "articaine, combinations",
+      "chondroitin sulfate",
+      "meloxicam",
+      "mepivacaine",
+      "nalbuphine",
+      "nefopam",
+      "torasemide"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylsalicylic acid",
+      "albendazole",
+      "benzalkonium",
+      "betahistine",
+      "bisacodyl",
+      "brimonidine",
+      "chlorhexidine",
+      "clopidogrel",
+      "diacerein",
+      "diclofenac",
+      "econazole",
+      "glycerol",
+      "ketoconazole",
+      "meloxicam",
+      "metformin",
+      "methyluracil",
+      "metronidazole",
+      "moxifloxacin",
+      "ofloxacin",
+      "olopatadine",
+      "paracetamol",
+      "povidone-iodine",
+      "ribavirin",
+      "sertaconazole",
+      "timolol, combinations",
+      "tobramycin",
+      "torasemide",
+      "travoprost",
+      "ursodeoxycholic acid",
+      "vildagliptin"
+     ],
+     "stated": [
+      "acetylcysteine",
+      "ambroxol",
+      "amiodarone",
+      "amitriptyline",
+      "amlodipine",
+      "arginine glutamate",
+      "ascorbic acid (vit c)",
+      "azithromycin",
+      "benzydamine",
+      "carbamazepine",
+      "celecoxib",
+      "chloramphenicol",
+      "cinnarizine",
+      "ciprofloxacin",
+      "clarithromycin",
+      "clopidogrel",
+      "decamethoxine",
+      "desloratadine",
+      "diclofenac",
+      "doxazosin",
+      "doxycycline",
+      "doxylamine",
+      "drotaverine",
+      "enalapril",
+      "enalapril and diuretics",
+      "escitalopram",
+      "famotidine",
+      "fenspiride",
+      "finasteride",
+      "fluconazole",
+      "fluoxetine",
+      "furosemide",
+      "gliclazide",
+      "haloperidol",
+      "hydroxyzine",
+      "ibuprofen",
+      "indometacin",
+      "ketorolac",
+      "ketotifen",
+      "lanatoside c",
+      "levamisole",
+      "levofloxacin",
+      "loperamide",
+      "metronidazole",
+      "norfloxacin",
+      "nystatin",
+      "ondansetron",
+      "paracetamol",
+      "phenylephrine",
+      "phthalylsulfathiazole",
+      "potassium iodide",
+      "propranolol",
+      "rabeprazole",
+      "ranitidine",
+      "risperidone",
+      "sertraline",
+      "sildenafil",
+      "silicium dioxide",
+      "simvastatin",
+      "sulfadimethoxine",
+      "sumatriptan",
+      "taurine",
+      "tetryzoline",
+      "tiazotic acid",
+      "tolperisone",
+      "topiramate",
+      "trimetazidine",
+      "umifenovir",
+      "verapamil",
+      "vinpocetine",
+      "zinc compounds",
+      "zopiclone"
+     ]
+    }
+   },
+   "Farmkhim": {
+    "sm_api/commercial_ds": {
+     "stated": [
+      "decamethoxine",
+      "dioxydine",
+      "emoxypin",
+      "glycine",
+      "hopantenic acid",
+      "inosine pranobex",
+      "ipidacrine",
+      "mebhydrolin",
+      "meldonium",
+      "mexidol",
+      "myramistin",
+      "phenibut",
+      "phthalylsulfathiazole",
+      "potassium orotate",
+      "procaine",
+      "pyridoxal phosphate",
+      "sodium aminosalicylate",
+      "sodium formiate",
+      "sulfacamphorate acid",
+      "sulfanilamide",
+      "sulfathiazole",
+      "tetramethylglycoluril",
+      "tiazotic acid",
+      "validol"
+     ]
+    }
+   },
+   "Fitofarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylsalicylic acid, combinations excl. psycholeptics",
+      "aminocaproic acid",
+      "amlodipine",
+      "ammonia",
+      "boric acid",
+      "chloramphenicol",
+      "clotrimazole",
+      "combinations of imidazole derivatives",
+      "desloratadine",
+      "ethanol",
+      "fluocinolone acetonide",
+      "formic acid",
+      "ichthammol",
+      "ketoconazole",
+      "nimesulide",
+      "penciclovir",
+      "povidone-iodine",
+      "salicylic acid",
+      "sulfur",
+      "terbinafine"
+     ],
+     "stated": [
+      "acetylsalicylic acid, combinations excl. psycholeptics",
+      "chlorhexidine",
+      "dexpanthenol",
+      "diclofenac",
+      "ethanol",
+      "glycerol",
+      "hydrogen peroxide",
+      "mefenamic acid",
+      "methylprednisolone",
+      "povidone-iodine",
+      "sildenafil",
+      "terbinafine",
+      "viride nitens"
+     ]
+    }
+   },
+   "Halychfarm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "arginine hydrochloride",
+      "bupivacaine",
+      "calcium chloride",
+      "chlorpromazine",
+      "citicoline",
+      "cyanocobalamin",
+      "diphenhydramine",
+      "electrolytes",
+      "electrolytes in combination with other drugs",
+      "fluconazole",
+      "gentamicin",
+      "glucose",
+      "inosine",
+      "ipidacrine",
+      "levofloxacin",
+      "lidocaine",
+      "linezolid",
+      "lysine",
+      "magnesium (different salts in combination)",
+      "magnesium sulfate",
+      "moxifloxacin",
+      "ornidazole",
+      "piracetam",
+      "procaine",
+      "sodium chloride",
+      "tiazotic acid",
+      "tranexamic acid",
+      "xantinol nicotinate"
+     ],
+     "stated": [
+      "chloropyramine",
+      "choline alfoscerate",
+      "citicoline",
+      "dexketoprofen",
+      "diazepam",
+      "diclofenac",
+      "etamsylate",
+      "fentanyl",
+      "glucosamine",
+      "morphine",
+      "nikethamide",
+      "phenylephrine",
+      "thiocolchicoside",
+      "tranexamic acid",
+      "trimeperidine"
+     ]
+    },
+    "sm_api/commercial_ds": {
+     "stated": [
+      "glycerol",
+      "lysine",
+      "magnesium aspartate",
+      "potassium aspartate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aqua pro injectioni",
+      "arginine aspartate",
+      "colecalciferol",
+      "dimethyl sulfoxide",
+      "ethanol",
+      "fenspiride",
+      "glycerol",
+      "magnesium (different salts in combination)",
+      "nifuroxazide",
+      "piracetam",
+      "viride nitens",
+      "xylometazoline"
+     ]
+    }
+   },
+   "Hledfarm Ltd": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetylsalicylic acid",
+      "ambroxol",
+      "amlodipine",
+      "clopidogrel",
+      "losartan",
+      "paracetamol",
+      "ursodeoxycholic acid"
+     ]
+    }
+   },
+   "Hntsls": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "drotaverine"
+     ],
+     "stated": [
+      "ambroxol",
+      "amitriptyline",
+      "chloramphenicol",
+      "cinnarizine",
+      "ciprofloxacin",
+      "clopidogrel",
+      "decamethoxine",
+      "dexamethasone",
+      "dipyridamole",
+      "doxazosin",
+      "drotaverine",
+      "fluoxetine",
+      "furosemide",
+      "ketotifen",
+      "lanatoside c",
+      "loperamide",
+      "mebhydrolin",
+      "norfloxacin",
+      "phenylephrine",
+      "potassium iodide",
+      "taurine",
+      "tetryzoline",
+      "tiazotic acid",
+      "verapamil",
+      "vinpocetine",
+      "zinc compounds"
+     ]
+    }
+   },
+   "Imunoloh": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "allergen extracts: animals",
+      "allergen extracts: feather, house dust mites",
+      "allergen extracts: food",
+      "allergen extracts: grass pollen, tree pollen"
+     ]
+    }
+   },
+   "Indar": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "heparin",
+      "insulin (human)",
+      "protamine",
+      "thioctic acid"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "insulin (human)"
+     ]
+    }
+   },
+   "Infuziia": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "aminocaproic acid",
+      "arginine hydrochloride",
+      "bupivacaine",
+      "ciprofloxacin",
+      "dextran",
+      "electrolytes",
+      "electrolytes in combination with other drugs",
+      "electrolytes with carbohydrates",
+      "fluconazole",
+      "glucose",
+      "hydroxyethylstarch",
+      "levofloxacin",
+      "linezolid",
+      "magnesium (different salts in combination)",
+      "mannitol",
+      "meldonium",
+      "metronidazole",
+      "moxifloxacin",
+      "ofloxacin",
+      "ornidazole",
+      "pentoxifylline",
+      "potassium chloride",
+      "procaine",
+      "sodium bicarbonate",
+      "sodium chloride"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aqua pro injectioni"
+     ]
+    }
+   },
+   "Inhaz": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "xenon"
+     ]
+    }
+   },
+   "Instytut Monokrystaliv": {
+    "sm_api/commercial_ds": {
+     "stated": [
+      "aminocaproic acid",
+      "benzyl benzoate",
+      "oxolin",
+      "tiazotic acid",
+      "validol"
+     ]
+    }
+   },
+   "Interfarmbiotek": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "blastolen",
+      "interferon alfa-2b",
+      "peginterferon alfa-2b"
+     ],
+     "stated": [
+      "interferon alfa-2b"
+     ]
+    }
+   },
+   "Interkhim": {
+    "sm_api/commercial_ds": {
+     "stated": [
+      "benzobarbital",
+      "caffeine and sodium benzoate",
+      "clonazepam",
+      "clonidine",
+      "diazepam",
+      "docusate sodium",
+      "fabomotizole",
+      "hydazepam",
+      "levana",
+      "neostigmine",
+      "phenazepam",
+      "phenibut",
+      "sodium citrate",
+      "temgicoluril",
+      "tilorone"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ascorbic acid (vit c)",
+      "benzobarbital",
+      "buprenorphine",
+      "clonazepam",
+      "clonidine",
+      "cytisinicline",
+      "dequalinium",
+      "dexketoprofen",
+      "diazepam",
+      "docusate sodium",
+      "fabomotizole",
+      "hydazepam",
+      "levana",
+      "mefenamic acid",
+      "memantine",
+      "metadoxine",
+      "methadone",
+      "paracetamol, combinations excl. psycholeptics",
+      "phenazepam",
+      "phenibut",
+      "phenobarbital",
+      "pramipexole",
+      "rivastigmine",
+      "rosuvastatin",
+      "temgicoluril",
+      "ticagrelor",
+      "tilorone"
+     ],
+     "stated": [
+      "sildenafil"
+     ]
+    }
+   },
+   "Khimtekhnolohiia": {
+    "sm_api/commercial_ds": {
+     "stated": [
+      "aminocaproic acid",
+      "vinilin"
+     ]
+    }
+   },
+   "Kilaff": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "chlorhexidine",
+      "ethanol",
+      "formic acid",
+      "iodine"
+     ],
+     "stated": [
+      "chlorhexidine",
+      "iodine"
+     ]
+    }
+   },
+   "Kusum Farm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambroxol",
+      "atorvastatin and amlodipine",
+      "itopride",
+      "levodropropizine",
+      "lisinopril and diuretics",
+      "mecobalamin",
+      "moxifloxacin",
+      "pregabalin",
+      "ranitidine",
+      "ribavirin",
+      "rosuvastatin",
+      "voglibose"
+     ],
+     "stated": [
+      "acetylsalicylic acid",
+      "ambroxol",
+      "amlodipine",
+      "clopidogrel",
+      "diclofenac, combinations",
+      "losartan",
+      "nimesulide",
+      "paracetamol",
+      "ursodeoxycholic acid"
+     ]
+    }
+   },
+   "Kyivmedpreparat": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acetylsalicylic acid",
+      "aciclovir",
+      "amikacin",
+      "amoxicillin and beta-lactamase inhibitor",
+      "ampicillin",
+      "ampicillin and beta-lactamase inhibitor",
+      "benzylpenicillin",
+      "capreomycin",
+      "cefazolin",
+      "cefepime",
+      "cefoperazone",
+      "cefoperazone and beta-lactamase inhibitor",
+      "cefotaxime",
+      "ceftazidime",
+      "ceftriaxone",
+      "cefuroxime",
+      "chloramphenicol",
+      "kanamycin",
+      "lornoxicam",
+      "meropenem",
+      "streptomycin",
+      "teicoplanin",
+      "thiopental",
+      "vancomycin"
+     ],
+     "stated": [
+      "ademetionine"
+     ]
+    },
+    "sm_api/commercial_ds": {
+     "stated": [
+      "acetylsalicylic acid",
+      "aciclovir",
+      "pyrithione zinc"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylsalicylic acid, combinations excl. psycholeptics",
+      "aciclovir",
+      "ademetionine",
+      "amlodipine",
+      "amoxicillin",
+      "ampicillin",
+      "azelaic acid",
+      "azithromycin",
+      "betamethasone",
+      "betamethasone and antibiotics",
+      "bilastine",
+      "candesartan",
+      "candesartan and diuretics",
+      "captopril",
+      "captopril and diuretics",
+      "carvedilol",
+      "celecoxib",
+      "chloramphenicol",
+      "chlorhexidine, combinations",
+      "chlortalidone",
+      "cinnarizine",
+      "clarithromycin",
+      "diosmectite",
+      "drotaverine",
+      "enalapril",
+      "eplerenone",
+      "famotidine",
+      "fenspiride",
+      "fluconazole",
+      "fluoxetine",
+      "fosfomycin",
+      "furosemide",
+      "glimepiride",
+      "glycine",
+      "ipidacrine",
+      "lansoprazole",
+      "levofloxacin",
+      "lincomycin",
+      "linezolid",
+      "loratadine",
+      "macrogol",
+      "mebeverine",
+      "metformin",
+      "metoprolol",
+      "miconazole",
+      "moxifloxacin",
+      "moxonidine",
+      "nifuroxazide",
+      "omeprazole",
+      "ornidazole",
+      "penciclovir",
+      "perampanel",
+      "perindopril",
+      "phthalylsulfathiazole",
+      "pregabalin",
+      "pyrithione zinc",
+      "rebamipide",
+      "rosuvastatin",
+      "sevelamer",
+      "tiazotic acid",
+      "valaciclovir",
+      "vildagliptin",
+      "zopiclone"
+     ],
+     "stated": [
+      "cefdinir",
+      "citicoline",
+      "metformin",
+      "nebivolol",
+      "nebivolol and thiazides",
+      "perindopril and amlodipine",
+      "perindopril and diuretics",
+      "prasugrel"
+     ]
+    }
+   },
+   "Lekkhim - Kharkiv": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amikacin",
+      "ascorbic acid (vit c)",
+      "calcium folinate",
+      "citicoline",
+      "cyanocobalamin",
+      "dalargin",
+      "dexamethasone",
+      "dexketoprofen",
+      "diclofenac",
+      "drotaverine",
+      "emoxypin",
+      "ketorolac",
+      "levocarnitine",
+      "lidocaine",
+      "magnesium sulfate",
+      "meldonium",
+      "meloxicam",
+      "metamizole sodium",
+      "mexidol",
+      "papaverine",
+      "piracetam",
+      "pitofenone and analgesics",
+      "procaine",
+      "pyridoxine (vit b6)",
+      "sodium chloride",
+      "thiamine (vit b1)",
+      "vinpocetine",
+      "vitamin b1 in combination with vitamin b6 and/or vitamin b12"
+     ],
+     "stated": [
+      "ipidacrine",
+      "meldonium"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aciclovir",
+      "aqua pro injectioni",
+      "bisacodyl",
+      "chlorhexidine",
+      "chloropyramine",
+      "chlorquinaldol",
+      "cinnarizine",
+      "drotaverine",
+      "econazole",
+      "ketorolac",
+      "ketotifen",
+      "meloxicam",
+      "methyluracil",
+      "myramistin",
+      "nimesulide",
+      "ofloxacin",
+      "pipemidic acid",
+      "pitofenone and analgesics",
+      "povidone-iodine",
+      "tiazotic acid",
+      "vinpocetine"
+     ]
+    }
+   },
+   "Lekkhim – Kharkiv": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cocarboxylase",
+      "emoxypin",
+      "vitamin b1 in combination with vitamin b6 and/or vitamin b12"
+     ],
+     "stated": [
+      "cefotaxime",
+      "cefuroxime",
+      "meldonium",
+      "torasemide"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "paracetamol, combinations excl. psycholeptics"
+     ]
+    }
+   },
+   "Lekkhim-Kharkiv": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ambroxol",
+      "bendazol",
+      "betamethasone",
+      "choline alfoscerate",
+      "cridanimod",
+      "dexketoprofen",
+      "diclofenac",
+      "glyceryl trinitrate",
+      "ipidacrine",
+      "ketorolac",
+      "meldonium",
+      "meloxicam",
+      "mexidol",
+      "nalbuphine",
+      "nefopam",
+      "ondansetron",
+      "torasemide",
+      "tranexamic acid",
+      "vitamin b1 in combination with vitamin b6 and/or vitamin b12",
+      "zoledronic acid"
+     ],
+     "stated": [
+      "ceftazidime",
+      "ceftriaxone",
+      "choline alfoscerate",
+      "chondroitin sulfate",
+      "citicoline",
+      "dexketoprofen",
+      "enoxaparin",
+      "imipenem and cilastatin",
+      "ketorolac",
+      "meldonium",
+      "meropenem",
+      "mexidol",
+      "pantoprazole",
+      "tranexamic acid"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambroxol",
+      "amiodarone",
+      "diclofenac",
+      "diosmectite",
+      "enalapril",
+      "loperamide",
+      "meloxicam",
+      "metamizole sodium",
+      "paracetamol, combinations excl. psycholeptics",
+      "sulfamethoxazole and trimethoprim"
+     ],
+     "stated": [
+      "meloxicam"
+     ]
+    }
+   },
+   "Lekkhim-Obukhiv": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "cefotaxime",
+      "ceftazidime",
+      "ceftriaxone",
+      "cefuroxime"
+     ]
+    }
+   },
+   "Liumier Farma": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "bleomycin",
+      "tuberculin"
+     ]
+    }
+   },
+   "Lopatyn": {
+    "sm_api/commercial_ds": {
+     "stated": [
+      "ethanol"
+     ]
+    }
+   },
+   "Lubnyfarm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "aloe",
+      "ambroxol",
+      "ascorbic acid (vit c)",
+      "dexketoprofen",
+      "diclofenac",
+      "dipyridamole",
+      "ketorolac",
+      "levocarnitine",
+      "lidocaine",
+      "nalbuphine",
+      "procaine",
+      "pyridoxine (vit b6)",
+      "thiocolchicoside"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylsalicylic acid",
+      "acetylsalicylic acid, combinations excl. psycholeptics",
+      "ascorbic acid (vit c)",
+      "calcium gluconate",
+      "cetirizine",
+      "chloramphenicol",
+      "dexketoprofen",
+      "diclofenac",
+      "diltiazem",
+      "dimethyl sulfoxide",
+      "dimetindene",
+      "drotaverine",
+      "emoxypin",
+      "enalapril",
+      "ethanol",
+      "ichthammol",
+      "levofloxacin",
+      "mefenamic acid",
+      "metamizole sodium",
+      "methyluracil",
+      "metronidazole",
+      "moxifloxacin",
+      "nimesulide",
+      "nystatin",
+      "oxolin",
+      "paracetamol",
+      "phthalylsulfathiazole",
+      "potassium orotate",
+      "sulfanilamide",
+      "sulfur",
+      "terbinafine",
+      "torasemide",
+      "validol",
+      "viride nitens",
+      "zinc oxide",
+      "zopiclone"
+     ],
+     "stated": [
+      "acetylsalicylic acid",
+      "dexpanthenol",
+      "ethanol",
+      "glycerol",
+      "lercanidipine",
+      "mefenamic acid",
+      "methylprednisolone",
+      "mexidol",
+      "sildenafil",
+      "viride nitens"
+     ]
+    }
+   },
+   "Medlev": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "chlorhexidine",
+      "dimethyl sulfoxide",
+      "ethanol",
+      "formic acid",
+      "iodine",
+      "viride nitens"
+     ]
+    }
+   },
+   "Mikrofarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dexpanthenol",
+      "mometasone",
+      "oxymetazoline",
+      "povidone-iodine",
+      "salbutamol",
+      "terbinafine",
+      "xylometazoline"
+     ],
+     "stated": [
+      "oxymetazoline"
+     ]
+    }
+   },
+   "Mikrokhim": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "choline alfoscerate",
+      "citicoline",
+      "dexketoprofen",
+      "glucosamine",
+      "ketorolac",
+      "meldonium",
+      "mexidol",
+      "torasemide",
+      "tranexamic acid"
+     ]
+    },
+    "sm_api/commercial_ds": {
+     "stated": [
+      "ademetionine",
+      "cridanimod",
+      "glyceryl trinitrate",
+      "isosorbide dinitrate",
+      "meldonium",
+      "mexidol",
+      "zolmitriptan"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "ademetionine",
+      "citicoline",
+      "glyceryl trinitrate",
+      "isosorbide dinitrate",
+      "ketorolac",
+      "lercanidipine",
+      "meldonium",
+      "meloxicam",
+      "mexidol",
+      "nebivolol",
+      "perindopril",
+      "perindopril and diuretics",
+      "perindopril, amlodipine and indapamide",
+      "rosuvastatin",
+      "rosuvastatin and acetylsalicylic acid",
+      "sildenafil",
+      "torasemide",
+      "tranexamic acid"
+     ]
+    }
+   },
+   "Monfarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylsalicylic acid",
+      "acetylsalicylic acid, combinations excl. psycholeptics",
+      "atenolol",
+      "benzalkonium",
+      "bisacodyl",
+      "bromhexine",
+      "calcium gluconate",
+      "chloramphenicol",
+      "chlorhexidine",
+      "clindamycin",
+      "diclofenac",
+      "furazolidone",
+      "hopantenic acid",
+      "ichthammol",
+      "isosorbide dinitrate",
+      "ketoconazole",
+      "metamizole sodium",
+      "metamizole sodium, combinations excl. psycholeptics",
+      "methyluracil",
+      "metronidazole",
+      "natamycin",
+      "nystatin",
+      "paracetamol",
+      "phenibut",
+      "potassium iodide",
+      "procaine",
+      "sertaconazole",
+      "sulfadimethoxine",
+      "sulfanilamide"
+     ],
+     "stated": [
+      "meldonium"
+     ]
+    }
+   },
+   "Multisprei": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "benzalkonium",
+      "dexpanthenol",
+      "fenoterol",
+      "fenoterol and ipratropium bromide",
+      "salbutamol"
+     ]
+    }
+   },
+   "Novofarm-Biosyntez": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amikacin",
+      "aminocaproic acid",
+      "arginine hydrochloride",
+      "atracurium",
+      "bupivacaine",
+      "chondroitin sulfate",
+      "ciprofloxacin",
+      "citicoline",
+      "dexketoprofen",
+      "dexmedetomidine",
+      "dextran",
+      "electrolytes",
+      "electrolytes in combination with other drugs",
+      "glucose",
+      "heparin",
+      "hydroxyethylstarch",
+      "levofloxacin",
+      "linezolid",
+      "mannitol",
+      "meldonium",
+      "meloxicam",
+      "metronidazole",
+      "norepinephrine",
+      "ornidazole",
+      "paracetamol",
+      "propofol",
+      "rocuronium bromide",
+      "sodium chloride",
+      "thioctic acid"
+     ],
+     "stated": [
+      "chondroitin sulfate",
+      "meloxicam"
+     ]
+    }
+   },
+   "Orisil - Farm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "silicium dioxide"
+     ]
+    }
+   },
+   "Panatseia": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ethanol"
+     ]
+    }
+   },
+   "Sinbias Farma": {
+    "sm_api/commercial_ds": {
+     "stated": [
+      "doxorubicin",
+      "epirubicin",
+      "idarubicin",
+      "pipecuronium bromide",
+      "tropisetron"
+     ]
+    }
+   },
+   "Slaviia 2000": {
+    "sm_api/commercial_ds": {
+     "stated": [
+      "hydrogen peroxide"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "chlorhexidine",
+      "hydrogen peroxide",
+      "myramistin"
+     ]
+    }
+   },
+   "Stada": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "aloe",
+      "aprotinin",
+      "chondroitin sulfate",
+      "chymotrypsin",
+      "cocarboxylase",
+      "erythropoietin",
+      "filgrastim",
+      "hyaluronidase",
+      "interferon beta-1a",
+      "oxytocin",
+      "prednisolone",
+      "progesterone"
+     ]
+    },
+    "peptide/commercial_dp": {
+     "named": [
+      "oxytocin"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "filgrastim"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "chloramphenicol",
+      "chlorhexidine",
+      "dexamethasone",
+      "fluocinolone acetonide",
+      "hydrocortisone",
+      "prednisolone",
+      "sulfacetamide"
+     ]
+    }
+   },
+   "Stoma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "benzydamine",
+      "decamethoxine",
+      "domperidone",
+      "hexetidine",
+      "loratadine",
+      "permethrin",
+      "sodium picosulfate"
+     ]
+    }
+   },
+   "Sukhodoly": {
+    "sm_api/commercial_ds": {
+     "stated": [
+      "ethanol"
+     ]
+    }
+   },
+   "Tekhnoloh": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylsalicylic acid",
+      "amitriptyline",
+      "amlodipine",
+      "arginine aspartate",
+      "ascorbic acid (vit c)",
+      "carbamazepine",
+      "carbocisteine",
+      "choline alfoscerate",
+      "ciprofloxacin",
+      "citicoline",
+      "clozapine",
+      "cycloserine",
+      "desloratadine",
+      "diclofenac",
+      "ergocalciferol",
+      "ferric oxide polymaltose complexes",
+      "ferric oxide polymaltose complexes and folic acid",
+      "finasteride",
+      "fluconazole",
+      "folic acid",
+      "gabapentin",
+      "glibenclamide",
+      "glyceryl trinitrate",
+      "hexetidine",
+      "ibuprofen",
+      "inosine",
+      "lamivudine",
+      "levocetirizine",
+      "levofloxacin",
+      "mexidol",
+      "moxifloxacin",
+      "naftifine",
+      "nicotinic acid",
+      "nifedipine",
+      "nitroxoline",
+      "ondansetron",
+      "paracetamol",
+      "pentanedioic acid imidazolyl ethanamide",
+      "pentoxifylline",
+      "potassium iodide",
+      "povidone-iodine",
+      "pregabalin",
+      "protionamide",
+      "ranitidine",
+      "retinol (vit a)",
+      "sildenafil",
+      "sodium aminosalicylate",
+      "spironolactone",
+      "tamsulosin",
+      "terizidone",
+      "tocopherol (vit e)",
+      "tolperisone",
+      "tranexamic acid",
+      "validol",
+      "venlafaxine",
+      "zidovudine",
+      "zidovudine and lamivudine"
+     ],
+     "stated": [
+      "amlodipine",
+      "levocarnitine",
+      "meldonium"
+     ]
+    }
+   },
+   "Ternofarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylcysteine",
+      "albendazole",
+      "ambroxol",
+      "boric acid",
+      "captopril",
+      "chlorhexidine, combinations",
+      "desloratadine",
+      "dimetindene",
+      "diosmectite",
+      "formic acid",
+      "hydrogen peroxide",
+      "ichthammol",
+      "iodine",
+      "ketoprofen",
+      "metamizole sodium",
+      "nifuroxazide",
+      "nitrofural",
+      "oxolin",
+      "phenibut",
+      "salicylic acid",
+      "sulfanilamide",
+      "sulfur",
+      "viride nitens",
+      "zinc oxide"
+     ],
+     "stated": [
+      "myramistin"
+     ]
+    }
+   },
+   "Teteriv": {
+    "sm_api/commercial_ds": {
+     "stated": [
+      "myramistin"
+     ]
+    }
+   },
+   "Ukrmedprom": {
+    "sm_api/commercial_ds": {
+     "stated": [
+      "ethanol"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ethanol"
+     ]
+    }
+   },
+   "Ukrspetsfarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ethanol",
+      "salicylic acid"
+     ]
+    }
+   },
+   "Valartin Farma": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "glutathione",
+      "interferon alfa-2b"
+     ]
+    },
+    "sm_api/commercial_ds": {
+     "stated": [
+      "myramistin"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ribonucleinic acid",
+      "ursodeoxycholic acid"
+     ]
+    }
+   },
+   "Verteks": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetylcysteine",
+      "acetylsalicylic acid",
+      "benzydamine",
+      "butamirate",
+      "ibuprofen",
+      "lactulose",
+      "naftifine",
+      "sildenafil",
+      "silicones"
+     ]
+    }
+   },
+   "Vilan": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "propanol, combinations"
+     ]
+    }
+   },
+   "Viola": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ammonia",
+      "boric acid",
+      "chloramphenicol",
+      "chlorhexidine",
+      "diclofenac",
+      "ethanol",
+      "formic acid",
+      "glycerol",
+      "hydrogen peroxide",
+      "ichthammol",
+      "iodine",
+      "magnesium sulfate",
+      "nitrofural",
+      "potassium permanganate",
+      "povidone-iodine",
+      "salicylic acid",
+      "sulfanilamide",
+      "sulfur",
+      "viride nitens",
+      "zinc oxide"
+     ],
+     "stated": [
+      "povidone-iodine"
+     ]
+    }
+   },
+   "Vitaminy": {
+    "sm_api/commercial_ds": {
+     "stated": [
+      "vinilin"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aminobutyric acid",
+      "boric acid",
+      "butamirate",
+      "diclofenac",
+      "ergocalciferol",
+      "erythromycin",
+      "folic acid",
+      "hydrogen peroxide",
+      "ibuprofen",
+      "mebhydrolin",
+      "retinol (vit a)",
+      "tetracycline",
+      "vinilin",
+      "zinc oxide"
+     ],
+     "stated": [
+      "ketotifen",
+      "tetracycline"
+     ]
+    }
+   },
+   "Yevraziia": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ethanol",
+      "gentamicin"
+     ]
+    }
+   },
+   "Ystok-Plius": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "protargol"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aminocaproic acid",
+      "barium sulfate without suspending agents",
+      "bismuth tribromophenate",
+      "glucose",
+      "lactitol",
+      "magnesium sulfate",
+      "potassium iodide",
+      "potassium permanganate",
+      "sulfanilamide"
+     ],
+     "stated": [
+      "nitrofural"
+     ]
+    }
+   },
+   "Yuriia-Farm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acetylcysteine",
+      "amino acids",
+      "aminocaproic acid",
+      "arginine hydrochloride",
+      "bupivacaine",
+      "caffeine",
+      "calcium gluconate",
+      "ciprofloxacin",
+      "citicoline",
+      "dexmedetomidine",
+      "dextran",
+      "edaravone",
+      "electrolytes",
+      "electrolytes in combination with other drugs",
+      "electrolytes with carbohydrates",
+      "esmolol",
+      "ethambutol",
+      "fluconazole",
+      "glucose",
+      "hydroxyethylstarch",
+      "iohexol",
+      "iron, parenteral preparations",
+      "isoniazid",
+      "levocarnitine",
+      "levofloxacin",
+      "levofloxacin and ornidazole",
+      "linezolid",
+      "magnesium sulfate",
+      "mannitol",
+      "meldonium",
+      "metamizole sodium",
+      "metronidazole",
+      "mexidol",
+      "moxifloxacin",
+      "nalbuphine",
+      "ofloxacin",
+      "ondansetron",
+      "ornidazole",
+      "paracetamol",
+      "pentoxifylline",
+      "potassium chloride",
+      "procaine",
+      "ropivacaine",
+      "sodium bicarbonate",
+      "sodium chloride",
+      "theophylline",
+      "theophylline, combinations excl. psycholeptics",
+      "tobramycin",
+      "tranexamic acid"
+     ],
+     "stated": [
+      "fluconazole"
+     ]
+    },
+    "sm_api/commercial_ds": {
+     "stated": [
+      "edaravone"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aminocaproic acid",
+      "aqua pro injectioni",
+      "arginine aspartate",
+      "citicoline",
+      "decamethoxine",
+      "fluticasone",
+      "isoniazid",
+      "lactulose",
+      "methoxyflurane",
+      "ondansetron",
+      "salbutamol",
+      "sevoflurane"
+     ]
+    }
+   },
+   "Zdorovia": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acetylcysteine",
+      "amiodarone",
+      "arginine glutamate",
+      "ascorbic acid (vit c)",
+      "calcium gluconate",
+      "choline alfoscerate",
+      "citicoline",
+      "dexketoprofen",
+      "diclofenac, combinations",
+      "epinephrine",
+      "gentamicin",
+      "hexamethonium bromide",
+      "ipidacrine",
+      "iron, parenteral preparations",
+      "ketorolac",
+      "lidocaine",
+      "lincomycin",
+      "meldonium",
+      "metamizole sodium",
+      "metoclopramide",
+      "mexidol",
+      "nicotinic acid",
+      "ondansetron",
+      "papaverine",
+      "pentoxifylline",
+      "piracetam",
+      "platyphylline",
+      "procaine",
+      "pyridoxine (vit b6)",
+      "theophylline",
+      "thiamine (vit b1)",
+      "thiocolchicoside",
+      "tiazotic acid",
+      "tranexamic acid",
+      "vitamin b1 in combination with vitamin b6 and/or vitamin b12"
+     ],
+     "stated": [
+      "adenosine",
+      "ambroxol",
+      "amitriptyline",
+      "articaine, combinations",
+      "ascorbic acid (vit c)",
+      "atropine",
+      "bupivacaine",
+      "caffeine and sodium benzoate",
+      "chlorophyllipt",
+      "chloropyramine",
+      "chlorpromazine",
+      "chondroitin sulfate",
+      "corglycon",
+      "dexamethasone",
+      "dexketoprofen",
+      "diclofenac",
+      "digoxin",
+      "diphenhydramine",
+      "dipyridamole",
+      "drotaverine",
+      "etamsylate",
+      "furosemide",
+      "g-strophanthin",
+      "glyceryl trinitrate",
+      "haloperidol",
+      "meloxicam",
+      "mepivacaine",
+      "metamizole sodium",
+      "nalbuphine",
+      "naloxone",
+      "nefopam",
+      "neostigmine",
+      "nikethamide",
+      "papaverine",
+      "phenylephrine",
+      "sulpiride",
+      "torasemide",
+      "vinpocetine"
+     ]
+    },
+    "sm_api/commercial_ds": {
+     "stated": [
+      "arginine glutamate",
+      "hexamethonium bromide",
+      "potassium aspartate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylcysteine",
+      "acetylsalicylic acid",
+      "acetylsalicylic acid, combinations excl. psycholeptics",
+      "allopurinol",
+      "ambroxol",
+      "aminocaproic acid",
+      "amiodarone",
+      "amlodipine",
+      "aqua pro injectioni",
+      "arginine glutamate",
+      "atenolol",
+      "barium sulfate without suspending agents",
+      "benzyl benzoate",
+      "bifonazole",
+      "bisoprolol",
+      "bromhexine",
+      "butamirate",
+      "calcium gluconate",
+      "chlorhexidine, combinations",
+      "chlorotrianisene",
+      "chlorpromazine",
+      "choline alfoscerate",
+      "clindamycin",
+      "clonidine",
+      "colecalciferol",
+      "combinations of vitamins",
+      "dexketoprofen",
+      "dexpanthenol",
+      "diclofenac",
+      "dimetindene",
+      "diosmectite",
+      "docusate sodium",
+      "doxylamine",
+      "enalapril",
+      "enalapril and diuretics",
+      "etoricoxib",
+      "fluconazole",
+      "fosfomycin",
+      "glibenclamide",
+      "glyceryl trinitrate",
+      "glycine",
+      "hydrogen peroxide",
+      "ibuprofen",
+      "inosine pranobex",
+      "ipidacrine",
+      "ketoprofen",
+      "loperamide",
+      "loratadine",
+      "macrogol, combinations",
+      "magnesium (different salts in combination)",
+      "meldonium",
+      "metamizole sodium",
+      "metoclopramide",
+      "naftifine",
+      "naproxen",
+      "nifedipine",
+      "nifuroxazide",
+      "nystatin",
+      "nystatin, combinations",
+      "ornidazole",
+      "oxymetazoline",
+      "paracetamol",
+      "paracetamol, combinations excl. psycholeptics",
+      "penciclovir",
+      "pentoxifylline",
+      "phenibut",
+      "phenindione",
+      "povidone-iodine",
+      "propranolol",
+      "retinol (vit a)",
+      "rizatriptan",
+      "sildenafil",
+      "silicones",
+      "sodium picosulfate",
+      "sulfamethoxazole and trimethoprim",
+      "tamoxifen",
+      "thiamazole",
+      "tocopherol (vit e)",
+      "tranexamic acid",
+      "trifluoperazine",
+      "umifenovir",
+      "xylometazoline"
+     ],
+     "stated": [
+      "acetylcysteine",
+      "ambroxol",
+      "amiodarone",
+      "amitriptyline",
+      "amlodipine",
+      "arginine glutamate",
+      "ascorbic acid (vit c)",
+      "azithromycin",
+      "barbiturates in combination with other drugs",
+      "beclometasone",
+      "benzydamine",
+      "betamethasone",
+      "betamethasone and antibiotics",
+      "butamirate",
+      "carbamazepine",
+      "celecoxib",
+      "chlorhexidine",
+      "cinnarizine",
+      "ciprofloxacin",
+      "clarithromycin",
+      "clobetasol",
+      "clopidogrel",
+      "desloratadine",
+      "dexamethasone",
+      "diclofenac",
+      "dipyridamole",
+      "doxazosin",
+      "doxycycline",
+      "drotaverine",
+      "enalapril",
+      "enalapril and diuretics",
+      "ethanol",
+      "famotidine",
+      "fenspiride",
+      "finasteride",
+      "fluconazole",
+      "fluocinolone acetonide",
+      "fluoxetine",
+      "fluticasone",
+      "fluticasone furoate",
+      "furosemide",
+      "gliclazide",
+      "hydrocortisone butyrate",
+      "ibuprofen",
+      "indometacin",
+      "ketorolac",
+      "ketotifen",
+      "lanatoside c",
+      "levamisole",
+      "levofloxacin",
+      "lidocaine",
+      "loperamide",
+      "loratadine",
+      "mebhydrolin",
+      "methylprednisolone",
+      "metronidazole",
+      "mometasone",
+      "norfloxacin",
+      "nystatin",
+      "ondansetron",
+      "ornithine",
+      "oxymetazoline",
+      "paracetamol",
+      "phthalylsulfathiazole",
+      "povidone-iodine",
+      "propranolol",
+      "rabeprazole",
+      "ranitidine",
+      "risperidone",
+      "sertaconazole",
+      "sertraline",
+      "sildenafil",
+      "simvastatin",
+      "sodium chloride",
+      "sulfadimethoxine",
+      "sulpiride",
+      "sumatriptan",
+      "tolperisone",
+      "topiramate",
+      "triamcinolone",
+      "trimetazidine",
+      "umifenovir",
+      "verapamil",
+      "vinpocetine",
+      "zopiclone"
+     ]
+    }
+   },
+   "Zdorovia Narodu": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "atropine",
+      "bupivacaine",
+      "buprenorphine",
+      "clonidine",
+      "ketamine",
+      "lorazepam",
+      "morphine",
+      "morphine, combinations",
+      "nalbuphine",
+      "sufentanil",
+      "tramadol"
+     ],
+     "stated": [
+      "adenosine",
+      "amitriptyline",
+      "bupivacaine",
+      "chlorpromazine",
+      "diazepam",
+      "diphenhydramine",
+      "fentanyl",
+      "haloperidol",
+      "metamizole sodium",
+      "morphine",
+      "nalbuphine",
+      "naloxone",
+      "neostigmine",
+      "sulpiride",
+      "trimeperidine"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "alprazolam",
+      "amitriptyline",
+      "barbiturates in combination with other drugs",
+      "buprenorphine",
+      "buprenorphine, combinations",
+      "clonidine",
+      "diazepam",
+      "diclofenac",
+      "doxepin",
+      "haloperidol",
+      "loperamide",
+      "lorazepam",
+      "methadone",
+      "phenobarbital",
+      "pramipexole",
+      "pregabalin",
+      "sulpiride",
+      "tramadol",
+      "venlafaxine"
+     ],
+     "stated": [
+      "ambroxol",
+      "butamirate",
+      "chlorhexidine",
+      "desloratadine",
+      "haloperidol",
+      "lactulose",
+      "loratadine",
+      "sulpiride"
+     ]
+    }
+   }
+  }
+ },
+ "retrieved_at": "2027-01-02T01:41:15Z",
  "source_id": "ukraine_register"
 }

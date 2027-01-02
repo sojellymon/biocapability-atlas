@@ -10,7 +10,11 @@ The atlas names companies that official records list as makers in a country. Cou
 | WHO prequalification, medicine and API pages | Sites making the finished product and its active ingredient | Official: drug product and drug substance |
 | US medicine labels on DailyMed, placed by FDA registration | Establishments the label lists for manufacture or API manufacture | Indirect: the modality is read from the medicine's name, and NLM does not check labels |
 | GMP certificates from Anvisa, Brazil's regulator | Plants, in Brazil and abroad, with a certificate still in date | Official: chemical active ingredients and finished medicines |
+| Medicine registers of Singapore and Ukraine | Firms the register says do a production step; otherwise, the only firm listed for a medicine. From Ukraine, only makers in Ukraine | Official where the step is stated, indirect where it is not |
+| Medicine registers of Azerbaijan and Moldova | The only firm listed for a medicine, in any country | Indirect: the register does not say what the firm does, which may be only releasing batches |
+| Colombia's list of medicine codes | The only maker listed for a product licensed to be made in Colombia | Official: finished medicines |
 | Licence lists from the regulators of Ghana and Rwanda | Companies licensed to make medicines there | Official: finished medicines |
+| Single records found by hand: papers, regulators' pages, companies' own reports | Makers the record names, with the product | As the record: official, indirect or announcement |
 | WHO prequalification, vaccine pages | The manufacturer. The country is its address or, failing that, its regulator's | Indirect: drug product |
 
 A record shows that a company is **named** as a maker for a product. It does not show that a plant is running now, how much it makes, or who owns the company. WHO's finished-product sites can include firms that only pack or test. Those we recognised are left out, as are sites WHO marks as suspended, intermediate only or diluent only.
@@ -37,6 +41,26 @@ Anvisa certifies plants in Brazil and plants abroad that supply Brazil. `anvisa_
 - Five firms listed under China have a Taiwan address on the certificate, and are placed in Taiwan (`IN_TAIWAN`).
 - Each certificate is shown by its process number and last valid day. The link opens the folder of files, because Anvisa gives no page per certificate that we could link to.
 - Addresses and tax numbers are never stored.
+
+## National medicine registers
+
+`singapore_makers.py`, `azerbaijan.py`, `moldova.py`, `ukraine.py` and `colombia_makers.py` keep the names of the makers they count, under `makers` in each snapshot. The rules for which entries count are the same as for the country's records, so a name never appears where the register adds nothing to the country.
+
+- `register_names.py` cuts off legal forms in the register's language, plants and a repeated country. Entries that describe a plant in Azerbaijani or Romanian instead of naming a firm are left out.
+- Azerbaijan spells foreign names by sound ("Farmstandart"). `company_names.csv` joins the spellings we recognised. The rest show as printed.
+- Ukrainian names are shown in the country's official Latin spelling unless `company_names.csv` gives the firm's own.
+- Registers keep entries for years, so a firm may since have been renamed, sold or closed.
+- Packers and distilleries we recognised are left out with a blank company.
+
+## Single records found by hand
+
+`data/curated/makers.csv`, with a file per batch or country in `data/curated/makers/`, holds makers named in one record: a paper that says who made the trial product, a regulator's page, a company's annual report.
+
+- One line per company, modality and stage. `covers` is what the record names the company for, and the site links it to the record.
+- `evidence_class` and `record_date` follow the rules for `evidence.csv`. A line drops off the site when the same record would lapse as evidence.
+- Add only names the record itself prints, with the country stated in it or plain from the company's address in it. Say nothing about what the record leaves out.
+- These lines never feed a grade. If the record also fills an empty entry, that needs its own row in `evidence.csv`.
+- A source whose terms restrict reuse needs the owner's approval for the record, as for evidence.
 
 ## National licence lists
 
@@ -67,7 +91,7 @@ Anvisa certifies plants in Brazil and plants abroad that supply Brazil. `anvisa_
 
 ## Refresh
 
-`who_makers.py` and `anvisa_gmp.py` run monthly. `who_makers.py` opens pages for new products and the 60 pages read longest ago. `ema_sites.py` and `us_labels.py` are run by hand each quarter.
+`who_makers.py`, `anvisa_gmp.py` and the five registers run monthly. `who_makers.py` opens pages for new products and the 60 pages read longest ago. `ema_sites.py` and `us_labels.py` are run by hand each quarter.
 
 ## Company pages
 

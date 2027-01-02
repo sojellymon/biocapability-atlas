@@ -387,6 +387,11 @@ REGISTERS = {
 }
 
 
+# Registers whose snapshots keep the makers' names, and the page a reader can open.
+NAMING_REGISTERS = {"singapore_makers": national_approvals.SINGAPORE_PAGE, "azerbaijan_makers": azerbaijan.PAGE, "moldova_makers": moldova.PAGE, "ukraine_makers": ukraine.PAGE,
+                    "colombia_makers": f"{national_approvals.COLOMBIA}d/i7cb-raxc"}
+
+
 def register_evidence(key: str, snap: dict) -> list[dict]:
     """Manufacturing records from a medicine register: official where it states a production step, proxy where it only names the maker."""
     out = []
@@ -611,6 +616,10 @@ def maker_records() -> Iterator[tuple]:
         path = REFRESHED / f"{name}.json"
         if path.exists():
             yield from records(json.loads(path.read_text(encoding="utf-8")))
+    for name, page in NAMING_REGISTERS.items():
+        path = REFRESHED / f"{name}.json"
+        if path.exists():
+            yield from companies.register_records(json.loads(path.read_text(encoding="utf-8")), page)
 
 
 # Snapshots the build reads by name. One per line, in alphabetical order, so that two new sources rarely touch the same line.
@@ -770,7 +779,11 @@ def build(today: date) -> dict:
     licensed = [r for r in rows("licensed_makers.csv") if not lapsed({**r, "evidence_class": "announcement"}, today, tax["shelf_life_months"])]
     for r in licensed:
         as_of[r["source_id"]] = max(as_of.get(r["source_id"], ""), r["record_date"])
-    records = [*maker_records(), *companies.licensed_records(licensed, tax, set(countries), sources)]
+    # Makers in single records last as long as the same record would as evidence.
+    hand = [r for r in rows("makers.csv") if not lapsed(r, today, tax["shelf_life_months"])]
+    for r in hand:
+        as_of[r["source_id"]] = max(as_of.get(r["source_id"], ""), r["record_date"])
+    records = [*maker_records(), *companies.licensed_records(licensed, tax, set(countries), sources), *companies.hand_records(hand, tax, set(countries), sources)]
     shown = companies.spellings((r[1] for r in records), companies.Names(rows("company_names.csv")))
     makers = companies.by_country(records, shown)
     naming = {k: snapshots[k] for k in ("ema_sites", "us_labels") if snapshots.get(k)}

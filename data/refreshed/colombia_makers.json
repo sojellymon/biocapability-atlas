@@ -27,6 +27,3461 @@
   }
  },
  "data_as_of": "2026-12-16",
- "retrieved_at": "2027-01-01T15:29:57Z",
+ "makers": {
+  "COL": {
+   "ADS PHARMA": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "acetilcisteina",
+      "alprostadil",
+      "calcio folinato",
+      "carboximaltosa de hierro",
+      "cisatracurio",
+      "desmopresina",
+      "dexmedetomidina",
+      "edetatos",
+      "flumazenil",
+      "fluoresceina",
+      "gliceril trinitrato",
+      "hidroxizina",
+      "ibuprofeno",
+      "lacosamida",
+      "levetiracetam",
+      "levosimendan",
+      "metadoxina",
+      "metiltioninio cloruro",
+      "metoprolol",
+      "milrinona",
+      "neostigmina",
+      "polidocanol",
+      "polimixina b",
+      "rocuronio bromuro",
+      "tiosulfato",
+      "valproico acido",
+      "vasopresina",
+      "zoledronico acido"
+     ]
+    },
+    "peptide/commercial_dp": {
+     "stated": [
+      "vasopresina"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "budesonida",
+      "proximetacaina"
+     ]
+    }
+   },
+   "ALTADIS FARMACEUTICA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "memantina"
+     ]
+    }
+   },
+   "ALTEA FARMACEUTICA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acido acetico",
+      "acido alginico",
+      "acido ascorbico (vit c)",
+      "adapalene",
+      "alopurinol",
+      "aripiprazol",
+      "bisoprolol y tiazidas",
+      "calcio (diferentes sales en combinacion)",
+      "cannabidiol",
+      "carbocisteina",
+      "cilostazol",
+      "ciprofibrato",
+      "clobetasol",
+      "clortalidona",
+      "clotrimazol",
+      "combinaciones de sales y antiflatulentos",
+      "desonida",
+      "desonida y antisepticos",
+      "diosmectita",
+      "escitalopram",
+      "fenilefrina combinaciones",
+      "fenol",
+      "ferrico hidroxido",
+      "ferroso glicina sulfato",
+      "fexofenadina",
+      "hidroquinona",
+      "hierro-multivitaminas y acido folico",
+      "ibuprofeno",
+      "itoprida",
+      "ketoconazol",
+      "lidocaina",
+      "memantina",
+      "oxido de zinc. calamina",
+      "oximetazolina",
+      "paracetamol",
+      "paracetamol. combinaciones con psicolecticos",
+      "piridostigmina",
+      "piridoxina (vit b6)",
+      "piritinol",
+      "retinol",
+      "senna glicosidos",
+      "sodio cloruro",
+      "sodio docusato",
+      "sucralfate",
+      "tadalafil",
+      "tetrinoina",
+      "tiamazol",
+      "tramadol",
+      "trimebutina",
+      "valsartan y diureticos"
+     ]
+    }
+   },
+   "ALTEA FARMACÉUTICA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "adapaleno. combinaciones",
+      "bisoprolol y tiazidas",
+      "cilostazol",
+      "combinaciones (pramoxina clorhidrato y zinc acetato anhidro)",
+      "desonida",
+      "macrogol",
+      "multivitaminas y calcio",
+      "oximetazolina",
+      "piritinol",
+      "retinol ( vit a)",
+      "tadalafil",
+      "valsartan y diureticos"
+     ]
+    }
+   },
+   "ANGLOPHARMA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "espironolactona",
+      "glibenclamida",
+      "hidroxizina",
+      "ketoconazol",
+      "losartan",
+      "otros antipsoriaticos para uso topico.",
+      "salicilico acido",
+      "teofilina"
+     ]
+    }
+   },
+   "ARBOFARMA": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "acido ascorbico (vit c)",
+      "acido orotico/oxipurina",
+      "alprostadil",
+      "complejo b",
+      "dexametasona",
+      "difenhidramina",
+      "etilefrina",
+      "paracetamol",
+      "protamina"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "aciclovir",
+      "antibioticos diferentes combinaciones",
+      "antibioticos en combinacion con otros f rmacos",
+      "ciprofloxacina",
+      "clindamicina",
+      "combinaciones de imidazol derivados",
+      "dexametasona y antiinfecciosos",
+      "diclofenac",
+      "diclofenac combinaciones",
+      "fenilefrina combinaciones",
+      "fluorometolona",
+      "fluoxetina",
+      "gentamicina",
+      "haloperidol",
+      "hidrocortisona y antiinfecciosos",
+      "isoconazol",
+      "lagrimas artificiales y otras preparaciones indiferentes",
+      "levomepromazina",
+      "meloxicam",
+      "metronidazol",
+      "mometasona",
+      "oximetazolina",
+      "prednicarbato",
+      "terbutalina combinaciones",
+      "tetrizolina combinaciones"
+     ]
+    }
+   },
+   "ASEPSIS PRODUCTS DE COLOMBIA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "clorhexidina",
+      "clorhexidina combinaciones",
+      "yodopovidona"
+     ]
+    }
+   },
+   "BIO ESTERIL": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "butilescopolamina",
+      "clindamicina",
+      "diclofenaco",
+      "furosemida",
+      "lincomicina"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "brimonidina",
+      "ketotifeno",
+      "lagrimas artificiales y otras preparaciones indiferentes",
+      "nafazolina",
+      "tetrizolina",
+      "timolol combinaciones"
+     ]
+    }
+   },
+   "BIOESERIL": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "tetrizolina"
+     ]
+    }
+   },
+   "BIOQUIMICO PHARMA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "clindamicina combinaciones"
+     ]
+    }
+   },
+   "BIOQUIMICO PHARMAS.A": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "betametasona",
+      "betametasona y antibioticos",
+      "bromhexina",
+      "ciprofloxacina",
+      "clotrimazol",
+      "combinaciones",
+      "guaifenesina",
+      "sildenafil"
+     ]
+    }
+   },
+   "BLISTECO": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "ambrisentan",
+      "amitriptilina y sicolepticos",
+      "amlodipino",
+      "celecoxib",
+      "desloratadina",
+      "diosmectita",
+      "hidromorfona",
+      "ibuprofen combinaciones",
+      "ketoconazol",
+      "levomepromazina",
+      "litio",
+      "losartan",
+      "losartan y amlodipino",
+      "mebeverina",
+      "meclozina",
+      "naproxeno",
+      "nitazoxanida",
+      "oxaprozin",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "primidona",
+      "riluzol",
+      "terbinafina",
+      "trimebutina",
+      "ursodeoxicolico acido",
+      "valganciclovir"
+     ]
+    }
+   },
+   "BSN MEDICAL": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acido salicilico combinaciones",
+      "capsaicina"
+     ]
+    }
+   },
+   "C.I FARMACAPSULAS": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "fenilefrina combinaciones",
+      "ibuprofen combinaciones",
+      "meloxicam",
+      "oxaprozin",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "preparaciones de otras combinaciones para el resfriado común",
+      "sitagliptina",
+      "tramadol"
+     ]
+    }
+   },
+   "C.I. FARMACAPSULAS": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetilsalicilico aacido combinaciones excluyendo sicolepticos",
+      "acetilsalicilico acido",
+      "acido alginico",
+      "acido ascorbico (vit c)",
+      "alizaprida",
+      "amantadina",
+      "ambroxol",
+      "butilescopolamina y analgesicos",
+      "carbocisteina",
+      "cetirizina",
+      "ciclobenzaprina clorhidrato + clonixinato de lisina",
+      "cloperastina",
+      "cloruro de sodio",
+      "codeina y paracetamol",
+      "colecalciferol",
+      "combinaciones",
+      "desloratadina",
+      "diacereina",
+      "diclofenaco",
+      "escitalopram",
+      "esomeprazol",
+      "eszopiclona",
+      "etoricoxib",
+      "ezetimibe",
+      "fenilefrina",
+      "fenilefrina combinaciones",
+      "fenoterol y otros farmacos para enfermedad obstructiva de la via aerea",
+      "ferroso glicina sulfato",
+      "fexofenadina",
+      "fluconazol",
+      "fluoxetina",
+      "glucosamina",
+      "hierro-multivitaminas y acido folico",
+      "ibuprofen combinaciones",
+      "ibuprofeno",
+      "irbesartan y amlodipino",
+      "levocetirizina",
+      "levodropropizina",
+      "levofloxacina",
+      "lidocaina",
+      "loratadina",
+      "losartan",
+      "losartan y diureticos",
+      "lovastatina",
+      "lurasidona",
+      "meloxicam",
+      "metoclopramida",
+      "montelukast",
+      "naproxen and esomeprazole",
+      "naproxeno",
+      "naproxeno. combinaciones",
+      "nifedipina",
+      "nimesulida",
+      "nitrofurantoina",
+      "olmesartan medoximil",
+      "orlistat",
+      "paracetamol",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "pinaverium",
+      "piridoxina (vit b6)",
+      "prednisolona",
+      "propranolol",
+      "pseudoefedrina combinaciones",
+      "rosuvastatina",
+      "salbutamol y otros farmacos para enfermedad obstructiva de la via aerea",
+      "sertralina",
+      "simvastatin y ezetimibe",
+      "sitagliptina",
+      "tadalafil",
+      "telmisartan y amlodipino",
+      "teofilina",
+      "terbinafina",
+      "tiamina (vit b1)",
+      "tocoferol (vit e)",
+      "tranexamico acido",
+      "trimebutina",
+      "valproico acido",
+      "vildagliptina",
+      "zinc sulfato"
+     ]
+    }
+   },
+   "CAMBRIDGE LAB": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "metoprolol"
+     ]
+    }
+   },
+   "CLARIPACK": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetilcisteina",
+      "ambrisentan",
+      "amlodipino y diuréticos",
+      "atorvastatin",
+      "azitromicina",
+      "bosentan",
+      "buclizina",
+      "candesartan",
+      "carglutamico acido",
+      "cetirizina",
+      "cinarizina",
+      "ciprofibrato",
+      "claritromicina",
+      "clindamicina",
+      "dapsona",
+      "desloratadina",
+      "dexametasona",
+      "dexibuprofeno",
+      "dexketoprofeno",
+      "diacereina",
+      "domperidona",
+      "escitalopram",
+      "esomeprazol",
+      "fosfomicina",
+      "glucosamina",
+      "hidrocortisona",
+      "hidrotalcita",
+      "indapamida",
+      "irbesartan y amlodipino",
+      "levocetirizina",
+      "lomitapida",
+      "midodrina",
+      "mosaprida",
+      "nitrofurantoina",
+      "orlistat",
+      "otilonio bromuro",
+      "pantoprazol",
+      "paracetamol",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "pinaverium",
+      "pirimetamina",
+      "propafenona",
+      "rifabutin",
+      "rifaximina",
+      "rosuvastatina",
+      "sertralina",
+      "sildenafil",
+      "simeticona. combinaciones",
+      "simvastatina",
+      "tetrabenazina",
+      "tranexamico acido",
+      "trientina"
+     ]
+    }
+   },
+   "COASPHARMA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetato de aluminio",
+      "acetilcisteina",
+      "acetilsalicilico acido",
+      "aciclovir",
+      "acido alginico",
+      "acido ascorbico (vit c)",
+      "acido pipemidico",
+      "albendazol",
+      "alginato de sodio+bicarbonato de sodio + carbonato de calcio",
+      "amlodipino",
+      "amoxicilina",
+      "ampicilina",
+      "antiacidos con bicarbonato de sodio",
+      "atorvastatin",
+      "azitromicina",
+      "beclometasona + clotrimazol",
+      "benzalconio",
+      "benzidamina",
+      "benzoato de bencilo",
+      "betametasona",
+      "betametasona y antibioticos",
+      "bisacodil",
+      "bromhexina",
+      "butilescopolamina y analgesicos",
+      "captopril",
+      "celecoxib",
+      "cetilpiridino cloruro + combinacion",
+      "cetirizina",
+      "cipermetrina",
+      "ciprofloxacina",
+      "claritromicina",
+      "clindamicina",
+      "clindamicina combinaciones",
+      "clobetasol",
+      "clopidogrel",
+      "cloruro de sodio",
+      "clotrimazol",
+      "colchicina",
+      "combinaciones",
+      "combinaciones de imidazol derivados",
+      "combinaciones de sales y antiflatulentos",
+      "combinaciones tiocolchicosido",
+      "desloratadina",
+      "desonida",
+      "dexametasona y antibioticos",
+      "dexametasona y antiinfecciosos",
+      "dexclorfeniramina",
+      "dexibuprofeno",
+      "diclofenac",
+      "diclofenaco",
+      "dicloxacilina",
+      "difenhidramina",
+      "dimenhidrinato",
+      "doxiciclina",
+      "electrolitos combinaciones",
+      "electrolitos con carbohidratos",
+      "electrolitos con carbohidratos rehidratacion oral",
+      "enalapril",
+      "eritromicina",
+      "etoricoxib",
+      "fenilefrina - combinaciones",
+      "fenilefrina combinaciones",
+      "ferroso sulfato",
+      "flubendazol",
+      "fluconazol",
+      "flunarizina",
+      "fluoxetina",
+      "furazolidona",
+      "furosemida",
+      "fusidico acido",
+      "gemfibrozil",
+      "gentamicina",
+      "glibenclamida",
+      "guaifenesina",
+      "hidroclorotiazida",
+      "hidrocortisona",
+      "hidrogeno peroxido",
+      "hidroquinona",
+      "hidroxizina",
+      "hiosamina",
+      "hipromelosa",
+      "ibuprofen combinaciones",
+      "ibuprofeno",
+      "isoniazida",
+      "isosorbide dinitrato",
+      "kaolin",
+      "ketoconazol",
+      "ketoprofeno",
+      "ketotifeno",
+      "levocarnitina",
+      "levocetirizina",
+      "lidocaina combinaciones",
+      "loratadina",
+      "losartan",
+      "lovastatina",
+      "magnesio hidroxido",
+      "mebendazol",
+      "meloxicam",
+      "metamizol sodio combinaciones excluyendo sicolepticos",
+      "metocarbamol",
+      "metocarbamol combinaciones excluyendo sicolepticos",
+      "metoclopramida",
+      "metronidazol",
+      "midodrina",
+      "minoxidil",
+      "mometasona",
+      "montelukast",
+      "naproxeno",
+      "nifuroxazida",
+      "nimesulida",
+      "nistatina",
+      "nistatina combinaciones",
+      "nitazoxanida",
+      "norfloxacina",
+      "orlistat",
+      "oxantel",
+      "oxido de zinc. calamina",
+      "paracetamol",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "paracetamol. combinaciones con psicolecticos",
+      "piperazina",
+      "piracetam",
+      "pirantel",
+      "piroxicam",
+      "preparaciones de otras combinaciones para el resfriado común",
+      "propranolol",
+      "rosuvastatina",
+      "sal comun combinaciones",
+      "salbutamol",
+      "secnidazol",
+      "secnidazol. combinaciones",
+      "sertralina",
+      "sildenafil",
+      "silimarina",
+      "subsalicilato de bismuto",
+      "sulfadiazina",
+      "sulfadiazina de plata",
+      "sulfametoxazol y trimetoprim",
+      "sultamicilina",
+      "tadalafil",
+      "terbinafina",
+      "tinidazol",
+      "tiocolchicosida",
+      "tos supresores y expectorantes",
+      "tramadol",
+      "tramadol combinaciones",
+      "trimebutina",
+      "valsartan",
+      "varias combinaciones",
+      "yodopovidona",
+      "zopiclona",
+      "äcido salicilico. ácido benzoico. resorcinol"
+     ]
+    }
+   },
+   "COLOMPACK": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetilcisteina",
+      "aciclovir",
+      "acido ascorbico (vit c)",
+      "acido fusidico",
+      "adapalene",
+      "adapaleno. combinaciones",
+      "alendronico acido",
+      "ambrisentan",
+      "amitriptilina",
+      "amlodipino",
+      "antiacidos con bicarbonato de sodio",
+      "atorvastatin",
+      "atorvastatina y ezetimibe",
+      "azitromicina",
+      "baclofeno",
+      "bosentan",
+      "bromhexina",
+      "budesonida",
+      "butilescopolamina",
+      "butilescopolamina y analgesicos",
+      "cannabidiol",
+      "capsaicina",
+      "cetilpiridino cloruro + combinacion",
+      "cetirizina",
+      "cimicifugae rhizoma",
+      "claritromicina",
+      "clindamicina",
+      "clindamicina combinaciones",
+      "clobetasol",
+      "clopidogrel",
+      "clortalidona",
+      "clotrimazol",
+      "combinaciones",
+      "combinaciones de imidazol derivados",
+      "combinaciones de sales y antiflatulentos",
+      "darunavir",
+      "desloratadina",
+      "desonida",
+      "dexametasona",
+      "dexametasona y antibioticos",
+      "dexibuprofeno",
+      "dextrometorfano",
+      "diclofenaco",
+      "diosmectita",
+      "domperidona",
+      "doxiciclina",
+      "escitalopram",
+      "fenol",
+      "fexofenadina",
+      "fluconazol",
+      "fludrocortisona",
+      "flunarizina",
+      "guaifenesina",
+      "hidroclorotiazida",
+      "hidrocortisona",
+      "ibandronico acido",
+      "ibuprofen combinaciones",
+      "ibuprofeno",
+      "irbesartan",
+      "irbesartan y diureticos",
+      "itraconazol",
+      "levetiracetam",
+      "levocetirizina",
+      "levofloxacina",
+      "loratadina",
+      "losartan y amlodipino",
+      "magnesio hidroxido",
+      "meloxicam",
+      "meloxicam y combinaciones",
+      "metilprednisolona aceponato",
+      "metocarbamol combinaciones excluyendo sicolepticos",
+      "metoprolol",
+      "metronidazol",
+      "metronidazol. combinaciones",
+      "miltefosina",
+      "minoxidil",
+      "mirtazapina",
+      "mometasona",
+      "mosaprida",
+      "mosaprida combinaciones",
+      "naproxeno",
+      "nebivolol",
+      "nimodipina",
+      "nistatina",
+      "nistatina combinaciones",
+      "nitazoxanida",
+      "nitisinona",
+      "nitrofural",
+      "norfloxacina",
+      "oxibutinina",
+      "paracetamol",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "paracetamol. combinaciones con psicolecticos",
+      "penciclovir",
+      "pinaverium",
+      "pirimetamina combinaciones",
+      "primaquina",
+      "quimopapaina",
+      "rifamicina",
+      "rifaximina",
+      "ritonavir",
+      "rosuvastatina",
+      "rosuvastatina y ezetimiba",
+      "secnidazol",
+      "secnidazol. combinaciones",
+      "sertralina",
+      "sodio hipoclorito",
+      "sulfametoxazol y trimetoprim",
+      "tadalafil",
+      "tapentadol",
+      "telmisartan",
+      "terbinafina",
+      "tinidazol",
+      "tioctico acido",
+      "tizanidina",
+      "tos supresores y expectorantes",
+      "tramadol",
+      "trientina",
+      "trimebutina",
+      "valsartan",
+      "valsartan y diureticos",
+      "valsartán y amlodipino",
+      "zinc sulfato",
+      "zopiclona",
+      "ácido hipocloroso"
+     ]
+    }
+   },
+   "COOPERATIVA NACIONAL DE DROGUISTAS DETALLISTAS-COPIDROGAS": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "etanol"
+     ]
+    }
+   },
+   "CORPAUL": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "ciprofloxacina"
+     ]
+    }
+   },
+   "ELECTROQUIMICA WEST": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "clorhexidina",
+      "clorhexidina combinaciones"
+     ]
+    }
+   },
+   "EUROFARMA COLOMBIA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetato de aluminio",
+      "acetilcisteina",
+      "aciclovir",
+      "azitromicina",
+      "betametasona y antibioticos",
+      "bromhexina",
+      "ciclobenzaprina",
+      "clobetasol",
+      "codeina y paracetamol",
+      "combinaciones",
+      "combinaciones de sales y antiflatulentos",
+      "delafloxacina",
+      "desloratadina",
+      "domperidona",
+      "espironolactona",
+      "etoricoxib",
+      "fenobarbital",
+      "hidrotalcita",
+      "levodropropizina",
+      "metadona",
+      "metamizol sodio combinaciones excluyendo sicolepticos",
+      "metilfenidato",
+      "minoxidil",
+      "mometasona",
+      "oximetazolina",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "piroxicam",
+      "sildenafil",
+      "sodio cloruro",
+      "subsalicilato de bismuto",
+      "sulfadiazina de plata"
+     ]
+    }
+   },
+   "FABRIFARMA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acido alginico",
+      "albendazol",
+      "betametasona",
+      "betametasona y antibioticos",
+      "bromhexina",
+      "buclizina",
+      "calcio carbonato",
+      "carbon medicinal combinaciones",
+      "clotrimazol",
+      "combinaciones",
+      "combinaciones de sales y antiflatulentos",
+      "diclofenac",
+      "diclofenaco",
+      "etamsilato",
+      "fenol",
+      "glucosa",
+      "guaifenesina",
+      "guaifenesina. combinaciones",
+      "hidrogeno peroxido",
+      "mesalazina",
+      "metoclopramida",
+      "nitazoxanida",
+      "otilonio bromuro",
+      "paracetamol",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "preparaciones de otras combinaciones para el resfriado común",
+      "salbutamol y otros farmacos para enfermedad obstructiva de la via aerea",
+      "siliconas",
+      "sucralfate",
+      "sulfadiazina de plata",
+      "varios"
+     ]
+    }
+   },
+   "FAREVA VILLA RICA": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "amikacina",
+      "baclofeno",
+      "betametasona",
+      "desmopresina",
+      "dexametasona",
+      "diclofenaco",
+      "gentamicina",
+      "ketoprofeno",
+      "ketorolac",
+      "lincomicina",
+      "meloxicam",
+      "metoclopramida",
+      "tramadol"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "aciclovir",
+      "albendazol",
+      "amlodipino",
+      "azitromicina",
+      "betametasona",
+      "betametasona y antibioticos",
+      "bisoprolol",
+      "candesartan",
+      "celecoxib",
+      "cetirizina",
+      "ciprofibrato",
+      "claritromicina",
+      "clindamicina",
+      "clobetasol",
+      "clopidogrel",
+      "clotrimazol",
+      "complejo b",
+      "deflazacort",
+      "desloratadina",
+      "desmopresina",
+      "dexametasona",
+      "diacereina",
+      "diclofenac",
+      "diclofenaco",
+      "diltiazem",
+      "domperidona",
+      "eritromicina",
+      "etoricoxib",
+      "fluconazol",
+      "flunarizina",
+      "fluoxetina",
+      "furosemida",
+      "fusidico acido",
+      "glibenclamida",
+      "hidroclorotiazida",
+      "hidroxizina",
+      "ibuprofen combinaciones",
+      "isoconazol",
+      "ketoprofeno",
+      "lacosamida",
+      "levofloxacina",
+      "litio",
+      "metoprolol",
+      "metronidazol",
+      "minociclina",
+      "mometasona",
+      "moxifloxacina",
+      "naproxeno",
+      "nebivolol",
+      "nitazoxanida",
+      "orlistat",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "pentoxifilina",
+      "pirantel",
+      "piroxicam",
+      "prednisolona",
+      "secnidazol",
+      "sertralina",
+      "sildenafil",
+      "silimarina",
+      "simvastatina",
+      "sulfadiazina de plata",
+      "sulfametoxazol y trimetoprim",
+      "sumatriptan",
+      "telmisartan",
+      "terbinafina",
+      "tinidazol",
+      "tramadol",
+      "tramadol combinaciones",
+      "trimebutina",
+      "valaciclovir",
+      "valsartan",
+      "valsartan y diureticos",
+      "zolpidem",
+      "zopiclona"
+     ]
+    }
+   },
+   "FAREVA VILLARICA": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "dexketoprofeno"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "clotrimazol"
+     ]
+    }
+   },
+   "FARMACOL CHINOIN": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "ambroxol",
+      "atorvastatin",
+      "butilescopolamina",
+      "heparinoide combinaciones",
+      "hippocastani semen",
+      "senna glicosidos",
+      "sumatriptan"
+     ]
+    }
+   },
+   "FARMALOGICA": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "ampicilina",
+      "ampicilina e inhibidor enzimatico",
+      "aztreonam",
+      "bencilpenicilina benzatinica",
+      "benzilpenicilina",
+      "cefalotina",
+      "cefazolina",
+      "cefepima",
+      "cefradina",
+      "ceftriaxona",
+      "imipenem y cilastatina",
+      "meropenem",
+      "oxacilina",
+      "piperacilina e inhibidor enzimatico"
+     ]
+    }
+   },
+   "FARMATECH": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "alizaprida",
+      "aripiprazol",
+      "atazanavir+ritonavir",
+      "bisacodil",
+      "clobazam",
+      "dihidrocodeina",
+      "espironolactona",
+      "fexofenadina",
+      "haloperidol",
+      "imipramina",
+      "lamotrigina",
+      "lurasidona",
+      "mirtazapina",
+      "naproxeno. combinaciones",
+      "piridoxina (vit b6)",
+      "quetiapina",
+      "risperidona",
+      "rosuvastatina",
+      "tenofovir disoproxil y emtricitabina",
+      "valsartan",
+      "zinc sulfato",
+      "zopiclona"
+     ]
+    }
+   },
+   "FRESENIUS MEDICAL CARE ANDINA": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "carbohidratos",
+      "electrolitos combinaciones",
+      "electrolitos con carbohidratos",
+      "glucosa",
+      "sodio cloruro"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "solucion hipertonicapara dialisis peritoneal",
+      "solucion isotonica para dialisis peritoneal"
+     ]
+    }
+   },
+   "GASES INDUSTRIALES DE COLOMBIA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "nitroso oxido"
+     ]
+    }
+   },
+   "GENFAR DESARROLLO Y MANUFACTURA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetato de aluminio",
+      "acetilsalicilico acido",
+      "alprazolam",
+      "amitriptilina",
+      "atorvastatin",
+      "betahistina",
+      "bromazepam",
+      "carvedilol",
+      "cetirizina",
+      "claritromicina",
+      "clindamicina",
+      "clonidina",
+      "clozapina",
+      "codeina combinaciones excl. sicolepticos",
+      "codeina y paracetamol",
+      "colecalciferol",
+      "colestyramina",
+      "combinaciones",
+      "combinaciones de sales y antiflatulentos",
+      "desloratadina",
+      "difenhidramina",
+      "diosmectita",
+      "diosmin combinaciones",
+      "domperidona",
+      "doxiciclina",
+      "empagliflozina",
+      "escitalopram",
+      "esomeprazol",
+      "espironolactona",
+      "ezetimibe",
+      "fluvoxamina",
+      "hidroxicloroquina",
+      "hidroxido de aluminio",
+      "ibuprofeno",
+      "inhibidores directos del factor xa",
+      "ivermectina",
+      "ketotifeno",
+      "levetiracetam",
+      "levodopa e inhibidor de decarboxilasa",
+      "loperamida",
+      "loratadina",
+      "lorazepam",
+      "losartan",
+      "losartan y diureticos",
+      "meloxicam",
+      "memantina",
+      "minoxidil",
+      "montelukast",
+      "paracetamol",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "paracetamol. combinaciones con psicolecticos",
+      "paroxetina",
+      "pirantel",
+      "pravastatina",
+      "pregabalina",
+      "quetiapina",
+      "risperidona",
+      "rivaroxaban",
+      "rosuvastatina",
+      "simvastatin y ezetimibe",
+      "sitagliptina",
+      "sucralfate",
+      "sulfasalazina",
+      "tadalafil",
+      "terazosina",
+      "tramadol",
+      "trazodona",
+      "trimebutina"
+     ]
+    }
+   },
+   "GENMED": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "aciclovir",
+      "betametasona",
+      "bromhexina",
+      "carvedilol",
+      "cetirizina",
+      "clorfenamina",
+      "clotrimazol",
+      "dexametasona y antibioticos",
+      "diclofenac",
+      "fexofenadina",
+      "hidrocortisona",
+      "ibuprofeno",
+      "levocetirizina",
+      "loratadina",
+      "losartan",
+      "meloxicam",
+      "metildopa (levorotatoria)",
+      "naproxeno",
+      "nistatina combinaciones",
+      "paracetamol",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "piroxicam",
+      "sulfadiazina de plata",
+      "terbinafina",
+      "tramadol",
+      "valproico acido"
+     ]
+    }
+   },
+   "GONHER FARMACEUTICA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetilcisteina",
+      "aciclovir",
+      "amoxicilina",
+      "betametasona",
+      "butilescopolamina",
+      "calcio (diferentes sales en combinacion)",
+      "cefalexina",
+      "clotrimazol",
+      "combinaciones de sales y antiflatulentos",
+      "desloratadina",
+      "dicloxacilina",
+      "glucosamina",
+      "hidrocortisona",
+      "ibuprofeno",
+      "ketoconazol",
+      "loratadina",
+      "metoclopramida",
+      "metronidazol",
+      "norfloxacina",
+      "olmersartan medoxomil y diureticos",
+      "piroxicam",
+      "zinc preparaciones"
+     ]
+    }
+   },
+   "GONHER FARMACÉUTICA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetilcisteina",
+      "acido ascorbico (vit c)",
+      "cefradina"
+     ]
+    }
+   },
+   "INSTITUTO NACIONAL DE SALUD": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "suero antiofídico"
+     ]
+    }
+   },
+   "JGB": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "etanol"
+     ]
+    }
+   },
+   "LABORATORIO ADS PHARMA": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "cianocobalamina combinaciones"
+     ]
+    }
+   },
+   "LABORATORIO FRANCO COLOMBIANO": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "estradiol",
+      "noretisterona y estrogeno",
+      "testosterona"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "aciclovir",
+      "albendazol",
+      "amitriptilina",
+      "amlodipino",
+      "atorvastatin",
+      "azitromicina",
+      "betametasona",
+      "bismuto subcitrato",
+      "cafeina",
+      "candesartan",
+      "cetirizina",
+      "ciprofloxacina",
+      "ciproterone y estrogeno",
+      "claritromicina",
+      "clindamicina",
+      "clindamicina combinaciones",
+      "clomifeno",
+      "clormadinona y etinilestradiol",
+      "clortalidona",
+      "clortalidona y agentes ahorradores de potasio",
+      "clotrimazol",
+      "codeina combinaciones excl. sicolepticos",
+      "deflazacort",
+      "desloratadina",
+      "dienogest",
+      "dienogest y estradiol",
+      "dienogest y etinilestradiol",
+      "dihidrocodeina",
+      "doxilamina. combinaciones",
+      "drospirenona y estrogeno",
+      "drospirenone",
+      "esomeprazol",
+      "estriol",
+      "etoricoxib",
+      "famotidina",
+      "fenilefrina",
+      "fenilefrina combinaciones",
+      "fexofenadina",
+      "finasteride",
+      "fluconazol",
+      "fluoxetina",
+      "furosemida",
+      "hidroclorotiazida y agentes ahorradores de potasio",
+      "hidrotalcita",
+      "ibuprofeno",
+      "levocetirizina",
+      "levonorgestrel",
+      "levonorgestrel y etinilestradiol",
+      "lisinopril",
+      "loratadina",
+      "losartan",
+      "losartan y diureticos",
+      "medroxiprogesterona",
+      "meloxicam",
+      "montelukast",
+      "montelukast. combinaciones",
+      "mosaprida",
+      "naproxeno",
+      "naproxeno sódico e hidrocodona bitartrato",
+      "nitazoxanida",
+      "norfloxacina",
+      "orlistat",
+      "otros antipsoriaticos para uso topico.",
+      "paracetamol",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "paracetamol. combinaciones con psicolecticos",
+      "paroxetina",
+      "rifaximina",
+      "rosuvastatina",
+      "rosuvastatina y ezetimiba",
+      "secnidazol",
+      "sertaconazol",
+      "sertralina",
+      "sevelamer",
+      "sildenafil",
+      "tadalafil",
+      "terbinafina",
+      "terconazol - dexametasona",
+      "tizanidina",
+      "trazodona",
+      "valsartan y diureticos",
+      "varios"
+     ]
+    }
+   },
+   "LABORATORIO FRANCO COLOMBIANO LAFRANCOL": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "atomoxetina",
+      "betametasona",
+      "betametasona y antibioticos",
+      "bismuto subcitrato",
+      "cetirizina",
+      "clobetasol",
+      "clopidogrel",
+      "entecavir",
+      "esomeprazol",
+      "fexofenadina",
+      "hidrocortisona",
+      "ibuprofeno",
+      "levocetirizina",
+      "metoclopramida",
+      "montelukast",
+      "nimodipina",
+      "procianidinas",
+      "sildenafil",
+      "sumatriptan. combinaciones",
+      "tibolona"
+     ]
+    }
+   },
+   "LABORATORIO INTERNACIONAL DE COLOMBIA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "dimenhidrinato",
+      "espiramicina",
+      "furazolidona",
+      "mesalazina",
+      "minoxidil",
+      "naproxeno",
+      "nitazoxanida",
+      "sildenafil"
+     ]
+    }
+   },
+   "LABORATORIO INTERNACIONALDE COLOMBIA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "atorvastatin",
+      "meloxicam"
+     ]
+    }
+   },
+   "LABORATORIO OTICOFF": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "azitromicina",
+      "hialuronico acido",
+      "hidroxipropilmetilcelulosa",
+      "ketorolaco",
+      "olopatadina",
+      "timolol"
+     ]
+    }
+   },
+   "LABORATORIO PHARMETIQUE": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "ambroxol",
+      "bromhexina",
+      "clobetasol",
+      "clorhexidina",
+      "dihidrocodeina",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "vitaminas a y d en combinacion"
+     ]
+    }
+   },
+   "LABORATORIO PROFESIONAL FARMACEUTICO": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "aciclovir",
+      "albendazol",
+      "ambroxol",
+      "amitriptilina",
+      "atorvastatin",
+      "azitromicina",
+      "betahistina",
+      "betametasona",
+      "betametasona y antibioticos",
+      "butilescopolamina",
+      "butilescopolamina y analgesicos",
+      "calcio carbonato",
+      "carbamazepina",
+      "carbonato decalcio y colecalciferol",
+      "cetirizina",
+      "clobetasol",
+      "clonazepam",
+      "clopidogrel",
+      "clotrimazol",
+      "colchicina",
+      "complejo b",
+      "escitalopram",
+      "esomeprazol",
+      "espironolactona",
+      "ferroso fumarato",
+      "ferroso sulfato",
+      "fexofenadina",
+      "fluconazol",
+      "fluoxetina",
+      "folico acido",
+      "furosemida",
+      "fusidico acido",
+      "gemfibrozil",
+      "glibenclamida",
+      "hidroclorotiazida",
+      "ibuprofen combinaciones",
+      "ibuprofeno",
+      "imipramina",
+      "isosorbide dinitrato",
+      "levetiracetam",
+      "levofloxacina",
+      "loperamida",
+      "loratadina",
+      "losartan",
+      "lovastatina",
+      "meloxicam",
+      "memantina",
+      "metoclopramida",
+      "metoprolol",
+      "metronidazol",
+      "minoxidil",
+      "mometasona",
+      "norfloxacina",
+      "paracetamol",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "prednisolona",
+      "ranitidina",
+      "rosuvastatina",
+      "salbutamol",
+      "tadalafil",
+      "tiamina (vit b1)",
+      "tramadol",
+      "trimebutina",
+      "yodopovidona",
+      "zinc sulfato",
+      "zopiclona"
+     ]
+    }
+   },
+   "LABORATORIO PROFESIONAL FARMACÉUTICO": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "aciclovir",
+      "clotrimazol",
+      "diclofenaco",
+      "fluoxetina",
+      "ketoconazol",
+      "lorazepam",
+      "nitrofurantoina"
+     ]
+    }
+   },
+   "LABORATORIO QUIBI": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "benzidamina"
+     ]
+    }
+   },
+   "LABORATORIO SAN JORGE": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "aminobenzoico acido",
+      "zinc preparaciones"
+     ]
+    }
+   },
+   "LABORATORIOS AMÉRICA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "combinaciones de sales y antiflatulentos"
+     ]
+    }
+   },
+   "LABORATORIOS BAXTER": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "aminoacidos",
+      "carbohidratos",
+      "electrolitos combinaciones",
+      "electrolitos con carbohidratos",
+      "glicina",
+      "metronidazol",
+      "sodio cloruro"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "electrolitos combinaciones",
+      "glicina",
+      "solucion isotonica para dialisis peritoneal",
+      "soluciones isotonicas"
+     ]
+    }
+   },
+   "LABORATORIOS BUSSIE": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "alendronico acido",
+      "aminoácidos esenciales",
+      "amitriptilina",
+      "aripiprazol",
+      "benzocaina",
+      "bisacodil",
+      "butilescopolamina",
+      "captopril",
+      "celecoxib",
+      "cetirizina",
+      "ciclopirox",
+      "colchicina",
+      "febuxostat",
+      "fluconazol",
+      "flunarizina",
+      "fluoxetina",
+      "glicerol",
+      "hidroquinona",
+      "ivermectina",
+      "ketotifeno",
+      "losartan",
+      "losartan y diureticos",
+      "memantina",
+      "metoclopramida",
+      "montelukast",
+      "mosaprida combinaciones",
+      "nitazoxanida",
+      "permetrina",
+      "podofilotoxina",
+      "rosuvastatina",
+      "secnidazol. combinaciones",
+      "sildenafil",
+      "sulfasalazina",
+      "trazodona",
+      "zopiclona"
+     ]
+    }
+   },
+   "LABORATORIOS BUSSIÉ": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "butilescopolamina",
+      "carbamazepina",
+      "ciclopirox",
+      "glicerol",
+      "hidroquinona",
+      "ibuprofen combinaciones",
+      "losartan y diureticos",
+      "metocarbamol",
+      "montelukast",
+      "mosaprida",
+      "permetrina",
+      "sildenafil",
+      "tadalafil"
+     ]
+    }
+   },
+   "LABORATORIOS CHALVER DE COLOMBIA": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "ketorolac",
+      "tiamina (vit b1)"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "beclometasona",
+      "betametasona y antibioticos",
+      "budesonida",
+      "butilescopolamina y analgesicos",
+      "cetirizina",
+      "cipermetrina",
+      "clindamicina",
+      "clindamicina. combinaciones",
+      "clobetasol",
+      "clobetasona",
+      "clotrimazol",
+      "colecalciferol",
+      "desloratadina",
+      "dexametasona y antibioticos",
+      "estriol",
+      "estrogenos conjugados",
+      "fenilefrina combinaciones",
+      "folico acido combinaciones",
+      "formoterol y budenosina",
+      "hierro polimaltosado",
+      "ibuprofen combinaciones",
+      "ibuprofeno",
+      "ipatropio bromuro",
+      "isoflavonas",
+      "lactulosa",
+      "mebendazol",
+      "multivitaminas mas hierro",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "pinaverium",
+      "prednisolona",
+      "salbutamol",
+      "tibolona"
+     ]
+    }
+   },
+   "LABORATORIOS COASPHARMA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetato de aluminio",
+      "aciclovir",
+      "acido ascorbico (vit c)",
+      "albendazol",
+      "amlodipino",
+      "amoxicilina",
+      "cefalexina",
+      "ciprofloxacina",
+      "clindamicina",
+      "clindamicina combinaciones",
+      "clobetasol",
+      "clotrimazol",
+      "combinaciones",
+      "desloratadina",
+      "desonida",
+      "dexametasona y antibioticos",
+      "dexametasona y antiinfecciosos",
+      "enalapril",
+      "fluconazol",
+      "hidroxizina",
+      "ibuprofeno",
+      "ketoconazol",
+      "metocarbamol",
+      "metronidazol",
+      "minoxidil",
+      "mometasona",
+      "nistatina combinaciones",
+      "nitazoxanida",
+      "norfloxacina",
+      "orlistat",
+      "pamoato de pirantel/pamoato de oxantel",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "potasio fosfato incl combinaciones con otras sales de potasio",
+      "prednisolona",
+      "secnidazol",
+      "sulfadiazina de plata",
+      "tetrizolina",
+      "tinidazol",
+      "tiocolchicosida"
+     ]
+    }
+   },
+   "LABORATORIOS COASPHARMA SOCIEDAD COASPHARMA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "aciclovir",
+      "betametasona y antibioticos"
+     ]
+    }
+   },
+   "LABORATORIOS COASPHARMA-SOCIEDAD COASPHARMA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "aciclovir",
+      "betametasona y antibioticos",
+      "clotrimazol",
+      "dexametasona y antibioticos",
+      "piroxicam"
+     ]
+    }
+   },
+   "LABORATORIOS COSPHARMA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "paracetamol"
+     ]
+    }
+   },
+   "LABORATORIOS DEMAC": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "aciclovir",
+      "albendazol",
+      "ambrisentan",
+      "antiacidos con bicarbonato de sodio",
+      "atazanavir",
+      "atazanavir+ritonavir",
+      "atorvastatin",
+      "azitromicina",
+      "baclofeno",
+      "betametasona y antibioticos",
+      "bifonazol",
+      "bosentan",
+      "bromhexina",
+      "butilescopolamina y analgesicos",
+      "carglutamico acido",
+      "ciprofloxacina",
+      "clindamicina",
+      "clobetasol",
+      "clotrimazol",
+      "combinaciones",
+      "combinaciones de imidazol derivados",
+      "darunavir",
+      "darunavir y ritonavir",
+      "desloratadina",
+      "diacereina",
+      "diclofenaco",
+      "diosmectita",
+      "dolutegravir",
+      "efavirenz. tenofovir disoproxil y emtricitabina",
+      "eltrombopag",
+      "fexofenadina",
+      "fluconazol",
+      "fluvoxamina",
+      "fusidico acido",
+      "ibuprofen combinaciones",
+      "ibuprofeno",
+      "isoconazol",
+      "ketoconazol",
+      "lacosamida",
+      "lomitapida",
+      "meloxicam",
+      "metformina y sitagliptina",
+      "naproxeno",
+      "nitazoxanida",
+      "norfloxacino",
+      "omeprazol",
+      "orlistat",
+      "oxido de zinc. calamina",
+      "paracetamol",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "piroxicam",
+      "pramocaina",
+      "preparaciones de otras combinaciones para el resfriado común",
+      "riociguat",
+      "ritonavir",
+      "secnidazol",
+      "sildenafil",
+      "sitagliptina",
+      "sulfametoxazol y trimetoprim",
+      "tenofovir disoproxil y emtricitabina",
+      "terbinafina",
+      "ticagrelor",
+      "tramadol",
+      "trimebutina",
+      "ursodeoxicolico acido"
+     ]
+    }
+   },
+   "LABORATORIOS ECAR": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "acido ascorbico (vit c)",
+      "cianocobalamina",
+      "complejo b",
+      "epinefrina",
+      "folico acido",
+      "hierro oxido sacaratado",
+      "metamizol sodio",
+      "nitroprusiato",
+      "tiamina (vit b1)",
+      "tramadol"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetilcisteina",
+      "acido ascorbico (vit c)",
+      "amlodipino",
+      "atorvastatin",
+      "cetirizina",
+      "clonidina",
+      "clorfenamina",
+      "combinaciones (pramoxina clorhidrato y zinc acetato anhidro)",
+      "complejo b",
+      "desloratadina",
+      "diclofenaco",
+      "difenhidramina",
+      "dimenhidrinato",
+      "ferroso sulfato",
+      "fexofenadina",
+      "flucitosina",
+      "glucosa",
+      "hidroquinona",
+      "irbesartan",
+      "ketoconazol",
+      "ketotifeno",
+      "loperamida",
+      "losartan",
+      "losartan y diureticos",
+      "macrogol",
+      "mesalazina",
+      "metamizol sodio",
+      "metronidazol",
+      "minoxidil",
+      "paroxetina",
+      "piridoxina (vit b6)",
+      "pregabalina",
+      "rifaximina",
+      "rosuvastatina",
+      "salbutamol",
+      "sertralina",
+      "sodio picosulfato",
+      "sulbutiamina",
+      "sulfametoxazol y trimetoprim",
+      "tadalafil",
+      "tiamina (vit b1)",
+      "tinidazol",
+      "tramadol",
+      "valaciclovir",
+      "yodopovidona"
+     ]
+    }
+   },
+   "LABORATORIOS FARMACEUTICOS & NUTRICIONALES": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "carbon medicinal",
+      "neomicina"
+     ]
+    }
+   },
+   "LABORATORIOS GERCO": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acido ascorbico (vit c)",
+      "caolín. combinaciones",
+      "cipermetrina",
+      "glicerina carbonatada",
+      "ivermectina",
+      "preparados de óxico de zinc sólo o en combinación",
+      "sodio cloruro",
+      "varios"
+     ]
+    }
+   },
+   "LABORATORIOS HERIGAR": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "mentol. alcanfor. salicilato de metilo"
+     ]
+    }
+   },
+   "LABORATORIOS INCOBRA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acido orotico/oxipurina",
+      "acido salicilico. acido benzoico",
+      "antibioticos en combinacion con otros f rmacos",
+      "betametasona y antibioticos",
+      "ciprofloxacino",
+      "citicolina",
+      "clotrimazol",
+      "combinaciones",
+      "deflazacort",
+      "dexametasona y antiinfecciosos",
+      "escitalopram",
+      "fenilefrina combinaciones",
+      "fluvoxamina",
+      "guaifenesina",
+      "guaifenesina. combinaciones",
+      "hidroquinona",
+      "ibuprofeno",
+      "lagrimas artificiales y otras preparaciones indiferentes",
+      "magnesio hidroxido",
+      "metadoxina",
+      "metocarbamol combinaciones excluyendo sicolepticos",
+      "mometasona",
+      "mometasone",
+      "moxifloxacino",
+      "nafazolina",
+      "nafazolina combinaciones",
+      "naproxeno",
+      "olopatadina",
+      "opio derivados y expectorantes",
+      "oximetazolina",
+      "papaverina combinaciones",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "piracetam",
+      "preparaciones de otras combinaciones para el resfriado común",
+      "siliconas",
+      "silimarina",
+      "sucralfate",
+      "sulbutiamina",
+      "timolol"
+     ]
+    }
+   },
+   "LABORATORIOS INTERNACIONAL DE COLOMBIA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "nistatina",
+      "prazosin"
+     ]
+    }
+   },
+   "LABORATORIOS LA SANTE": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "alendronico acido",
+      "amlodipino",
+      "atorvastatin",
+      "azitromicina",
+      "betahistina",
+      "carvedilol",
+      "cetilpiridinio",
+      "ciprofibrato",
+      "claritromicina",
+      "clindamicina",
+      "desloratadina",
+      "diclofenaco",
+      "escitalopram",
+      "esomeprazol",
+      "fluconazol",
+      "levocetirizina",
+      "losartan",
+      "metronidazol",
+      "montelukast",
+      "olanzapina",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "sildenafil",
+      "tadalafil",
+      "terbinafina",
+      "tiocolchicosida",
+      "valsartan"
+     ]
+    }
+   },
+   "LABORATORIOS LA SANTÉ": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "aciclovir",
+      "acido ascorbico (vit c)",
+      "amiodarona",
+      "amitriptilina",
+      "amlodipino",
+      "atorvastatin",
+      "azitromicina",
+      "carvedilol",
+      "celecoxib",
+      "cetirizina",
+      "claritromicina",
+      "clopidogrel",
+      "clotrimazol",
+      "desloratadina",
+      "doxiciclina",
+      "esomeprazol",
+      "fexofenadina",
+      "flavoxato",
+      "fluconazol",
+      "gemfibrozil",
+      "hidroclorotiazida",
+      "hidroxizina",
+      "irbesartan",
+      "ketorolaco",
+      "levofloxacina",
+      "loratadina",
+      "losartan",
+      "meloxicam",
+      "meloxicam y combinaciones",
+      "metformina",
+      "metocarbamol",
+      "metoclopramida",
+      "metronidazol",
+      "montelukast",
+      "naproxeno",
+      "nitazoxanida",
+      "pantoprazol",
+      "rifaximina",
+      "rosuvastatina",
+      "secnidazol",
+      "sertralina",
+      "sildenafil",
+      "simvastatina",
+      "trimebutina",
+      "valsartan",
+      "verapamil",
+      "zopiclona"
+     ]
+    }
+   },
+   "LABORATORIOS LASANTE": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "escitalopram",
+      "levosulpirida",
+      "meloxicam"
+     ]
+    }
+   },
+   "LABORATORIOS LEGRAND": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "atazanavir+ritonavir",
+      "avanafil",
+      "azitromicina",
+      "betametasona y antibioticos",
+      "ciclopirox",
+      "combinaciones",
+      "darunavir",
+      "darunavir y cobicistat",
+      "deferasirox",
+      "deflazacort",
+      "desonida",
+      "diclofenaco",
+      "dihidrocodeina",
+      "doxofilina",
+      "droxidopa",
+      "efavirenz",
+      "entecavir",
+      "gabapentin",
+      "guaifenesina",
+      "hidroquinona",
+      "hierro oxido sacaratado",
+      "hydrocodona y ibuprofeno",
+      "ibuprofen combinaciones",
+      "lamivudina",
+      "levocetirizina",
+      "levodropropizina",
+      "levofloxacina",
+      "mebeverina",
+      "meloxicam",
+      "metadoxina",
+      "mosaprida",
+      "oxicodona",
+      "pilocarpina",
+      "prednisolona",
+      "pregabalina",
+      "preparados de óxico de zinc sólo o en combinación",
+      "rasagilina",
+      "rivaroxaban",
+      "rosuvastatina",
+      "rosuvastatina y ezetimiba",
+      "safinamida",
+      "silodosina",
+      "sulfadiazina de plata",
+      "telmisartan",
+      "tetrinoina combinaciones",
+      "tiocolchicosida",
+      "ulobetasol",
+      "valganciclovir",
+      "valsartan",
+      "valsartan y diureticos",
+      "valsartan. amlodipina e hidroclorotiazida.",
+      "valsartán y amlodipino"
+     ]
+    }
+   },
+   "LABORATORIOS LEGRANDS.A": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "fenoverina",
+      "valsartan. amlodipina e hidroclorotiazida."
+     ]
+    }
+   },
+   "LABORATORIOS MEDIFARMA": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "carbohidratos",
+      "ciprofloxacina",
+      "electrolitos",
+      "electrolitos con carbohidratos",
+      "fentanyl",
+      "fluconazol",
+      "glucosa",
+      "ibuprofeno",
+      "levofloxacina",
+      "lidocaina",
+      "linezolid",
+      "manitol",
+      "metoclopramida",
+      "metronidazol",
+      "midazolam",
+      "ondansetron",
+      "paracetamol",
+      "potasio cloruro",
+      "potasio fosfato incl combinaciones con otras sales de potasio",
+      "sodio cloruro"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "electrolitos con carbohidratos",
+      "glicina",
+      "sodio fosfato"
+     ]
+    }
+   },
+   "LABORATORIOS MEREY": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "glicerina carbonatada"
+     ]
+    }
+   },
+   "LABORATORIOS NEO": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "benzocaina",
+      "clorfenamina",
+      "undecilenico acido"
+     ]
+    }
+   },
+   "LABORATORIOS OSA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "aceite de castor",
+      "etanol",
+      "hidrogeno peroxido",
+      "petrolato",
+      "preparados de óxico de zinc sólo o en combinación",
+      "sodio bicarbonato",
+      "varios"
+     ]
+    }
+   },
+   "LABORATORIOS OTICOFF": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "cromoglicato acido",
+      "ketotifeno",
+      "lagrimas artificiales y otras preparaciones indiferentes",
+      "nafazolina",
+      "olopatadina",
+      "oximetazolina"
+     ]
+    }
+   },
+   "LABORATORIOS RAVEN COLOMBIA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "butilescopolamina",
+      "colchicina",
+      "desloratadina",
+      "losartan",
+      "losartan y diureticos",
+      "metamizol sodio",
+      "nifedipina",
+      "nimodipina",
+      "prazosin",
+      "rosuvastatina",
+      "trazodona",
+      "trimebutina",
+      "zopiclona"
+     ]
+    }
+   },
+   "LABORATORIOS REMO": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetato de aluminio",
+      "benzidamina",
+      "dextrometorfano",
+      "ivermectina",
+      "minoxidil",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "pirantel"
+     ]
+    }
+   },
+   "LABORATORIOS RETY DE COLOMBIA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "clobetasol",
+      "diclofenac",
+      "diclofenaco",
+      "minoxidil",
+      "mometasona",
+      "mupirocina",
+      "salicilato de metilo combinaciones",
+      "sodio cloruro",
+      "terbinafina"
+     ]
+    }
+   },
+   "LABORATORIOS RICH MONDS": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "metamizol sodio combinaciones excluyendo sicolepticos"
+     ]
+    }
+   },
+   "LABORATORIOS RICHMOND COLOMBIA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetilsalicilico acido",
+      "desloratadina",
+      "paracetamol combinaciones excluyendo sicolepticos"
+     ]
+    }
+   },
+   "LABORATORIOS RYAN DE COLOMBIA": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "acido ascorbico (vit c)",
+      "amiodarona",
+      "atropina",
+      "betametasona",
+      "butilescopolamina",
+      "butilescopolamina y analgesicos",
+      "cafeina",
+      "calcio (diferentes sales en combinacion)",
+      "ciprofloxacina",
+      "cisatracurio",
+      "citicolina",
+      "clindamicina",
+      "dexametasona",
+      "diclofenaco",
+      "difenhidramina",
+      "dobutamina",
+      "dopamina",
+      "epinefrina",
+      "etilefrina",
+      "fenobarbital",
+      "fentanyl",
+      "furosemida",
+      "gentamicina",
+      "gliceril trinitrato",
+      "haloperidol",
+      "ketamina",
+      "labetalol",
+      "magnesio sulfato",
+      "meloxicam",
+      "metamizol sodio",
+      "metamizol sodio combinaciones excluyendo sicolepticos",
+      "metoclopramida",
+      "milrinona",
+      "naloxona",
+      "norepinefrina",
+      "potasio cloruro",
+      "procaina",
+      "sodio bicarbonato",
+      "sodio cloruro",
+      "sulfametoxazol y trimetoprim",
+      "triamcinolona"
+     ]
+    }
+   },
+   "LABORATORIOS SIEGFRIED": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "atorvastatin",
+      "cabergolina",
+      "calcio (diferentes sales en combinacion)",
+      "calcio carbonato",
+      "citicolina",
+      "clobetasol",
+      "clonazepam",
+      "clorfenamina combinaciones",
+      "colecalciferol",
+      "combinaciones",
+      "combinaciones de imidazol derivados",
+      "desonida",
+      "dexametasona y antibioticos",
+      "dextrometorfano",
+      "diclofenac",
+      "domperidona",
+      "doxepina",
+      "etamsilato",
+      "fenilefrina combinaciones",
+      "fenofibrato",
+      "fenol",
+      "fusidico acido",
+      "haloperidol",
+      "hidrocodona y paracetamol",
+      "hidroxicloroquina",
+      "ibandronico acido",
+      "ibuprofen combinaciones",
+      "irbesartan",
+      "irbesartan y diureticos",
+      "ivermectina",
+      "ketoconazol",
+      "levocetirizina",
+      "levodopa e inhibidor de decarboxilasa",
+      "levotiroxina de sodio",
+      "meloxicam",
+      "metoxsalen",
+      "mosaprida",
+      "nimodipina",
+      "nitazoxanida",
+      "olanzapina",
+      "opio derivados y expectorantes",
+      "paracetamol",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "preparaciones de otras combinaciones para el resfriado común",
+      "propiltiouracilo",
+      "rosuvastatina",
+      "sertralina",
+      "simvastatina combinaciones paquetes",
+      "sumatriptan",
+      "tiamazol",
+      "tos supresores y expectorantes",
+      "zopiclona"
+     ]
+    }
+   },
+   "LABORATORIOS SYNTHESIS": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "morfina"
+     ]
+    }
+   },
+   "LABORATORIOSSIEGFRIED": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "hidroxizina",
+      "levodopa e inhibidor de decarboxilasa",
+      "paracetamol combinaciones excluyendo sicolepticos"
+     ]
+    }
+   },
+   "LABRATORIO SIEGFRIED": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "desonida"
+     ]
+    }
+   },
+   "MANUFACTURERA MUNDIAL FARMACEUTICA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "amoxicilina",
+      "amoxicilina y beta-lactamasa inhibidor",
+      "ampicilina",
+      "dicloxacilina",
+      "sildenafil",
+      "sultamicilina",
+      "tadalafil"
+     ]
+    }
+   },
+   "MANUFACTURERA MUNDIAL FARMACÉUTICA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "sildenafil"
+     ]
+    }
+   },
+   "NEOPHARMA DE COLOMBIA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "etanol"
+     ]
+    }
+   },
+   "NEW STETIC": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "mepivacaina combinaciones"
+     ]
+    }
+   },
+   "NUTRI MACK": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "atazanavir",
+      "butilescopolamina y analgesicos",
+      "codeina combinaciones excl. sicolepticos",
+      "darunavir + ritonavir",
+      "fexofenadina",
+      "hidroxicloroquina",
+      "lacosamida",
+      "lamivudina y abacavir",
+      "levomepromazina",
+      "memantina",
+      "nebivolol",
+      "nitazoxanida",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "paracetamol. combinaciones con psicolecticos",
+      "pregabalina",
+      "quetiapina",
+      "riluzol",
+      "rosuvastatina",
+      "tranexamico acido"
+     ]
+    }
+   },
+   "OPHARM": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "betametasona y antiinfecciosos",
+      "cromoglicato acido",
+      "dexametasona y antiinfecciosos",
+      "gentamicina",
+      "lagrimas artificiales y otras preparaciones indiferentes",
+      "nafazolina",
+      "olopatadina",
+      "timolol"
+     ]
+    }
+   },
+   "PHARMAYECT": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "ampicilina e inhibidor enzimatico",
+      "betametasona",
+      "butilescopolamina",
+      "cianocobalamina combinaciones",
+      "clindamicina",
+      "complejo b",
+      "dexametasona",
+      "diclofenaco",
+      "enoxaparina",
+      "etil esteres de acidos grasos yodados",
+      "gentamicina",
+      "ibandronico acido",
+      "meloxicam",
+      "meropenem",
+      "metamizol sodio",
+      "metoclopramida",
+      "omeprazol",
+      "piperacilina e inhibidor enzimatico",
+      "rocuronio bromuro",
+      "tiamina (vit b1)",
+      "tramadol",
+      "trimebutina",
+      "vancomicina",
+      "zoledronico acido"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "ciprofloxacina",
+      "dexametasona y antiinfecciosos",
+      "gentamicina",
+      "hialuronico acido",
+      "hidrocortisona y antiinfecciosos",
+      "lagrimas artificiales y otras preparaciones indiferentes",
+      "latanoprost",
+      "mometasona",
+      "olopatadina",
+      "timolol combinaciones"
+     ]
+    }
+   },
+   "PHARMETIQUE": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetilcisteina",
+      "aciclovir",
+      "ambroxol",
+      "betametasona",
+      "bromhexina",
+      "butilescopolamina",
+      "butilescopolamina y analgesicos",
+      "carbocisteina",
+      "cetilpiridinio",
+      "cetirizina",
+      "clotrimazol",
+      "combinaciones",
+      "desloratadina",
+      "dextrometorfano",
+      "fenoterol +bromuro de ipratropio",
+      "ibuprofeno",
+      "ipatropio bromuro",
+      "levocetirizina",
+      "loratadina",
+      "minoxidil",
+      "mometasone",
+      "mupirocina",
+      "paracetamol",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "sildenafil",
+      "sodio picosulfato",
+      "yodopovidona"
+     ]
+    }
+   },
+   "PROCAPS": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetilsalicilico acido",
+      "acido ascorbico (vit c)",
+      "acido fenofibrico. rosuvastatina",
+      "ambroxol",
+      "amlodipino",
+      "atorvastatin",
+      "azitromicina",
+      "betahistina",
+      "bromhexina",
+      "cabergolina",
+      "calcio (diferentes sales en combinacion)",
+      "calcitriol",
+      "cannabidiol",
+      "carbonato decalcio y colecalciferol",
+      "carbono dioxido productos farmacologicos",
+      "cetirizina",
+      "ciprofloxacina",
+      "ciproterone y estrogeno",
+      "claritromicina",
+      "clindamicina",
+      "clindamicina combinaciones",
+      "cloperastina",
+      "clormadinona y estrogeno",
+      "clotrimazol",
+      "codeina y paracetamol",
+      "colecalciferol",
+      "combinaciones de imidazol derivados",
+      "condroitin sulfato",
+      "diclofenac combinaciones",
+      "diclofenaco",
+      "dienogest y etinilestradiol",
+      "difenhidramina",
+      "dimetilaminopropionilfenotiazina",
+      "doxilamina. combinaciones",
+      "dronabinol",
+      "drospirenona y etinilestradiol",
+      "ergocalciferol",
+      "esomeprazol",
+      "febuxostat",
+      "fenilefrina combinaciones",
+      "fexofenadina",
+      "finasteride",
+      "fluconazol",
+      "ginkgo biloba",
+      "glucosamina",
+      "ibandronico acido",
+      "ibuprofen combinaciones",
+      "ibuprofeno",
+      "ibuprofeno. dextrometorfano bromhidrato. fenilefrina clorhidrato. clorfeniramina maleato",
+      "indometacina",
+      "isoconazol",
+      "isotetrinoina",
+      "itraconazol",
+      "ketoconazol",
+      "lansoprazol",
+      "leflunomide",
+      "levocetirizina",
+      "levonorgestrel",
+      "levotiroxina de sodio",
+      "loratadina",
+      "meloxicam",
+      "metformina",
+      "metronidazol",
+      "minoxidil",
+      "modafinil",
+      "montelukast. combinaciones",
+      "multivitaminas mas hierro",
+      "multivitaminas y elementos traza",
+      "multivitaminas y otros minerales incl combinaciones",
+      "naproxeno",
+      "nistatina",
+      "nitazoxanida",
+      "olanzapina",
+      "omega-3-trigliceridos",
+      "omeprazol",
+      "pantoprazol",
+      "paracetamol",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "paroxetina",
+      "pirantel",
+      "piroxicam",
+      "policresulen",
+      "progesterona",
+      "pseudoefedrina",
+      "pseudoefedrina combinaciones",
+      "quetiapina",
+      "retinol ( vit a)",
+      "rifampicina",
+      "rifaximina",
+      "risperidona",
+      "rosuvastatina",
+      "rosuvastatina y ezetimiba",
+      "secnidazol",
+      "sertralina",
+      "sildenafil",
+      "siliconas",
+      "simeticona. combinaciones",
+      "simvastatin y ezetimibe",
+      "sulfametoxazol y trimetoprim",
+      "tacrolimus",
+      "tetrinoina combinaciones",
+      "tiamina (vit b1)",
+      "tioctico acido",
+      "tocoferol (vit e)",
+      "tramadol",
+      "tramadol combinaciones",
+      "trimebutina",
+      "valaciclovir",
+      "valproico acido",
+      "valsartan",
+      "valsartan. amlodipina e hidroclorotiazida.",
+      "valsartán y amlodipino",
+      "vitamina a concentrados",
+      "zinc sulfato"
+     ]
+    }
+   },
+   "PRODUCTORA DE CAPSULAS DE GELATINA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "bromhexina",
+      "calcitriol",
+      "cloramfenicol",
+      "clotrimazol",
+      "nistatina combinaciones",
+      "omega-3-trigliceridos",
+      "orlistat",
+      "sertralina",
+      "simvastatin y ezetimibe",
+      "sulfametoxazol y trimetoprim",
+      "tocoferol (vit e)"
+     ]
+    }
+   },
+   "PRODUCTORA Y COMERCIALIZADORA ODONTOLOGICA NEW STETIC": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "lidocaina combinaciones"
+     ]
+    }
+   },
+   "PRODUCTORA Y COMERCIALIZADORA ODONTOLOGICANEW STETIC": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "articaina combinaciones",
+      "epinefrina",
+      "lidocaina",
+      "lidocaina combinaciones",
+      "mepivacaina",
+      "prilocaina",
+      "procaina"
+     ]
+    }
+   },
+   "QUIBI": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "carbohidratos",
+      "ciprofloxacina",
+      "cloruro de sodio",
+      "complejo b",
+      "dextrosa uspmas cloruro de sodio u.sp. mas lactato de sodio u.sp. mas cloruro de calcio 2h2o u.s.p mas cloruro de magnesio 6h2",
+      "electrolitos combinaciones",
+      "electrolitos con carbohidratos",
+      "foscarnet",
+      "glucosa",
+      "levofloxacina",
+      "linezolid",
+      "moxifloxacina",
+      "sodio cloruro"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetilsalicilico aacido combinaciones excluyendo sicolepticos",
+      "acido ascorbico (vit c)",
+      "antiacidos con bicarbonato de sodio",
+      "antibioticos en combinacion con otros f rmacos",
+      "benzidamina",
+      "bromfenac",
+      "cannabidiol",
+      "ciclopentolato",
+      "colecalciferol",
+      "combinaciones",
+      "dexametasona y antiinfecciosos",
+      "dextrometorfano",
+      "diazoxido",
+      "diosmectita",
+      "doxiciclina",
+      "electrolitos con carbohidratos",
+      "electrolitos con carbohidratos rehidratacion oral",
+      "electrolitos en combinacion con otros f rmacos",
+      "epinastina",
+      "esomeprazol",
+      "fenilefrina",
+      "fenilefrina combinaciones",
+      "flucitosina",
+      "gentamicina",
+      "glicina",
+      "guaifenesina",
+      "hialuronico acido",
+      "ibandronico acido",
+      "ketorolaco",
+      "lagrimas artificiales y otras preparaciones indiferentes",
+      "levofloxacina",
+      "linagliptina",
+      "loteprednol",
+      "macrogol",
+      "mercaptamina",
+      "metocarbamol combinaciones excluyendo sicolepticos",
+      "nafazolina",
+      "naltrexona",
+      "naproxeno",
+      "olopatadina",
+      "oximetazolina",
+      "pantoprazol",
+      "paracetamol",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "piracetam",
+      "sal comun combinaciones",
+      "silimarina",
+      "simeticona. combinaciones",
+      "sodio cloruro",
+      "sodio fosfato",
+      "tadalafil",
+      "tioctico acido",
+      "yodopovidona"
+     ]
+    }
+   },
+   "QUIFARMA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "fluorouracilo",
+      "preparados de óxico de zinc sólo o en combinación",
+      "retinol",
+      "tetrinoina"
+     ]
+    }
+   },
+   "QUIMICA PATRIC": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "bromhexina",
+      "buclizina",
+      "cetirizina",
+      "ciprofloxacina",
+      "diclofenac",
+      "diclofenaco",
+      "flubendazol",
+      "fluconazol",
+      "gentamicina",
+      "ginkgo biloba",
+      "glucosamina",
+      "ibuprofeno",
+      "mentol. alcanfor. salicilato de metilo",
+      "metocarbamol",
+      "metoclopramida",
+      "mosaprida",
+      "nistatina",
+      "nitazoxanida",
+      "opio derivados y expectorantes",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "pseudoefedrina combinaciones",
+      "secnidazol",
+      "senna glicosidos combinaciones",
+      "sildenafil",
+      "tadalafil",
+      "terbinafina",
+      "tinidazol",
+      "tizanidina",
+      "vardenafil"
+     ]
+    }
+   },
+   "QUIRUMEDICAS": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "cetrimida",
+      "clorhexidina",
+      "clorhexidina combinaciones",
+      "etanol",
+      "isopropanol",
+      "yodopovidona"
+     ]
+    }
+   },
+   "ROPSOHN LABATORIOS": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "magnesio sulfato"
+     ]
+    }
+   },
+   "ROPSOHN LABORATORIOS": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "bupivacaina",
+      "bupivacaina combinaciones",
+      "calcio (diferentes sales en combinacion)",
+      "lidocaina",
+      "metoprolol",
+      "ondansetron",
+      "potasio cloruro",
+      "ropivacaina",
+      "sodio cloruro",
+      "tranexamico acido"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "inosine pranobex",
+      "lidocaina",
+      "lidocaina combinaciones",
+      "metoprolol",
+      "piroxicam",
+      "sodio citrato",
+      "sucralfate",
+      "terbutalina",
+      "terbutalina combinaciones",
+      "tranexamico acido"
+     ]
+    }
+   },
+   "SAGPHARMA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "nistatina"
+     ]
+    }
+   },
+   "SANIGGI": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "betametasona",
+      "butilescopolamina",
+      "ciprofloxacina",
+      "clindamicina",
+      "dexametasona",
+      "dobutamina",
+      "fenitoina",
+      "fentanyl",
+      "hidroxizina",
+      "ketamina",
+      "labetalol",
+      "meloxicam",
+      "metamizol sodio",
+      "metamizol sodio combinaciones excluyendo sicolepticos",
+      "midazolam",
+      "sulfametoxazol y trimetoprim",
+      "tramadol"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "antibioticos en combinacion con otros f rmacos",
+      "cetirizina",
+      "ciprofloxacina",
+      "cromoglicato acido",
+      "diclofenac",
+      "fluorometolona",
+      "fluticasona",
+      "gentamicina",
+      "ivermectina",
+      "ketotifeno",
+      "lagrimas artificiales y otras preparaciones indiferentes",
+      "mometasona",
+      "nafazolina",
+      "prednisolona",
+      "sulfacetamida",
+      "timolol",
+      "timolol combinaciones",
+      "tramadol"
+     ]
+    }
+   },
+   "SERVICIO TECNICO GONHER FARMACEUTICA": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "azitromicina"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "aceclofenac",
+      "acetilcisteina",
+      "aciclovir",
+      "acido colico",
+      "albendazol",
+      "alendronico acido",
+      "amlodipino",
+      "amoxicilina",
+      "amoxicilina y beta-lactamasa inhibidor",
+      "ampicilina",
+      "atorvastatin",
+      "azitromicina",
+      "beclometasona",
+      "betahistina",
+      "butilescopolamina y analgesicos",
+      "calcio carbonato",
+      "cascara combinaciones",
+      "cefadroxil",
+      "cefalexina",
+      "cefradina",
+      "cetirizina",
+      "cilostazol",
+      "claritromicina",
+      "clindamicina",
+      "clopidogrel",
+      "codeina y paracetamol",
+      "combinaciones de imidazol derivados",
+      "deflazacort",
+      "desloratadina",
+      "diclofenaco",
+      "dicloxacilina",
+      "dihidrocodeina",
+      "doxiciclina",
+      "electrolitos con carbohidratos rehidratacion oral",
+      "enalapril",
+      "fenofibrato",
+      "fenoximetilpenicilina",
+      "fluconazol",
+      "fluoxetina",
+      "gemfibrozil",
+      "glucosamina",
+      "hidroxicloroquina",
+      "ibandronico acido",
+      "ibuprofen combinaciones",
+      "ibuprofeno",
+      "ispagula (psylla semillas)",
+      "ketoconazol",
+      "ketoprofeno",
+      "ketotifeno",
+      "levofloxacina",
+      "lincomicina",
+      "loratadina",
+      "losartan",
+      "meloxicam",
+      "metamizol sodio",
+      "metamizol sodio combinaciones excluyendo sicolepticos",
+      "metocarbamol",
+      "metronidazol",
+      "montelukast",
+      "moxifloxacina",
+      "naproxeno",
+      "nistatina",
+      "nitazoxanida",
+      "nitrofurantoina",
+      "orlistat",
+      "otilonio bromuro",
+      "paracetamol",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "piroxicam",
+      "prednisolona",
+      "ranitidina",
+      "rifaximina",
+      "rosuvastatina",
+      "secnidazol",
+      "sertralina",
+      "sildenafil",
+      "sucralfate",
+      "sulfametoxazol y trimetoprim",
+      "sultamicilina",
+      "tadalafil",
+      "tiamina (vit b1)",
+      "tizanidina",
+      "tramadol",
+      "tramadol combinaciones",
+      "trimebutina",
+      "ursodeoxicolico acido",
+      "valaciclovir"
+     ]
+    }
+   },
+   "SERVICIO TÉCNICO GONHER FARMACEUTICA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetilcisteina",
+      "acetilsalicilico acido",
+      "difenhidramina",
+      "fenilefrina - combinaciones",
+      "glucosamina sulfato. condroitina sulfato y metilsulfonilmetano",
+      "paracetamol"
+     ]
+    }
+   },
+   "SERVICIO TÉCNICO GONHER FARMACÉUTICA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "cefradina",
+      "clobetasol",
+      "diclofenac",
+      "metamizol sodio combinaciones excluyendo sicolepticos",
+      "sulfasalazina"
+     ]
+    }
+   },
+   "SERVICIOS TECNICOS FARMACEUTICOSLTDA. S.T.F": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "alumino. agentes"
+     ]
+    }
+   },
+   "SEVERIANO FERNÁNDEZ M & CIA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "nitrofurazona"
+     ]
+    }
+   },
+   "SYNTOFARMA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "amoxicilina",
+      "amoxicilina y beta-lactamasa inhibidor",
+      "ampicilina",
+      "ampicilina e inhibidor enzimatico",
+      "cefadroxil",
+      "cefadroxilo monohidrato",
+      "cefalexina",
+      "cefradina",
+      "ceftibuten",
+      "cefuroxima",
+      "cefuroxime",
+      "dicloxacilina",
+      "sultamicilina"
+     ]
+    }
+   },
+   "SYNTOPHARMA": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "amoxicilina y beta-lactamasa inhibidor"
+     ]
+    }
+   },
+   "TECNOFAR TQ": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "betametasona",
+      "complejo b",
+      "etofenamato"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetato de aluminio",
+      "acetilcisteina",
+      "acetilsalicilico aacido combinaciones excluyendo sicolepticos",
+      "aciclovir",
+      "acido ascorbico (vit c)",
+      "acido salicilico combinaciones",
+      "adapaleno. combinaciones",
+      "albendazol",
+      "alizaprida",
+      "ambroxol",
+      "antiacidos con bicarbonato de sodio",
+      "antibioticos diferentes combinaciones",
+      "antibioticos en combinacion con otros f rmacos",
+      "bencidamina",
+      "benzidamina",
+      "benzoato de bencilo",
+      "betametasona",
+      "betametasona y antibioticos",
+      "betametasona y antiinfecciosos",
+      "brimonidina",
+      "bromhexina",
+      "calcio (diferentes sales en combinacion)",
+      "carbamida",
+      "carbocisteina",
+      "cetilpiridinio",
+      "cetirizina",
+      "ciprofloxacina",
+      "ciproheptadina",
+      "clindamicina",
+      "clobetasol",
+      "clonazepam",
+      "clotrimazol",
+      "combinaciones",
+      "combinaciones de sales y antiflatulentos",
+      "desloratadina",
+      "dexametasona",
+      "dexametasona y antiinfecciosos",
+      "diclofenac",
+      "dorzolamida",
+      "electrolitos con carbohidratos rehidratacion oral",
+      "eritromicina",
+      "eritromicina combinaciones",
+      "etanol",
+      "fenilefrina - combinaciones",
+      "fenilefrina combinaciones",
+      "fenol",
+      "fexofenadina",
+      "fluoxetina",
+      "fusidico acido",
+      "gentamicina",
+      "hialuronico acido",
+      "hidrocortisona",
+      "hidrocortisona y antiinfecciosos",
+      "hidroquinona",
+      "hidroxido de aluminio",
+      "hidroxipropilmetilcelulosa",
+      "ibuprofeno",
+      "ivermectina",
+      "ketoconazol",
+      "ketotifeno",
+      "lagrimas artificiales y otras preparaciones indiferentes",
+      "levocetirizina",
+      "levodropropizina",
+      "loratadina",
+      "loteprednol",
+      "macrogol",
+      "magnesio hidroxido",
+      "mentol. alcanfor. salicilato de metilo",
+      "metamizol sodio combinaciones excluyendo sicolepticos",
+      "metronidazol",
+      "minoxidil",
+      "mometasona",
+      "montelukast",
+      "moxifloxacino",
+      "multivitaminas mas hierro",
+      "nafazolina",
+      "nepafenac",
+      "nistatina",
+      "olopatadina",
+      "oximetazolina",
+      "paracetamol",
+      "permetrina",
+      "pirantel",
+      "piroxicam",
+      "prednisolona",
+      "preparados de óxico de zinc sólo o en combinación",
+      "rifamicina",
+      "sodio fosfato",
+      "sulfametoxazol y trimetoprim",
+      "terconazol - dexametasona",
+      "timolol",
+      "timolol combinaciones",
+      "tiomersal",
+      "tobramicina",
+      "tramadol",
+      "triclosan",
+      "yodopovidona",
+      "zinc sulfato"
+     ]
+    }
+   },
+   "TECNOFARTQ": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetilsalicilico aacido combinaciones excluyendo sicolepticos"
+     ]
+    }
+   },
+   "TECNOQUIMICAS": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "acetilcisteina",
+      "acetilsalicilico acido",
+      "aciclovir",
+      "acido ascorbico (vit c)",
+      "acido fenofibrico. rosuvastatina",
+      "albendazol",
+      "alendronico acido",
+      "amiodarona",
+      "amitriptilina",
+      "amlodipino",
+      "atorvastatin",
+      "atorvastatina y ezetimibe",
+      "azitromicina",
+      "benzidamina",
+      "betahistina",
+      "biperideno",
+      "bisoprolol",
+      "bosentan",
+      "cabergolina",
+      "candesartan",
+      "candesartan y diureticos",
+      "captopril",
+      "carvedilol",
+      "celecoxib",
+      "cetilpiridino cloruro + combinacion",
+      "cetirizina",
+      "ciclobenzaprina clorhidrato + clonixinato de lisina",
+      "cilostazol",
+      "ciprofibrato",
+      "ciproheptadina",
+      "claritromicina",
+      "clindamicina",
+      "clindamicina combinaciones",
+      "clonazepam",
+      "clonidina",
+      "clopidogrel",
+      "clotrimazol",
+      "colecalciferol",
+      "combinaciones",
+      "deflazacort",
+      "desloratadina",
+      "desvenlafaxina",
+      "dexketoprofeno",
+      "diclofenaco",
+      "diosmin",
+      "doxiciclina",
+      "enalapril",
+      "ergotamina combinaciones excluyendo sicolepticos",
+      "eritromicina",
+      "escitalopram",
+      "esomeprazol",
+      "espironolactona",
+      "eszopiclona",
+      "etoricoxib",
+      "fenilefrina - combinaciones",
+      "fenilefrina combinaciones",
+      "fenitoina",
+      "fenofibrato de colina",
+      "fexofenadina",
+      "finasterida",
+      "finasteride",
+      "flavoxato",
+      "fluconazol",
+      "flunarizina",
+      "fluoxetina",
+      "furosemida",
+      "gabapentin",
+      "gemfibrozil",
+      "ginkgo biloba",
+      "glibenclamida",
+      "glimepirida",
+      "glucosamina",
+      "glucosamina/condroitina",
+      "hdroclorotiazida combinaciones",
+      "hidroclorotiazida",
+      "ibandronico acido",
+      "ibuprofen combinaciones",
+      "ibuprofeno",
+      "imipramina",
+      "irbesartan",
+      "irbesartan y amlodipino",
+      "irbesartan y diureticos",
+      "ketoconazol",
+      "lamotrigina",
+      "levetiracetam",
+      "levocetirizina",
+      "levofloxacina",
+      "levotiroxina de sodio",
+      "loperamida",
+      "loratadina",
+      "losartan",
+      "losartan y diureticos",
+      "lovastatina",
+      "lubiprostone",
+      "lurasidona",
+      "macitentan",
+      "macrogol",
+      "macrogol combinaciones",
+      "meclozina",
+      "mefenamico acido",
+      "meloxicam",
+      "memantina",
+      "metamizol sodio combinaciones excluyendo sicolepticos",
+      "metilprednisolona",
+      "metocarbamol",
+      "metoprolol",
+      "metronidazol",
+      "mirtazapina",
+      "misoprostol",
+      "montelukast",
+      "montelukast. combinaciones",
+      "moxifloxacina",
+      "multivitaminas y otros minerales incl combinaciones",
+      "naproxeno",
+      "nebivolol",
+      "nimodipina",
+      "nistatina combinaciones",
+      "nitazoxanida",
+      "nitrofurantoina",
+      "norfloxacina",
+      "olmesartan medoximil",
+      "otilonio bromuro",
+      "oxcarbazepina",
+      "oxibutinina",
+      "pantoprazol",
+      "paracetamol combinaciones excluyendo sicolepticos",
+      "paroxetina",
+      "pentoxifilina",
+      "piracetam",
+      "piroxicam",
+      "prednisolona",
+      "prednisona",
+      "pregabalina",
+      "propranolol",
+      "quetiapina",
+      "rifampicina",
+      "rifaximina",
+      "risperidona",
+      "rosuvastatina",
+      "rosuvastatina y ezetimiba",
+      "rupatadina",
+      "salicilato de metilo combinaciones",
+      "secnidazol",
+      "secnidazol. combinaciones",
+      "sertralina",
+      "sildenafil",
+      "siliconas",
+      "simvastatina",
+      "simvastatina combinaciones paquetes",
+      "sulfametoxazol y trimetoprim",
+      "tadalafil",
+      "telmisartan",
+      "telmisartan y amlodipino",
+      "telmisartan y diureticos",
+      "terbinafina",
+      "tiamina (vit b1)",
+      "tinidazol",
+      "tocoferol (vit e)",
+      "tramadol",
+      "tramadol y diclofenaco",
+      "trazodona",
+      "trimebutina",
+      "valaciclovir",
+      "valproico acido",
+      "valsartan",
+      "valsartan y diureticos",
+      "valsartan. amlodipina e hidroclorotiazida.",
+      "valsartán y amlodipino",
+      "vardenafil",
+      "venlafaxina",
+      "verapamil",
+      "vildagliptina",
+      "warfarina",
+      "zinc sulfato",
+      "zolpidem",
+      "zopiclona"
+     ]
+    }
+   },
+   "TECNOQUÍMICAS": {
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "clindamicina",
+      "clotrimazol",
+      "rosuvastatina"
+     ]
+    }
+   },
+   "VICAR FARMACEUTICA": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "doripenem"
+     ]
+    }
+   },
+   "VICARFARMACEUTICA": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "aztreonam",
+      "cefalotina",
+      "cefazolina",
+      "cefepima",
+      "cefotaxima",
+      "ertapenem",
+      "meropenem"
+     ]
+    }
+   },
+   "VIDRIO TECNICO DE COLOMBIA": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "dexametasona"
+     ]
+    }
+   },
+   "VIDRIO TÉCNICO DE COLOMBIA": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "adenosina",
+      "betametasona",
+      "cafeina",
+      "clemastina",
+      "clindamicina",
+      "dexametasona",
+      "diclofenaco",
+      "difenhidramina",
+      "dipiridamol",
+      "etofenamato",
+      "ibuprofeno",
+      "lincomicina",
+      "meloxicam",
+      "metadoxina",
+      "petidina",
+      "pipotiazina",
+      "piroxicam",
+      "tranexamico acido",
+      "trimebutina",
+      "vasopresina"
+     ]
+    },
+    "peptide/commercial_dp": {
+     "stated": [
+      "vasopresina"
+     ]
+    }
+   },
+   "VITALIS": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "acetilcolina",
+      "aciclovir",
+      "amikacina",
+      "ampicilina",
+      "ampicilina e inhibidor enzimatico",
+      "anfotericina b",
+      "aztreonam",
+      "bencilpenicilina benzatinica",
+      "bencilpenicilina procainica",
+      "benzilpenicilina",
+      "betametasona",
+      "butilescopolamina",
+      "butilescopolamina y analgesicos",
+      "calcio folinato",
+      "cefalotina",
+      "cefepima",
+      "cefotaxima",
+      "ceftazidima",
+      "ceftriaxona",
+      "cefuroxima",
+      "ciprofloxacina",
+      "cisatracurio",
+      "claritromicina",
+      "clindamicina",
+      "dexametasona",
+      "dexmedetomidina",
+      "diclofenaco",
+      "esomeprazol",
+      "fenitoina",
+      "fluconazol",
+      "furosemida",
+      "ganciclovir",
+      "gentamicina",
+      "hidrocortisona",
+      "hierro oxido sacaratado",
+      "ibandronico acido",
+      "imipenem y cilastatina",
+      "ketamina",
+      "lidocaina",
+      "lincomicina",
+      "meropenem",
+      "metamizol sodio",
+      "metildigoxina",
+      "metilprednisolona",
+      "metoclopramida",
+      "midazolam",
+      "neostigmina",
+      "omeprazol",
+      "oxacilina",
+      "oxitocina",
+      "piperacilina e inhibidor enzimatico",
+      "remifentanil",
+      "rocuronio bromuro",
+      "sulfametoxazol y trimetoprim",
+      "suxametonio",
+      "tiamina (vit b1)",
+      "tramadol",
+      "tranexamico acido",
+      "vancomicina",
+      "vecuronio",
+      "zoledronico acido"
+     ]
+    },
+    "peptide/commercial_dp": {
+     "stated": [
+      "oxitocina"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "stated": [
+      "cromoglicato acido",
+      "gentamicina",
+      "lagrimas artificiales y otras preparaciones indiferentes",
+      "multivitaminas y otros minerales incl combinaciones",
+      "nafazolina",
+      "olopatadina",
+      "polimixina b",
+      "tobramicina"
+     ]
+    }
+   },
+   "VITROFARMA": {
+    "fillfinish/commercial_dp": {
+     "stated": [
+      "oxacilina"
+     ]
+    }
+   }
+  }
+ },
+ "retrieved_at": "2027-01-02T01:41:13Z",
  "source_id": "invima_cum"
 }

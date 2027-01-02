@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "TUR": {
+   "band": [
+    3,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 5,
+      "sites": 32,
+      "step": 3
+     },
+     {
+      "modalities": 8,
+      "sites": 32,
+      "step": 4
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
