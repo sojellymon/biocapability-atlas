@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "PRY": {
+   "band": [
+    null,
+    null
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 2,
+      "sites": 1,
+      "step": 2
+     },
+     {
+      "modalities": 3,
+      "sites": 1,
+      "step": 2
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
