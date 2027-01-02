@@ -1,0 +1,4 @@
+iso3,dimension,item,axis,evidence_class,source_id,record_url,record_date,summary,reviewed_on
+HUN,modality,radio,commercial_dp,proxy,mdpi,https://doi.org/10.3390/jcm15166449,2026-08-20,"A 2026 paper describes patients scanned with a technetium-99m tracer prepared from a kit sold by Medi-Radiopharma, a Hungarian company. Manufacture of the kit in Hungary is inferred from the company's address.",
+HUN,modality,radio,commercial_ds,proxy,springer_oa,https://doi.org/10.1186/s41181-025-00399-8,2025-11-12,A 2025 paper tests the stability of two PET tracers produced under GMP at a Hungarian university. Routine supply is inferred from the paper's mention of routine clinical use.,
+HUN,modality,vaccine,commercial_dp,proxy,npj_vaccines,https://doi.org/10.1038/s41541-025-01242-6,2025-08-04,"A 2025 review of adult vaccines authorised in the EU lists an influenza vaccine from Fluart, a Hungarian maker. Manufacture in Hungary is inferred.",
