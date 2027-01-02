@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "NPL": {
+   "band": [
+    0,
+    0
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 2,
+      "sites": 0,
+      "step": 1
+     },
+     {
+      "modalities": 3,
+      "sites": 0,
+      "step": 2
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
