@@ -1,6 +1,7 @@
 // One medicine across countries: the map of where records name a maker of it, and its page. Countries only, never sites.
 import { KIND, NOTE, products } from './companies.js';
 import { drawPlaces, placesMap } from './flat.js';
+import { keyOf, mapsPicture, SAVE, savable } from './picture.js';
 import { asOf } from './profile.js';
 import { day, esc, reportLink } from './text.js';
 import { hover } from './visuals.js';
@@ -71,7 +72,7 @@ export function renderMedicine(el, atlas, m, { shapes, onBack, onMap, onCountry 
     <p class="headline">Records name makers of the active substance in ${part('commercial_ds')}, and of the finished medicine in ${part('commercial_dp')}.</p>
     ${names ? `<p>${names}</p>` : ''}<p class="muted">Counted under: ${esc(kinds)}.</p>
     <p>${m.made.length === 1 ? 'One country on record does not mean this medicine is made only there. ' : ''}${LIMITS} ${NOTE}</p>
-    ${placesMap(layer)}${onMap ? '<p class="actions"><button id="onmap">Show on the globe</button></p>' : ''}
+    ${placesMap(layer)}${SAVE.replace('<button', `${onMap ? '<button id="onmap">Show on the globe</button> ' : ''}<button`)}
     ${Object.entries(STEPS).map(([step, label]) => `<section><h3>${label}</h3>${step === 'commercial_ds' ? eu(atlas, m.eu) : ''}${table(atlas, m, step)}</section>`).join('')}
     ${shortages(atlas, m)}
     <h3>Sources</h3><p class="cite">${sources(m).map((id) => `<a href="${esc(atlas.sources[id].url)}" target="_blank" rel="noopener">${esc(atlas.sources[id].name)}</a>, data as of ${esc(asOf(atlas, [id]))}`).join('; ')}</p>
@@ -80,6 +81,10 @@ export function renderMedicine(el, atlas, m, { shapes, onBack, onMap, onCountry 
   el.querySelector('#back').onclick = onBack;
   hover(el.firstElementChild);
   drawPlaces(el, atlas, shapes, layer, onCountry);
+  savable(el, atlas, m.name, () => ({
+    title: `Countries where public records name a maker of ${m.name}`, key: keyOf(el.querySelector('.flatkey')), note: 'A missing record can be a gap in the atlas. Where a medicine is made does not show where it is approved or available.',
+    source: `${(sources(m)).map((id) => atlas.sources[id].name).join('; ')}, data as of ${asOf(atlas, sources(m))}.`, ...mapsPicture([el.querySelector('.flat')], 1),
+  }));
   if (onMap) el.querySelector('#onmap').onclick = onMap;
   for (const b of el.querySelectorAll('[data-iso]')) b.onclick = () => onCountry(b.dataset.iso);
 }

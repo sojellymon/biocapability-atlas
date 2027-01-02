@@ -576,16 +576,28 @@ def some(items: list[str], most: int = 3) -> str:
     return join(items) if len(items) <= most + 1 else f"{', '.join(items[:most])} and {len(items) - most} more"
 
 
-def makes(c: dict, tax: dict) -> tuple[str, list[str]]:
+STAGE_WORDS = (("commercial_ds", "commercial drug substance"), ("commercial_dp", "commercial drug product"))
+
+
+def official(countries: dict, tax: dict) -> dict[str, dict[str, int]]:
+    """How many countries have an official record of each modality at each commercial stage, so a summary can start with the unusual."""
+    return {axis: {m: sum(own(c).get(f"modality/{m}/{axis}", {}).get("tier") == "T1" for c in countries.values()) for m in tax["modalities"]} for axis, _ in STAGE_WORDS}
+
+
+def makes(c: dict, tax: dict, usual: dict | None = None) -> tuple[str, list[str]]:
     cells = own(c)
     # Small molecules last: many countries have them, so they say least about this one.
     order = sorted(tax["modalities"], key=lambda m: m.startswith("sm_"))
-    for axis, words in (("commercial_ds", "commercial drug substance"), ("commercial_dp", "commercial drug product")):
+    for axis, words in STAGE_WORDS:
         held = [m for m in order if cells.get(f"modality/{m}/{axis}", {}).get("tier") == "T1"]
         if held:
             sources = {e["source_id"] for m in held for e in cells[f"modality/{m}/{axis}"]["evidence"]}
             names = [low(tax["modalities"][m]["label"]).removesuffix(" drug product") for m in held]
-            return f"Official records show {words} for {some(['small molecules' if n == 'small-molecule' else n for n in names])}.", sorted(sources)
+            names = ["small molecules" if n == "small-molecule" else n for n in names]
+            if usual and len(names) > 4:  # a long list says little, so name the ones the fewest countries share
+                rare = sorted(range(len(held)), key=lambda i: usual[axis][held[i]])[:3]
+                return f"Official records show {words} for {len(names)} modalities. Of these, the fewest countries have such a record for {join([names[i] for i in rare])}.", sorted(sources)
+            return f"Official records show {words} for {some(names)}.", sorted(sources)
     if items := covered(cells, "modality"):
         sources = {e["source_id"] for k, x in cells.items() if k.startswith("modality/") for e in x["evidence"]}
         return f"Manufacturing evidence covers {some([low(tax['modalities'][m]['label']) for m in order if m in items])}, with no official commercial record.", sorted(sources)
@@ -672,7 +684,7 @@ def trust(answers: dict, tax: dict) -> tuple[str, list[str]]:
     return f"How far to trust this: no heading is well supported yet{f', and evidence is thin on {join(thin)}' if thin else ''}.", []
 
 
-def conclusion(c: dict, answers: dict, trade: dict | None, tax: dict, years: list[int], names: dict[str, str], world: dict | None = None) -> list[dict]:
+def conclusion(c: dict, answers: dict, trade: dict | None, tax: dict, years: list[int], names: dict[str, str], world: dict | None = None, usual: dict | None = None) -> list[dict]:
     """What the headings add up to, in the same order for every country: what it does, what is changing, what it depends on, how far to trust it.
 
     Fixed rules write each sentence from figures shown further down. No sentence ranks or scores a country.
@@ -683,7 +695,7 @@ def conclusion(c: dict, answers: dict, trade: dict | None, tax: dict, years: lis
     change_text, cited = changes(c, rules, years)
     if rise := riser(c, world or {}, tax, rules):
         change_text += f" {rise[0]}"
-    return [{"text": text, "sources": sources} for text, sources in (makes(c, tax), (change_text, cited), depends(c, trade, tax, rules, names), trust(answers, tax))]
+    return [{"text": text, "sources": sources} for text, sources in (makes(c, tax, usual), (change_text, cited), depends(c, trade, tax, rules, names), trust(answers, tax))]
 
 
 def highlights(countries: dict, avg: dict, tax: dict, years: list[int], more: list[dict] = ()) -> list[dict]:

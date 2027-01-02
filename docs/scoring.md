@@ -206,7 +206,7 @@ Each country opens with four points in the same order, written by `insight.concl
 
 | Point | Rule |
 |---|---|
-| What it does | Modalities with an Official commercial drug substance record. Failing that, Official commercial drug product, then any manufacturing evidence, then US-registered sites. At most three are named, small molecules last |
+| What it does | Modalities with an Official commercial drug substance record. Failing that, Official commercial drug product, then any manufacturing evidence, then US-registered sites. Up to four are named, small molecules last. With more than four Official ones, it gives the number and names the three that the fewest countries have such a record for (`insight.official`) |
 | What is changing | Trials run only there and shared trials, each tested as under Trends. Otherwise all trials. It also says so when 90% or more are of one kind (`mostly_one_kind`) |
 | What it depends on | Exports against imports by value, and the largest product group where one supplier provides at least half (`reliance_half`), if that group is at least 2% of pharma imports (`reliance_weight`) |
 | How far to trust it | The headings that are well supported, and those that are thin |
@@ -267,6 +267,8 @@ The Charts page answers three questions by fixed rules, and none orders countrie
 - **Tested here, made where?** For each modality with tagged trials, the number of countries with at least 10 open trials (`standout_trials`) and the number with any record of drug substance or drug product. The counts have different thresholds and stay separate facts: trials feed no grade.
 - **What if one country stopped making?** One square for each EU-authorised biologic whose EMA document names its active substance makers (`medicines.places`, published as `index/products.json`). A product counts as having no maker left when every maker named is in the chosen country. It says nothing about stock, volume or likelihood, so never word it as a risk score.
 - **Ten years of trials.** Trial starts by year from `trends.json`. The two countries with the most starts in the latest year are always drawn, the reader picks a third, and the small charts show every country with at least 500 starts in the first three years, A to Z, each on its own scale.
+
+**Save as a picture** draws the chart on show, or the flat map on a modality, medicine or company page, as a PNG. The title, key, main caveat, source, date and credit are part of the picture, so it stays honest when it is shared without the page.
 
 ## Opening view
 

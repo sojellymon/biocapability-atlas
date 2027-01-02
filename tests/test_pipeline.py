@@ -466,6 +466,12 @@ class Trends(unittest.TestCase):
              "trends": {"started": [100] * 7 + [90] * 3, "home": [60] * 7 + [20] * 3},
              "trade": {"all": {"imports": flow(10000), "exports": flow(1000)}, "vaccine": {"imports": flow(5000)}, "cell": {"imports": flow(100)}},
              "reliance": {"vaccine": {"supplier": "NLD", "share": 0.6, "passes": True}, "cell": {"supplier": "USA", "share": 0.9, "passes": False}}}
+        many = ["sm_api", "peptide", "vaccine", "adc", "plasma"]
+        long = {"cells": {f"modality/{m}/commercial_ds": official for m in many}}
+        fewer = {"cells": {f"modality/{m}/commercial_ds": official for m in many[:3]}}
+        usual = insight.official({"A": long, "B": fewer}, tax)
+        self.assertEqual(usual["commercial_ds"]["vaccine"], 2)
+        self.assertEqual(insight.makes(long, tax, usual)[0], "Official records show commercial drug substance for 5 modalities. Of these, the fewest countries have such a record for antibody-drug conjugates, plasma-derived products and peptides.")
         answers = {q: {"support": "thin" if q == "treatment" else "well" if q == "research" else "partly"} for q in tax["profile_headings"]}
         got = [x["text"] for x in insight.conclusion(c, answers, {"years": ["2024"]}, tax, years, {"NLD": "Netherlands"})]
         self.assertEqual(got, [
