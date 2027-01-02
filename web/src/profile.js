@@ -69,6 +69,20 @@ function umin(atlas, c) {
     <p class="cite">${cite(atlas, ['umin'])}</p></details>`;
 }
 
+// Trials South Korea's regulator approved: its own total beside ClinicalTrials.gov's, not an addition to it.
+const STAGES = { 0: 'Phase 0', 1: 'Phase 1', '1/2': 'Phase 1/2', '1/3': 'Phase 1/3', 2: 'Phase 2', '2/3': 'Phase 2/3', 3: 'Phase 3', '3/4': 'Phase 3/4', 4: 'Phase 4', investigator: 'Investigator’s own, phase not given', extension: 'Extension', other: 'Other' };
+const STAGE_ORDER = ['0', '1', '1/2', '2', '1/3', '2/3', '3', '3/4', '4', 'investigator', 'extension', 'other'];
+function koreaTrials(atlas, c) {
+  const found = atlas.sources.mfds_trials && c.korea_trials?.years;
+  if (!found) return '';
+  const years = Object.keys(found).sort(), last = years.at(-1), top = Math.max(...years.map((y) => found[y].trials)), n = (x) => x.toLocaleString('en-GB');
+  return `<details><summary>Trials approved by South Korea’s regulator each year</summary>${years.map((y) => `<div class="bar years"><span>${y}</span><b style="width:${(100 * found[y].trials) / top}%;--home:${(100 * found[y].home) / found[y].trials}%"></b><span>${n(found[y].trials)} (${n(found[y].home)} developed here)</span></div>`).join('')}
+    <p class="muted">The darker part of each bar is medicines the regulator lists as developed in South Korea. The lighter part was developed abroad.</p>
+    <h4>Phase, ${last}</h4>${bars(found[last].phase, (k) => STAGES[k] ?? k, found[last].trials, STAGE_ORDER)}
+    <p class="muted">Trials of medicines by approval date, whether or not they went ahead. Not counted: ${n(found[last].bioequivalence)} bioequivalence studies in ${last}, which test a copy of a medicine against the original. Some phase 1 trials also only compare versions of a medicine. Many of these trials are on ClinicalTrials.gov too, and the list gives no shared number, so do not add the two. They count towards no grade, band or trend.</p>
+    <p class="cite">${cite(atlas, ['mfds_trials'])}</p></details>`;
+}
+
 // Whose inspections of medicine makers the EU accepts. Having no entry is not a judgement on a country's inspections.
 function accepted(atlas, c, fold) {
   if (!c.recognition) return '';
@@ -130,7 +144,7 @@ function behind(atlas, c, q) {
       <p class="muted">Area and modality are keyword matches: a trial can fall in several or none.${missed(tax.tag_check)}${t.other ? ` Not counted: ${t.other.toLocaleString('en-GB')} open trials of devices, surgery, behaviour and other non-drug interventions.` : ''}</p>`) + otherRegisters(atlas, c, fold) + patents(atlas, c, fold);
   }
   if (q === 'focus') return shares(atlas, c) + causes(atlas, c);
-  if (q === 'trend') return byYear(atlas, c) + umin(atlas, c);
+  if (q === 'trend') return byYear(atlas, c) + umin(atlas, c) + koreaTrials(atlas, c);
   const key = `<div class="key">${['T1', 'T2', 'T3', 'T0', 'NA'].map((k) => chip(tax, k)).join('')}</div>`;
   const note = '<p class="muted">Press a tier to read its records. Research activity counts open trials and shows neither manufacturing nor access to treatment.</p>';
   if (q === 'manufacturing') {

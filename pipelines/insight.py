@@ -277,6 +277,10 @@ def direction(c: dict, typ: dict | None, rules: dict, years: list[int]) -> dict:
     if u := c.get("umin"):
         out["lines"] = [*out["lines"], (f"Japan's own UMIN register lists {u['total']:,} more medicine trials started in ten years that we did not find on ClinicalTrials.gov: {sum(u['started'][:3]):,} in the first three years and "
                                         f"{sum(u['started'][-3:]):,} in the last three. Since 2018 many trials must use another register, which is not counted here, so this fall is partly a move. They are not in the figures above.", ["umin"])]
+    if found := (c.get("korea_trials") or {}).get("years"):
+        first, last = min(found), max(found)
+        out["lines"] = [*out["lines"], (f"South Korea's regulator approved {found[last]['trials']:,} medicine trials in {last} and {found[first]['trials']:,} in {first}, not counting studies that test a copy of a medicine against the original. "
+                                        f"Those developed in South Korea went from {found[first]['home']:,} to {found[last]['home']:,}. Many are also in the figures above, so do not add the two.", ["mfds_trials"])]
     return out
 
 

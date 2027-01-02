@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+mfds_trials,South Korea's Ministry of Food and Drug Safety: approved clinical trials,https://www.data.go.kr/data/3073179/fileData.do,continuous,annual manual,live,"Free, with no limits on reuse, on the national data portal, which sends users to the ministry's own search page for the spreadsheet. That page bars automated reading, so a person saves the file. Counts only: no sponsor or hospital names",
