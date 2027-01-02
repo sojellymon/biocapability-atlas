@@ -776,7 +776,11 @@ def build(today: date) -> dict:
     licensed = [r for r in rows("licensed_makers.csv") if not lapsed({**r, "evidence_class": "announcement"}, today, tax["shelf_life_months"])]
     for r in licensed:
         as_of[r["source_id"]] = max(as_of.get(r["source_id"], ""), r["record_date"])
-    records = [*maker_records(), *companies.licensed_records(licensed, tax, set(countries), sources)]
+    # Makers in single records last as long as the same record would as evidence.
+    hand = [r for r in rows("makers.csv") if not lapsed(r, today, tax["shelf_life_months"])]
+    for r in hand:
+        as_of[r["source_id"]] = max(as_of.get(r["source_id"], ""), r["record_date"])
+    records = [*maker_records(), *companies.licensed_records(licensed, tax, set(countries), sources), *companies.hand_records(hand, tax, set(countries), sources)]
     shown = companies.spellings((r[1] for r in records), companies.Names(rows("company_names.csv")))
     makers = companies.by_country(records, shown)
     naming = {k: snapshots[k] for k in ("ema_sites", "us_labels") if snapshots.get(k)}

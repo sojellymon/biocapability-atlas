@@ -1,0 +1,238 @@
+iso3,company,item,axis,covers,evidence_class,source_id,record_url,record_date
+AFG,Milli Shifa,fillfinish,commercial_dp,Serums,announcement,enca,https://www.enca.com/opinion/bitter-pill-taliban-govt-shakes-afghan-medicine-market,2026-02-16
+ARM,Liqvor,fillfinish,commercial_dp,Infusions and tablets,announcement,gxp_news,https://gxpnews.net/2024/11/rynok-po-sosedstvu-kak-ustroen-oborot-lekarstv-v-gosudarstvah-eaes/,2024-11-05
+ARM,Liqvor,fillfinish,commercial_dp,Infusions and tablets,announcement,spyur,https://www.spyur.am/en/companies/liqvor-pharmaceuticals/1095,2026-12-04
+ARM,Liqvor,sm_dp,commercial_dp,Infusions and tablets,announcement,gxp_news,https://gxpnews.net/2024/11/rynok-po-sosedstvu-kak-ustroen-oborot-lekarstv-v-gosudarstvah-eaes/,2024-11-05
+AUS,Cell Therapies,cell_auto,commercial_dp,CAR-T therapies,announcement,biospectrum_asia,https://www.biospectrumasia.com/article/pdf/28203,2026-08-17
+AUS,Cyclotek,radio,commercial_ds,Florbetaben,proxy,springer_oa,https://doi.org/10.1007/s12035-026-06184-1,2026-09-14
+AUS,Moderna,mrna,commercial_dp,mRNA vaccines,announcement,vic_gov,https://dbis.vic.gov.au/mrna-victoria/manufacturing/population-scale-mrna-manufacturing,2026-05-14
+AUS,Moderna,mrna,commercial_ds,mRNA vaccines,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/mrna-20251231.htm,2025-12-31
+AUS,Optima Ovest,sm_dp,clinical_dp,Trial capsules,proxy,elsevier_oa,https://doi.org/10.1016/j.bjao.2026.100901,2026-11-19
+AUS,Q-Gen Cell Therapeutics,cell_allo,clinical_ds,Donor T cells,proxy,nature_oa,https://doi.org/10.1038/s41467-025-67924-w,2026-01-07
+AUT,Curium,radio,commercial_dp,Fluoroestradiol,proxy,mdpi,https://doi.org/10.3390/cancers18040696,2026-02-20
+AUT,Curium,radio,commercial_ds,Fluoroestradiol,proxy,mdpi,https://doi.org/10.3390/cancers18040696,2026-02-20
+AUT,Polymun,vaccine,clinical_dp,HIV vaccine for a trial,proxy,nature_oa,https://doi.org/10.1038/s41467-025-65101-7,2025-11-21
+AUT,Polymun,vaccine,clinical_ds,HIV vaccine for a trial,proxy,nature_oa,https://doi.org/10.1038/s41467-025-65101-7,2025-11-21
+AUT,piCHEM,peptide,clinical_ds,DOTA-JR11,proxy,springer_oa,https://doi.org/10.1007/s00259-026-08122-8,2026-08-12
+BEL,Anicells,cell_auto,clinical_dp,Dendritic cell vaccine,proxy,wiley_oa,https://doi.org/10.1002/jca.70214,2026-12-01
+BEL,Anicells,cell_auto,clinical_ds,Dendritic cell vaccine,proxy,wiley_oa,https://doi.org/10.1002/jca.70214,2026-12-01
+BEL,Catalent,cell_allo,clinical_ds,TRI-001,proxy,bmc,https://doi.org/10.1186/s12967-025-06548-6,2025-05-16
+BEL,Eurofins CDMO,protein_micro,clinical_ds,OVM-200,proxy,elsevier_oa,https://doi.org/10.1016/j.eclinm.2025.103717,2025-12-27
+BEL,Janssen,peptide,commercial_ds,Icotyde,official,ema_epar,https://www.ema.europa.eu/en/documents/assessment-report/icotyde-epar-public-assessment-report_en.pdf,2026-09-22
+BEL,Kaneka Eurogentec,mrna,clinical_ds,Clinical active ingredients,announcement,eurogentec,https://www.eurogentec.com/en/,2026-12-08
+BEL,Kaneka Eurogentec,oligo,clinical_ds,Clinical active ingredients,announcement,eurogentec,https://www.eurogentec.com/en/,2026-12-08
+BEL,Legend Biotech,cell_auto,commercial_dp,CAR-T therapy,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/1801198/000180119826000008/legn-20251231.htm,2025-12-31
+BEL,Telix,radio,commercial_dp,Prostate cancer tracer,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/2007191/000162828026009887/a20260220appendix4eand20.htm,2025-12-31
+BFA,Propharm,fillfinish,commercial_dp,"Syrups, infusions and tablets",announcement,sidwaya,https://www.sidwaya.info/industrie-pharmaceutique-au-burkina-propharm-un-fleuron-de-la-production-nationale/,2020-08-23
+BFA,Propharm,sm_dp,commercial_dp,"Syrups, infusions and tablets",announcement,sidwaya,https://www.sidwaya.info/industrie-pharmaceutique-au-burkina-propharm-un-fleuron-de-la-production-nationale/,2020-08-23
+BGD,Square Pharmaceuticals,sm_api,commercial_ds,Active ingredients,proxy,square_pharma,https://www.squarepharma.com.bd/PDF_for_Web_AR_25_SPL.pdf,2025-11-23
+BRA,Instituto Butantan,vaccine,commercial_ds,Dengue vaccine,announcement,agencia_gov_br,https://agenciagov.ebc.com.br/noticias/202602/201cajudar-o-butantan-e-ajudar-215-milhoes-de-almas-que-vivem-neste-pais201d-afirma-lula,2026-02-09
+CAN,AtomVie,radio,clinical_ds,Lutetium-177 medicine,announcement,atomvie,https://www.newswire.ca/news-releases/atomvie-global-radiopharma-delivers-first-clinical-dose-of-act319-actithera-s-lutetium-177-radiotherapeutic-for-phase-1-2-clinical-trial-856167430.html,2026-12-16
+CAN,Centre C3i,cell_allo,commercial_dp,Zemcelpro,official,ema_epar,https://www.ema.europa.eu/en/documents/assessment-report/zemcelpro-epar-public-assessment-report_en.pdf,2025-09-05
+CAN,Dalton Pharma Services,peptide,clinical_dp,Davunetide,proxy,nature_oa,https://doi.org/10.1038/s41398-025-03675-y,2025-10-31
+CAN,Dalton Pharma Services,sm_api,clinical_ds,Psilocybin,proxy,mdpi,https://doi.org/10.3390/ph19091496,2026-09-21
+CAN,Filament Health,sm_dp,clinical_dp,Psilocybin and psilocin,proxy,sage_oa,https://doi.org/10.1177/02698811261478603,2026-08-29
+CAN,Moderna,mrna,commercial_ds,mRNA vaccines,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/mrna-20251231.htm,2025-12-31
+CHE,Bachem,peptide,clinical_ds,DOTA-TOC,proxy,springer_oa,https://doi.org/10.1007/s00259-026-08122-8,2026-08-12
+CHE,CUTISS,cell_auto,clinical_ds,Skin grafts,proxy,sage_oa,https://doi.org/10.1177/20417314261429663,2026-01-01
+CHE,Corden Pharma,peptide,clinical_ds,Mosquito saliva peptides,proxy,mdpi,https://doi.org/10.3390/vaccines13101026,2025-09-30
+CHE,ExcellGene,mab_mamm,clinical_ds,Coronavirus spike protein,proxy,mdpi,https://doi.org/10.3390/vaccines14070575,2026-06-29
+CHE,Johnson & Johnson,vaccine,clinical_ds,E. coli conjugate vaccine,proxy,mdpi,https://doi.org/10.3390/pharmaceutics18050564,2026-04-30
+CHL,Comisión Chilena de Energía Nuclear,radio,commercial_dp,Radioactive medicines,proxy,cchen,https://www.cchen.cl/?p=9125,2026-10-27
+CHN,Advaccine,protein_micro,clinical_dp,Respiratory virus vaccine,proxy,mdpi,https://doi.org/10.3390/vaccines13080885,2025-08-21
+CHN,Advaccine,protein_micro,clinical_ds,Respiratory virus vaccine,proxy,mdpi,https://doi.org/10.3390/vaccines13080885,2025-08-21
+CHN,CARsgen,vector,commercial_ds,CAR-T therapy and its vector,announcement,pudong_gov,https://english.pudong.gov.cn/2026-06/24/c_1192878.htm,2026-06-24
+CHN,CanSino,vaccine,clinical_ds,Pneumococcal conjugate vaccine,proxy,frontiers,https://doi.org/10.3389/fimmu.2026.1942611,2026-12-09
+CHN,CanSino,vector,commercial_dp,Adenovirus-based COVID-19 vaccines,proxy,nature_oa,https://doi.org/10.1038/s41467-025-58327-y,2025-03-26
+CHN,Chinese Peptide Company,peptide,clinical_ds,Surgical imaging agent,proxy,springer_oa,https://doi.org/10.1245/s10434-026-19951-0,2026-07-26
+CHN,JOINN Biologics,mab_mamm,clinical_dp,STSA-1002,proxy,frontiers,https://doi.org/10.3389/fphar.2026.1838620,2026-06-18
+CHN,JOINN Biologics,mab_mamm,clinical_ds,STSA-1002,proxy,frontiers,https://doi.org/10.3389/fphar.2026.1838620,2026-06-18
+CHN,Juventas,cell_auto,commercial_ds,Inaticabtagene autoleucel,proxy,blood_advances,https://doi.org/10.1182/bloodadvances.2024014182,2025-02-01
+CHN,SALIAI,cell_allo,clinical_dp,Donor stromal cells,proxy,bmc,https://doi.org/10.1186/s13287-026-05216-w,2026-08-07
+CHN,SALIAI,cell_allo,clinical_ds,Donor stromal cells,proxy,bmc,https://doi.org/10.1186/s13287-026-05216-w,2026-08-07
+CHN,Shanghai Atom Kexing,radio,commercial_ds,FDG,proxy,frontiers,https://doi.org/10.3389/fneur.2026.1880946,2026-09-30
+CHN,Shanghai RAAS,plasma,clinical_dp,Albumin,proxy,frontiers,https://doi.org/10.3389/fneur.2025.1570184,2025-07-18
+CHN,Shanghai RAAS,plasma,clinical_ds,Albumin,proxy,frontiers,https://doi.org/10.3389/fneur.2025.1570184,2025-07-18
+CHN,Sinovac,vaccine,commercial_ds,Polio vaccine,proxy,mdpi,https://doi.org/10.3390/vaccines14090808,2026-09-14
+CHN,StemiRNA,mrna,clinical_dp,mRNA COVID-19 vaccine,proxy,mdpi,https://doi.org/10.3390/vaccines14080708,2026-08-18
+CHN,StemiRNA,mrna,clinical_ds,mRNA COVID-19 vaccine,proxy,mdpi,https://doi.org/10.3390/vaccines14080708,2026-08-18
+CHN,Wantai,vector,clinical_dp,Nasal COVID-19 vaccine,proxy,npj_vaccines,https://doi.org/10.1038/s41541-025-01096-y,2025-03-17
+CYP,Medochemie,sm_dp,commercial_dp,Medicines,announcement,cyprus_mail,https://cyprus-mail.com/2026/06/12/cypriot-pharma-leader-medochemie-celebrates-five-decades-of-expansion,2026-06-12
+DEU,Biotest,plasma,clinical_dp,Fibrinogen concentrate,proxy,thieme_oa,https://doi.org/10.1055/a-2715-2994,2025-10-17
+DEU,Biotest,plasma,clinical_ds,Fibrinogen concentrate,proxy,thieme_oa,https://doi.org/10.1055/a-2715-2994,2025-10-17
+DEU,Excella,sm_api,clinical_ds,Arbaclofen,proxy,elsevier_oa,https://doi.org/10.1016/j.eclinm.2026.103760,2026-01-22
+DEU,IDT Biologika,protein_micro,clinical_dp,dmLT,proxy,frontiers,https://doi.org/10.3389/fbrio.2025.1567791,2025-07-15
+DEU,IDT Biologika,protein_micro,clinical_ds,dmLT,proxy,frontiers,https://doi.org/10.3389/fbrio.2025.1567791,2025-07-15
+DEU,IDT Biologika,vaccine,clinical_dp,Lassa vaccine,proxy,nature_oa,https://doi.org/10.1038/s41591-026-04429-z,2026-06-09
+DEU,IDT Biologika,vaccine,clinical_ds,Lassa vaccine,proxy,nature_oa,https://doi.org/10.1038/s41591-026-04429-z,2026-06-09
+DEU,IDT Biologika,vector,clinical_dp,Poxvirus-based COVID-19 vaccine,proxy,taylor_francis_oa,https://doi.org/10.1080/21645515.2026.2728535,2026-10-15
+DEU,IDT Biologika,vector,clinical_ds,Poxvirus-based COVID-19 vaccine,proxy,taylor_francis_oa,https://doi.org/10.1080/21645515.2026.2728535,2026-10-15
+DEU,ITM,radio,commercial_ds,EndolucinBeta,proxy,mdpi,https://doi.org/10.3390/ph19111707,2026-10-29
+DEU,Merz,fillfinish,clinical_dp,Botulinum toxin,proxy,wiley_oa,https://doi.org/10.1111/jocd.70460,2025-09-01
+DEU,Miltenyi Biotec,vector,clinical_ds,Lentiviral vector,proxy,blood_advances,https://doi.org/10.1182/bloodadvances.2025016181,2025-10-01
+DNK,AGC Biologics,mab_mamm,clinical_ds,Tepezza,official,ema_epar,https://www.ema.europa.eu/en/documents/assessment-report/tepezza-epar-public-assessment-report_en.pdf,2025-07-14
+DNK,Glostrup Pharmacy,fillfinish,clinical_dp,Melatonin injection,proxy,wiley_oa,https://doi.org/10.1002/pan.70248,2026-06-22
+ERI,Azel,sm_dp,commercial_dp,Medicines,announcement,who_afro,https://www.afro.who.int/fr/node/23410,2026-06-20
+ESP,B. Braun,fillfinish,clinical_dp,Cilastatin,proxy,bmc,https://doi.org/10.1186/s12885-026-16831-4,2026-09-08
+ESP,Cinfa,sm_dp,clinical_dp,Azithromycin,proxy,bmj_oa,https://doi.org/10.1136/bmjgh-2025-019851,2026-03-04
+ESP,Curium,radio,commercial_dp,DCFPyL,proxy,mdpi,https://doi.org/10.3390/cancers18182919,2026-09-09
+ESP,Curium,radio,commercial_ds,DCFPyL,proxy,mdpi,https://doi.org/10.3390/cancers18182919,2026-09-09
+ESP,Idifarma,sm_dp,clinical_dp,Placebo tablets for a trial,proxy,bmj_oa,https://doi.org/10.1136/bmjgh-2025-019851,2026-03-04
+ESP,Sylentis,oligo,clinical_ds,RNA-based active ingredients,announcement,sylentis,https://syoligo.sylentis.com/?p=944,2026-02-02
+ESP,VIVEbiotech,vector,clinical_ds,Lentiviral vector,proxy,sci_reports,https://doi.org/10.1038/s41598-025-92736-9,2025-03-08
+EST,Icosagen,mab_mamm,clinical_ds,Proteins for early trials,announcement,icosagen,https://www.icosagen.com/news/icosagen-completes-e45-million-expansion-bringing-therapeutic-protein-discovery-development-and-gmp-manufacturing-together-under-one-roof/,2026-06-30
+FIN,Biovian,vector,clinical_ds,ONCOS-102,proxy,springer_oa,https://doi.org/10.1007/s00262-026-04470-4,2026-07-03
+FIN,Curium,radio,commercial_dp,DCFPyL,proxy,springer_oa,https://doi.org/10.1007/s00259-026-08028-5,2026-06-26
+FIN,Curium,radio,commercial_ds,DCFPyL,proxy,springer_oa,https://doi.org/10.1007/s00259-026-08028-5,2026-06-26
+FIN,Finnish Red Cross Blood Service,cell_auto,commercial_dp,Skin cells,proxy,veripalvelu,https://vuosikertomus.veripalvelu.fi/en/vuosikertomus-2025/advanced-cell-therapy-centre/,2025-12-31
+FIN,Finnish Red Cross Blood Service,cell_auto,commercial_ds,Skin cells,proxy,veripalvelu,https://vuosikertomus.veripalvelu.fi/en/vuosikertomus-2025/advanced-cell-therapy-centre/,2025-12-31
+FRA,GTP Bioways,mab_mamm,clinical_ds,Nasal vaccine protein,proxy,frontiers,https://doi.org/10.3389/fddev.2026.1875011,2026-08-18
+FRA,Sanofi,vaccine,clinical_dp,E. coli conjugate vaccine,proxy,mdpi,https://doi.org/10.3390/pharmaceutics18050564,2026-04-30
+FRA,Yposkesi,vector,clinical_ds,Lentiviral vector,proxy,nature_oa,https://doi.org/10.1038/s41467-025-58321-4,2025-04-01
+GBR,Autolus,cell_auto,commercial_dp,CAR-T therapy,official,fda_biologics,https://www.fda.gov/media/183887/download,2024-11-07
+GBR,Autolus,cell_auto,commercial_dp,CAR-T therapy,proxy,cgtc_gmp,https://ct.catapult.org.uk/news/cell-and-gene-therapy-industry-continues-to-expand-manufacturing-infrastructure-in-the-uk,2024-11-20
+GBR,Autolus,cell_auto,commercial_dp,CAR-T therapy,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/1730463/000173046326000038/autl-20251231.htm,2025-12-31
+GBR,CPI,protein_micro,clinical_ds,Recombinant proteins for trials,proxy,bia_uk,https://www.bioindustry.org/resource-report/uk-cdmo-landscape-2026.html,2026-11-17
+GBR,CPI,vaccine,clinical_ds,Vaccines for trials,proxy,bia_uk,https://www.bioindustry.org/resource-report/uk-cdmo-landscape-2026.html,2026-11-17
+GBR,Curia,mab_mamm,clinical_dp,Antibodies for trials,proxy,bia_uk,https://www.bioindustry.org/resource-report/uk-cdmo-landscape-2026.html,2026-11-17
+GBR,Fujifilm Diosynth,mab_mamm,clinical_ds,Antibodies for trials,proxy,bia_uk,https://www.bioindustry.org/resource-report/uk-cdmo-landscape-2026.html,2026-11-17
+GBR,Fujifilm Diosynth,vaccine,clinical_ds,Vaccines for trials,proxy,bia_uk,https://www.bioindustry.org/resource-report/uk-cdmo-landscape-2026.html,2026-11-17
+GBR,Lonza,adc,clinical_ds,Antibody-drug conjugates,proxy,bia_uk,https://www.bioindustry.org/resource-report/uk-cdmo-landscape-2026.html,2026-11-17
+GBR,Lonza,mab_mamm,clinical_ds,Antibodies for trials,proxy,bia_uk,https://www.bioindustry.org/resource-report/uk-cdmo-landscape-2026.html,2026-11-17
+GBR,MeiraGTx,gene,clinical_dp,Gene therapies and vectors,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/1735438/000110465926036494/mgtx-20251231x10k.htm,2025-12-31
+GBR,MeiraGTx,gene,clinical_ds,Gene therapies and vectors,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/1735438/000110465926036494/mgtx-20251231x10k.htm,2025-12-31
+GBR,MeiraGTx,gene,commercial_ds,Gene therapies and vectors,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/1735438/000110465926036494/mgtx-20251231x10k.htm,2025-12-31
+GBR,MeiraGTx,vector,clinical_dp,Gene therapies and vectors,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/1735438/000110465926036494/mgtx-20251231x10k.htm,2025-12-31
+GBR,MeiraGTx,vector,clinical_ds,Gene therapies and vectors,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/1735438/000110465926036494/mgtx-20251231x10k.htm,2025-12-31
+GBR,MeiraGTx,vector,commercial_dp,Gene therapies and vectors,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/1735438/000110465926036494/mgtx-20251231x10k.htm,2025-12-31
+GBR,MeiraGTx,vector,commercial_ds,Gene therapies and vectors,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/1735438/000110465926036494/mgtx-20251231x10k.htm,2025-12-31
+GBR,Moderna,mrna,commercial_ds,mRNA vaccines,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/mrna-20251231.htm,2025-12-31
+GBR,Pharmaron,mab_mamm,clinical_ds,Antibodies for trials,proxy,bia_uk,https://www.bioindustry.org/resource-report/uk-cdmo-landscape-2026.html,2026-11-17
+GBR,Piramal,adc,clinical_ds,Antibody-drug conjugates,proxy,bia_uk,https://www.bioindustry.org/resource-report/uk-cdmo-landscape-2026.html,2026-11-17
+GBR,Quotient Sciences,sm_api,clinical_ds,Male contraceptive,proxy,nature_oa,https://doi.org/10.1038/s43856-025-01004-4,2025-07-22
+GBR,Quotient Sciences,sm_dp,clinical_dp,Heart rhythm medicine,proxy,elsevier_oa,https://doi.org/10.1016/j.hroo.2025.11.019,2026-01-02
+GBR,Selcia,sm_api,clinical_ds,Camizestrant,proxy,wiley_oa,https://doi.org/10.1111/cts.70475,2026-02-01
+GBR,Sterling Pharma Solutions,adc,clinical_ds,Antibody-drug conjugates,proxy,bia_uk,https://www.bioindustry.org/resource-report/uk-cdmo-landscape-2026.html,2026-11-17
+GBR,Symbiosis,fillfinish,clinical_dp,Phase 1 vaccine,proxy,bmc,https://doi.org/10.1186/s12879-025-10844-3,2025-04-07
+GBR,Symbiosis,mab_mamm,clinical_dp,Antibodies for trials,proxy,bia_uk,https://www.bioindustry.org/resource-report/uk-cdmo-landscape-2026.html,2026-11-17
+GEO,GM Pharmaceuticals,sm_dp,commercial_dp,Solid dosage forms,announcement,bm_ge,https://bm.ge/en/news/a-new-era-of-technological-transformation-in-gm-pharmas-manufacturing,2025-11-25
+GEO,GM Pharmaceuticals,sm_dp,commercial_dp,Solid dosage forms,announcement,bm_ge,https://bm.ge/en/news/another-international-audit-successfully-completed-at-gm-pharma-further-strengthening-its-position-in-the-european-market,2026-02-13
+HND,Laboratorios Finlay,fillfinish,commercial_dp,Injectable solutions,announcement,la_prensa_hn,https://www.laprensa.hn/teinteresa/laboratorios-finlay-celebra-64-anos-fortaleciendo-salud-talento-humano-honduras-AD31458383,2026-07-20
+HUN,Fluart,vaccine,commercial_dp,Influenza vaccine,proxy,npj_vaccines,https://doi.org/10.1038/s41541-025-01242-6,2025-08-04
+HUN,Kedrion,plasma,commercial_ds,Plasma intermediates,announcement,kedrion,https://www.kedrion.com/wp-content/uploads/2026/05/Sustainability-Report-2025-Kedrion-Group_Executive-Summary.pdf,2026-05-01
+HUN,Medi-Radiopharma,radio,commercial_dp,Technetium-99m kit,proxy,mdpi,https://doi.org/10.3390/jcm15166449,2026-08-20
+IDN,Kimia Farma,sm_api,commercial_ds,Active ingredients,announcement,rri_id,https://rri.co.id/en/health/2521780/kimia-farma-expands-local-drug-ingredient-production-to-cut-imports,2026-06-26
+IND,Bharat Biotech,vaccine,clinical_dp,Salmonella conjugate vaccine,proxy,nature_oa,https://doi.org/10.1038/s41591-025-04003-z,2025-10-08
+IND,Bharat Biotech,vaccine,clinical_ds,Salmonella conjugate vaccine,proxy,nature_oa,https://doi.org/10.1038/s41591-025-04003-z,2025-10-08
+IND,Bharat Biotech,vector,clinical_dp,Nasal COVID-19 vaccine,proxy,nature_oa,https://doi.org/10.1038/s43856-025-00818-6,2025-04-23
+IND,Bharat Biotech,vector,clinical_ds,Nasal COVID-19 vaccine,proxy,nature_oa,https://doi.org/10.1038/s43856-025-00818-6,2025-04-23
+IND,Board of Radiation and Isotope Technology,radio,commercial_dp,Lutetium-177 DOTATATE,proxy,bmc,https://doi.org/10.1186/s12885-025-15111-x,2025-10-28
+IND,Gennova,mab_mamm,clinical_dp,Bevacizumab,proxy,springer_oa,https://doi.org/10.1007/s40123-026-01414-0,2026-06-03
+IND,Serum Institute of India,vector,commercial_dp,Covishield,proxy,nature_oa,https://doi.org/10.1038/s43856-025-00818-6,2025-04-23
+IND,Serum Institute of India,vector,commercial_ds,Covishield,proxy,nature_oa,https://doi.org/10.1038/s43856-025-00818-6,2025-04-23
+IND,Stempeutics,cell_allo,clinical_dp,Donor stromal cells,proxy,elsevier_oa,https://doi.org/10.1016/j.ocarto.2025.100723,2025-12-11
+IND,Stempeutics,cell_allo,clinical_ds,Donor stromal cells,proxy,elsevier_oa,https://doi.org/10.1016/j.ocarto.2025.100723,2025-12-11
+IND,Stempeutics,cell_allo,commercial_dp,Stempeucel,proxy,cureus,https://doi.org/10.7759/cureus.114764,2026-08-18
+IND,Stempeutics,cell_allo,commercial_ds,Stempeucel,proxy,cureus,https://doi.org/10.7759/cureus.114764,2026-08-18
+IND,Syngene,mrna,commercial_ds,mRNA,proxy,syngene,https://nsearchives.nseindia.com/annual_reports/AR_29540_SYNGENE_2025_2026_A_4857021_02072026190242.pdf,2026-07-02
+IND,Syngene,sm_dp,clinical_dp,Oxfendazole,proxy,springer_oa,https://doi.org/10.1007/s40121-026-01419-z,2026-08-03
+IND,Zydus,adc,commercial_dp,Ujvira,proxy,wiley_oa,https://doi.org/10.1155/ijbc/8863217,2026-04-20
+IND,Zydus,adc,commercial_ds,Ujvira,proxy,wiley_oa,https://doi.org/10.1155/ijbc/8863217,2026-04-20
+IND,Zydus,peptide,clinical_dp,Semaglutide,proxy,elsevier_oa,https://doi.org/10.1016/j.metop.2026.100460,2026-03-23
+IRL,Allergan,protein_micro,commercial_dp,Botox,proxy,oup_oa,https://doi.org/10.1093/asj/sjag042,2026-05-01
+IRN,CinnaGen,mab_mamm,clinical_dp,Biosimilar proteins,proxy,nature_oa,https://doi.org/10.1038/s41598-025-16351-4,2025-08-19
+IRN,CinnaGen,mab_mamm,clinical_ds,Biosimilar proteins,proxy,nature_oa,https://doi.org/10.1038/s41598-025-16351-4,2025-08-19
+IRN,CinnaGen,mab_mamm,commercial_ds,Biosimilar proteins,proxy,gabi,https://gabi-journal.net/bridging-the-global-health-equity-gap-the-impact-of-local-biological-manufacturing-on-patient-access-in-iran.html,2026-05-04
+IRN,Pars Isotope,radio,clinical_dp,Radioactive medicines,proxy,bmc,https://doi.org/10.1186/s12885-026-16270-1,2026-05-29
+IRN,Pars Isotope,radio,clinical_ds,Radioactive medicines,proxy,bmc,https://doi.org/10.1186/s12885-026-16270-1,2026-05-29
+IRN,Pars Isotope,radio,commercial_ds,Radioactive medicines,proxy,bmc,https://doi.org/10.1186/s12880-026-02703-7,2026-08-22
+ISL,Alvotech,mab_mamm,commercial_dp,Uzpruvo,official,ema_epar,https://www.ema.europa.eu/en/documents/assessment-report/uzpruvo-epar-public-assessment-report_en.pdf,2024-02-07
+ISL,Coripharma,sm_dp,commercial_dp,Medicines,proxy,ust_is,https://www.ust.is/library/sida/atvinnulif/Mengandi--starfsemi/Lokaskyrsla_2025_Coripharma-1.pdf,2025-11-19
+ISR,Pluri,cell_allo,clinical_ds,Placenta-derived cells,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/1158780/000121390025088578/ea0256130-10k_pluriinc.htm,2025-06-30
+ITA,AGC Biologics,cell_auto,commercial_dp,Waskyra,official,ema_epar,https://www.ema.europa.eu/en/documents/assessment-report/waskyra-epar-public-assessment-report_en.pdf,2026-02-19
+ITA,AGC Biologics,vector,commercial_ds,Waskyra,official,ema_epar,https://www.ema.europa.eu/en/documents/assessment-report/waskyra-epar-public-assessment-report_en.pdf,2026-02-19
+ITA,Anemocyte,vaccine,clinical_dp,Salmonella vaccine candidate,proxy,frontiers,https://doi.org/10.3389/fimmu.2026.1821495,2026-06-02
+ITA,Corden Pharma,peptide,clinical_dp,Mosquito saliva peptide vaccine,proxy,mdpi,https://doi.org/10.3390/vaccines13101026,2025-09-30
+ITA,Dompé,vaccine,clinical_ds,Salmonella vaccine candidate,proxy,frontiers,https://doi.org/10.3389/fimmu.2026.1821495,2026-06-02
+ITA,Flamma,sm_api,clinical_ds,Melatonin,proxy,wiley_oa,https://doi.org/10.1002/pan.70248,2026-06-22
+ITA,ReiThera,vector,clinical_dp,Adenovirus vector HIV vaccine,proxy,nature_oa,https://doi.org/10.1038/s41467-025-57284-w,2025-03-04
+ITA,Takeda,plasma,commercial_ds,Deqsiga,official,ema_epar,https://www.ema.europa.eu/en/documents/assessment-report/deqsiga-epar-public-assessment-report_en.pdf,2025-05-16
+JPN,ARCALIS,mrna,commercial_ds,mRNA vaccine,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/1768224/000119312526088391/arct-20251231.htm,2025-12-31
+JPN,CiRA Foundation,cell_allo,clinical_ds,Stem cell-derived platelets,proxy,oup_oa,https://doi.org/10.1093/stcltm/szag067,2026-07-01
+JPN,Meiji,mrna,commercial_ds,mRNA vaccine,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/1768224/000119312526088391/arct-20251231.htm,2025-12-31
+JPN,Shionogi,peptide,clinical_dp,Redasemtide,proxy,bmc,https://doi.org/10.1186/s41232-026-00421-9,2026-05-09
+JPN,Shionogi,peptide,clinical_ds,Redasemtide,proxy,bmc,https://doi.org/10.1186/s41232-026-00421-9,2026-05-09
+JPN,Telix,radio,commercial_dp,Radiopharmaceuticals,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/2007191/000162828026009887/a20260220appendix4eand20.htm,2025-12-31
+KOR,Curocell,cell_auto,commercial_dp,CAR-T therapy,announcement,asiae,https://view.asiae.co.kr/en/article/2026070909114812205,2026-07-09
+KOR,ENCell,cell_allo,clinical_ds,Donor stromal cells,proxy,bmc,https://doi.org/10.1186/s13023-026-04697-5,2026-11-26
+KOR,EuBiologics,vaccine,commercial_ds,Oral cholera vaccine,proxy,npj_vaccines,https://doi.org/10.1038/s41541-026-01560-3,2026-08-21
+KOR,FutureChem,radio,clinical_ds,Prostate cancer tracer and therapy,proxy,mdpi,https://doi.org/10.3390/pharmaceutics18101328,2026-10-20
+KOR,GC Cell,cell_auto,clinical_ds,Patients' immune cells,proxy,frontiers,https://doi.org/10.3389/fimmu.2025.1571092,2025-06-16
+KOR,Pharmicell,cell_auto,commercial_ds,Hearticellgram,proxy,wiley_oa,https://doi.org/10.1002/ccr3.73284,2026-08-10
+KOR,ST Pharm,mrna,clinical_ds,mRNA and oligonucleotides,proxy,mdpi,https://www.mdpi.com/2076-393X/14/11/952,2026-10-31
+KOR,ST Pharm,oligo,clinical_ds,mRNA and oligonucleotides,announcement,sedaily,https://en.sedaily.com/culture/2026/06/24/st-pharm-targets-next-generation-rna-therapeutics-as-oligo,2026-06-24
+MKD,Alkaloid,sm_dp,commercial_dp,Solid dosage forms,proxy,alkaloid,https://cms.alkaloid.com.mk/uploads/Separate_Annual_report_ALKALOID_AD_Skopje_for_2025_279f91cf52.pdf,2026-02-01
+NLD,Apotheek A15,sm_dp,clinical_dp,Statin tablets,proxy,bmj_open,https://doi.org/10.1136/bmjopen-2025-110978,2026-06-25
+NLD,Bilthoven Biologicals,vaccine,commercial_ds,Polio vaccine,proxy,elsevier_oa,https://doi.org/10.1016/j.langlo.2026.104083,2026-11-05
+NLD,Byondis,adc,clinical_dp,SYD1875,proxy,taylor_francis_oa,https://doi.org/10.1080/19420862.2026.2732607,2026-09-15
+NLD,Byondis,adc,clinical_ds,SYD1875,proxy,taylor_francis_oa,https://doi.org/10.1080/19420862.2026.2732607,2026-09-15
+NLD,Intravacc,vaccine,clinical_dp,Shigella vaccine,proxy,elsevier_oa,https://doi.org/10.1016/s1473-3099(26)00307-5,2026-08-19
+NLD,Intravacc,vaccine,clinical_ds,Shigella vaccine,proxy,elsevier_oa,https://doi.org/10.1016/s1473-3099(26)00307-5,2026-08-19
+NLD,Prothya Biosolutions,plasma,commercial_dp,Albuman,proxy,springer_oa,https://doi.org/10.1007/s12630-025-03046-7,2025-10-30
+NOR,Norwegian Medical Cyclotron Centre,radio,clinical_dp,Oxygen-15 water,proxy,sage_oa,https://doi.org/10.1177/0271678x261466792,2026-06-29
+NOR,Norwegian Medical Cyclotron Centre,radio,clinical_ds,Oxygen-15 water,proxy,sage_oa,https://doi.org/10.1177/0271678x261466792,2026-06-29
+NZL,BioOra,cell_auto,clinical_dp,CAR-T therapy,announcement,moh_nz,https://www.health.govt.nz/system/files/2026-06/H2026078233-Aide-Memoire-Meeting-with-BioOra.pdf,2026-02-10
+RUS,Biocad,mab_mamm,commercial_dp,Rituximab,proxy,rheum_sci_pract,https://doi.org/10.47360/1995-4484-2025-286-297,2025-07-02
+RUS,Generium,mab_mamm,clinical_dp,Agalsidase beta,proxy,mdpi,https://doi.org/10.3390/biotech15040094,2026-10-14
+RUS,Generium,mab_mamm,clinical_ds,Agalsidase beta,proxy,mdpi,https://doi.org/10.3390/biotech15040094,2026-10-14
+RUS,Generium,protein_micro,clinical_dp,Birch allergy vaccine,proxy,wiley_oa,https://doi.org/10.1111/all.70504,2026-09-04
+RUS,Generium,protein_micro,clinical_ds,Birch allergy vaccine,proxy,wiley_oa,https://doi.org/10.1111/all.70504,2026-09-04
+RUS,Nanolek,protein_micro,clinical_dp,Birch allergy vaccine,proxy,wiley_oa,https://doi.org/10.1111/all.70504,2026-09-04
+RUS,Nanolek,protein_micro,clinical_ds,Birch allergy vaccine,proxy,wiley_oa,https://doi.org/10.1111/all.70504,2026-09-04
+RUS,Nanolek,vaccine,commercial_ds,HPV vaccine,announcement,gxp_news,https://gxpnews.net/2025/11/po-polnomu-cziklu-pod-kirovom-zapustili-proizvodstvo-vakcziny-ot-vpch/,2025-11-10
+RUS,PSK Pharma,sm_api,commercial_ds,Active ingredients,announcement,pharmvestnik,https://pharmvestnik.ru/content/news/psk-farma-rasshirit-proizvodstvo-aktivnyh-farmacevticheskih-substancii-pri-podderjke-sbera.html,2026-06-16
+RUS,Petrovax,mab_mamm,commercial_ds,Camrelizumab,announcement,gxp_news,https://gxpnews.net/en/2026/05/russian-minister-alikhanov-launches-full-cycle-production-of-innovative-cancer-drug-areima-at-petrovax-plant/,2026-05-22
+SAU,Jamjoom Pharma,fillfinish,commercial_dp,Medicines in its annual report,proxy,jamjoom,https://investors.jamjoompharma.com/media/usdhz3a3/jamjoom-pharma-annual-report-2025-en-ws.pdf,2025-12-31
+SAU,Jamjoom Pharma,sm_dp,commercial_dp,Medicines in its annual report,proxy,jamjoom,https://investors.jamjoompharma.com/media/usdhz3a3/jamjoom-pharma-annual-report-2025-en-ws.pdf,2025-12-31
+SAU,SPIMACO,fillfinish,commercial_dp,Medicines in its annual report,proxy,spimaco,https://www.spimaco.com.sa/wp-content/uploads/spimaco-ir-docs/spimaco_annual-report_2025_en.pdf,2025-12-31
+SAU,SPIMACO,sm_api,commercial_ds,Medicines in its annual report,proxy,spimaco,https://www.spimaco.com.sa/wp-content/uploads/spimaco-ir-docs/spimaco_annual-report_2025_en.pdf,2025-12-31
+SAU,SPIMACO,sm_dp,commercial_dp,Medicines in its annual report,proxy,spimaco,https://www.spimaco.com.sa/wp-content/uploads/spimaco-ir-docs/spimaco_annual-report_2025_en.pdf,2025-12-31
+SGP,CytoMed,cell_allo,clinical_ds,Donor T cells,proxy,mdpi,https://doi.org/10.3390/cancers17193166,2025-09-29
+SRB,Hemofarm,sm_dp,commercial_dp,Medicines,announcement,srbija_gov,https://www.srbija.gov.rs/vest/en/272930/hemofarms-major-contribution-to-serbias-overall-economic-growth.php,2026-03-18
+SWE,Cobra Biopharma,vaccine,clinical_ds,ETVAX,proxy,elsevier_oa,https://doi.org/10.1016/s1473-3099(25)00774-1,2026-02-16
+SWE,PolyPeptide,peptide,commercial_ds,Peptides,proxy,polypeptide,https://report.polypeptide.com/ar/25/app/uploads/PPG_Annual_Report_2025_Management_Report.pdf,2026-03-10
+TGO,Do Pharma,fillfinish,commercial_dp,Infusions,announcement,republic_togo,https://www.republicoftogo.com/Toutes-les-rubriques/Sante/Do-Pharma-injecte-du-dynamisme-a-l-economie,2019-06-14
+TGO,Sprukfield,sm_dp,commercial_dp,Tablets and syrups,announcement,republic_togo,https://www.republicoftogo.com/toutes-les-rubriques/sante/sprukfield-obtient-une-autorisation-de-mise-sur-le-marche,2012-05-02
+THA,BioNet-Asia,mrna,clinical_dp,mRNA COVID-19 vaccine,proxy,elsevier_oa,https://doi.org/10.1016/j.lansea.2025.100650,2025-08-15
+THA,BioNet-Asia,mrna,clinical_ds,mRNA COVID-19 vaccine,proxy,elsevier_oa,https://doi.org/10.1016/j.lansea.2025.100650,2025-08-15
+THA,Thai Red Cross,plasma,commercial_dp,"Albumin, immunoglobulin and factor VIII",proxy,thai_red_cross,https://thaibloodcentre.redcross.or.th/wp-content/uploads/2026/09/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B3%E0%B8%9B%E0%B8%B5-2568-%E0%B8%9A%E0%B8%B5%E0%B8%9A%E0%B8%AD%E0%B8%B1%E0%B8%94.pdf,2025-09-30
+THA,Thai Red Cross,plasma,commercial_ds,"Albumin, immunoglobulin and factor VIII",proxy,thai_red_cross,https://thaibloodcentre.redcross.or.th/wp-content/uploads/2026/09/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B3%E0%B8%9B%E0%B8%B5-2568-%E0%B8%9A%E0%B8%B5%E0%B8%9A%E0%B8%AD%E0%B8%B1%E0%B8%94.pdf,2025-09-30
+TUN,Unimed (Tunisia),fillfinish,commercial_dp,Sterile products,proxy,cmf_tn,https://www.cmf.tn/sites/default/files/pdfs/emetteurs/informations/consultations/unimed_efd311225.pdf,2025-12-31
+TWN,Medigen,vaccine,commercial_ds,Enterovirus A71 vaccine,announcement,medigen,https://www.medigenvac.com/en/news_view.php?id=171,2026-03-17
+USA,4D Molecular Therapeutics,vector,clinical_ds,Gene therapy vector,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,2025-12-31
+USA,Argonaut,oligo,clinical_dp,siRNA for prion disease,proxy,oup_oa,https://doi.org/10.1093/nar/gkag287,2026-04-01
+USA,Avista Pharma,sm_api,clinical_ds,Acoziborole,proxy,asm_oa,https://doi.org/10.1128/aac.00580-25,2025-09-22
+USA,Berkshire Sterile Manufacturing,fillfinish,clinical_dp,Elritercept,proxy,blood_advances,https://doi.org/10.1182/bloodadvances.2024014172,2025-01-01
+USA,Ionetix,radio,commercial_dp,Nitrogen-13 ammonia,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/2108121/000121390026119200/ea0311883-424b3_ionetix.htm,2026-11-13
+USA,Ionis,oligo,clinical_ds,Oligonucleotides,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/874015/000087401526000115/form10k.htm,2025-12-31
+USA,Ionis,oligo,commercial_ds,Oligonucleotides,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/874015/000087401526000115/form10k.htm,2025-12-31
+USA,Krystal Biotech,gene,commercial_dp,Herpes-vector gene therapy,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/1711279/000171127926000016/krys-20251231.htm,2025-12-31
+USA,Lyophilization Technology,protein_micro,clinical_dp,Schistosomiasis vaccine,proxy,npj_vaccines,https://doi.org/10.1038/s41541-025-01261-3,2025-11-24
+USA,Moderna,mrna,commercial_ds,mRNA vaccines,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/mrna-20251231.htm,2025-12-31
+USA,Novartis,gene,clinical_dp,Itvisma,official,ema_epar,https://www.ema.europa.eu/en/documents/assessment-report/itvisma-epar-public-assessment-report_en.pdf,2026-07-28
+USA,Novartis,gene,clinical_ds,Itvisma,proxy,ema_epar,https://www.ema.europa.eu/en/documents/assessment-report/itvisma-epar-public-assessment-report_en.pdf,2026-07-28
+USA,Novartis,gene,commercial_dp,Itvisma,official,ema_epar,https://www.ema.europa.eu/en/documents/assessment-report/itvisma-epar-public-assessment-report_en.pdf,2026-07-28
+USA,Novartis,vector,clinical_dp,Itvisma,official,ema_epar,https://www.ema.europa.eu/en/documents/assessment-report/itvisma-epar-public-assessment-report_en.pdf,2026-07-28
+USA,PAI Life Sciences,protein_micro,clinical_ds,Schistosomiasis vaccine,proxy,npj_vaccines,https://doi.org/10.1038/s41541-025-01261-3,2025-11-24
+USA,Perspective Therapeutics,radio,clinical_dp,Radiotherapy for trials,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/728387/000072838726000004/catx-20251231.htm,2025-12-31
+USA,SHINE,radio,commercial_ds,Ilumira,proxy,ema_epar,https://www.ema.europa.eu/en/documents/assessment-report/ilumira-epar-public-assessment-report_en.pdf,2026-04-01
+USA,Sanofi,cell_allo,clinical_ds,Natural killer cells,proxy,springer_oa,https://doi.org/10.1007/s00262-026-04333-y,2026-04-11
+USA,Vaccine Clinical Materials Program,mab_mamm,clinical_dp,Malaria antibody,proxy,nature_oa,https://doi.org/10.1038/s41591-025-03739-y,2025-06-03
+USA,Vaccine Clinical Materials Program,mab_mamm,clinical_ds,Malaria antibody,proxy,nature_oa,https://doi.org/10.1038/s41591-025-03739-y,2025-06-03
+XKX,Trepharm,fillfinish,commercial_dp,"Granules, generics and injectables",announcement,eciks,https://eciks.com/trepharm-gains-eu-gmp-certification-and-opens-new-international-markets/,2026-02-20
+XKX,Trepharm,sm_dp,commercial_dp,"Granules, generics and injectables",official,akppm,https://akppm.rks-gov.net/CMS/Medias/Preparates_Medicines.pdf,2026-02-13
+ZAF,Aspen,fillfinish,commercial_dp,Sterile injectables and vaccines,proxy,giz,https://www.giz.de/sites/default/files/media/els-document/2026-06/2026-05-06-landscape-assessment-biopharmaceutical-industry-south-africa.pdf,2025-07-24
+ZAF,Biovac,vaccine,commercial_dp,Vaccines,proxy,giz,https://www.giz.de/sites/default/files/media/els-document/2026-06/2026-05-06-landscape-assessment-biopharmaceutical-industry-south-africa.pdf,2025-07-24
+ZAF,National Bioproducts Institute,plasma,commercial_dp,Plasma products,proxy,giz,https://www.giz.de/sites/default/files/media/els-document/2026-06/2026-05-06-landscape-assessment-biopharmaceutical-industry-south-africa.pdf,2025-07-24
+ZAF,National Bioproducts Institute,plasma,commercial_dp,Plasma products,proxy,who_blood,https://www.who.int/publications/i/item/9789240121546,2026-06-12
+ZAF,National Bioproducts Institute,plasma,commercial_ds,Plasma products,proxy,who_blood,https://www.who.int/publications/i/item/9789240121546,2026-06-12
