@@ -96,6 +96,9 @@ jobs:
       - id: published_trials
         continue-on-error: true
         run: python pipelines/published_trials.py
+      - id: umin
+        continue-on-error: true
+        run: python pipelines/umin.py
       - id: trade
         continue-on-error: true
         run: python pipelines/trade.py
