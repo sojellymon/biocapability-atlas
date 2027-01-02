@@ -280,7 +280,7 @@ def direction(c: dict, typ: dict | None, rules: dict, years: list[int]) -> dict:
     if found := (c.get("korea_trials") or {}).get("years"):
         first, last = min(found), max(found)
         out["lines"] = [*out["lines"], (f"South Korea's regulator approved {found[last]['trials']:,} medicine trials in {last} and {found[first]['trials']:,} in {first}, not counting studies that test a copy of a medicine against the original. "
-                                        "Many are also in the figures above, so do not add the two.", ["mfds_trials"])]
+                                        f"Those developed in South Korea went from {found[first]['home']:,} to {found[last]['home']:,}. Many are also in the figures above, so do not add the two.", ["mfds_trials"])]
     return out
 
 

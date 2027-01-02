@@ -55,7 +55,7 @@ def phase(text: str) -> str:
     """'2b상' is phase 2 and '1/2a상' is phase 1/2. An investigator's own trial has no phase in the list."""
     if text in (INVESTIGATOR, EXTENSION):
         return "investigator" if text == INVESTIGATOR else "extension"
-    return "/".join(sorted(set(re.findall(r"[1-4]", text)))) or "other"
+    return "/".join(sorted(set(re.findall(r"[0-4]", text)))) or "other"
 
 
 def tally(trials: Iterable[dict]) -> dict[str, dict]:

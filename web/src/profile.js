@@ -70,8 +70,8 @@ function umin(atlas, c) {
 }
 
 // Trials South Korea's regulator approved: its own total beside ClinicalTrials.gov's, not an addition to it.
-const STAGES = { 1: 'Phase 1', '1/2': 'Phase 1/2', '1/3': 'Phase 1/3', 2: 'Phase 2', '2/3': 'Phase 2/3', 3: 'Phase 3', '3/4': 'Phase 3/4', 4: 'Phase 4', investigator: 'Investigator’s own, phase not given', extension: 'Extension', other: 'Other' };
-const STAGE_ORDER = ['1', '1/2', '2', '1/3', '2/3', '3', '3/4', '4', 'investigator', 'extension', 'other'];
+const STAGES = { 0: 'Phase 0', 1: 'Phase 1', '1/2': 'Phase 1/2', '1/3': 'Phase 1/3', 2: 'Phase 2', '2/3': 'Phase 2/3', 3: 'Phase 3', '3/4': 'Phase 3/4', 4: 'Phase 4', investigator: 'Investigator’s own, phase not given', extension: 'Extension', other: 'Other' };
+const STAGE_ORDER = ['0', '1', '1/2', '2', '1/3', '2/3', '3', '3/4', '4', 'investigator', 'extension', 'other'];
 function koreaTrials(atlas, c) {
   const found = atlas.sources.mfds_trials && c.korea_trials?.years;
   if (!found) return '';

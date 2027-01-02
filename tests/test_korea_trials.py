@@ -32,7 +32,7 @@ class KoreaTrials(unittest.TestCase):
             list(kt.rows(self.sheet((kt.PHASE, kt.APPROVED))))
 
     def test_phases(self):
-        self.assertEqual([kt.phase(x) for x in ("1b상", "1/2a상", "2b/3상", "연구자 임상시험", "연장", "?")], ["1", "1/2", "2/3", "investigator", "extension", "other"])
+        self.assertEqual([kt.phase(x) for x in ("1b상", "1/2a상", "2b/3상", "연구자 임상시험", "연장", "0상", "?")], ["1", "1/2", "2/3", "investigator", "extension", "0", "other"])
 
     def test_copies_are_counted_apart_and_repeats_once(self):
         a = trial("2024-01-02", developed=kt.HERE)
