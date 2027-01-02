@@ -1,0 +1,9 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+HND,modality,vaccine,clinical_ds,2027-01-02,"Web searches in Spanish for vaccines made in Honduras, none found"
+HND,modality,vaccine,commercial_ds,2027-01-02,"Web searches in Spanish for vaccines made in Honduras, none found"
+HND,modality,vaccine,clinical_dp,2027-01-02,"Web searches in Spanish for vaccines made in Honduras, none found"
+HND,modality,vaccine,commercial_dp,2027-01-02,"Web searches in Spanish for vaccines made in Honduras, none found"
+HND,modality,radio,clinical_ds,2027-01-02,"Web searches in Spanish for a cyclotron or tracers made in Honduras, none found"
+HND,modality,radio,commercial_ds,2027-01-02,"Web searches in Spanish for a cyclotron or tracers made in Honduras, none found"
+HND,modality,radio,clinical_dp,2027-01-02,"Web searches in Spanish for a cyclotron or tracers made in Honduras, none found"
+HND,modality,radio,commercial_dp,2027-01-02,"Web searches in Spanish for a cyclotron or tracers made in Honduras, none found"
