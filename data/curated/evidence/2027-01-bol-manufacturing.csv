@@ -1,0 +1,3 @@
+iso3,dimension,item,axis,evidence_class,source_id,record_url,record_date,summary,reviewed_on
+BOL,modality,radio,clinical_ds,proxy,springer_oa,https://doi.org/10.1186/s41181-026-00520-5,2026-12-09,"A 2026 review says Bolivia began routine production of the PET tracer FDG in March 2023 and made 1,217 doses by March 2025, before it held a marketing licence. The active substance step is inferred.",
+BOL,modality,radio,commercial_ds,proxy,springer_oa,https://doi.org/10.1186/s41181-026-00520-5,2026-12-09,A 2026 review says Bolivia's producer of the PET tracer FDG obtained a marketing licence in October 2025; it is the only radiopharmaceutical made in the country. The active substance step is inferred.,
