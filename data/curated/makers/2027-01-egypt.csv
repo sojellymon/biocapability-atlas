@@ -1,0 +1,14 @@
+iso3,company,item,axis,covers,evidence_class,source_id,record_url,record_date
+EGY,Alexandria Company for Pharmaceuticals,sm_dp,commercial_dp,Articaine with epinephrine injection,proxy,bmc,https://doi.org/10.1186/s12903-026-09968-y,2026-10-17
+EGY,Alexandria Company for Pharmaceuticals,sm_dp,commercial_dp,Paracetamol tablets,proxy,bmc,https://doi.org/10.1186/s12903-026-08081-4,2026-04-02
+EGY,Arab Drug Company,sm_dp,commercial_dp,Chlorhexidine mouthwash,proxy,bmc,https://doi.org/10.1186/s12903-026-09968-y,2026-10-17
+EGY,Chemipharm Pharmaceutical Industries,sm_dp,commercial_dp,Ornidazole tablets,proxy,nature_oa,https://doi.org/10.1038/s41598-026-51859-3,2026-05-26
+EGY,Delta Pharma,sm_dp,commercial_dp,Pain-relief medicine,proxy,bmc,https://doi.org/10.1186/s40729-026-00711-4,2026-08-24
+EGY,Eva Pharma,sm_dp,commercial_dp,Vardenafil tablets,proxy,mdpi,https://doi.org/10.3390/biomedicines14081721,2026-07-31
+EGY,Hikma,sm_dp,commercial_dp,Cefixime capsules,proxy,nature_oa,https://doi.org/10.1038/s41598-026-51859-3,2026-05-26
+EGY,Hikma,sm_dp,commercial_dp,Doxorubicin injection,proxy,frontiers,https://doi.org/10.3389/fphar.2026.1901510,2026-09-09
+EGY,Memphis Pharmaceutical and Chemical Industries,sm_dp,commercial_dp,Norfloxacin tablets,proxy,mdpi,https://doi.org/10.3390/molecules31213984,2026-11-04
+EGY,Minapharm,sm_dp,commercial_dp,Metformin tablets,proxy,springer_oa,https://doi.org/10.1007/s12035-026-06238-4,2026-11-04
+EGY,Nile Company for Pharmaceuticals,sm_dp,commercial_dp,Povidone-iodine solution,proxy,bmc,https://doi.org/10.1186/s12903-026-09843-w,2026-10-02
+EGY,SEDICO,sm_dp,commercial_dp,Acetylcysteine granules,proxy,mdpi,https://doi.org/10.3390/ph19071111,2026-07-18
+EGY,Zeta Pharma,sm_dp,commercial_dp,Empagliflozin tablets,proxy,nature_oa,https://doi.org/10.1038/s41598-026-68289-w,2026-09-08
