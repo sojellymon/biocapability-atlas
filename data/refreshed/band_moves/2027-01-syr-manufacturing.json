@@ -1,0 +1,36 @@
+{
+ "countries": {
+  "SYR": {
+   "band": [
+    0,
+    1
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 1,
+      "sites": 0,
+      "step": 1
+     },
+     {
+      "modalities": 2,
+      "sites": 0,
+      "step": 2
+     }
+    ]
+   }
+  }
+ },
+ "moves": [
+  {
+   "date": "2027-01-02",
+   "figures": [
+    "modalities with a manufacturing record: 1 to 2"
+   ],
+   "from": 0,
+   "iso3": "SYR",
+   "kind": "evidence",
+   "to": 1
+  }
+ ]
+}
