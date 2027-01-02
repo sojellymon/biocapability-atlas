@@ -1,8 +1,8 @@
 """Azerbaijan's State Register of Medicines: where the medicines sold there are made, and what is approved.
 
 The register lists every registered medicine with its makers and their countries, imports included. It never says which
-step a maker does, so a medicine counts only when one firm is listed, and every manufacturing record is a proxy. Only
-counts of medicines and a few names are kept, never makers.
+step a maker does, so a medicine counts only when one firm is listed, and every manufacturing record is a proxy. That
+firm's name is kept with its medicines; register_names.py makes it ready to show.
 """
 from __future__ import annotations
 
@@ -14,6 +14,7 @@ from datetime import datetime
 
 from common import fetch, now, save_refreshed
 from kinds import codes, kinds, medicine, summarise
+from register_names import clean, gather
 
 PAGE = "https://opendata.az/@azerbaycan-respublikasinin-sehiyye-nazirliyi/derman-vasitelerinin-dovlet-reyestri"
 FILE = "https://admin.opendata.az/dataset/5502efca-092b-4d5a-99bd-4b1ea316ed85/resource/7e57bfd3-953b-455a-9022-3345fb7426b7/download/derman_vasitelerinin_dovlet_reyestri.csv"
@@ -85,6 +86,15 @@ def tally(listed: Iterable[dict]) -> dict[str, dict]:
                      for r in medicines(listed) if (iso3 := sole_maker(r)) for item in kinds(text_of(r), codes(r[CODE]), bool(INJECTED.search(lower(r[FORM])))))
 
 
+def named(listed: Iterable[dict]) -> Iterator[tuple]:
+    """The only firm listed for each medicine, by name."""
+    for r in medicines(listed):
+        if iso3 := sole_maker(r):
+            printed = next(f for f in r[MAKER].split(";") if f.strip()).strip(" ,\n").rsplit(",", 1)[0]
+            for item in kinds(text_of(r), codes(r[CODE]), bool(INJECTED.search(lower(r[FORM])))):
+                yield iso3, clean(printed, PLACES), f"{item}/commercial_dp", "named", name_of(r)
+
+
 def register() -> tuple[str, list[dict]]:
     """The whole list, dated by its newest registration."""
     listed = table(fetch(FILE, "text/csv"))
@@ -102,7 +112,7 @@ def main() -> None:
     as_of, listed = register()
     strange = {f.rsplit(",", 1)[-1].strip() for r in listed for f in firms(r) if not place(f)}
     print("azerbaijan: places not recognised:", sorted(strange))
-    save_refreshed("azerbaijan_makers.json", {"source_id": "azerbaijan_register", "data_as_of": as_of, "retrieved_at": now(), "countries": tally(listed)},
+    save_refreshed("azerbaijan_makers.json", {"source_id": "azerbaijan_register", "data_as_of": as_of, "retrieved_at": now(), "countries": (counted := tally(listed)), "makers": gather(named(listed), counted)},
                    size=lambda cs: sum(x["medicines"] for c in cs.values() for x in c.values()))
 
 

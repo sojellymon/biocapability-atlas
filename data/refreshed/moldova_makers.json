@@ -929,6 +929,5456 @@
   }
  },
  "data_as_of": "2026-12-18",
- "retrieved_at": "2027-01-01T13:31:41Z",
+ "makers": {
+  "ARG": {
+   "Biosidus S.A.U": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "epoetinum alfa",
+      "filgrastimum",
+      "interferonum beta-1a",
+      "somatropinum"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "filgrastimum",
+      "somatropinum"
+     ]
+    }
+   }
+  },
+  "ARM": {
+   "Liqvor": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "brimonidinum + timololum",
+      "brinzolamidum + timololum",
+      "ciprofloxacinum",
+      "ciprofloxacinum + dexamethasonum",
+      "ketorolacum",
+      "loteprednolum",
+      "moxifloxacinum",
+      "natrii chloridum",
+      "phenylephrinum",
+      "tetracainum"
+     ]
+    }
+   }
+  },
+  "AUT": {
+   "Chiesi Pharmaceuticals": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "caffeinum"
+     ]
+    }
+   },
+   "EVER Neuro Pharma": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cerebrolysinum",
+      "urapidilum"
+     ]
+    }
+   },
+   "Globopharm Pharmazeutische Produktions- und Handelsgesellschaft": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "nonivamidum + nicoboxilum"
+     ]
+    }
+   },
+   "Sandoz": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amoxicillinum",
+      "amoxicillinum + acidum clavulanicum",
+      "cefuroximum"
+     ]
+    }
+   },
+   "Takeda Austria": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "lornoxicamum",
+      "urapidilum"
+     ]
+    }
+   }
+  },
+  "BEL": {
+   "GlaxoSmithKline Biologicals S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "vaccin pneumococic",
+      "vaccin rujeolic, oreionic, rubeolic, viu atenuat"
+     ]
+    },
+    "vaccine/commercial_dp": {
+     "named": [
+      "vaccin pneumococic",
+      "vaccin poliomielitic bivalent de tip 1 și 3 (viu atenuat)",
+      "vaccin rotavirus",
+      "vaccin rujeolic, oreionic, rubeolic, viu atenuat"
+     ]
+    }
+   },
+   "Janssen Pharmaceutica NV": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "paliperidonum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "esketaminum",
+      "macitentanum",
+      "tetryzolinum"
+     ]
+    }
+   },
+   "Laboratoria Qualiphar N.V./S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "chlorhexidini digluconatum + lidocaini hydrochloridum",
+      "chlorhexidini dihydrochloridum + lidocaini hydrochloridum"
+     ]
+    }
+   },
+   "Novartis Manufacturing NV": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "brinzolamidum",
+      "dexamethasonum",
+      "travoprostum",
+      "travoprostum + timololum"
+     ]
+    }
+   },
+   "Organon Heist bv": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "betamethasoni natrii phosphas + betamethasoni dipropionas"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "betamethasonum + acidum salicylicum",
+      "betamethasonum + clotrimazolum + gentamicinum",
+      "mometasonum",
+      "mometasonum furoatum"
+     ]
+    }
+   }
+  },
+  "BGR": {
+   "Adipharm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "chlorhexidinum + benzocainum",
+      "valeriana officinalis + melissa officinalis + mentha piperita"
+     ]
+    }
+   },
+   "Balkanpharma-Razgrad": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum acetylsalicylicum",
+      "ibuprofenum + levomentholum",
+      "phenylephrinum",
+      "tetracyclinum"
+     ]
+    }
+   },
+   "Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cinnarizinum"
+     ]
+    }
+   },
+   "SOPHARMA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambroxolum",
+      "dexketoprofenum",
+      "famotidinum",
+      "paracetamolum",
+      "silymarinum"
+     ]
+    }
+   },
+   "Sopharma": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "dexketoprofenum",
+      "metamizoli natrium + pitofenonum + fenpiverini bromidum",
+      "norepinephrinum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "chloropyraminum",
+      "cinnarizinum",
+      "citizina (cytisus laburnum l.)",
+      "clenbuterolum",
+      "diclofenacum",
+      "glaucinum + ephedrinum",
+      "hedera helix",
+      "ibuprofenum",
+      "indometacinum",
+      "ketotifenum",
+      "metamizolum + tempidonum",
+      "molsidominum",
+      "retinoli palmitas + ergocalciferolum",
+      "silymarinum",
+      "troxerutinum",
+      "valeriana officinalis + melissa officinalis + mentha piperita"
+     ]
+    }
+   },
+   "VETPROM": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambroxolum",
+      "betamethasonum + clotrimazolum + gentamicinum",
+      "indometacinum + troxerutinum",
+      "inosinum",
+      "levocetirizinum",
+      "troxerutinum"
+     ]
+    }
+   }
+  },
+  "BIH": {
+   "Bosnalijek, Pharmaceutical and Chemical Industry": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "betamethasonum + gentamicinum",
+      "carbocisteinum",
+      "dimenhydrinatum",
+      "hexetidinum",
+      "lercanidipinum",
+      "lisinoprilum",
+      "losartanum + hydrochlorthiazidum",
+      "lysozymum",
+      "lysozymum + cetylpyridinium",
+      "lysozymum + cetylpyridinium + lidocainum",
+      "lysozymum + pyridoxinum",
+      "metronidazolum",
+      "minoxidilum",
+      "nifuroxazidum",
+      "paracetamolum + propyphenazonum + coffeinum",
+      "paracetamolum + pseudoephedrinum",
+      "paracetamolum + pseudoephedrinum + chlorphenaminum",
+      "xylometazolinum",
+      "xylometazolinum + lysozymum"
+     ]
+    }
+   }
+  },
+  "BLR": {
+   "Belmedpreparatî": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "aciclovirum",
+      "acidum zoledronicum",
+      "chondroitini natrii sulfas",
+      "cytarabinum",
+      "docetaxelum",
+      "fludarabinum",
+      "ganciclovirum",
+      "gemcitabinum",
+      "heparini natrium",
+      "irinotecanum",
+      "meropenemum",
+      "oxaliplatinum",
+      "paclitaxelum",
+      "vincristinum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "anastrozolum",
+      "hydroxycarbamide"
+     ]
+    }
+   },
+   "Lekpharm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cholini alfosceras",
+      "chondroitini sulfas",
+      "ethylmethylhydroxypyridine succinate",
+      "meldonium",
+      "meloxicamum",
+      "phospholipidum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aceclofenacum",
+      "acidum acetylsalicylicum",
+      "ambroxolum",
+      "amlodipinum",
+      "atorvastatinum",
+      "bisoprololum",
+      "dexketoprofenum",
+      "drotaverinum",
+      "enalaprilum",
+      "ethylmethylhydroxypyridine succinate",
+      "febuxostatum",
+      "indapamidum",
+      "inosinum pranobex",
+      "ketorolacum",
+      "lercanidipinum",
+      "lisinoprilum",
+      "magnesii citras + pyridoxinum",
+      "meldonium",
+      "moxonidinum",
+      "nicergolinum",
+      "nifuroxazidum",
+      "nimesulidum",
+      "omeprazolum",
+      "orlistatum",
+      "oseltamivirum",
+      "phenibutum",
+      "ramiprilum",
+      "rivaroxabanum",
+      "rosuvastatinum",
+      "sildenafilum",
+      "spironolactonum",
+      "trimetazidinum",
+      "umifenovirum",
+      "vinpocetinum"
+     ]
+    }
+   },
+   "Minskintercaps": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "alpha-tocopherolum",
+      "cholecalciferolum"
+     ]
+    }
+   },
+   "TriplePharm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "teicoplaninum"
+     ]
+    }
+   },
+   "UPM din Borisov": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "aminophyllinum",
+      "cefazolinum",
+      "cefepimum",
+      "ceftriaxonum",
+      "cyanocobalaminum",
+      "diclofenacum",
+      "diphenhydraminum",
+      "furosemidum",
+      "inosinum",
+      "lidocaini hydrochloridum",
+      "magnesii sulfas",
+      "metamizoli natrium",
+      "metoclopramidum",
+      "papaverinum",
+      "piracetamum",
+      "pyridoxini hydrochloridum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambroxolum",
+      "aminophyllinum",
+      "captoprilum",
+      "diclofenacum",
+      "fluconazolum",
+      "furosemidum",
+      "ibuprofenum",
+      "ichthammolum",
+      "inosinum",
+      "ketorolacum",
+      "omeprazolum",
+      "piracetamum",
+      "prednisolonum"
+     ]
+    }
+   }
+  },
+  "CHE": {
+   "Acino Pharma AG": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "lornoxicamum"
+     ]
+    }
+   },
+   "Actelion Pharmaceuticals Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "macitentanum + tadalafilum"
+     ]
+    }
+   },
+   "CSL Behring AG": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "albuminum",
+      "immunoglobulinum",
+      "immunoglobulinum humanum"
+     ]
+    },
+    "plasma/commercial_dp": {
+     "named": [
+      "albuminum",
+      "immunoglobulinum",
+      "immunoglobulinum humanum"
+     ]
+    }
+   },
+   "Cilag AG": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "golimumabum"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "golimumabum"
+     ]
+    }
+   },
+   "F. Hoffmann-La Roche AG": {
+    "adc/commercial_dp": {
+     "named": [
+      "polatuzumab vedotin"
+     ]
+    },
+    "fillfinish/commercial_dp": {
+     "named": [
+      "faricimabum",
+      "polatuzumab vedotin"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "faricimabum"
+     ]
+    }
+   },
+   "F.Hoffmann-La Roche Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "bevacizumabum",
+      "pertuzumabum + trastuzumabum",
+      "tocilizumabum",
+      "trastuzumabum"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "bevacizumabum",
+      "pertuzumabum + trastuzumabum",
+      "tocilizumabum",
+      "trastuzumabum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "alectinibum",
+      "risdiplamum"
+     ]
+    }
+   },
+   "Max Zeller Sohne AG": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cimicifugae rhizomata"
+     ]
+    }
+   },
+   "Rivopharm SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amiodaronum"
+     ]
+    }
+   },
+   "Zambon Switzerland Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylcysteinum",
+      "fosfomycinum"
+     ]
+    }
+   }
+  },
+  "CHN": {
+   "Anhui Double-Crane Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "natrii chloridum"
+     ]
+    }
+   },
+   "Cisen Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "natrii chloridum"
+     ]
+    }
+   },
+   "Hebei Changshan Biochemical Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "heparini natrium"
+     ]
+    }
+   },
+   "Hebei Tiancheng Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acidum ascorbicum",
+      "calcii chloridum",
+      "glucosum",
+      "kalii chloridum",
+      "sodium chloridum"
+     ]
+    }
+   },
+   "NCPC Hebei Huamin Pharmaceutical Co. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cefepimum",
+      "cefoperazonum",
+      "cefotaximum",
+      "cefuroximum"
+     ]
+    }
+   },
+   "Nanjing King-Friend Biochemical Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "enoxaparini natrium"
+     ]
+    }
+   },
+   "Reyoung Pharmaceutical Co. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ceftriaxonum",
+      "diclofenacum"
+     ]
+    }
+   },
+   "Shandong Qidu Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "glucosum",
+      "metronidazolum",
+      "natrii chloridum",
+      "natrii chloridum + kalii chloridum + calcii chloridum"
+     ]
+    }
+   },
+   "Shanghai Hengrui Pharmaceutical Co., Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sevofluranum"
+     ]
+    }
+   },
+   "Shenyang Sunshine Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "erythropoietinum"
+     ]
+    }
+   },
+   "Shenzhen China Resources Gosun Pharmaceuticals Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ceftazidimum"
+     ]
+    }
+   },
+   "Shijiazhuang Lonzeal Pharmaceuticals Co., Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tenofoviri disoproxilum"
+     ]
+    }
+   },
+   "Shijiazhuang No.4 Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "glucosum",
+      "sodium chloridum"
+     ]
+    }
+   },
+   "Sichuan Kelun Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "glucosum",
+      "metronidazolum",
+      "natrii chloridum",
+      "natrii chloridum + kalii chloridum + calcii chloridum"
+     ]
+    }
+   },
+   "Sinovac Biotech Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "vaccin gripal (virion fragmentat), inactivat, cvadrivalent"
+     ]
+    },
+    "vaccine/commercial_dp": {
+     "named": [
+      "vaccin gripal (virion fragmentat), inactivat, cvadrivalent"
+     ]
+    }
+   },
+   "Zhejiang Zhenyuan Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ademetioninum"
+     ]
+    }
+   },
+   "Zhuhai United Laboratories": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amoxicillinum",
+      "amoxicillinum + acidum clavulanicum",
+      "cefazolinum",
+      "cefoperazonum",
+      "cefoperazonum + sulbactamum",
+      "cefotaximum",
+      "ceftriaxonum",
+      "cefuroximum",
+      "piperacillinum + tazobactamum"
+     ]
+    }
+   }
+  },
+  "CYP": {
+   "Delorbis Pharmaceuticals Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "etoricoxibum"
+     ]
+    }
+   },
+   "Medochemie Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amoxicillinum + acidum clavulanicum",
+      "cefazolinum",
+      "cefepimum",
+      "cefoperazonum + sulbactamum",
+      "ceftriaxonum",
+      "cefuroximum",
+      "dexamethasonum",
+      "diclofenacum",
+      "meropenemum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amoxicillinum + acidum clavulanicum",
+      "cefaclorum",
+      "cefuroximum",
+      "diclofenacum",
+      "fluconazolum",
+      "fluoxetinum",
+      "itopridum",
+      "lisinoprilum",
+      "memantinum",
+      "metformini hydrochloridum",
+      "modafinilum",
+      "nimodipinum",
+      "pregabalinum",
+      "rivaroxabanum",
+      "rosuvastatinum",
+      "sitagliptinum",
+      "sitagliptinum + metforminum",
+      "vildagliptinum",
+      "vildagliptinum + metforminum"
+     ]
+    }
+   },
+   "Remedica Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "abirateronum"
+     ]
+    }
+   }
+  },
+  "CZE": {
+   "PRO.MED.CS Praha a.s": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum ursodeoxycholicum",
+      "famotidinum",
+      "indapamidum",
+      "itopridum",
+      "propafenoni hydrochloridum"
+     ]
+    }
+   },
+   "Zentiva": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum ibandronicum",
+      "azithromycinum",
+      "ibuprofenum",
+      "ofloxacinum",
+      "rosuvastatinum",
+      "sitagliptinum"
+     ]
+    }
+   }
+  },
+  "DEU": {
+   "AbbVie Deutschland": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "glecaprevirum + pibrentasvirum"
+     ]
+    }
+   },
+   "Abbott Laboratories": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "pancreatinum"
+     ]
+    }
+   },
+   "Aeropharm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "salmeterolum + fluticasonum"
+     ]
+    }
+   },
+   "Aesica Pharmaceuticals": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "isosorbidi dinitras"
+     ]
+    }
+   },
+   "Artesan Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cyanocobalaminum"
+     ]
+    }
+   },
+   "Aspen Bad Oldesloe": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "albendazolum"
+     ]
+    }
+   },
+   "B. Braun Melsungen AG": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "propofolum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "povidoni iodidum"
+     ]
+    }
+   },
+   "Bayer AG": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acidum gadoxeticum",
+      "gadobutrolum",
+      "interferonum beta-1b",
+      "iopromidum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "gestodenum + ethinylestradiolum"
+     ]
+    }
+   },
+   "Bayer Bitterfeld": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum acetylsalicylicum",
+      "acidum acetylsalicylicum + acidum ascorbicum",
+      "loratadinum"
+     ]
+    }
+   },
+   "Bayer Weimar": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cyproteronum",
+      "dienogestum"
+     ]
+    }
+   },
+   "Berlin-Chemie AG": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acidum thiocticum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambroxolum",
+      "bilastinum",
+      "bromhexinum",
+      "diclofenacum",
+      "ibuprofenum",
+      "lercanidipinum",
+      "levothyroxinum",
+      "metforminum",
+      "nebivololum",
+      "pancreatinum",
+      "pancreatinum (lipasum + amylasum + proteasum)",
+      "simethiconum",
+      "torasemidum"
+     ]
+    }
+   },
+   "Bionorica SE": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "mentha × piperita l., aetheroleum"
+     ]
+    }
+   },
+   "CSL Behring": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "coagulation factor viii",
+      "factor viii de coagulare uman/factor von willebrand"
+     ]
+    },
+    "plasma/commercial_dp": {
+     "named": [
+      "coagulation factor viii",
+      "factor viii de coagulare uman/factor von willebrand"
+     ]
+    }
+   },
+   "Catalent Germany Schorndorf": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cetirizinum"
+     ]
+    }
+   },
+   "Daiichi Sankyo Europe": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "edoxabanum"
+     ]
+    }
+   },
+   "Dentinox Gesellschaft für Pharmazeutische Präparate Lenk & Schuppan KG": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tinctura chamomillae + lidocaini hydrochloridum + polidocanolum"
+     ]
+    }
+   },
+   "Desitin Arzneimittel": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "phenobarbitalum",
+      "phenytoinum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum valproicum",
+      "carbamazepinum",
+      "diazepamum",
+      "levetiracetamum",
+      "levodopum + carbidopum"
+     ]
+    }
+   },
+   "Dolorgiet": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofenum"
+     ]
+    }
+   },
+   "Dr. August Wolff GmbH & Co KG Arzneimittel": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "octenidinum + phenoxyethanolum"
+     ]
+    }
+   },
+   "Dr. Theiss Naturwaren": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "eucalypti etheroleum + pinus aeterolum + camphorae",
+      "hedera helix"
+     ]
+    }
+   },
+   "EVER Pharma Jena": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "fulvestrantum",
+      "pemetrexedum"
+     ]
+    }
+   },
+   "Engelhard Arzneimittel": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cetraria islandica l.",
+      "chlorhexidini dihydrochloridum + lidocaini hydrochloridum",
+      "hedera helix",
+      "tyrothricinum"
+     ]
+    }
+   },
+   "Fairmed Healthcare": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofenum"
+     ]
+    }
+   },
+   "Ferring": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "follitropinum delta",
+      "menotrophinum",
+      "triptorelinum"
+     ]
+    }
+   },
+   "GP Grenzach Produktions": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clotrimazolum",
+      "dexpanthenolum + chlorhexidinum dihydrochloridum"
+     ]
+    }
+   },
+   "Haleon Germany": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dimethindenum",
+      "paracetamolum + phenylephrini hydrochloridum + guaifenesinum"
+     ]
+    }
+   },
+   "Hemopharm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "torasemidum"
+     ]
+    }
+   },
+   "Hennig Arzneimittel": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cinnarizinum + dimenhydrinatum",
+      "ezetimibum + atorvastatinum"
+     ]
+    }
+   },
+   "Hermes Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylcysteinum"
+     ]
+    }
+   },
+   "KM Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "hedera helix",
+      "phenobarbitalum + ethylium bromisovalerianicum"
+     ]
+    }
+   },
+   "KVP Pharma + Veterinar Produkte": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bifonazolum"
+     ]
+    }
+   },
+   "Krewel Meuselbach": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "hedera helix"
+     ]
+    }
+   },
+   "LTS Lohmann Therapie-Systeme AG(LTS)": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "nicotinum"
+     ]
+    }
+   },
+   "Lomapharm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "latanoprostum"
+     ]
+    }
+   },
+   "Madaus": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clozapinum"
+     ]
+    }
+   },
+   "Medice Arzneimittel Pütter": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tirotricinum + benzalkonii chloridum + benzocainum"
+     ]
+    }
+   },
+   "Menarini-Von Heyden": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ranolazinum",
+      "tramadolum + dexketoprofenum"
+     ]
+    }
+   },
+   "Merck Healthcare KGaA": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cetrorelixum",
+      "cetuximabum"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "cetuximabum"
+     ]
+    },
+    "peptide/commercial_dp": {
+     "named": [
+      "cetrorelixum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bisoprololum",
+      "levothyroxinum",
+      "thiamazolum"
+     ]
+    }
+   },
+   "Merz Pharma": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "botulinum a toxin"
+     ]
+    }
+   },
+   "R-Pharm Germany": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "delamanidum"
+     ]
+    }
+   },
+   "Roche Diagnostics": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "epoetinum beta"
+     ]
+    }
+   },
+   "Rottendorf Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "meloxicamum"
+     ]
+    }
+   },
+   "Salutas Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aciclovirum",
+      "diclofenacum",
+      "ketoprofenum"
+     ]
+    }
+   },
+   "Sanofi-Aventis Deutschland": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "insulinum glarginum",
+      "insulinum glulisinum"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "insulinum glarginum",
+      "insulinum glulisinum"
+     ]
+    }
+   },
+   "Schaper & Brümmer": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cimicifugae rhizomata"
+     ]
+    }
+   },
+   "Stada Arzneimittel AG": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "bortezomibum",
+      "ranibizumabum"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "ranibizumabum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amlodipinum + valsartanum + hydrochlorothiazidum",
+      "amlodipinum+ valsartanum",
+      "febuxostatum",
+      "lercanidipinum",
+      "nebivololum",
+      "rosuvastatinum",
+      "solifenacinum",
+      "torasemidum",
+      "valsartanum + hydrochlorthiazidum"
+     ]
+    }
+   },
+   "Swiss Caps": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "paracetamolum + codeini phosphas + coffeinum"
+     ]
+    }
+   },
+   "Trommsdorff": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sertoconazolum"
+     ]
+    }
+   }
+  },
+  "DNK": {
+   "ADM Denmark A/S": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "lactobacillus rhamnosus + lacobacillus gasseri"
+     ]
+    }
+   },
+   "Novo Nordisk A/S": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "insulinum aspartum",
+      "insulinum humanum"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "insulinum aspartum",
+      "insulinum humanum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "repaglinidum"
+     ]
+    }
+   }
+  },
+  "EGY": {
+   "Egyptian International Pharmaceutical Industries Co": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amikacinum",
+      "ceftriaxonum",
+      "diclofenacum",
+      "tenoxicamum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum cromoglicicum",
+      "albendazolum",
+      "aluminii hydroxidum + magnesii hydroxidum + simethiconum",
+      "ciprofloxacinum",
+      "dextranum + hypromellosum"
+     ]
+    }
+   },
+   "Global Napi Pharmaceuticals": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "daclatasvirum"
+     ]
+    }
+   },
+   "Global Pharmaceutical Industries": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "lornoxicamum"
+     ]
+    }
+   },
+   "October Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "vincaminum"
+     ]
+    }
+   },
+   "South Egypt Drug Industries Co. SEDICO": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amoxicillinum + acidum clavulanicum"
+     ]
+    }
+   }
+  },
+  "ESP": {
+   "B. Braun Medical S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "paracetamolum"
+     ]
+    }
+   },
+   "Berlimed S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "loratadinum",
+      "oxymetazolinum"
+     ]
+    }
+   },
+   "FAES FARMA S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "mesalazinum"
+     ]
+    }
+   },
+   "FAES FARMA, S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "calcifediolum",
+      "deflazacortum",
+      "hydrosminum"
+     ]
+    }
+   },
+   "Faes Farma S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "mesalazinum"
+     ]
+    }
+   },
+   "Famar Health Care Services Madrid, S.A.U": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "citicolinum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "xylometazolinum",
+      "xylometazolinum + dexpanthenolum"
+     ]
+    }
+   },
+   "Ferrer Internacional, S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum acetylsalicylicum+atorvastatinum+ramiprilum",
+      "citicolinum",
+      "sertoconazolum"
+     ]
+    }
+   },
+   "Gh Genhelix S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "denosumabum"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "denosumabum"
+     ]
+    }
+   },
+   "Glaxo Wellcome SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "valaciclovirum"
+     ]
+    }
+   },
+   "Haleon Alcala S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "paracetamolum + chlorphenaminum + pseudoephedrinum",
+      "paracetamolum + phenylephrini hydrochloridum + acidum ascorbicum"
+     ]
+    }
+   },
+   "Industrias Farmaceuticas Almirall S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aclidinium bromidum",
+      "formoterol + aclidinium bromide"
+     ]
+    }
+   },
+   "Kern Pharma S.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "diosminum + hesperidinum"
+     ]
+    }
+   },
+   "LABORATORIOS CINFA, S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tacrolimus"
+     ]
+    }
+   },
+   "LABORATORIOS NORMON, S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "articainum + epinephrinum",
+      "ceftriaxonum",
+      "mepivacainum",
+      "vancomycinum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bilastinum",
+      "dexketoprofenum",
+      "naproxenum",
+      "pantoprazolum",
+      "rosuvastatinum"
+     ]
+    }
+   },
+   "LDP-Laboratorios Torlan S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ceftriaxonum"
+     ]
+    }
+   },
+   "Laboratorio REIG JOFRE S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ceftriaxonum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amoxicillinum + acidum clavulanicum"
+     ]
+    }
+   },
+   "Laboratorios Alcala Farma S.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "chlorhexidinum + benzocainum",
+      "simethiconum"
+     ]
+    }
+   },
+   "Laboratorios LICONSA S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "valsartanum"
+     ]
+    }
+   },
+   "Laboratorios Leon Farma S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dutasteridum + tamsulosinum",
+      "levonorgestrelum",
+      "progesteronum"
+     ]
+    }
+   },
+   "Laboratorios Menarini SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dexketoprofenum"
+     ]
+    }
+   },
+   "Noucor Health, S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cilostazolum"
+     ]
+    }
+   },
+   "Rovi Pharma Industrial Services, S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "bemiparinum"
+     ]
+    }
+   },
+   "SmithKline Beecham S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "paracetamolum + acidum ascorbicum + phenylephrini hydrochloridum"
+     ]
+    }
+   },
+   "Synthon Hispania SL": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "abirateronum"
+     ]
+    }
+   },
+   "Towa Pharmaceutical Europe S.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "omeprazolum"
+     ]
+    }
+   }
+  },
+  "FIN": {
+   "Bayer": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "levonorgestrelum"
+     ]
+    }
+   },
+   "Orion Corporation": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "methylprednisolonum",
+      "warfarinum"
+     ]
+    }
+   },
+   "Orion Corporation Orion Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "estradiolum"
+     ]
+    }
+   },
+   "Oy Medfiles Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "salmeterolum + fluticasonum"
+     ]
+    }
+   }
+  },
+  "FRA": {
+   "Aspen Notre Dame de Bondeville": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "fondaparinuxum sodium",
+      "nadroparini calcium"
+     ]
+    }
+   },
+   "AstraZeneca Dunkerque Production": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "budesonidum + formoterolum",
+      "formoterolum + glicopironium + budesonidum"
+     ]
+    }
+   },
+   "Biocodex": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "nefopamum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "phenazonum + lidocainum",
+      "saccharomyces boulardii"
+     ]
+    }
+   },
+   "CENEXI - Osny": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tibolonum"
+     ]
+    }
+   },
+   "Catalent France Beinheim": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "progesteronum"
+     ]
+    }
+   },
+   "Cis Bio International": {
+    "radio/commercial_dp": {
+     "named": [
+      "technetium (99m tc) sestamibi"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "technetium (99m tc) sestamibi"
+     ]
+    }
+   },
+   "Cooperation Pharmaceutique Francaise": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "magnesii lactas + magnesii pidolas + pyridoxinum"
+     ]
+    }
+   },
+   "Delpharm Gaillard": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "calcii carbonas + cholecalciferolum"
+     ]
+    }
+   },
+   "Delpharm Orleans": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "xylometazolinum"
+     ]
+    }
+   },
+   "Delpharm Reims": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "hyoscini butylbromidum",
+      "paracetamolum + acidum acetylsalicylicum + coffeinum"
+     ]
+    }
+   },
+   "Delpharm Saint Remy": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "clarithromycinum"
+     ]
+    }
+   },
+   "Glaxo Wellcome Production": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amoxicillinum + acidum clavulanicum"
+     ]
+    }
+   },
+   "Innothera Chouzy": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amoxicillinum",
+      "benzalkonii chloridum",
+      "benzalkonii chloridum + chlorhexidinum",
+      "calcii carbonas + cholecalciferolum",
+      "carbocisteinum",
+      "diosminum",
+      "myristalkonii chloridum",
+      "neomycinum + polymyxinum b + nystatinum",
+      "pyrantelum"
+     ]
+    }
+   },
+   "JNTL Consumer Health": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "loperamidum",
+      "minoxidilum"
+     ]
+    }
+   },
+   "Laboratoires Galderma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "adapalenum+benzoylis peroxidum",
+      "ivermectinum"
+     ]
+    }
+   },
+   "Laboratoires Galeniques Vernin": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "alverinum + simethiconum"
+     ]
+    }
+   },
+   "MERCK SANTE s.a.s": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "metforminum"
+     ]
+    }
+   },
+   "Mylan Laboratories SAS": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "betahistinum",
+      "fluvoxaminum",
+      "mebeverinum",
+      "moxonidinum"
+     ]
+    }
+   },
+   "Nuvisan France SARL": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ustekinumabum"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "ustekinumabum"
+     ]
+    }
+   },
+   "PHARMASTER": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ketotifenum"
+     ]
+    }
+   },
+   "Recipharm Fontaine": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "oxybutynini hydrochloridum"
+     ]
+    }
+   },
+   "SEPTODONT SAS": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "articainum + epinephrinum",
+      "mepivacainum"
+     ]
+    }
+   },
+   "Sanofi Pasteur": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "vaccin poliomielitic trivalent, inactivat"
+     ]
+    },
+    "vaccine/commercial_dp": {
+     "named": [
+      "vaccin poliomielitic trivalent, inactivat"
+     ]
+    }
+   },
+   "Sanofi Winthrop Industrie": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum valproicum",
+      "zolpidemum"
+     ]
+    }
+   },
+   "Sophartex": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "racecadotrilum"
+     ]
+    }
+   },
+   "UPSA SAS": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "paracetamolum",
+      "paracetamolum + acidum ascorbicum",
+      "paracetamolum + acidum ascorbicum + pheniraminum"
+     ]
+    }
+   },
+   "Vifor France": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ferri carboxymaltosum"
+     ]
+    }
+   }
+  },
+  "GBR": {
+   "Seacross Pharmaceuticals Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acidum zoledronicum",
+      "azacitidinum",
+      "docetaxelum",
+      "irinotecanum",
+      "oxaliplatinum",
+      "pemetrexedum"
+     ]
+    }
+   },
+   "Waymade": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acidum ibandronicum"
+     ]
+    }
+   }
+  },
+  "GEO": {
+   "GM Pharmaceuticals Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum ursodeoxycholicum",
+      "ambroxolum",
+      "azithromycinum",
+      "cetirizinum",
+      "chondroitinum+glucosaminum",
+      "desloratadinum",
+      "dexketoprofenum",
+      "fluconazolum",
+      "levocarnitinum",
+      "moxifloxacinum",
+      "nimesulidum",
+      "orlistatum",
+      "ornidazolum",
+      "rosuvastatinum",
+      "sumatriptanum",
+      "trimetazidinum",
+      "valaciclovirum"
+     ]
+    }
+   }
+  },
+  "GRC": {
+   "Anfarm Hellas S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "tenoxicamum"
+     ]
+    }
+   },
+   "Demo S.A. Pharmaceutical Industry": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "levocarnitinum",
+      "thiamini hydrochloridum + pyridoxini hydrochloridum + cyanocobalaminum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "levocarnitinum"
+     ]
+    }
+   },
+   "ELPEN Pharmaceutical Co. Inc": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "rosuvastatinum + ezetimibum"
+     ]
+    }
+   },
+   "Famar": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofenum"
+     ]
+    }
+   },
+   "Famar Anonymous Industrial Single Member Company of Pharmaceuticals and Cosmetics": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofenum"
+     ]
+    }
+   },
+   "Galenica Pharmaceutical Industry S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "trimebutinum"
+     ]
+    }
+   },
+   "Genepharm SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sildenafilum"
+     ]
+    }
+   },
+   "Help S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "meloxicamum"
+     ]
+    }
+   },
+   "PharmaPath S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dapagliflozinum"
+     ]
+    }
+   }
+  },
+  "HUN": {
+   "Chinoin Pharmaceutical and Chemical Works Private Co. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "drotaverinum"
+     ]
+    }
+   },
+   "Egis Pharmaceuticals": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "chloropyraminum",
+      "piracetamum",
+      "promethazinum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "allopurinolum",
+      "alprazolamum",
+      "ambroxolum",
+      "bisoprololum + amlodipinum",
+      "cetirizinum",
+      "chloropyraminum",
+      "cilostazolum",
+      "clomifenum",
+      "clopidogrelum",
+      "cyproheptadinum",
+      "donepezilum",
+      "ferrosi sulfas + acidum ascorbicum",
+      "imipraminum",
+      "levocetirizinum",
+      "levomepromazinum",
+      "lidocaini hydrochloridum",
+      "loratadinum",
+      "meloxicamum",
+      "methyldopum",
+      "metoprololum",
+      "nifedipinum",
+      "nitroglycerinum",
+      "piracetamum",
+      "povidoni iodidum",
+      "quetiapinum",
+      "ramiprilum",
+      "ramiprilum + amlodipinum",
+      "risperidonum",
+      "rosuvastatinum",
+      "rosuvastatinum + ezetimibum",
+      "sertralinum",
+      "sulfamethoxazolum + trimethoprimum",
+      "terazosinum",
+      "tofisopamum",
+      "venlafaxinum"
+     ]
+    }
+   },
+   "Gedeon Richter": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "pipecuronii bromidum",
+      "vinpocetinum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aceclofenacum",
+      "amlodipinum",
+      "aripiprazolum",
+      "bromocriptinum",
+      "cariprazinum hydrochloridum",
+      "chlormadinonum + ethinylestradiolum",
+      "dienogestum",
+      "drospirenonum + ethinylestradiolum",
+      "ethinylestradiolum + desogestrelum",
+      "ethinylestradiolum + gestodenum",
+      "ethinylestradiolum + levonorgestrelum",
+      "famotidinum",
+      "finasteridum",
+      "fluconazolum",
+      "gabapentinum",
+      "levonorgestrelum",
+      "lisinoprilum",
+      "lisinoprilum + amlodipinum",
+      "lisinoprilum + amlodipinum + rosuvastatinum",
+      "losartanum + hydrochlorthiazidum",
+      "metronidazolum + miconazolum",
+      "prednisolonum + dexpanthenolum + lidocainum",
+      "relugolixum + estradiolum + norethisteronum",
+      "rosuvastatinum",
+      "spironolactonum",
+      "tamsulosinum",
+      "terbinafinum",
+      "tolperisonum",
+      "triamcinolonum",
+      "vinpocetinum"
+     ]
+    }
+   },
+   "MEDITOP Gyogyszeripari Kft": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "diosminum"
+     ]
+    }
+   },
+   "Opella Healthcare Hungary Kft": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum acetylsalicylicum + paracetamolum + coffeinum",
+      "drotaverini hydrochloridum"
+     ]
+    }
+   }
+  },
+  "IND": {
+   "ASPIRO PHARMA LIMITED": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "remdesivirum"
+     ]
+    }
+   },
+   "Aculife Healthcare Private Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "linezolidum"
+     ]
+    }
+   },
+   "Agio Pharmaceuticals Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "dexamethasonum",
+      "furosemidum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aciclovirum",
+      "empagliflozinum",
+      "pancreatinum (amylasum + lipasum + proteasum)",
+      "paracetamolum",
+      "spiritus dichlorbenzylicus + amylmetacrezolum"
+     ]
+    }
+   },
+   "Ananta Medicare Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ceftazidimum",
+      "ceftriaxonum"
+     ]
+    }
+   },
+   "Biodeal Pharmaceuticals Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clopidogrelum",
+      "fluconazolum",
+      "omeprazolum",
+      "oxymetazolinum",
+      "sildenafilum"
+     ]
+    }
+   },
+   "Cadila Pharmaceuticals Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cefotaximum",
+      "ceftriaxonum",
+      "ketorolacum",
+      "rabeprazolum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aciclovirum",
+      "atorvastatinum",
+      "ciprofloxacinum",
+      "domperidonum",
+      "fluconazolum",
+      "ketorolacum",
+      "nimesulidum",
+      "rabeprazolum",
+      "sildenafilum",
+      "tadalafilum",
+      "telmisartanum"
+     ]
+    }
+   },
+   "Cipla Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "testosteronum"
+     ]
+    }
+   },
+   "Concord Biotech Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "mycophenolatum mofetilum",
+      "tacrolimus"
+     ]
+    }
+   },
+   "Emcure Pharmaceuticals Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "atazanavr+ritonavirum",
+      "dolutegravirum",
+      "tenofovir disoproxil and emtricitabine"
+     ]
+    }
+   },
+   "Eugia Pharma Specialities Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "bortezomibum",
+      "fulvestrantum",
+      "irinotecanum"
+     ]
+    }
+   },
+   "FDC Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "fluconazolum",
+      "sildenafilum"
+     ]
+    }
+   },
+   "Geltec Private Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofenum"
+     ]
+    }
+   },
+   "Glenmark Pharmaceuticals Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "olopatadinum + mometasonum furoatum"
+     ]
+    }
+   },
+   "Glenmark Pharmaceuticals Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "telmisartanum"
+     ]
+    }
+   },
+   "Gracure Pharmaceuticals Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cetirizinum",
+      "lidocainum + prilocainum",
+      "omeprazolum"
+     ]
+    }
+   },
+   "Hetero Biopharma Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "bevacizumabum",
+      "darbepoetinum alfa"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "bevacizumabum"
+     ]
+    }
+   },
+   "Hetero Labs Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "bendamustinum",
+      "bortezomibum",
+      "paclitaxelum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "lenalidomidum",
+      "ritonavirum",
+      "valganciclovirum"
+     ]
+    }
+   },
+   "ICPA Health Products Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "benzydaminum"
+     ]
+    }
+   },
+   "Kusum Healthcare Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum ascorbicum",
+      "escitalopramum",
+      "etoricoxibum",
+      "montelukastum",
+      "pancreatinum"
+     ]
+    }
+   },
+   "Kusum Healthcare Pvt.Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aceclofenacum",
+      "acidum alendronicum",
+      "azithromycinum",
+      "benzocaine",
+      "calcitriolum",
+      "clindamycinum",
+      "clotrimazolum",
+      "diclofenacum",
+      "fluconazolum",
+      "fluoxetinum",
+      "ketoconazolum",
+      "lamotriginum",
+      "leflunomidum",
+      "levetiracetamum",
+      "levofloxacinum",
+      "loperamidum + simethiconum",
+      "memantinum",
+      "mesalazinum",
+      "metronidazolum",
+      "metronidazolum + miconazolum",
+      "mupirocinum",
+      "nimesulidum",
+      "ofloxacinum + ornidazolum",
+      "oxcarbazepinum",
+      "pregabalinum",
+      "pyrantelum",
+      "secnidazolum",
+      "thiocolchicosidum",
+      "zonisamidum"
+     ]
+    }
+   },
+   "Kwality Pharmaceuticals Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "articainum + epinephrinum"
+     ]
+    }
+   },
+   "Lupin Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cycloserinum",
+      "linezolidum",
+      "rifampicinum + isoniazidum",
+      "rifampicinum + isoniazidum + pyrazinamidum + ethambutolum",
+      "rifapentinum",
+      "rifapentinum + isoniazidum"
+     ]
+    }
+   },
+   "M/s Makson Healthcare Private Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "benzydaminum hydrochloridum + alcoholum 2,4-dihydrobenzylicum + lidocaini hydrochloridum"
+     ]
+    }
+   },
+   "M/s. Hetero Labs Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sofosbuvir + velpatasvir"
+     ]
+    }
+   },
+   "MSN Laboratories Private Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sacubitrilum + valsartanum",
+      "ticagrelorum"
+     ]
+    }
+   },
+   "MSN Laboratories Pvt. Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "bortezomibum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "abirateronum",
+      "bedaquilinum",
+      "erlotinibum hydrochloridum",
+      "imatinibum",
+      "silodosinum"
+     ]
+    }
+   },
+   "Macleods Pharmaceuticals Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "abacavirum + lamivudinum",
+      "pretomanidum"
+     ]
+    }
+   },
+   "Macleods Pharmaceuticals Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bedaquilinum",
+      "cicloserinum",
+      "dolutegravirum",
+      "emtricitabinum + tenofoviri alafenamidum",
+      "ethambutolum",
+      "levofloxacinum",
+      "linezolidum",
+      "pyridoxini hydrochloridum"
+     ]
+    }
+   },
+   "Marksans Pharma Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofenum"
+     ]
+    }
+   },
+   "Medopharm Private Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ampicillinum"
+     ]
+    }
+   },
+   "Micro Labs Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ciprofloxacinum",
+      "fluconazolum",
+      "lansoprazolum; tinidazolum; clarithromycinum",
+      "metamizoli natrium + pitofenonum + fenpiverini bromidum",
+      "ticagrelorum"
+     ]
+    }
+   },
+   "Mylan Laboratories Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "daclatasvirum + sofosbuvirum",
+      "dolutegravirum",
+      "isoniazidum"
+     ]
+    }
+   },
+   "Naari Pharma Private Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "levonorgestrelum"
+     ]
+    }
+   },
+   "Nabros Pharma Pvt.Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofenum",
+      "paracetamolum + phenylephrini hydrochloridum + acidum ascorbicum"
+     ]
+    }
+   },
+   "Naprod Life Sciences Private Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "asparaginasum",
+      "docetaxelum",
+      "epirubicinum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "letrozolum",
+      "tamoxifenum"
+     ]
+    }
+   },
+   "Naprod Life Sciences Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acidum zoledronicum",
+      "bleomycinum",
+      "cisplatinum",
+      "cytarabinum",
+      "doxorubicini hydrochloridum",
+      "fluorouracilum",
+      "oxaliplatinum",
+      "paclitaxelum"
+     ]
+    }
+   },
+   "Otsuka Pharmaceutical India Private Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "natrii chloridum",
+      "paracetamolum"
+     ]
+    }
+   },
+   "Oxalis Labs": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clofaziminum",
+      "isoniazidum + rifapentinum",
+      "pyrazinamidum",
+      "rifampicinum + isoniazidum"
+     ]
+    }
+   },
+   "PSA Chemicals & Pharmaceuticals Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "citicolinum",
+      "indapamidum"
+     ]
+    }
+   },
+   "Reliance Life Sciences Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "epoietinum alfa",
+      "filgrastimum",
+      "trastuzumabum"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "trastuzumabum"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "filgrastimum"
+     ]
+    }
+   },
+   "Rusan Pharma Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "methadoni hydrochloridum"
+     ]
+    }
+   },
+   "Sakar Healthcare Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "rabeprazolum"
+     ]
+    }
+   },
+   "Serum Institute of India Pvt. Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "sars-cov-2 rs protein nanoparticle [recombinant]"
+     ]
+    }
+   },
+   "Sovereign Pharma Private Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "citicolinum"
+     ]
+    }
+   },
+   "Sun Pharmaceutical Industries Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofenum + paracetamolum",
+      "mifepristonum + misoprostolum",
+      "omeprazolum"
+     ]
+    }
+   },
+   "SunGlow Lifescience Private Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "hyoscini butylbromidum",
+      "levetiracetamum",
+      "promethazinum"
+     ]
+    }
+   },
+   "Swiss Parenterals LTD": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cabergolinum"
+     ]
+    }
+   },
+   "Swiss Parenterals Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "fluconazolum",
+      "ibuprofenum"
+     ]
+    }
+   },
+   "Tulip Lab Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aceclofenacum",
+      "levofloxacinum"
+     ]
+    }
+   },
+   "Unique Pharmaceutical Laboratories": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ciprofloxacinum",
+      "metronidazolum",
+      "ofloxacinum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "metronidazolum"
+     ]
+    }
+   },
+   "Venus Remedies Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cisplatinum",
+      "irinotecanum",
+      "meropenemum",
+      "topotecanum"
+     ]
+    }
+   },
+   "Vivimed Labs Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "rivaroxabanum"
+     ]
+    }
+   },
+   "Zeiss Pharmaceuticas Pvt.Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "piperacillinum + tazobactamum"
+     ]
+    }
+   },
+   "Zim Laboratories Limited": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "albendazolum",
+      "fluconazolum",
+      "levocetirizinum",
+      "tadalafilum"
+     ]
+    }
+   }
+  },
+  "IRL": {
+   "Biosimilar Collaborations Ireland Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "bevacizumabum"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "bevacizumabum"
+     ]
+    }
+   },
+   "GE Healthcare Ireland Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "iodixanolum",
+      "iohexolum"
+     ]
+    }
+   },
+   "Genzyme Ireland Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "imiglucerasum"
+     ]
+    }
+   },
+   "Mylan Teoranta, a Viatris Company": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "glatiramer acetate"
+     ]
+    },
+    "peptide/commercial_dp": {
+     "named": [
+      "glatiramer acetate"
+     ]
+    }
+   },
+   "Renew Pharmaceuticals Limited": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "indocyaninum viride"
+     ]
+    }
+   }
+  },
+  "IRN": {
+   "AryoGen Pharmed": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "bevacizumabum",
+      "denosumabum",
+      "rituximabum",
+      "trastuzumabum"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "bevacizumabum",
+      "denosumabum",
+      "rituximabum",
+      "trastuzumabum"
+     ]
+    }
+   },
+   "CinnaGen Co": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "adalimumabum",
+      "follitropinum alfa",
+      "glatiramer acetate",
+      "interferonum beta-1a",
+      "liraglutidum",
+      "pertuzumabum",
+      "somatropinum",
+      "teriparatidum"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "adalimumabum",
+      "pertuzumabum"
+     ]
+    },
+    "peptide/commercial_dp": {
+     "named": [
+      "glatiramer acetate",
+      "liraglutidum",
+      "teriparatidum"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "somatropinum"
+     ]
+    }
+   },
+   "Nano Fanavaran Darouei Alvand": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "fulvestrantum"
+     ]
+    }
+   }
+  },
+  "ISL": {
+   "Alvotech hf": {
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "denosumabum"
+     ]
+    }
+   }
+  },
+  "ITA": {
+   "A. Menarini Manufacturing Logistics & Services S.r.l": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bilastinum"
+     ]
+    }
+   },
+   "A. Menarini Manufacturing Logistics and Services S.r.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ketoprofenum"
+     ]
+    }
+   },
+   "ACS Dobfar S.p.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cefuroximum"
+     ]
+    }
+   },
+   "AbbVie S.r.l": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "palivizumabum"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "palivizumabum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ademetioninum",
+      "clarithromycinum",
+      "ibuprofenum",
+      "sevofluranum"
+     ]
+    }
+   },
+   "Aesica Pharmaceuthical S.r.l": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cetirizinum"
+     ]
+    }
+   },
+   "Aziende Chimiche Riunite Angelini Francesco ACRAF S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "benzydaminum"
+     ]
+    }
+   },
+   "Biomedica Foscama Industria Chimico-Farmaceutica S.p.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ademetioninum",
+      "d-fructose-1,6-diphosphate sodium salt hydrate",
+      "glutathionum"
+     ]
+    }
+   },
+   "Catalent Italy S.P.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "fenticonazolum"
+     ]
+    }
+   },
+   "Catalent Italy S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sulodexidum"
+     ]
+    }
+   },
+   "Cosmo S.p.a": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "pramiracetamum"
+     ]
+    }
+   },
+   "Doppel Farmaceutici S.r.l": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "gentamicinum + betamethasonum",
+      "miglustatum",
+      "nitisinonum"
+     ]
+    }
+   },
+   "E-Pharma Trento S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylcysteinum",
+      "paracetamolum + phenylephrini hydrochloridum"
+     ]
+    }
+   },
+   "Fidia Farmaceutici S.p.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acidum hyaluronicum",
+      "phospholipidum",
+      "phospholipidum + cyanocobalaminum"
+     ]
+    }
+   },
+   "Fine Foods & Pharmaceuticals N.T.M. S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "nimesulidum"
+     ]
+    }
+   },
+   "GSK Vaccines S.r.l": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "vaccin meningococic grup b (recombinant, adsorbit)"
+     ]
+    },
+    "vaccine/commercial_dp": {
+     "named": [
+      "vaccin meningococic grup b (recombinant, adsorbit)"
+     ]
+    }
+   },
+   "Haleon Italy Manufacturing S.r.l": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofenum"
+     ]
+    }
+   },
+   "Ice S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum ursodeoxycholicum"
+     ]
+    }
+   },
+   "Italfarmaco SpA": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cholini alfosceras"
+     ]
+    }
+   },
+   "Janssen Cilag S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "apalutamidum"
+     ]
+    }
+   },
+   "Janssen-Cilag SpA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "abirateronum",
+      "paliperidonum",
+      "risperidonum"
+     ]
+    }
+   },
+   "Kedrion S.p.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "albuminum",
+      "factor ix de coagulare",
+      "factor viii de coagulare uman",
+      "imunoglobulină umană antihepatică b"
+     ]
+    },
+    "plasma/commercial_dp": {
+     "named": [
+      "albuminum",
+      "factor ix de coagulare",
+      "factor viii de coagulare uman",
+      "imunoglobulină umană antihepatică b"
+     ]
+    }
+   },
+   "L. Molteni & C. dei F.lli Alitti Società di Esercizio S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "methadone"
+     ]
+    }
+   },
+   "L.Molteni & C. dei F.lli Alitti Societa di Esercizio S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "morphinum"
+     ]
+    }
+   },
+   "Laboratori Baldacci SpA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "metadoxinum"
+     ]
+    }
+   },
+   "Laboratorio Chimico Farmaceutico A. Sella S.r.l": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofenum"
+     ]
+    }
+   },
+   "Laboratorio Farmaceutico C.T. S.r.l": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "citicolinum",
+      "thiocolchicosidum"
+     ]
+    }
+   },
+   "Marco Viti Farmaceutici S.p.a": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cloperastinum"
+     ]
+    }
+   },
+   "Merck Serono S.P.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "follitropinum alfa + lutropinum alfa"
+     ]
+    }
+   },
+   "Merck Serono S.p.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "follitropinum alfa",
+      "follitropinum alfa + lutropinum alfa",
+      "gonadotrophinum chorionicum"
+     ]
+    }
+   },
+   "Pierrel S.p.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "articainum + epinephrinum"
+     ]
+    }
+   },
+   "Recordati Industria Chimica e Farmaceutica S.p.a": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "enalaprilum + lercanidipinum"
+     ]
+    }
+   },
+   "Sanofi S.r.l": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aluminii hydroxidum + magnesii hydroxidum"
+     ]
+    }
+   },
+   "Special Product's Line S.p.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ketoprofenum"
+     ]
+    }
+   },
+   "Zambon S.p.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acetylcysteinum",
+      "thiamphenicolum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylcysteinum + tuaminoheptanum",
+      "polymyxinum b + neomycinum + lidocainum"
+     ]
+    }
+   }
+  },
+  "JOR": {
+   "Al-Taqaddom Pharmaceutical Industries": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tadalafilum"
+     ]
+    }
+   },
+   "Amman Pharmaceutical Industries": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "xylometazolinum"
+     ]
+    }
+   },
+   "Amman Pharmaceutical Industries Co": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ciprofloxacinum",
+      "mometasonum furoatum",
+      "timololum",
+      "xylometazolinum"
+     ]
+    }
+   },
+   "Delass Natural Products Company": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "hedera helix"
+     ]
+    }
+   },
+   "Jordanian Pharmaceutical Manufacturing Co": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sildenafilum"
+     ]
+    }
+   }
+  },
+  "KOR": {
+   "Chong Kun Dang Pharmaceutical Corporation": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "naproxenum + esomeprazolum",
+      "oseltamivirum"
+     ]
+    }
+   },
+   "Dongkook Pharmaceutical Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "gadobutrolum"
+     ]
+    }
+   },
+   "Hankook Korus Pharm. Co., Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "albendazolum"
+     ]
+    }
+   },
+   "Hugel, Inc": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "botulinum a toxin"
+     ]
+    }
+   },
+   "JW Pharmaceutical Corporation": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "imipenemum + cilastatinum"
+     ]
+    }
+   },
+   "Medytox Inc": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "botulinum a toxin"
+     ]
+    }
+   },
+   "Medytox.Inc": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "botulinum a toxin"
+     ]
+    }
+   },
+   "SK bioscience Co., Ltd": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "influenza vaccine"
+     ]
+    },
+    "vaccine/commercial_dp": {
+     "named": [
+      "influenza vaccine"
+     ]
+    }
+   }
+  },
+  "LVA": {
+   "Grindeks SA": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "bupivacainum",
+      "diazepamum",
+      "ipidacrinum",
+      "meldonium",
+      "oxytocinum"
+     ]
+    },
+    "peptide/commercial_dp": {
+     "named": [
+      "demoxytocin",
+      "oxytocinum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum ursodeoxycholicum",
+      "alprazolamum",
+      "bisacodylum",
+      "carvedilolum",
+      "dexpanthenolum",
+      "diazepamum",
+      "dimetindenum",
+      "ipidacrinum",
+      "lisinoprilum",
+      "loperamidum",
+      "meldonium",
+      "memantinum",
+      "rilmenidine",
+      "risperidonum",
+      "sitagliptinum",
+      "sitagliptinum + metforminum",
+      "sulpiridum",
+      "tegafurum",
+      "trihexyphenidylum",
+      "venlafaxinum",
+      "zopiclonum"
+     ]
+    }
+   },
+   "Kalceks SA": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "atracurii besilas",
+      "dexamethasonum",
+      "fentanylum",
+      "levosimendanum",
+      "midazolamum",
+      "norepinephrinum",
+      "oxycodonum",
+      "rocuronii bromidum",
+      "sugammadex sodium"
+     ]
+    }
+   },
+   "Olpha SA": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ipidacrinum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aethacizinum",
+      "ethambutolum",
+      "furazidinum",
+      "ipidacrinum",
+      "meldonium",
+      "phenibutum",
+      "pyrazinamidum",
+      "quifenadinum",
+      "temgicolurilum"
+     ]
+    }
+   },
+   "Pharmidea": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "bortezomibum"
+     ]
+    }
+   }
+  },
+  "MDA": {
+   "Balkan Pharmaceuticals": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acidum ascorbicum",
+      "acidum thiocticum",
+      "amiodaronum",
+      "articainum + epinephrinum",
+      "betamethasoni natrii phosphas + betamethasoni dipropionas",
+      "bupivacainum",
+      "cefazolinum",
+      "cefotaximum",
+      "ceftriaxonum",
+      "cefuroximum",
+      "chloropyraminum",
+      "citicolinum",
+      "cyanocobalaminum",
+      "dexamethasonum",
+      "dexketoprofenum",
+      "diclofenacum",
+      "diphenhydraminum",
+      "doxorubicinum",
+      "drotaverini hydrochloridum",
+      "enalaprilum",
+      "enoxaparini natrium",
+      "epinephrinum",
+      "famotidinum",
+      "furosemidum",
+      "heparini natrium",
+      "ipidacrinum",
+      "kalii chloridum",
+      "ketoprofenum",
+      "ketorolacum",
+      "lidocaini hydrochloridum",
+      "lornoxicamum",
+      "magnesii sulfas",
+      "meloxicamum",
+      "metamizoli natrium",
+      "metamizolum + pitofenonum hydrochloridum + fenpiverinum bromidum",
+      "methotrexatum",
+      "methylprednisolonum",
+      "natrii chloridum",
+      "ondansetronum",
+      "oxytocinum",
+      "paclitaxelum",
+      "pantoprazolum",
+      "piracetamum",
+      "pyridoxini hydrochloridum",
+      "sodium hyaluronate",
+      "testosteroni propionatis",
+      "testosteronum",
+      "thiamini hydrochloridum",
+      "thiamini hydrochloridum + pyridoxini hydrochloridum + cyanocobalaminum",
+      "thiopentalum natricum",
+      "vincaminum",
+      "vinpocetinum"
+     ]
+    },
+    "peptide/commercial_dp": {
+     "named": [
+      "oxytocinum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aceclofenacum",
+      "acetylcysteinum",
+      "aciclovirum",
+      "acidum acetylsalicylicum",
+      "acidum acetylsalicylicum + paracetamolum + coffeinum",
+      "acidum folicum",
+      "acidum thiocticum",
+      "acidum ursodeoxycholicum",
+      "albendazolum",
+      "ambroxolum",
+      "amiodaronum",
+      "amlodipinum",
+      "anastrozolum",
+      "barium sulphate",
+      "bicalutamidum",
+      "cabergolinum",
+      "capecitabinum",
+      "carbamazepinum",
+      "chloropyraminum",
+      "clemastinum",
+      "clenbuterolum",
+      "clindamycinum",
+      "clozapinum",
+      "dapagliflozinum",
+      "dexamethasonum",
+      "dexketoprofenum",
+      "drotaverinum",
+      "famotidinum",
+      "fluconazolum",
+      "hydroxycarbamidum",
+      "ibuprofenum",
+      "indapamidum",
+      "ipidacrinum",
+      "lercanidipinum",
+      "lisinoprilum",
+      "loperamidum",
+      "losartanum",
+      "metamizoli natrium",
+      "metamizolum + pitofenonum hydrochloridum + fenpiverinum bromidum",
+      "metformini hydrochloridum",
+      "methotrexatum",
+      "methylprednisolonum",
+      "metoclopramidum",
+      "metronidazolum",
+      "nebivololum",
+      "nimesulidum",
+      "nitrofurantoinum",
+      "ondansetronum",
+      "pancreatinum",
+      "paracetamolum",
+      "paracetamolum + chlorpheniramini maleas + pseudoephedrini hydrochloridum",
+      "paroxetinum",
+      "pregabalinum",
+      "pseudoephedrinum + triprolidinum",
+      "pyridostigmini bromidum",
+      "ramiprilum",
+      "risperidonum",
+      "rivaroxabanum",
+      "rosuvastatinum",
+      "sildenafilum",
+      "silymarinum",
+      "spironolactonum",
+      "tadalafilum",
+      "tamoxifenum",
+      "torasemidum",
+      "valsartanum"
+     ]
+    }
+   },
+   "ElaDum Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "hydrogenii peroxydum",
+      "povidoni iodidum",
+      "spiritus aethylicus"
+     ]
+    }
+   },
+   "Eurofarmaco S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "azithromycinum",
+      "carbocisteinum",
+      "clopidogrelum",
+      "fluconazolum",
+      "ibuprofenum",
+      "loratadinum",
+      "paracetamolum",
+      "silymarinum",
+      "spironolactonum",
+      "sulfamethoxazolum + trimethoprimum",
+      "tramadolum"
+     ]
+    }
+   },
+   "Eurofarmaco SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aciclovirum",
+      "acidum acetylsalicylicum",
+      "ambroxolum",
+      "bisoprololum",
+      "captoprilum",
+      "carbocisteinum",
+      "ciprofloxacinum",
+      "dextromethorphanum",
+      "doxycyclinum",
+      "enalaprilum",
+      "famotidinum",
+      "hydrogenii peroxydum",
+      "ibuprofenum + paracetamolum",
+      "lactulosum",
+      "loperamidum",
+      "meloxicamum",
+      "metoprololum",
+      "oxybutynini hydrochloridum",
+      "paracetamolum",
+      "paracetamolum + codeini phosphas + promathazini hydrochloridum",
+      "piracetamum",
+      "silymarinum",
+      "spiritus aethylicus",
+      "valeriana officinalis + phenobarbitalum"
+     ]
+    }
+   },
+   "Farmaprim": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aciclovirum",
+      "aciclovirum + hydrocortisonum",
+      "betamethasonum + acidum salicylicum",
+      "betamethasonum + clotrimazolum + gentamicinum",
+      "bisacodylum",
+      "chloramphenicolum + methyluracilum",
+      "clindamycinum",
+      "clindamycinum + benzoyl peroxidum",
+      "clobetasolum",
+      "clotrimazolum",
+      "dexpanthenol + chlorhexidinum bigluconat",
+      "diclofenacum",
+      "dimetindenum",
+      "domperidonum",
+      "drotaverinum",
+      "econazolum",
+      "estriolum",
+      "estriolum + lactobacillus rhamnosus + lactobacillus reuteri",
+      "fluocinoloni acetonidum",
+      "hippophae rhamnoides",
+      "ibuprofenum",
+      "indometacinum",
+      "ketoconazolum",
+      "meloxicamum",
+      "mesalazinum",
+      "methyluracilum",
+      "metronidazolum",
+      "metronidazolum + chloramphenicolum + nystatinum",
+      "metronidazolum + chlorhexidinum",
+      "metronidazolum + clotrimazolum + neomycinum",
+      "metronidazolum + miconazolum",
+      "miconazolum",
+      "misoprostolum",
+      "naftifini hydrochloridum",
+      "natamycinum",
+      "nystatinum",
+      "papaverinum",
+      "paracetamolum",
+      "penciclovirum",
+      "povidoni iodidum",
+      "progesteronum",
+      "sertaconazolum",
+      "terbinafinum",
+      "troxerutinum",
+      "zinci oxydum"
+     ]
+    }
+   },
+   "Flumed-Farm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "benzydaminum",
+      "cetirizinum",
+      "desmopressinum",
+      "hexetidinum",
+      "ibuprofenum",
+      "lidocaini hydrochloridum",
+      "lidocainum + phenazonum",
+      "miramistinum",
+      "naftifinum",
+      "naphazolinum",
+      "oxymetazolinum",
+      "povidonum iodinatum",
+      "xylometazolinum"
+     ]
+    }
+   },
+   "MC Pharmaceuticals": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dimethylsulfoxidum",
+      "hydrogenii peroxydum",
+      "iodum",
+      "levomentholum + procainum + benzocainum"
+     ]
+    }
+   },
+   "RNP Pharmaceuticals": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bromhexinum"
+     ]
+    }
+   }
+  },
+  "MKD": {
+   "Alkaloid AD Skopje": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "paracetamolum + ibuprofenum"
+     ]
+    }
+   },
+   "Replek Farm Ltd. Skopje": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "alprazolamum",
+      "amlodipinum",
+      "azithromycinum",
+      "benzydaminum",
+      "bisoprololum",
+      "cetirizinum",
+      "fluconazolum",
+      "ibuprofenum",
+      "lisinoprilum",
+      "meloxicamum",
+      "risperidonum",
+      "sildenafilum"
+     ]
+    }
+   }
+  },
+  "MLT": {
+   "APL Swift Services": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amoxicillinum + acidum clavulanicum",
+      "cefuroximum"
+     ]
+    }
+   },
+   "Actavis Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "vardenafilum"
+     ]
+    }
+   },
+   "Combino Pharm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "mirtazapinum",
+      "rivaroxabanum"
+     ]
+    }
+   },
+   "Pharmadox Healthcare Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "apixabanum"
+     ]
+    }
+   }
+  },
+  "NLD": {
+   "Abbott Biologicals B.V": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "influenza vaccine quadrivalent, surface antigen, inactivated",
+      "vaccin gripal inactivat"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "dydrogesteronum",
+      "estradiolum + dydrogesteronum",
+      "lactulosum"
+     ]
+    },
+    "vaccine/commercial_dp": {
+     "named": [
+      "influenza vaccine quadrivalent, surface antigen, inactivated",
+      "vaccin gripal inactivat"
+     ]
+    }
+   },
+   "Curium Netherlands B.V": {
+    "radio/commercial_dp": {
+     "named": [
+      "tc 99 m - pertechnetate",
+      "tc 99m - acid oxidronic",
+      "tc 99m - acid pentetic"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tc 99 m - pertechnetate",
+      "tc 99m - acid oxidronic",
+      "tc 99m - acid pentetic"
+     ]
+    }
+   },
+   "Farmaceutisch Analytisch Laboratorium Duiven BV": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "paroxetinum"
+     ]
+    }
+   },
+   "Janssen Biologics B.V": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "daratumumabum",
+      "guselkumabum",
+      "ustekinumabum"
+     ]
+    },
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "daratumumabum",
+      "guselkumabum",
+      "ustekinumabum"
+     ]
+    }
+   },
+   "Merck Sharp & Dohme B.V": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "vaccin papilomavirus uman (tipurile 6, 11, 16, 18, 31, 33, 45, 52, 58)"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "metforminum + sitagliptinum"
+     ]
+    },
+    "vaccine/commercial_dp": {
+     "named": [
+      "vaccin papilomavirus uman (tipurile 6, 11, 16, 18, 31, 33, 45, 52, 58)"
+     ]
+    }
+   },
+   "N.V. Organon": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "corifollitropinum alfa",
+      "follitropinum beta"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "etonogestrelum + ethinylestradiolum"
+     ]
+    }
+   },
+   "RB NL Brands B.V": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "flurbiprofenum",
+      "ibuprofenum",
+      "ibuprofenum + paracetamolum",
+      "ibuprofenum + pseudoephedrini hydrochloridum",
+      "spiritus dichlorbenzylicus + amylmetacrezolum",
+      "spiritus dichlorbenzylicus + amylmetacrezolum + levomentolum",
+      "spiritus dichlorbenzylicus + amylmetacrezolum + lidocaini hydrochloridum"
+     ]
+    }
+   }
+  },
+  "NOR": {
+   "Asker Contract Manufacturing AS": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "calcii carbonas + cholecalciferolum",
+      "calcium + cholecalciferolum"
+     ]
+    }
+   }
+  },
+  "PAK": {
+   "Getz Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "daclatasvirum",
+      "linezolidum",
+      "moxifloxacinum",
+      "rivaroxabanum",
+      "sacubitrilum + valsartanum",
+      "sofosbuvirum",
+      "tenofoviri disoproxilum"
+     ]
+    }
+   },
+   "Herbion Pakistan Pvt. Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cetirizinum",
+      "hedera helix",
+      "levofloxacinum",
+      "sitagliptinum"
+     ]
+    }
+   }
+  },
+  "POL": {
+   "Accord Healthcare Polska": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "azacitidinum",
+      "bendamustinum",
+      "bortezomibum",
+      "carboplatinum",
+      "docetaxelum",
+      "etoposidum",
+      "paclitaxelum",
+      "vinorelbinum"
+     ]
+    }
+   },
+   "Adamed Pharma S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "hymecromonum",
+      "ramiprilum + amlodipinum + hydrochlorothiazidum",
+      "sulfamethoxazolum + trimethoprimum",
+      "triamcinolonum"
+     ]
+    }
+   },
+   "Biofarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "thiocolchicosidum"
+     ]
+    }
+   },
+   "Delpharm Poznan S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clotrimazolum",
+      "lamotriginum",
+      "paroxetinum"
+     ]
+    }
+   },
+   "Gedeon Richter Polska": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "apixabanum",
+      "escitalopramum",
+      "inosinum pranobex",
+      "nifuroxazidum",
+      "rivaroxabanum"
+     ]
+    }
+   },
+   "Natur Produkt Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylcysteinum",
+      "acidum ascorbicum"
+     ]
+    }
+   },
+   "Pharmaceutical Works POLPHARMA S.A. Medana": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "colecalciferolum",
+      "hedera helix",
+      "ibuprofenum",
+      "inosinum pranobex",
+      "ketoprofenum",
+      "simethiconum",
+      "sulfamethoxazolum + trimethoprimum",
+      "tocopherolum",
+      "xylometazolinum",
+      "xylometazolinum + dexpanthenolum"
+     ]
+    }
+   },
+   "Pharmaceutical Works Polpharma S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ceftriaxonum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetazolamidum",
+      "aciclovirum",
+      "acidum acetylsalicylicum",
+      "baclofenum",
+      "indapamidum",
+      "metronidazolum",
+      "ramiprilum + amlodipinum",
+      "rivaroxabanum",
+      "rosuvastatinum",
+      "sildenafilum",
+      "sumatriptanum",
+      "tinidazolum",
+      "torasemidum",
+      "tramadolum + paracetamolum"
+     ]
+    }
+   },
+   "Polfa SA, Tarchomin": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "chlordiazepoxidum",
+      "clonazepamum",
+      "diazepamum",
+      "erythromycinum",
+      "hydrocortisonum + oxytetracyclinum",
+      "neomycinum",
+      "oxazepamum",
+      "tetracyclinum + triamcinolonum"
+     ]
+    }
+   },
+   "Przedsiebiorstwo Produkcji Farmaceutycznej Hasco-Lek S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "benzydaminum",
+      "naproxenum"
+     ]
+    }
+   },
+   "Sanofi-Aventis": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "paracetamolum + phenylephrinum"
+     ]
+    }
+   },
+   "Zaklady Farmaceutyczne POLPHARMA S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "paracetamolum + ibuprofenum"
+     ]
+    }
+   }
+  },
+  "PRT": {
+   "BIAL-Portela & Cª., S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum folicum",
+      "amoxicillinum + acidum clavulanicum",
+      "dextromethorphanum",
+      "diprophyllinum",
+      "eslicarbazepinum",
+      "ferrosi sulfas + acidum folicum",
+      "mexazolamum"
+     ]
+    }
+   },
+   "Faes Farma Portugal, S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "mesalazinum"
+     ]
+    }
+   },
+   "Lusomedicamenta - Sociedade Tecnica Farmaceutica, S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "inosinum",
+      "inosinum pranobex"
+     ]
+    }
+   },
+   "Medinfar Manufacturing S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aciclovirum",
+      "ibuprofenum",
+      "paracetamolum"
+     ]
+    }
+   },
+   "Tecnimede Sociedade Tecnico-Medicinal, S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bicalutamidum"
+     ]
+    }
+   }
+  },
+  "ROU": {
+   "Antibiotice SA": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amoxicillinum + acidum clavulanicum",
+      "ampicillinum + sulbactamum",
+      "benzathini benzylpenicillinum",
+      "cefuroximum",
+      "colistimethatum natricum",
+      "imipenemum + cilastatinum",
+      "meropenemum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum acetylsalicylicum",
+      "amoxicillinum",
+      "ampicillinum",
+      "bacitracinum + neomycinum",
+      "betamethasonum + acidum salicylicum",
+      "bisoprololum",
+      "cefalexinum",
+      "cefiximum",
+      "ciprofloxacinum",
+      "clarithromycinum",
+      "clotrimazolum",
+      "diclofenacum",
+      "drotaverinum",
+      "fluocinoloni acetonidum + neomycinum",
+      "glycerolum",
+      "hydrocortisonum",
+      "levofloxacinum",
+      "lisinoprilum",
+      "nystatinum",
+      "nystatinum + neomycinum + triamcinolonum",
+      "paracetamolum",
+      "paracetamolum + diclofenacum",
+      "tetracyclinum",
+      "tetracyclinum + hydrocortisonum + benzocainum"
+     ]
+    }
+   },
+   "Biofarm S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum acetylsalicylicum",
+      "albendazolum",
+      "ambroxolum",
+      "colchicinum",
+      "colecalciferolum",
+      "drotaverinum",
+      "ibuprofenum",
+      "ibuprofenum + paracetamolum",
+      "loperamidum",
+      "pancreatinum",
+      "pancreatinum (amylasum + lipasum + proteasum)",
+      "paracetamolum",
+      "paracetamolum + pseudoephedrinum + dextromethorphanum",
+      "silymarinum",
+      "simethiconum",
+      "tocopherolum",
+      "xylometazolinum"
+     ]
+    }
+   },
+   "Biofarm SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "xylometazolinum"
+     ]
+    }
+   },
+   "Curium Romania S.R.L": {
+    "radio/commercial_dp": {
+     "named": [
+      "tc 99m - pertechnetate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tc 99m - pertechnetate"
+     ]
+    }
+   },
+   "Fiterman Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "betamethasonum + gentamicinum + clotrimazolum",
+      "diphenhydraminum",
+      "hydrocortisonum + lidocainum + zinci oxydum",
+      "paracetamolum + phenylephrini hydrochloridum",
+      "piroxicamum + cyclobenzaprinum + lidocainum",
+      "sulfadiazinum argentum"
+     ]
+    }
+   },
+   "Gedeon Richter Romania SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "indapamidum"
+     ]
+    }
+   },
+   "Gedeon Richter România S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "estradiolum",
+      "mebendazolum"
+     ]
+    }
+   },
+   "Hyperion S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clotrimazolum"
+     ]
+    }
+   },
+   "Hyperion SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aciclovirum"
+     ]
+    }
+   },
+   "Labormed Pharma S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum acetylsalicylicum",
+      "alprazolamum",
+      "amlodipinum",
+      "captoprilum",
+      "enalaprilum",
+      "furosemidum",
+      "furosemidum + spironalactonum",
+      "indapamidum",
+      "loperamidum",
+      "metoprololum",
+      "nicergolinum",
+      "paracetamolum",
+      "trimetazidinum"
+     ]
+    }
+   },
+   "Labormed-Pharma S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum thiocticum"
+     ]
+    }
+   },
+   "Rompharm Company": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acidum thiocticum",
+      "azacitidinum",
+      "bortezomibum",
+      "cholini alfosceras",
+      "colistinum",
+      "complex glicozaminoglicano-peptidic",
+      "dexamethasonum",
+      "dexketoprofenum",
+      "fulvestrantum",
+      "iron sucrose",
+      "ketorolacum tromethaminum",
+      "meloxicamum",
+      "methotrexatum",
+      "methylprednisolonum",
+      "pemetrexedum",
+      "rocuronii bromidum",
+      "teicoplaninum",
+      "tenoxicamum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bimatoprostum + timololum",
+      "ciprofloxacinum",
+      "dexamethasonum",
+      "dexamethasonum + tobramycinum",
+      "diacereinum",
+      "diclofenacum",
+      "dorzolamidum",
+      "fluconazolum",
+      "itraconazolum",
+      "levofloxacinum",
+      "moxifloxacinum",
+      "nimesulidum",
+      "omeprazolum",
+      "piracetamum + cinnarizinum",
+      "sevofluranum",
+      "terbinafinum",
+      "timololum",
+      "timololum + latanoprostum",
+      "tobramycinum",
+      "tropicamidum",
+      "xylometazolinum"
+     ]
+    }
+   },
+   "Rompharm Company S.R.L": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "aciclovirum",
+      "acidum ibandronicum",
+      "alprostadilum",
+      "azithromycinum",
+      "caspofunginum",
+      "esomeprazolum",
+      "hydrocortisonum",
+      "lornoxicamum",
+      "omeprazolum",
+      "pantoprazolum",
+      "sugammadex sodium",
+      "tigecyclinum",
+      "vancomycinum",
+      "voriconazolum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylcysteinum",
+      "brimonidinum",
+      "brinzolamidum",
+      "dorzolamidum + timololum",
+      "ketorolacum",
+      "levofloxacinum+dexamethasoni phosphatum",
+      "oxybuprocainum",
+      "phenazonum + lidocainum",
+      "picloxydinum",
+      "tetryzolini hydrochloridum",
+      "travoprostum"
+     ]
+    }
+   },
+   "Rual Laboratories S.R.L": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "pantoprazolum"
+     ]
+    }
+   },
+   "S.C.Terapia S.A": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ketorolacum",
+      "phytomenadionum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acenocoumarolum",
+      "aciclovirum",
+      "acidum acetylsalicylicum"
+     ]
+    }
+   },
+   "Sandoz": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "azithromycinum"
+     ]
+    }
+   },
+   "Slavia Pharm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "fluconazolum",
+      "loratadinum",
+      "terbinafinum"
+     ]
+    }
+   },
+   "Terapia S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "spironolactonum + furosemidum"
+     ]
+    }
+   },
+   "Terapia SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambazonum"
+     ]
+    }
+   },
+   "Zentiva S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum acetylsalicylicum + paracetamolum + coffeinum",
+      "famotidinum",
+      "metforminum",
+      "omeprazolum",
+      "paracetamolum",
+      "phenobarbitalum",
+      "tamsulosinum"
+     ]
+    }
+   },
+   "Zentiva SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "metamizoli natrium"
+     ]
+    }
+   }
+  },
+  "RUS": {
+   "Alium SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum ursodeoxycholicum",
+      "dexketoprofenum",
+      "erdosteinum",
+      "furazidinum",
+      "hesperidinum + diosminum",
+      "ibuprofenum",
+      "trimebutinum"
+     ]
+    }
+   },
+   "Biokom": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bisoprololum",
+      "losartanum",
+      "trimetazidinum"
+     ]
+    }
+   },
+   "Biokom SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "clopidogrelum"
+     ]
+    }
+   },
+   "Biosintez": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cefotaximum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "pancreatinum"
+     ]
+    }
+   },
+   "FarmFirma Sotex": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cholini alfosceras",
+      "ethylmethylhydroxypyridine succinate"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sevelamerum"
+     ]
+    }
+   },
+   "Farmstandart-Leksredstva": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum acetylsalicylicum + paracetamolum + coffeinum",
+      "carbo activatus",
+      "umifenovirum"
+     ]
+    }
+   },
+   "Farmstandart-UfaVITA": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "phospholipidum + acidum glycyrrhizicum"
+     ]
+    }
+   },
+   "Gedeon Richter-Rus SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bisoprololum",
+      "lisinoprilum + amlodipinum + indapamidum",
+      "lisinoprilum + indapamidum",
+      "tolperisonum",
+      "vinpocetinum"
+     ]
+    }
+   },
+   "Geropharm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cortexinum",
+      "retinalaminum"
+     ]
+    }
+   },
+   "Hemofarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "betahistinum",
+      "enalaprilum",
+      "tiloronum"
+     ]
+    }
+   },
+   "IȘASF CȘFCDPI M.P. Chumakov al ARȘ": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "vaccin rabic inactivat"
+     ]
+    },
+    "vaccine/commercial_dp": {
+     "named": [
+      "vaccin rabic inactivat"
+     ]
+    }
+   },
+   "KRKA-Rus": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amlodipinum+ valsartanum",
+      "bisoprololum"
+     ]
+    }
+   },
+   "NPO Petrovax Pharm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "azoximeri bromidum",
+      "bovhyaluronidase azoximer",
+      "vaccin gripal inactivat + azoximer bromidum"
+     ]
+    },
+    "vaccine/commercial_dp": {
+     "named": [
+      "vaccin gripal inactivat + azoximer bromidum"
+     ]
+    }
+   },
+   "Nijfarm SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum lacticum",
+      "chloramphenicolum + methyluracilum",
+      "chlorhexidinum",
+      "dexpanthenol + chlorhexidinum bigluconat",
+      "diphenhydraminum",
+      "fluocinoloni acetonidum",
+      "naftifini hydrochloridum",
+      "paracetamolum",
+      "sodium alginatum",
+      "sulfanilamidum"
+     ]
+    }
+   },
+   "Polisan SRL, FFŞT": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "meglumini natrium succinatum",
+      "methylglucaminum acridonacetatum"
+     ]
+    }
+   },
+   "Rafarma SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ethylmethylhydroxypyridine succinate",
+      "fluvoxaminum"
+     ]
+    }
+   },
+   "Valenta Pharm SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acid pentandioic imidazolil etanamidă",
+      "acidum folicum",
+      "fonturacetamum",
+      "gramicidinum c + cetylpyridinii chloridum",
+      "phenazepamum"
+     ]
+    }
+   },
+   "Vifiteh SAI": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "althaea officinalis l."
+     ]
+    }
+   }
+  },
+  "SRB": {
+   "Hemofarm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "azithromycinum",
+      "diclofenacum",
+      "natrii chloridum + kalii chloridum + calcii chloridum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amoxicillinum",
+      "azithromycinum",
+      "butamiratum",
+      "diclofenacum"
+     ]
+    }
+   }
+  },
+  "SVK": {
+   "Saneca Pharmaceuticals a.s": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "alpha-tocopherolum",
+      "amitriptylinum",
+      "pramipexolum"
+     ]
+    }
+   }
+  },
+  "SVN": {
+   "KRKA d.d., Novo mesto": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amiodaronum",
+      "betamethasonum",
+      "ciprofloxacinum",
+      "dexamethasonum",
+      "dexketoprofenum",
+      "diclofenacum",
+      "enalaprilum",
+      "fluphenazinum",
+      "gentamicinum",
+      "linezolidum",
+      "pentoxifyllinum",
+      "tramadolum",
+      "triamcinolonum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "amlodipinum",
+      "amoxicillinum",
+      "amoxicillinum + acidum clavulanicum",
+      "apixabanum",
+      "atorvastatinum",
+      "azithromycinum",
+      "benzydaminum hydrochloridum + cetylpyridinium chloridum",
+      "capecitabinum",
+      "captoprilum",
+      "carvedilolum",
+      "cefuroximum",
+      "cetraria islandica l.",
+      "cholecalciferolum",
+      "ciprofloxacinum",
+      "clarithromycinum",
+      "colecalciferolum",
+      "dapagliflozinum",
+      "dapagliflozinum+metforminum",
+      "diclofenacum",
+      "enalaprilum",
+      "enalaprilum + hydrochlorothiazidum",
+      "escitalopramum",
+      "etoricoxibum",
+      "ginkgo biloba",
+      "gliclazidum",
+      "hedera helix",
+      "indapamidum",
+      "losartanum + hydrochlorthiazidum",
+      "mirtazapinum",
+      "naproxenum",
+      "norfloxacinum",
+      "omeprazolum",
+      "pantoprazolum",
+      "paracetamolum",
+      "paracetamolum + pseudoephedrinum + dextromethorphanum",
+      "pentoxifyllinum",
+      "perindoprilum",
+      "rabeprazolum",
+      "ramiprilum",
+      "rosuvastatinum",
+      "sacubitrilum + valsartanum",
+      "sertralinum",
+      "sildenafilum",
+      "sulfasalazinum",
+      "tramadolum",
+      "tramadolum + paracetamolum",
+      "valsartanum",
+      "valsartanum + hydrochlorthiazidum",
+      "valsartanum + indapamidum",
+      "venlafaxinum",
+      "xylometazolinum + dexpanthenolum"
+     ]
+    }
+   },
+   "Lek": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bacitracinum + neomycinum"
+     ]
+    }
+   },
+   "Lek Pharmaceuticals": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "etamsylatum",
+      "ketoprofenum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "bifidobacterium animalis subsp. lactis",
+      "ferri (iii) hydroxidum cum polymaltosi complexum",
+      "ketoprofenum",
+      "lactobacillus acidophilus + bifidobacterium animalis subsp. lactis",
+      "lactobacillus acidophilus + bifidobacterium infantis + enterococcus faecium",
+      "naftifinum"
+     ]
+    }
+   },
+   "Lek Pharmaceuticals d.d./Lendava": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "etamsylatum",
+      "levodopum + carbidopum"
+     ]
+    }
+   },
+   "Lek Pharmaceuticals d.d./Ljubljana": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ferri (iii) hydroxidum cum dextronum complexus"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "echinacea purpurea"
+     ]
+    }
+   }
+  },
+  "SWE": {
+   "AstraZeneca AB": {
+    "mab_mamm/commercial_dp": {
+     "named": [
+      "durvalumabum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acalabrutinibum",
+      "budesonidum",
+      "budesonidum + formoterolum",
+      "dapagliflozinum+metforminum",
+      "osimertinibum",
+      "ticagrelorum"
+     ]
+    }
+   },
+   "McNeil AB": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "nicotinum"
+     ]
+    }
+   }
+  },
+  "SYR": {
+   "Hama Pharma": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "linagliptinum",
+      "vardenafilum"
+     ]
+    }
+   }
+  },
+  "TUR": {
+   "ATABAY İLAÇ FABRİKASI": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "enoxaparini natrium"
+     ]
+    }
+   },
+   "Ali Raif Ilaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aripiprazolum",
+      "cetirizinum",
+      "levetiracetamum",
+      "naproxenum",
+      "oseltamivirum",
+      "rasagilinum"
+     ]
+    }
+   },
+   "Atabay Kimya": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "paracetamolum + pseudoephedrinum + chlorphenaminum"
+     ]
+    }
+   },
+   "Berko İlaç ve Kimya": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "capsaicinum"
+     ]
+    }
+   },
+   "Bilim Ilac": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ceftriaxonum",
+      "dexketoprofenum",
+      "hyoscini butylbromidum",
+      "meloxicamum",
+      "thiocolchicosidum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylcysteinum",
+      "acidum fusidicum",
+      "ambroxolum",
+      "amoxicillinum + acidum clavulanicum",
+      "budesonidum",
+      "budesonidum + formoterolum",
+      "cefdinirum",
+      "cefuroximum",
+      "clarithromycinum",
+      "dexketoprofenum",
+      "erdosteinum",
+      "escitalopramum",
+      "etodolacum",
+      "ferri (iii) hydroxidum cum polymaltosi complexum",
+      "flurbiprofenum",
+      "hyoscini butylbromidum + paracetamolum",
+      "isoconazolum + diflucortolonum",
+      "ketoconazolum",
+      "lansoprazolum",
+      "levocetirizinum + montelukastum",
+      "luliconazolum",
+      "meloxicamum",
+      "mepyraminum maleas + lidocainum hydrochloridum + dexpanthenolum",
+      "mesalazinum",
+      "metformini hydrochloridum",
+      "metronidazolum + miconazolum + lidocainum",
+      "mometasoni furoas + acidum salicylicum",
+      "mometasonum",
+      "montelukastum",
+      "mupirocinum",
+      "naproxenum",
+      "pantoprazolum",
+      "paracetamolum + chlorphenaminum",
+      "paracetamolum + chlorphenaminum + pseudoephedrinum",
+      "paracetamolum + pseudoephedrinum + triprolidinum",
+      "pioglitazonum + metforminum",
+      "rabeprazolum",
+      "rupatadinum",
+      "terbinafinum",
+      "thiocolchicosidum"
+     ]
+    }
+   },
+   "Biofarma İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "albendazolum"
+     ]
+    }
+   },
+   "Deva Holding": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ceftriaxonum",
+      "dexketoprofenum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum folicum",
+      "amoxicillinum + acidum clavulanicum",
+      "azithromycinum",
+      "budesonidum + formoterolum",
+      "calcitriolum",
+      "clarithromycinum + lansoprazolum + amoxicillinum",
+      "dapagliflozinum",
+      "dexketoprofenum",
+      "erlotinibum hydrochloridum",
+      "letrozolum",
+      "levodopum + benserazidum",
+      "macitentanum",
+      "montelukastum",
+      "moxifloxacinum",
+      "naproxenum",
+      "salbutamolum",
+      "salmeterolum + fluticasonum",
+      "sildenafilum",
+      "ticagrelorum",
+      "tiotropium bromide"
+     ]
+    }
+   },
+   "Deva Holding A.S": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "carboplatinum",
+      "dexmedetomidinum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "abirateronum",
+      "imatinibum",
+      "ketorolacum",
+      "moxifloxacinum"
+     ]
+    }
+   },
+   "Drogsan İlaçlari": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ambroxolum",
+      "chlorhexidinum + benzydaminum",
+      "flurbiprofenum",
+      "fluticasonum",
+      "fosfomycinum",
+      "levofloxacinum",
+      "pantoprazolum"
+     ]
+    }
+   },
+   "Exeltis Ilaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "metronidazolum + miconazolum"
+     ]
+    }
+   },
+   "Farma-Tek Ilac": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "sevelamerum"
+     ]
+    }
+   },
+   "Genveon Ilac": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ferri (iii) hydroxidum cum polymaltosi complexum",
+      "ketoprofenum"
+     ]
+    }
+   },
+   "Humanis Sağlık": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylcysteinum",
+      "oxymetazolinum"
+     ]
+    }
+   },
+   "Idol Ilac Dolum": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "caffeinum",
+      "citicolinum",
+      "dexketoprofenum",
+      "meloxicamum",
+      "thiocolchicosidum"
+     ]
+    }
+   },
+   "Ilko Ilac": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "doxylaminum + pyridoxini hydrochloridum",
+      "flurbiprofenum"
+     ]
+    }
+   },
+   "Mefar Ilac": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "azithromycinum",
+      "esomeprazolum",
+      "ethylmethylhydroxypyridine succinate",
+      "levocarnitinum",
+      "levofloxacinum",
+      "linezolidum",
+      "pantoprazolum",
+      "paricalcitolum",
+      "tenoxicamum"
+     ]
+    }
+   },
+   "Menarini Saglik ve Ilac": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "piperacillinum + tazobactamum"
+     ]
+    }
+   },
+   "Merkez Laboratory Pharmaceutical and Trade Co": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "metronidazolum + miconazolum + lidocainum"
+     ]
+    }
+   },
+   "Merkez Laboratuari Ilac": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "betahistinum",
+      "pantoprazolum"
+     ]
+    }
+   },
+   "NOBEL İLAÇ": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cefpodoximum",
+      "cefprozilum",
+      "deferasiroxum",
+      "dexketoprofenum+thiocolchicosidum",
+      "esomeprazolum",
+      "etodolacum",
+      "omeprazolum",
+      "pregabalinum",
+      "ticagrelorum",
+      "vildagliptinum"
+     ]
+    }
+   },
+   "Nobel Ilac": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cefuroximum",
+      "pantoprazolum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acetylcysteinum",
+      "acidum ursodeoxycholicum",
+      "ambroxolum",
+      "apixabanum",
+      "aripiprazolum",
+      "azithromycinum",
+      "bisoprololum",
+      "cefpodoximum",
+      "cefprozilum",
+      "cefuroximum",
+      "chlorhexidini hydrochloridum + benzokainum + enoxolonum",
+      "chlorhexidinum + benzokainum + enoxolonum",
+      "cinacalcetum",
+      "ciprofloxacinum",
+      "cytisinum",
+      "dapagliflozinum",
+      "desloratadinum",
+      "dexketoprofenum",
+      "donepezili hydrochloridum",
+      "duloxetinum",
+      "eltrombopag",
+      "entecavirum",
+      "erlotinibum hydrochloridum",
+      "escitalopramum",
+      "etodolacum",
+      "fluconazolum",
+      "flurbiprofenum",
+      "ibuprofenum",
+      "irbesartanum",
+      "irbesartanum + hydrochlorothiazidum",
+      "itraconazolum",
+      "lansoprazolum",
+      "levetiracetamum",
+      "levofloxacinum",
+      "macitentanum",
+      "meloxicamum",
+      "memantinum",
+      "mupirocinum",
+      "nitisinonum",
+      "nystatinum",
+      "pantoprazolum",
+      "paracetamolum",
+      "paracetamolum + chlorphenaminum + phenylephrinum",
+      "paracetamolum + chlorphenaminum + pseudoephedrinum",
+      "passiflora incarnata",
+      "pirfenidonum",
+      "pramipexolum",
+      "pregabalinum + methylcobalaminum",
+      "quetiapinum",
+      "rivaroxabanum",
+      "rosuvastatinum",
+      "roxithromycinum",
+      "sertralinum",
+      "sildenafilum",
+      "sorafenibum",
+      "sunitinibum",
+      "tamsulosinum",
+      "terbinafinum",
+      "theophyllinum",
+      "thiocolchicosidum"
+     ]
+    }
+   },
+   "Novartis Saglik Gida ve Tarim Urunleri": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "tizanidinum"
+     ]
+    }
+   },
+   "Onko Ilac": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "iohexolum",
+      "tirofibanum"
+     ]
+    }
+   },
+   "Pharma Vision": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ceftriaxonum",
+      "meloxicamum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cefiximum",
+      "cefpodoximum"
+     ]
+    }
+   },
+   "PharmaVision": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ceftriaxonum",
+      "ferri (iii) hydroxidum cum polymaltosi complexum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cefiximum"
+     ]
+    }
+   },
+   "Rompharm Ilac": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "dexketoprofenum"
+     ]
+    }
+   },
+   "Sanovel İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "cefuroximum",
+      "gliclazidum",
+      "indapamidum",
+      "levofloxacinum",
+      "losartanum",
+      "metformini hydrochloridum",
+      "metforminum",
+      "pregabalinum",
+      "rosuvastatinum",
+      "valsartanum"
+     ]
+    }
+   },
+   "VEM Ilac": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "caffeinum",
+      "dobutaminum",
+      "epinephrinum",
+      "flumazenilum",
+      "linezolidum",
+      "milrinonum",
+      "urapidilum"
+     ]
+    }
+   },
+   "World Medicine Ilac": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acidum thiocticum",
+      "ademetioninum",
+      "amikacinum",
+      "betamethasonum",
+      "cholini alfosceras",
+      "chondroitini sulfas",
+      "citicolinum",
+      "dexketoprofenum",
+      "diclofenacum",
+      "lornoxicamum",
+      "meldonium",
+      "moxifloxacinum",
+      "thiamini hydrochloridum + pyridoxini hydrochloridum + cyanocobalaminum",
+      "thiaminum + pyridoxinum + cyanocobalaminum",
+      "thiocolchicosidum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum cromoglicicum",
+      "acidum fusidicum",
+      "acidum thiocticum",
+      "acidum ursodeoxycholicum",
+      "ademetioninum",
+      "albendazolum",
+      "aluminii hydroxidum + magnesii hydroxidum + simethiconum",
+      "ambroxolum",
+      "azapentacenum",
+      "azithromycinum",
+      "brimonidinum + timololum",
+      "brinzolamidum + timololum",
+      "celecoxibum",
+      "cetirizinum",
+      "chlorhexidini gluconas + lidocaini hydrochloridum",
+      "cholecalciferolum",
+      "ciprofloxacinum + ornidazolum",
+      "citicolinum",
+      "clobetasolum",
+      "colecalciferolum",
+      "desloratadinum",
+      "dexketoprofenum",
+      "dexpanthenolum",
+      "domperidonum",
+      "escitalopramum",
+      "favipiravirum",
+      "fenoterolum",
+      "ferri (iii) hydroxidum cum polymaltosi complexum",
+      "ferri (iii) hydroxidum cum polymaltosi complexum + acidum folicum",
+      "fluconazolum",
+      "fluorometholonum",
+      "fosfomycinum",
+      "ginkgo biloba",
+      "indapamidum",
+      "inosinum pranobex",
+      "ketoprofenum",
+      "ketorolacum",
+      "lactobacillius rhamnosus 573",
+      "lactobacillus rhamnosus + lactobacillus acidophilus",
+      "lactulosum",
+      "lansoprazolum",
+      "levocarnitinum",
+      "levocetirizinum",
+      "levofloxacinum",
+      "lornoxicamum",
+      "mebeverinum",
+      "meloxicamum",
+      "metforminum",
+      "metronidazolum + miconazolum",
+      "mometasonum",
+      "montelukastum",
+      "moxifloxacinum",
+      "naproxenum",
+      "nebivololum",
+      "nifuroxazidum",
+      "olopatadinum",
+      "oseltamivirum",
+      "pantoprazolum",
+      "paracetamolum + phenylephrini hydrochloridum + acidum ascorbicum",
+      "phenazonum + lidocainum",
+      "phospholipidum",
+      "risperidonum",
+      "salbutamolum",
+      "salmeterolum + fluticasonum",
+      "secnidazolum",
+      "sildenafilum",
+      "simethiconum",
+      "sodium hyaluronate",
+      "spiramycinum",
+      "spironolactonum",
+      "tenoxicamum",
+      "terbinafinum",
+      "thiaminum + pyridoxinum + cyanocobalaminum",
+      "thiocolchicosidum",
+      "timololum",
+      "tobramycinum + dexamethasonum",
+      "tocopherolum",
+      "tofacitinibum",
+      "trimetazidinum",
+      "valaciclovirum",
+      "valsartanum",
+      "xylometazolinum + dexpanthenolum"
+     ]
+    }
+   },
+   "World Medicine Ilaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "apixabanum",
+      "betamethasonum + clotrimazolum + gentamicinum",
+      "brinzolamidum",
+      "desloratadinum",
+      "dexamethasonum",
+      "dexamethasonum + neomycinum + polymyxinum b",
+      "fenticonazolum",
+      "montelukastum",
+      "travoprostum"
+     ]
+    }
+   },
+   "İlko İlaç": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "valsartanum"
+     ]
+    }
+   },
+   "Şifa Kimya İlaç Kozmetik": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "mesalazinum"
+     ]
+    }
+   }
+  },
+  "UKR": {
+   "Biopharma Plasma LLC": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "human normal immunoglobulin"
+     ]
+    },
+    "plasma/commercial_dp": {
+     "named": [
+      "human normal immunoglobulin"
+     ]
+    }
+   },
+   "Farmak": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ketaminum"
+     ]
+    }
+   },
+   "Farmak SA": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acidum diatrizoicum + n-methylglucaminum",
+      "acidum thiocticum",
+      "atracurii besilas",
+      "betamethasonum",
+      "calcii gluconas",
+      "cyanocobalaminum + pyridoxini hydrochloridum + thiamini hydrochloridum",
+      "dexamethasonum",
+      "dexketoprofenum",
+      "dexmedetomidinum",
+      "enoxaparini natrium",
+      "glucosamini sulfas",
+      "glucosum",
+      "hydrocortisonum",
+      "iohexolum",
+      "kalii aspartas + magnesii aspartas",
+      "l-ornitină-l-aspartat",
+      "levosimendanum",
+      "meldonium",
+      "natrii oxybutyras",
+      "octreotidum",
+      "phosphatidylcholine",
+      "propofolum",
+      "torasemidum",
+      "tramadolum"
+     ]
+    },
+    "peptide/commercial_dp": {
+     "named": [
+      "octreotidum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aciclovirum",
+      "acidum acetylsalicylicum + paracetamolum + coffeinum",
+      "acidum thiocticum",
+      "brimonidinum + timololum",
+      "brinzolamidum",
+      "budesonidum",
+      "ciprofloxacinum + dexamethasonum",
+      "desmopressinum",
+      "dexketoprofenum",
+      "dimethindenum",
+      "dimetindenum",
+      "dioxydinum",
+      "enisamii iodidum",
+      "ethyl aether, α - bromoisovalericum + phenobarbitalum + oleum menthae",
+      "hedera helix",
+      "l-ornitină-l-aspartat",
+      "lercanidipinum",
+      "macrogolum",
+      "mebhydrolinum",
+      "mentholum in menthylisovaleratum",
+      "naphazolinum",
+      "oxymetazolinum",
+      "paracetamolum + phenylephrini hydrochloridum",
+      "pilocarpinum",
+      "pregabalinum",
+      "sodium picosulfate",
+      "sulfacetamidum natricum",
+      "taurinum",
+      "torasemidum",
+      "travoprostum",
+      "valsartanum",
+      "xylometazolinum",
+      "zolmitriptanum"
+     ]
+    }
+   },
+   "Farmex grup": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "kalii iodidum"
+     ]
+    }
+   },
+   "Galychpharm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "sarea escinică a acidului 2,6 - diaminohexanoic",
+      "thiotriazolinum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "valeriana officinalis l."
+     ]
+    }
+   },
+   "Indar": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "heparini natrium"
+     ]
+    }
+   },
+   "Indar SAP pentru producerea insulinelor": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acidum thiocticum"
+     ]
+    }
+   },
+   "Infuzia": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "dextranum + natrii chloridum",
+      "glucosum",
+      "metronidazolum",
+      "natrii chloridum",
+      "natrii chloridum + kalii chloridum + calcii chloridum"
+     ]
+    }
+   },
+   "Interchem SRS": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "diazepamum",
+      "morphinum"
+     ]
+    }
+   },
+   "Iuria -Farm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "calcii gluconas",
+      "dexmedetomidinum"
+     ]
+    }
+   },
+   "Iuria-Farm": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "acetylcysteinum",
+      "acidum aminocaproicum",
+      "acidum tranexamicum",
+      "arginini hydrochloridum",
+      "citicolinum",
+      "dextranum + natrii chloridum",
+      "ethambutolum",
+      "fluconazolum",
+      "glucosum",
+      "levofloxacinum",
+      "linezolidum",
+      "magnesii sulfas",
+      "metronidazolum",
+      "natrii chloridum",
+      "natrii hydrocarbonatis",
+      "ofloxacinum",
+      "ondansetronum",
+      "paracetamolum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "fluticasonum",
+      "salbutamolum",
+      "sorbitolum + mannitolum"
+     ]
+    }
+   },
+   "Kievmedpreparat": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "ademetioninum",
+      "amikacinum",
+      "ampicillinum",
+      "benzathini benzylpenicillinum + benzylpenicillinum",
+      "cefoperazonum",
+      "ceftriaxonum",
+      "chloramphenicolum",
+      "thiopentalum natricum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aciclovirum",
+      "betamethasonum + acidum salicylicum",
+      "dequalinum chloridum + dibucainum hydrochloridum",
+      "fosfomycinum",
+      "furazidinum",
+      "glycinum",
+      "lincomycinum",
+      "metforminum",
+      "piracetamum + acidum tiazoticum",
+      "vildagliptinum"
+     ]
+    }
+   },
+   "Kusum Pharm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum ursodeoxycholicum",
+      "albendazolum",
+      "ambroxolum",
+      "amlodipinum",
+      "atorvastatinum",
+      "carbamazepinum",
+      "citicolinum",
+      "domperidonum",
+      "losartanum",
+      "memantinum",
+      "natrium valproatum",
+      "pantoprazolum",
+      "simethiconum",
+      "telmisartanum"
+     ]
+    }
+   },
+   "Lekhim-Harkov": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "cyanocobalaminum",
+      "ethylmethylhydroxypyridine succinate",
+      "metamizolum natricum",
+      "natrii oxodihydroacridinylacetas",
+      "papaverinum",
+      "prostatilenum",
+      "pyridoxini hydrochloridum",
+      "thiamini hydrochloridum",
+      "vinpocetinum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "chlorquinaldolum",
+      "prostatilenum",
+      "prostatilenum + zinci sulfas + tocopherolum",
+      "thiotriazolinum"
+     ]
+    }
+   },
+   "Lubnypharm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum acetylsalicylicum + paracetamolum + coffeinum",
+      "metamizoli natrium",
+      "senna glycosides",
+      "zopiclonum"
+     ]
+    }
+   },
+   "Lubnypharm SA": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum acetylsalicylicum",
+      "diclofenacum + acidum nicotinicum",
+      "mentholum in menthylisovaleratum"
+     ]
+    }
+   },
+   "Monfarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ketoconazolum",
+      "natamycinum"
+     ]
+    }
+   },
+   "Pharma Start": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ethyl aether, α - bromoisovalericum + phenobarbitalum + oleum menthae",
+      "levetiracetamum",
+      "levodopum + carbidopum",
+      "phenibutum",
+      "pregabalinum",
+      "rizatriptanum",
+      "valsartanum",
+      "valsartanum + amlodipinum",
+      "valsartanum + hydrochlorothiazidum",
+      "valsartanum + hydrochlorthiazidum",
+      "vincaminum",
+      "warfarinum"
+     ]
+    }
+   },
+   "S.R.L. Corporația Zdorovie": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "atropini sulfas",
+      "dexamethasonum",
+      "digoxinum",
+      "dipyridamolum",
+      "epinephrinum",
+      "etamsylatum",
+      "furosemidum",
+      "gentamicinum",
+      "lidocaini hydrochloridum",
+      "lincomycinum",
+      "metamizoli natrium",
+      "metoclopramidi hydrochloridum",
+      "neostigmini methylsulphas",
+      "papaverinum",
+      "pentoxifyllinum",
+      "phenylephrinum",
+      "piracetamum",
+      "procainum",
+      "pyridoxinum",
+      "strophanthinum",
+      "thiamini hydrochloridum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "althaea officinalis l.",
+      "amitriptylinum",
+      "bromhexinum",
+      "chlorpromazinum",
+      "diclofenacum",
+      "helichrysum arenarium l.",
+      "hexetidinum + cholini salicilatum + chlorbutanoli hemihydratum",
+      "pancreatinum",
+      "paracetamolum + acidum ascorbicum + pheniraminum + phenylephrinum",
+      "paracetamolum + chlorphenaminum + acidum ascorbicum",
+      "propranololum",
+      "raunatinum",
+      "senna glycosides",
+      "thiamazolum",
+      "tolperisonum",
+      "trifluoperazinum",
+      "umifenovirum"
+     ]
+    }
+   },
+   "SAP INDAR": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "insulinum humanum",
+      "protamini sulfas"
+     ]
+    },
+    "protein_micro/commercial_dp": {
+     "named": [
+      "insulinum humanum"
+     ]
+    }
+   },
+   "SRL CȘP Ecopharm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "herba deschampsia caespitosa l. + herba calamagrostis epigeios"
+     ]
+    }
+   },
+   "Sperco-Ucraina": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "aciclovirum",
+      "benzalkonii chloridum",
+      "benzydaminum",
+      "carbocisteinum",
+      "desloratadinum",
+      "dimetindenum",
+      "fluocinonidum + gentamicinum",
+      "levocarnitinum",
+      "nifuroxazidum",
+      "oxymetazolinum",
+      "xylometazolinum"
+     ]
+    }
+   },
+   "Technolog": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "acidum acetylsalicylicum",
+      "acidum ascorbicum + rutosidum",
+      "acidum folicum",
+      "ciprofloxacinum",
+      "clozapinum",
+      "diclofenacum",
+      "ergocalciferolum",
+      "fluconazolum",
+      "ibuprofenum",
+      "inosinum",
+      "levofloxacinum",
+      "nitroglycerinum",
+      "pancreatinum",
+      "retinolum"
+     ]
+    }
+   },
+   "Ternofarm": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "pancreatinum (lipasum + amylasum + proteasum)"
+     ]
+    }
+   },
+   "Vitaminî": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "pancreatinum"
+     ]
+    }
+   },
+   "Vitaminî S.A": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "diclofenacum"
+     ]
+    }
+   },
+   "Zdorovie narodu SRL, ÎF din Harkov": {
+    "fillfinish/commercial_dp": {
+     "named": [
+      "amitriptylinum",
+      "chlorpromazinum",
+      "diazepamum",
+      "fentanylum",
+      "morphinum",
+      "tramadolum",
+      "trimeperidinum"
+     ]
+    },
+    "sm_dp/commercial_dp": {
+     "named": [
+      "diazepamum",
+      "haloperidolum",
+      "methadone",
+      "methadoni hydrochloridum",
+      "morphinum",
+      "phenobarbitalum",
+      "tramadolum"
+     ]
+    }
+   }
+  },
+  "VNM": {
+   "Phil Inter Pharma Co., Ltd": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "ibuprofenum",
+      "neomycinum + polymyxinum b + nystatinum"
+     ]
+    }
+   },
+   "SaVi Pharmaceutical J.S.Co": {
+    "sm_dp/commercial_dp": {
+     "named": [
+      "desloratadinum",
+      "diosminum",
+      "losartanum",
+      "nebivololum"
+     ]
+    }
+   }
+  }
+ },
+ "retrieved_at": "2027-01-02T01:41:51Z",
  "source_id": "moldova_register"
 }

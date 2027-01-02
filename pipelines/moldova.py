@@ -2,8 +2,8 @@
 
 The regulator (AMDM) lists every authorised medicine with its makers and their countries, imports included.
 It never says which step a maker does, so a medicine counts only when one firm is listed: with several, any of
-them may only pack, test or release it. Every manufacturing record is a proxy for that reason. Only counts of
-medicines and a few names are kept, never makers.
+them may only pack, test or release it. Every manufacturing record is a proxy for that reason. That
+firm's name is kept with its medicines; register_names.py makes it ready to show.
 """
 from __future__ import annotations
 
@@ -14,6 +14,7 @@ from datetime import datetime, timedelta
 
 from common import get_json, now, save_refreshed
 from fda_labels import BROAD, NAMES, NEITHER
+from register_names import clean, gather
 
 PAGE = "https://nomenclator.amdm.gov.md/"
 API = PAGE + "api/medicaments"
@@ -32,6 +33,7 @@ NOT_MEDICINE = re.compile(r"final bulk|\bbulk\b", re.I)
 SOLVENT = re.compile(r"^(?:solvent|apă)\b|aqua|^apă", re.I)
 MIXTURE = re.compile(r"^(?:combina|mono$|undefined$)|^$", re.I)
 PLASMA = ("J06BA", "J06BB", "B05AA01", "B02BD")
+MISPLACED = re.compile(r"^ilko\b", re.I)  # a Turkish firm the register places in India
 TYPES_LEFT_OUT = ("homeopat", "din plante")
 
 
@@ -93,6 +95,15 @@ def tally(listed: Iterable[dict]) -> dict[str, dict]:
         for cell, names in cells.items() if len(names) >= (2 if cell.split("/")[0] in BROAD else 1)})}
 
 
+def named(listed: Iterable[dict]) -> Iterator[tuple]:
+    """The only firm listed for each medicine, by name."""
+    for r in medicines(listed):
+        if iso3 := sole_maker(r):
+            printed = next(f for f in r["firmaProducatoare"].split(";") if f.strip()).rsplit(",", 1)[0]
+            for item, axis in items(r) if not (iso3 == "IND" and MISPLACED.search(printed)) else ():
+                yield iso3, clean(printed, PLACES), f"{item}/{axis}", "named", name_of(r)
+
+
 def register() -> tuple[str, list[dict]]:
     """The whole list, dated by its newest registration. Times are UTC, two or three hours behind Chișinău, so midnight there falls on the day before."""
     listed = get_json(API)
@@ -111,7 +122,7 @@ def main() -> None:
     as_of, listed = register()
     strange = {f.rsplit(",", 1)[-1].strip() for r in listed for f in (r["firmaProducatoare"] or "").split(";") if f.strip() and not place(f)}
     print("moldova: places not recognised:", sorted(strange))
-    save_refreshed("moldova_makers.json", {"source_id": "moldova_register", "data_as_of": as_of, "retrieved_at": now(), "countries": tally(listed)},
+    save_refreshed("moldova_makers.json", {"source_id": "moldova_register", "data_as_of": as_of, "retrieved_at": now(), "countries": (counted := tally(listed)), "makers": gather(named(listed), counted)},
                    size=lambda cs: sum(x["medicines"] for c in cs.values() for x in c.values()))
 
 

@@ -2,7 +2,8 @@
 
 The register names up to five makers for each medicine, with the country and often the step each one does.
 It covers imports too, so it says something about every country that supplies Ukraine. Only counts of
-medicines are kept. Makers' names are in Ukrainian spelling and some entries hold addresses, so neither is stored.
+medicines are kept for other countries: their makers are printed in Ukrainian spelling, which cannot be turned back
+into the name the firm uses. Makers in Ukraine are named, in the official Latin spelling. Addresses are never stored.
 
 A maker counts in two cases: the register states a production step for it ("stated"), or it is the only
 maker listed and no step is given ("named"). Firms listed only for packing, testing or releasing batches never count.
@@ -17,6 +18,7 @@ from datetime import date, datetime
 
 from common import fetch, get_json, now, save_refreshed
 from fda_labels import BROAD, NAMES, NEITHER
+from register_names import clean, gather
 
 PAGE = "https://data.gov.ua/dataset/reestr_likarskyh_zasobiv_moz"
 API = "https://data.gov.ua/api/3/action/package_show?id=reestr_likarskyh_zasobiv_moz"
@@ -125,6 +127,13 @@ def items(r: dict[str, str]) -> set[tuple[str, str]]:
     return out
 
 
+def part(r: dict[str, str], maker: str, listed: list) -> str | None:
+    """"stated" or "named" for a maker that counts, None for one that does not."""
+    made = step(maker)
+    # An active ingredient's own entry says what the firm makes, so no further step is needed.
+    return "stated" if made or (made is None and len(listed) == 1 and SUBSTANCE.search(r["Форма випуску"])) else "named" if made is None and len(listed) == 1 and r["Кількість виробників"] == "1" else None
+
+
 def tally(rows: Iterable[dict[str, str]]) -> dict[str, dict]:
     """Medicines made in each country by modality and stage, counted once by international name."""
     held: dict[str, dict[str, dict[str, set[str]]]] = defaultdict(lambda: defaultdict(lambda: {"stated": set(), "named": set()}))
@@ -132,10 +141,7 @@ def tally(rows: Iterable[dict[str, str]]) -> dict[str, dict]:
         covers, listed = items(r), makers(r)
         inn = name_of(r)
         for name, iso3 in listed:
-            made = step(name)
-            # An active ingredient's own entry says what the firm makes, so no further step is needed.
-            how = "stated" if made or (made is None and len(listed) == 1 and SUBSTANCE.search(r["Форма випуску"])) else "named" if made is None and len(listed) == 1 and r["Кількість виробників"] == "1" else None
-            if how:
+            if how := part(r, name, listed):
                 for item, axis in covers:
                     held[iso3][f"{item}/{axis}"][how].add(inn)
     out: dict[str, dict] = {}
@@ -147,6 +153,33 @@ def tally(rows: Iterable[dict[str, str]]) -> dict[str, dict]:
             if len(names) >= least:
                 out.setdefault(iso3, {})[cell] = {"medicines": len(names), "stated": how == "stated", "examples": sorted(names, key=lambda n: (len(n) < 5, len(n), n))[:EXAMPLES]}
     return out
+
+
+# Ukraine's official romanisation (Cabinet of Ministers, 2010). Six letters are written differently at the start of a word.
+LATIN = dict(zip("абвгґдежзиійклмнопрстуфхцчшщьюя", "a b v h g d e zh z y i i k l m n o p r s t u f kh ts ch sh shch  iu ia".split(" "))) | {"є": "ie", "ї": "i"}
+FIRST = {"є": "ye", "ї": "yi", "й": "y", "ю": "yu", "я": "ya"}
+
+
+def latin(name: str) -> str:
+    text = re.sub(r"[\u02bc'’`´]", "", name.lower()).replace("зг", "zgh")
+    return re.sub(r"(?<![a-z])[a-z]", lambda m: m[0].upper(), re.sub(r"(?<!\w)[єїйюя]", lambda m: FIRST[m[0]], text).translate(str.maketrans(LATIN)))
+
+
+def brand(printed: str) -> str | None:
+    """The name inside the innermost quotation marks, which is how Ukrainian firms are registered: ТОВ "Фармацевтична компанія "Здоров'я"."""
+    quoted = [x.strip(" ,/") for x in re.split(r"[\"“”«»]", re.sub(r"(?<=\w)[’`](?=\w)", "'", printed.split("(")[0]))[1:]]
+    return clean(latin(next((x for x in reversed(quoted) if len(x) > 2 and "україн" not in x.lower().split()[-1]), "")), ())
+
+
+def named(rows: Iterable[dict[str, str]]) -> Iterator[tuple]:
+    """Makers in Ukraine by name, on the same terms as tally()."""
+    for r in rows:
+        listed = makers(r)
+        for printed, iso3 in listed:
+            how = part(r, printed, listed)
+            if iso3 == "UKR" and how:
+                for item, axis in items(r):
+                    yield iso3, brand(printed), f"{item}/{axis}", how, name_of(r)
 
 
 def register() -> tuple[str, list[dict[str, str]]]:
@@ -171,7 +204,7 @@ def main() -> None:
     date.fromisoformat(as_of)
     strange = {r[f"Виробник {n}: країна"] for r in rows for n in range(1, 6)} - {""}
     print("ukraine: places not recognised:", sorted(p for p in strange if not any(x.strip().replace("’", "'").lower() in PLACES for x in [p, *p.split("/")])))
-    save_refreshed("ukraine_makers.json", {"source_id": "ukraine_register", "data_as_of": as_of, "retrieved_at": now(), "countries": tally(rows)},
+    save_refreshed("ukraine_makers.json", {"source_id": "ukraine_register", "data_as_of": as_of, "retrieved_at": now(), "countries": (counted := tally(rows)), "makers": gather(named(rows), counted)},
                    size=lambda cs: sum(x["medicines"] for c in cs.values() for x in c.values()))
 
 
