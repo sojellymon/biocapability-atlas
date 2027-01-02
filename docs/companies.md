@@ -79,7 +79,7 @@ The owner approved three more lists the same day. None gives dosage forms, so th
 - **Philippines**, licence pages that show no update date. Only part of the list could be read. Firms are named when the licence shown was still in date on 2 January 2027 and the name clearly suggests medicines, because the same licence covers gases, cosmetics and herbal products. `covers` gives the licence's last day, so take a line out when it has passed.
 - Where an unrelated firm elsewhere has the same name, the country is added ("Apex Pharmaceuticals Nepal"), so their pages do not merge.
 
-The owner approved six more lists later the same day. Chile's could not be downloaded, so five are used.
+The owner approved six more lists later the same day. Chile's would not download, so the owner supplied it by hand later.
 
 - **Nigeria**, the regulator's inspection list for finished medicines: local makers with a satisfactory outcome, and makers whose inspection follow-up was still open. Official evidence, with the forms the list states. The list is undated. Its latest inspections are from late August 2024, so 31 August 2024 stands as the date. Left out: unsatisfactory, suspended, closed and idle makers, antiseptic and external-liquid firms, one firm that also makes veterinary products, and rows with no stated form.
 - **El Salvador**, certified laboratories: certificates still in date on 2 January 2027. The file was posted in February 2025 and that date is used. Most other certificates on it have run out and may have been renewed. Two end on 31 January 2027: check them at the next review.
@@ -95,9 +95,10 @@ The owner approved five European lists the same day. Four are used.
 - **Slovenia**, licence holders on 30 November 2026: indirect evidence, type not stated. The list mixes makers with wholesalers, laboratories and gas firms, so only firms whose name says they make medicines, or that the atlas already names as makers there, are included.
 - **Malta** is not used. Its list of 2 July 2026 puts firms that make medicines and firms that only pack or release them under one heading, and release does not count as making.
 
-The owner then supplied two more files by hand.
+The owner then supplied three more files by hand.
 
 - **Portugal**, authorised entities, file dated 9 January 2026: indirect evidence, type not stated. Named when authorised to manufacture (F) human medicines (H), plus one antibiotic ingredient maker. Left out: gases, cannabis, logistics firms, quality control, import and batch certification alone, one suspended firm, a training institute, and biological, cell, radiopharmaceutical or trial-only firms whose product the list does not state.
+- **Chile**, pharmaceutical production laboratories, August 2026: indirect evidence, type not stated. The two radioactive-medicine makers are placed by name. Left out: a gas firm, two firms known for herbal or natural products, and one licence in a person's name. Never copy tax numbers, addresses or staff names from this file.
 - **South Africa**, active licences signed off by 1 December 2026. Only the active-ingredient table was supplied, so makers of finished medicines are still missing. Left out: cannabis firms, and one enzyme maker whose product type is not stated. Never copy addresses, phone numbers, emails or pharmacists' names from this page.
 
 ## Malaysia's open register, January 2027
