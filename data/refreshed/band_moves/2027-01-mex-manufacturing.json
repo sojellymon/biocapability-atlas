@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "MEX": {
+   "band": [
+    3,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 7,
+      "sites": 75,
+      "step": 4
+     },
+     {
+      "modalities": 8,
+      "sites": 75,
+      "step": 4
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
