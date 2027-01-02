@@ -1,0 +1,9 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+MMR,modality,radio,clinical_ds,2027-01-02,"Web searches for a cyclotron or PET tracers made there, no batch found"
+MMR,modality,radio,commercial_ds,2027-01-02,"Web searches for a cyclotron or PET tracers made there, no batch found"
+MMR,modality,radio,clinical_dp,2027-01-02,"Web searches for a cyclotron or PET tracers made there, no batch found"
+MMR,modality,radio,commercial_dp,2027-01-02,"Web searches for a cyclotron or PET tracers made there, no batch found"
+MMR,modality,plasma,clinical_ds,2027-01-02,"Web searches for plasma products made in Myanmar, none found"
+MMR,modality,plasma,commercial_ds,2027-01-02,"Web searches for plasma products made in Myanmar, none found"
+MMR,modality,plasma,clinical_dp,2027-01-02,"Web searches for plasma products made in Myanmar, none found"
+MMR,modality,plasma,commercial_dp,2027-01-02,"Web searches for plasma products made in Myanmar, none found"
