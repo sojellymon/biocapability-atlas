@@ -50,8 +50,8 @@ export function band(atlas, c) {
 }
 
 // Every modality: open trials beside the best grade for drug substance and for drug product. Sixteen rows for every country, so two pages compare.
-const WORDS = { T1: 'Official', T2: 'Likely', T3: 'Signal', T0: 'None found' };
-const held = (g) => Boolean(g) && g[1] !== 'T0';
+export const WORDS = { T1: 'Official', T2: 'Likely', T3: 'Signal', T0: 'None found' };
+export const held = (g) => Boolean(g) && g[1] !== 'T0';
 const low = (s) => (/^(mAbs|mRNA)/.test(s) ? s : s[0].toLowerCase() + s.slice(1));
 function tested(atlas, c) {
   const tax = atlas.taxonomy, least = tax.profile_rules?.standout_trials ?? 10;

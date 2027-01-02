@@ -247,6 +247,10 @@ A country's short conclusion also names the modality whose trials rose most ther
 - **Trials started, year by year** uses the same four steps every year (1, 10, 100 and 1,000), so colours can be compared as the slider moves.
 - **Tested against made** sets at least 10 open trials (`standout_trials`) beside any manufacturing record, for one modality. The two stay separate facts: trials feed no grade. "No evidence held" covers both "Not assessed" and "No public evidence", so the pointer, sidebar and table always say which.
 
+## What Compare shows first
+
+Compare opens with one line for what the chosen countries share: band, regulator, income group and how many modalities are on record in all of them or none. Below it are the trial measures with each country marked, then the facts and modalities that differ. A modality differs when some of the countries have a drug substance or drug product record and others do not. Nothing says which country is ahead. The full tables stay below.
+
 ## Flat maps
 
 The Modalities page opens with one small flat map per modality, coloured by the best manufacturing grade held for drug substance or drug product. Each modality, medicine and company page opens with the same map. A tiny country becomes a dot so it can be seen. Every map has a key in words, and the counts and tables on the same page say what it shows.
@@ -254,7 +258,7 @@ The Modalities page opens with one small flat map per modality, coloured by the 
 ## Charts about one country
 
 - **From trial to product**, on Compare, puts open trials beside the best grade for drug substance and drug product, one row per modality. "Not assessed", "Searched, none found" and "Does not apply" stay different words. A profile shows the same grades in its grid of sixteen modalities.
-- **Beside other countries** marks every country with at least 20 open trials on five measures (`insight.spread`), with the chosen one in red. Sa'ad allowed it on profiles only (1 January 2027): state no position and never combine the measures.
+- **Beside other countries** marks every country with at least 20 open trials on five measures (`insight.spread`), with the chosen one in red. Sa'ad allowed it on profiles (1 January 2027) and at the top of Compare (2 January 2027): state no position and never combine the measures.
 
 ## Charts
 
