@@ -115,7 +115,7 @@ def hand_records(table: Iterable[dict[str, str]], tax: dict, known: set[str], so
     for r in table:
         problem = ("unknown country" if r["iso3"] not in known else "unknown modality or stage" if r["item"] not in tax["modalities"] or r["axis"] not in tax["modality_axes"]
                    else "unknown evidence class" if r["evidence_class"] not in tax["shelf_life_months"] else "source not live" if sources.get(r["source_id"], {}).get("status") != "live"
-                   else "record_url must be an https link" if not r["record_url"].startswith("https://") else "record_date must be YYYY-MM-DD" if not re.fullmatch(r"\d{4}-\d\d-\d\d", r["record_date"])
+                   else "record_url must be an https link" if not r["record_url"].startswith("https://") else "record_date must be YYYY-MM-DD, or blank for undated indirect evidence" if not re.fullmatch(r"\d{4}-\d\d-\d\d", r["record_date"]) and (r["record_date"] or r["evidence_class"] != "proxy")
                    else "company or covers is missing" if not (r["company"].strip() and r["covers"].strip()) else "")
         if problem:
             raise SystemExit(f"makers.csv, {r['company'] or 'unnamed'}, {r['iso3']}: {problem}")

@@ -59,8 +59,18 @@ Anvisa certifies plants in Brazil and plants abroad that supply Brazil. `anvisa_
 - One line per company, modality and stage. `covers` is what the record names the company for, and the site links it to the record.
 - `evidence_class` and `record_date` follow the rules for `evidence.csv`. A line drops off the site when the same record would lapse as evidence.
 - Add only names the record itself prints, with the country stated in it or plain from the company's address in it. Say nothing about what the record leaves out.
+- An undated record can name makers as indirect evidence only. Leave its date blank and say in `covers` that it is undated.
 - These lines never feed a grade. If the record also fills an empty entry, that needs its own row in `evidence.csv`.
 - A source whose terms restrict reuse needs the owner's approval for the record, as for evidence.
+
+## Official lists copied by hand, January 2027
+
+The owner approved these four sources, and only these, on 2 January 2027. They are read again each quarter.
+
+- **Pakistan**, minutes of the Central Licensing Board from April 2024 to August 2026: companies whose licence or dosage-form section the Board approved, renewed or regularised. Left out: veterinary firms, stores and laboratories alone, and anything deferred, refused, suspended, and psychotropic sections waiting for a narcotics clearance. Only six meetings in this period are published where we could find them, so many makers are missing.
+- **Algeria**, ministry list of 9 July 2026: establishments approved to make medicines. The list gives no dosage forms. We show them under small-molecule drug product, as indirect evidence, because that is the likeliest reading and not because the list says so. Left out: medical gases, dental firms, one radiopharmaceutical firm, and names that do not show whether the firm makes medicines.
+- **Panama**, ministry list of May 2026: makers of human medicines whose GMP certificate was still in date on 2 January 2027.
+- **Lebanon**, an undated ministry page with the companies' own descriptions: indirect evidence. Supplement makers and one firm that describes no medicine are left out.
 
 ## National licence lists
 
