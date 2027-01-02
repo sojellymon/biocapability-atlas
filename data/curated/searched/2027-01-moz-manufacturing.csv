@@ -1,0 +1,5 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+MOZ,modality,vaccine,clinical_ds,2027-01-02,"Web searches: vaccine production has been announced, no batch found"
+MOZ,modality,vaccine,commercial_ds,2027-01-02,"Web searches: vaccine production has been announced, no batch found"
+MOZ,modality,vaccine,clinical_dp,2027-01-02,"Web searches: vaccine production has been announced, no batch found"
+MOZ,modality,vaccine,commercial_dp,2027-01-02,"Web searches: vaccine production has been announced, no batch found"
