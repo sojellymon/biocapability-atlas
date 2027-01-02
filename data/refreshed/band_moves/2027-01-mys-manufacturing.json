@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "MYS": {
+   "band": [
+    3,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 6,
+      "sites": 13,
+      "step": 4
+     },
+     {
+      "modalities": 9,
+      "sites": 13,
+      "step": 4
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
