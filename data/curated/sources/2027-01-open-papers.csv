@@ -1,0 +1,3 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+rsc_oa,Royal Society of Chemistry journals (open-access papers only),https://pubs.rsc.org/,continuous,quarterly manual,live,Paper used is CC BY; other papers here may not be; facts in our own words; confirm the licence on each paper and credit its authors,2027-01-02
+ahri_et,Armauer Hansen Research Institute (Ethiopia),https://ahri.gov.et/,occasional,quarterly manual,live,No reuse terms stated; single facts in our own words with a link; capacity figures not used because the makers did not publish them themselves,2027-01-02
