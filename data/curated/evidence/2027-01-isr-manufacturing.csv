@@ -1,0 +1,3 @@
+iso3,dimension,item,axis,evidence_class,source_id,record_url,record_date,summary,reviewed_on
+ISR,modality,cell_auto,clinical_ds,proxy,haematologica,https://haematologica.org/article/view/13066,2025-12-24,A 2025 paper reports 94 lymphoma patients in Israel given CAR-T cells made locally from their own cells; it mentions no marketing authorisation.,
+ISR,modality,cell_allo,clinical_ds,proxy,sec_edgar,https://www.sec.gov/Archives/edgar/data/1158780/000121390025088578/ea0256130-10k_pluriinc.htm,2025-06-30,"Pluri's annual filing to June 2025 says it keeps in-house manufacturing of cells for clinical use at its plant in Israel, which makes placenta-derived donor cells.",
