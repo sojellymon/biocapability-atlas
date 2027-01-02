@@ -1,54 +1,16 @@
 // The country sidebar. It follows the "Show" menu: Overview gives the summary card, with the same headings for every
 // country. Every other choice gives what is held on that subject, down to the modality or area and stage chosen.
 import { companyList } from './companies.js';
+import { band } from './glance.js';
 import { answer, asOf, conclusion, headline, headlineSources, supported } from './profile.js';
-import { OVERVIEW } from './layers.js';
 import { chip, openRecords, recordList, terms } from './records.js';
-import { day, doubt, esc, moveText, reportLink, stagesOf } from './text.js';
+import { day, esc, reportLink, stagesOf } from './text.js';
 import { someTrials } from './registry.js';
 import { tradeCard, tradeDetail } from './trade.js';
 
 const n = (x) => x.toLocaleString('en-GB');
 const pc = (x) => (x > 0 && x < 0.1 ? `${(100 * x).toFixed(1)}%` : `${Math.round(100 * x)}%`);
 const trials = (k) => `${n(k)} open trial${k === 1 ? '' : 's'}`;
-
-// Which band the country falls in, and the four themes that put it there. No combined figure is shown.
-const STEPS = ['Very low', 'Low', 'Moderate', 'High', 'Very high'];
-const level = (s) => (Number.isInteger(s) ? STEPS[s] : `${STEPS[Math.floor(s)]} to ${STEPS[Math.ceil(s)].toLowerCase()}`);
-function band(atlas, c) {
-  const rules = atlas.taxonomy.overview, o = c.overview;
-  if (!rules || !o) return '';
-  const count = (k, one) => `${n(k)} ${one}${k === 1 ? '' : 's'}`;
-  const why = {
-    research: (t) => `${trials(t.trials)}${t.started ? ` (${n(t.started)} started in the last ten full years)` : ''}${t.eu_only ? ` and ${n(t.eu_only)} only on the EU’s register` : ''}, ${count(t.articles, 'article')} on the modalities tracked`,
-    manufacturing: (t) => `records for ${count(t.modalities, 'modality').replace('modalitys', 'modalities')}, ${count(t.sites, 'US-registered site')}`,
-    regulator: () => 'on a WHO list',
-    health: (t) => `WHO index ${t.value} of 100 (${t.year})`,
-  };
-  // Only where the rate per person raised the step.
-  const rate = (k) => { const x = k / c.population.value * 1e6; return x < 10 ? x.toFixed(1) : n(Math.round(x)); };
-  const raised = {
-    research: (t) => `${rate(t.trials)} trials and ${rate(t.articles)} articles`,
-    manufacturing: (t) => `${rate(t.sites)} sites`,
-  };
-  const credit = (t, x) => (x.raised && c.population ? `. Raised for size: ${raised[t](x)} per million people` : '');
-  const without = o.without_searches;
-  const reasons = [
-    ...(o.band == null || !o.themes.research?.started ? [] : [`Only ${trials(o.themes.research.trials)} here, so it qualifies on the ${n(o.themes.research.started)} trials started in the last ten full years.`]),
-    ...(o.near === undefined ? [] : [`It sits close to the line with ${esc(rules.bands[o.near])}, so a small change in the rules would move it.`]),
-    ...(without === undefined ? [] : [`It relies on records found by extra searching, which some countries have had more of. Without them ${without === null ? 'there would not be enough evidence for a band' : `it would be ${esc(rules.bands[without])}`}.`]),
-  ];
-  const doubts = reasons.length ? `<p class="muted"><strong>Why ${o.provisional ? 'provisional' : 'borderline'}?</strong> ${reasons.join(' ')}</p>` : '';
-  const moved = o.moved ? `<p class="muted">${esc(moveText(rules.bands, o.moved))}</p>` : '';
-  const lines = Object.entries(rules.labels).map(([t, label]) => `<div><dt>${esc(label)}</dt><dd>${o.themes[t] ? `<strong>${level(o.themes[t].step)}</strong>: ${why[t](o.themes[t])}${credit(t, o.themes[t])}` : `<span class="muted">${t === 'regulator' ? (c.transitional ? 'On WHO’s transitional list only, so left out' : 'Not on a WHO list, so left out') : 'Not enough evidence'}</span>`}</dd></div>`).join('');
-  // The card shows the four levels in one line. The counts behind them fold away, because the headings below give most of them again.
-  const left = { regulator: 'left out' };
-  const steps = Object.entries(rules.labels).map(([t, label]) => `<span>${esc(label)} <strong>${o.themes[t] ? level(o.themes[t].step).toLowerCase() : left[t] ?? 'not enough evidence'}</strong></span>`).join(' ');
-  return `<section class="band"><p class="headline${o.band == null ? ' quiet' : ''}">${esc(rules.bands[o.band] ?? 'Not enough evidence')}${doubt(o)}</p>
-    <p class="muted">${o.band == null ? `${esc(o.why)} This is a gap in the evidence, not a finding of weakness.` : `One of five broad bands, from ${esc(rules.bands[4])} to ${esc(rules.bands[0])}. What put it there:`}</p>
-    <p class="steps">${steps}</p>${doubts}${moved}<details><summary>The evidence behind each level</summary><dl>${lines}</dl></details>
-    <p class="cite">Data as of ${esc(asOf(atlas, OVERVIEW))}. The Methods page gives the rules.</p></section>`;
-}
 
 function summary(atlas, c) {
   const headings = atlas.taxonomy.profile_headings;

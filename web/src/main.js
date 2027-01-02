@@ -352,7 +352,7 @@ function showPage(kind) {
   const closing = page && !kind;
   page = kind;
   const back = leave;
-  if (kind === 'profile') withDetail($('page'), [selected], () => { renderProfile($('page'), atlas, selected, back, { onTrade: seeTrade, onCountry: select }); contents($('page')); addCite($('page'), atlas, `${atlas.countries[selected].name}: country profile`); });
+  if (kind === 'profile') withDetail($('page'), [selected], () => { renderProfile($('page'), atlas, selected, back, { shapes, onTrade: seeTrade, onCountry: select }); contents($('page')); addCite($('page'), atlas, `${atlas.countries[selected].name}: country profile`); });
   if (kind === 'compare') {
     others = others.filter((k) => k !== selected);
     const picked = selected ? [selected, ...others] : [];

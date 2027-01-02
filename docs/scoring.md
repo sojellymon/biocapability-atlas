@@ -163,7 +163,7 @@ The weighted mean of the steps is cut at 1.5, 2.0, 2.8 and 3.4.
 
 ## Country profile
 
-Every country gets the same seven questions in the same order. The country sidebar shows one headline and one line for each when "Show" is on Overview, and otherwise the details held on the chosen subject; the sentences, counts and records are on the full profile page. `pipelines/insight.py` writes the answers from fixed rules, so two countries with the same data get the same words. Nothing in a profile feeds a tier. It gives no overall score and compares a country with the typical one, never with a rank.
+Every country gets the same seven questions in the same order. The country sidebar shows one headline and one line for each when "Show" is on Overview, and otherwise the details held on the chosen subject; the sentences, counts and records are on the full profile page. The profile opens with one screen (`web/src/glance.js`): the band, every modality's trials and best grades, trial starts by year and the largest trade partners. Each figure there is repeated below with its source. `pipelines/insight.py` writes the answers from fixed rules, so two countries with the same data get the same words. Nothing in a profile feeds a tier. It gives no overall score and compares a country with the typical one, never with a rank.
 
 | Question | Enough data means |
 |---|---|
