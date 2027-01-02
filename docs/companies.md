@@ -72,6 +72,10 @@ The owner approved these four sources, and only these, on 2 January 2027. They a
 - **Panama**, ministry list of May 2026: makers of human medicines whose GMP certificate was still in date on 2 January 2027.
 - **Lebanon**, an undated ministry page with the companies' own descriptions: indirect evidence. Supplement makers and one firm that describes no medicine are left out.
 
+## Malaysia's open register, January 2027
+
+`data/curated/makers/2027-01-malaysia.csv` joins two open files from Malaysia's regulator (CC BY 4.0) on the company code both carry: registered products and licensed manufacturers. A firm is named when it holds a current manufacturing licence and the register names it as maker of a prescription medicine, a biological or a PET tracer. Traditional, veterinary and over-the-counter products do not count, nor do medical gases, and one distributor is left out. The register does not say which step the maker does. Read again each quarter.
+
 ## National licence lists
 
 `data/curated/licensed_makers.csv` is copied by hand from the lists Ghana and Rwanda publish as PDFs. Neither states reuse terms. The owner agreed on 31 December 2026 to show company names with credit and a link, and they stay out of the download.
