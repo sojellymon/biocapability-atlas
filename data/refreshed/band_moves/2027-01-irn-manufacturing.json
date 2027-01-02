@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "IRN": {
+   "band": [
+    3,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 8,
+      "sites": 0,
+      "step": 4
+     },
+     {
+      "modalities": 10,
+      "sites": 0,
+      "step": 4
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
