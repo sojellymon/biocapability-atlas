@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "THA": {
+   "band": [
+    3,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 8,
+      "sites": 12,
+      "step": 4
+     },
+     {
+      "modalities": 9,
+      "sites": 12,
+      "step": 4
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
