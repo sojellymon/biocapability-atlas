@@ -1,0 +1,4 @@
+iso3,dimension,item,axis,evidence_class,source_id,record_url,record_date,summary,reviewed_on
+JOR,modality,cell_allo,clinical_ds,proxy,oup_oa,https://doi.org/10.1093/stcltm/szag018,2026-04-29,"A 2026 randomised trial report from Jordan says its donor fat-derived cells were isolated, grown and frozen as single doses under cGMP conditions. That this was done in Jordan is inferred from the authors' institute.",
+JOR,modality,cell_allo,clinical_dp,proxy,oup_oa,https://doi.org/10.1093/stcltm/szag018,2026-04-29,"A 2026 randomised trial report from Jordan says its donor fat-derived cells were isolated, grown and frozen as single doses under cGMP conditions. That this was done in Jordan is inferred from the authors' institute.",
+JOR,modality,cell_auto,clinical_ds,proxy,jco_go,https://doi.org/10.1200/go-25-00648,2026-07-01,A 2026 paper by Halahleh and colleagues reports eight clinical-grade batches of anti-CD19 CAR-T cells made in Jordan for a phase II lymphoma trial.,

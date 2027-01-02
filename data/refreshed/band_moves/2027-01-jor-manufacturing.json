@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "JOR": {
+   "band": [
+    1,
+    1
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 3,
+      "sites": 5,
+      "step": 2
+     },
+     {
+      "modalities": 4,
+      "sites": 5,
+      "step": 2
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
