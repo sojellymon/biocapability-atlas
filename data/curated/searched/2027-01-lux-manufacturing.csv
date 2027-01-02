@@ -1,0 +1,9 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+LUX,modality,cell_auto,clinical_ds,2027-01-02,"Web searches for cell therapies made to GMP in Luxembourg, none found"
+LUX,modality,cell_auto,commercial_ds,2027-01-02,"Web searches for cell therapies made to GMP in Luxembourg, none found"
+LUX,modality,cell_auto,clinical_dp,2027-01-02,"Web searches for cell therapies made to GMP in Luxembourg, none found"
+LUX,modality,cell_auto,commercial_dp,2027-01-02,"Web searches for cell therapies made to GMP in Luxembourg, none found"
+LUX,modality,radio,clinical_ds,2027-01-02,"Web searches for radiopharmaceuticals made in Luxembourg, none found"
+LUX,modality,radio,commercial_ds,2027-01-02,"Web searches for radiopharmaceuticals made in Luxembourg, none found"
+LUX,modality,radio,clinical_dp,2027-01-02,"Web searches for radiopharmaceuticals made in Luxembourg, none found"
+LUX,modality,radio,commercial_dp,2027-01-02,"Web searches for radiopharmaceuticals made in Luxembourg, none found"
