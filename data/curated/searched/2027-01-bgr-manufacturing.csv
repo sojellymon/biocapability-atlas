@@ -1,0 +1,5 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+BGR,modality,cell_auto,clinical_ds,2027-01-02,"Paper and web searches, including Bulgarian: no local batch of patient-derived cells reported"
+BGR,modality,cell_auto,clinical_dp,2027-01-02,"Paper and web searches, including Bulgarian: no local batch of patient-derived cells reported"
+BGR,modality,radio,clinical_ds,2027-01-02,"Paper and web searches, including Bulgarian, for cyclotron and PET tracer production: no usable record found"
+BGR,modality,radio,commercial_ds,2027-01-02,"Paper and web searches, including Bulgarian, for cyclotron and PET tracer production: no usable record found"
