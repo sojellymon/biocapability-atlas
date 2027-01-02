@@ -1,5 +1,4 @@
 rank,iso3,entry,reason
-1,RUS,modality/mab_mamm/commercial_ds,A Moscow plant was reported to have started antibody drug substance in December 2025; look for a 2026 report that output continues
 2,CAN,modality/mrna/commercial_dp,Moderna's 2025 annual report says it built and runs a licensed mRNA plant in Canada; look for proof that it fills finished product
 3,TWN,modality/mab_mamm/commercial_dp,A contract maker's news page on commercial antibody manufacture could not be read on 2027-01-01
 4,TUR,modality/mab_mamm/commercial_ds,Only sponsored content found so far; look for a regulator or trade body record of local drug substance
@@ -8,7 +7,6 @@ rank,iso3,entry,reason
 7,BGD,modality/peptide/commercial_dp,WHO lists ten companies making or marketing semaglutide; look for a record that finished pens or tablets are made there
 8,PRY,modality/peptide/commercial_dp,WHO lists one company making or marketing semaglutide; look for a record of local manufacture
 9,BRA,modality/peptide/commercial_dp,Semaglutide pens approved in December 2026 are to be made in Brazil; look for a record that production runs
-10,RUS,modality/mrna/clinical_ds,A personalised mRNA vaccine was first given in April 2026; look for a record that says who makes it and where
 11,ZAF,modality/mrna/clinical_ds,The mRNA hub gained a manufacturing licence for trial products in May 2026; look for a first batch
 12,IRN,modality/sm_api/commercial_ds,Iranian news agency ANA reports ten new active ingredients in February 2026 but names none; look for a record that names one
 13,PER,modality/fillfinish/commercial_dp,Consumer regulator rulings in 2025 and 2026 concern saline from a Peruvian maker; look for a record that sterile production runs now
