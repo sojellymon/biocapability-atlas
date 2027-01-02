@@ -1,0 +1,3 @@
+iso3,dimension,item,axis,evidence_class,source_id,record_url,record_date,summary,reviewed_on
+SRB,modality,vaccine,commercial_ds,proxy,mdpi,https://doi.org/10.3390/vaccines14060477,2026-05-28,"A 2026 paper from Serbia's state vaccine institute describes growing, purifying and inactivating flu virus in eggs to make bulk antigen for its vaccines. That this is done in Serbia at commercial scale is inferred.",
+SRB,modality,radio,commercial_dp,proxy,vinca,https://vin.bg.ac.rs/files/news/INNV-Brosura-E.pdf,2026-01-01,"A 2026 brochure from Serbia's nuclear institute describes its production of radioactive medicines, including a technetium generator and iodine capsules, for several thousand patients a year. The brochure gives a year only.",
