@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "CZE": {
+   "band": [
+    3,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 3,
+      "sites": 15,
+      "step": 3
+     },
+     {
+      "modalities": 5,
+      "sites": 15,
+      "step": 3
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
