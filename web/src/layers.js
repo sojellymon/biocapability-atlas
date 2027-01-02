@@ -70,6 +70,20 @@ function byYear(atlas) {
   }).reverse(); // the latest year first
 }
 
+// Trials that ClinicalTrials.gov misses, found through the papers that report them.
+function elsewhere(atlas) {
+  const bands = atlas.taxonomy.activity_bands, get = (c) => c.published_trials?.total ?? 0;
+  const bin = (c) => bands.filter((b) => get(c) >= b.from).length - 1;
+  const range = (b) => `${bands[b].from}${bands[b + 1] ? ` to ${bands[b + 1].from - 1}` : ' or more'}`;
+  return [{
+    id: 'published', theme: 'trials', item: 'elsewhere', itemLabel: 'Published trials from other registers', group: 'All', label: 'Published trials from other registers',
+    asOf: day(atlas.sources.epmc_trials?.data_as_of), ready: Object.values(atlas.countries).some(get), bin, order: get,
+    text: (c) => (get(c) ? `${get(c).toLocaleString('en-GB')} published trial${get(c) === 1 ? '' : 's'}` : 'None found'),
+    legend: [...[2, 1, 0].map((b) => [b, `${range(b)} trials`]), [-1, 'None found']],
+    note: 'Medicine trials reported in papers from the last 24 months that give a number from a register in China, India, Iran, Japan or elsewhere, and none from ClinicalTrials.gov. Only published trials show, so this is a floor, not a total. Countries that register mainly on ClinicalTrials.gov look low here.',
+  }];
+}
+
 // Trials and manufacturing evidence for one modality on one map. Two separate facts: trials never count as evidence of making.
 function both(atlas) {
   const { modalities, tiers, profile_rules: rules } = atlas.taxonomy, countries = Object.values(atlas.countries), least = rules?.standout_trials ?? 10;
@@ -182,6 +196,7 @@ export function makeLayers(atlas) {
         'Trials testing a drug, biologic, gene therapy or combination product. Countries split into three equal groups. ClinicalTrials.gov only, which leans towards the US.', 'None listed', asOf('ctgov')),
       theme: 'trials', item: 'all', itemLabel: 'All trials', group: 'All', overview: true,
     },
+    ...elsewhere(atlas),
     ...byYear(atlas),
     ...research(atlas),
     ...both(atlas),

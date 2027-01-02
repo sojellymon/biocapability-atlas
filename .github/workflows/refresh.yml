@@ -93,6 +93,9 @@ jobs:
       - id: openalex
         continue-on-error: true
         run: python pipelines/openalex.py
+      - id: published_trials
+        continue-on-error: true
+        run: python pipelines/published_trials.py
       - id: trade
         continue-on-error: true
         run: python pipelines/trade.py

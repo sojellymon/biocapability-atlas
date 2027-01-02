@@ -104,6 +104,7 @@ export function renderMethods(el, atlas, onBack) {
     <ul>
       <li>In the EU and EEA we also read the EU’s clinical trial register and count the open trials that ClinicalTrials.gov does not seem to list in that country. We look for shared numbers and matching titles, so a few duplicates may remain and a few separate trials may be dropped. The figure is shown on each country’s page and kept out of every other count.</li>
       <li>ClinicalTrials.gov leans towards the US. China, India and much of the Middle East and Africa will look thinner than they are.</li>
+      <li>To show some of what it misses, we search the abstracts of papers from the last 24 months for numbers from 15 other trial registers. A paper counts when it reads as a trial and its title names a medicine. Claude read 100 of the matches, and 94 were medicine trials; no person has checked that reading. Trials that are running or never published stay unseen. The count is kept out of every band and rate.</li>
       <li>Manufacturing evidence comes mostly from WHO’s prequalification lists, which favour makers that supply global health programmes. Large producers that do not take part are under-shown.</li>
       <li>FDA registration covers only sites that supply the US.</li>
       <li>WHO’s yearly figures cover infectious disease and childbirth in most countries. They show that a treatment is given, not how many people miss out.</li>

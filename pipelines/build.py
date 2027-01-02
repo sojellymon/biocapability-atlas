@@ -554,6 +554,8 @@ def summary(c: dict) -> dict:
         out["trends"] = {k: v for k, v in out["trends"].items() if k != "modality"}  # only the country's own page needs it
     if "trials" in c:
         out["trials"] = {"total": c["trials"]["total"]}
+    if "published_trials" in c:
+        out["published_trials"] = {"total": c["published_trials"]["total"]}
     if "cells" in c:
         out["cells"] = {k: {f: x[f] for f in ("tier", "shared", "records", "sources", "dates") if f in x} for k, x in c["cells"].items()}
     return out
@@ -625,6 +627,7 @@ SNAPSHOTS = (
     "openalex",
     "patents",
     "population",
+    "published_trials",
     "shortages_fda",
     "shortages_ema",
     "trends",
@@ -802,6 +805,7 @@ def build(today: date) -> dict:
         "typical": typ,
         "spread": insight.spread(out, tax["profile_rules"] | {"min_trials": tax["coverage_min_trials"]}),
         "trend_years": years,
+        "trial_registers": (refreshed["published_trials"] or {}).get("registers", {}),
         "patent_years": (refreshed["patents"] or {}).get("years", []),
         "band_moves": moves,
         "trade": trade and {k: trade[k] for k in ("years", "released", "other_places")},
