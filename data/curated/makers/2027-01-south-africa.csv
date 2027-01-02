@@ -1,5 +1,38 @@
 iso3,company,item,axis,covers,evidence_class,source_id,record_url,record_date
+ZAF,Acorn Pharmaceuticals,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Adcock Ingram,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Aspen,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Aviz Laboratories,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Azochem Laboratories,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,B. Braun,fillfinish,commercial_dp,Large and small-volume injections and infusions,official,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Barrs Pharmaceuticals Industries,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Biovac,vaccine,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Cipla,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Columbia Pharmaceuticals,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Eurolab,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
 ZAF,Fine Chemicals Corporation,sm_api,commercial_ds,"Active ingredients, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Fresenius Kabi,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Haleon,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Hersol Manufacturing Laboratories,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,iThemba LABS,radio,commercial_dp,Radioactive medicines,official,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Kenvue,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Kiara Health,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
 ZAF,LACSA,sm_api,commercial_ds,"Active ingredients, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,McNeil Argus Pharmaceuticals,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Mirren,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Mylan,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Nkunzi Pharmaceuticals,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,NTP Radioisotopes,radio,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
 ZAF,NTP Radioisotopes,radio,commercial_ds,"Lutetium-177, molybdenum-99 and iodine-131",official,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,PET Labs Pharmaceuticals,radio,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
 ZAF,PET Labs Pharmaceuticals,radio,commercial_ds,"Active ingredients, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Pharma-Q,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Pharmaceutical Contractors,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Pharmachem Laboratories,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Portfolio Laboratories,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Q-Sol Pharma,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Ranbaxy,sm_dp,commercial_dp,"Oral solids, liquids, creams and ointments",official,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Reckitt Benckiser,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Resmed Healthcare,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Technikon Laboratories,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
+ZAF,Wrapsa,sm_dp,commercial_dp,"Licensed manufacturer, type not stated",proxy,sahpra_licences,https://www.sahpra.org.za/approved-licences/,2026-12-01
