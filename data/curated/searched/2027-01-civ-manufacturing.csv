@@ -1,0 +1,9 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+CIV,modality,vaccine,clinical_ds,2027-01-02,"Web searches in French: vaccine production is a longer-term plan, no batch found"
+CIV,modality,vaccine,commercial_ds,2027-01-02,"Web searches in French: vaccine production is a longer-term plan, no batch found"
+CIV,modality,vaccine,clinical_dp,2027-01-02,"Web searches in French: vaccine production is a longer-term plan, no batch found"
+CIV,modality,vaccine,commercial_dp,2027-01-02,"Web searches in French: vaccine production is a longer-term plan, no batch found"
+CIV,modality,radio,clinical_ds,2027-01-02,"Web searches in French for a cyclotron or tracers made there, none found"
+CIV,modality,radio,commercial_ds,2027-01-02,"Web searches in French for a cyclotron or tracers made there, none found"
+CIV,modality,radio,clinical_dp,2027-01-02,"Web searches in French for a cyclotron or tracers made there, none found"
+CIV,modality,radio,commercial_dp,2027-01-02,"Web searches in French for a cyclotron or tracers made there, none found"
