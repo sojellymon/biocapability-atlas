@@ -1,0 +1,4 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+MNG,modality,vaccine,clinical_ds,2027-01-02,"Web searches in Mongolian and English: only animal vaccines found, no batch for people"
+MNG,modality,vaccine,commercial_ds,2027-01-02,"Web searches in Mongolian and English: only animal vaccines found, no batch for people"
+MNG,modality,vaccine,clinical_dp,2027-01-02,"Web searches in Mongolian and English: only animal vaccines found, no batch for people"
