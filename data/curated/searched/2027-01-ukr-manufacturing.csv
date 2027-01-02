@@ -1,0 +1,6 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+UKR,modality,cell_auto,clinical_dp,2027-01-02,Europe PMC and web searches in Ukrainian and English: no record of patient-derived cell products made in Ukraine
+UKR,modality,cell_auto,commercial_dp,2027-01-02,Europe PMC and web searches in Ukrainian and English: no record of patient-derived cell products made in Ukraine
+UKR,modality,mab_mamm,commercial_ds,2027-01-02,"Europe PMC, government portal, a 2026 review of biosimilars and web searches in Ukrainian and English: no record that says antibodies are made in Ukraine"
+UKR,modality,mab_mamm,commercial_dp,2027-01-02,"Europe PMC, government portal, a 2026 review of biosimilars and web searches in Ukrainian and English: no record that says antibodies are made in Ukraine"
+UKR,modality,radio,commercial_dp,2027-01-02,"Europe PMC, government portal and web searches in Ukrainian and English: a 2026 rule lets licensed hospital pharmacies supply radioactive medicines to each other, but no record names a producer"
