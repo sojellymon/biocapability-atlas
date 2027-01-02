@@ -169,10 +169,10 @@ export function makeLayers(atlas) {
   const words = { 3: 'WHO-Listed Authority', 2: 'WHO maturity level 4', 1: 'WHO maturity level 3', 0: 'WHO transitional list only', '-1': 'On none of these WHO lists' };
   const known = (c) => c.coverage ?? [];
   const bands = atlas.taxonomy.overview?.bands;
-  const unsure = (b) => { // how many countries in a band are provisional or borderline, in words beside its colour
-    const held = Object.values(atlas.countries).filter((c) => c.overview?.band === b), said = ['provisional', 'borderline'].map((k) => [held.filter((c) => c.overview[k]).length, k]).filter(([n]) => n);
-    return said.length ? ` (of ${held.length}, ${said.map(([n, k]) => `${n} ${k}`).join(' and ')})` : '';
-  };
+  const inBand = (b) => Object.values(atlas.countries).filter((c) => c.overview?.band === b);
+  // How many countries in each band are provisional or borderline. In words under “About this map”, so the key stays short.
+  const unsure = () => [4, 3, 2, 1, 0].map((b) => [b, ...['provisional', 'borderline'].map((k) => inBand(b).filter((c) => c.overview[k]).length)]).filter(([, p, q]) => p || q)
+    .map(([b, p, q]) => `${bands[b]}, ${[[p, 'provisional'], [q, 'borderline']].filter(([n]) => n).map(([n, k]) => `${n} ${k}`).join(' and ')}`).join('; ');
   const dates = OVERVIEW.map((id) => atlas.sources[id]?.data_as_of).filter(Boolean).sort();
   const standing = {
     id: 'regulatory', theme: 'regulatory', label: 'Regulatory standing', ready: true, overview: true, ramp: ['#9fbc4e', '#589641', '#246a34', '#0a3d23'],
@@ -187,8 +187,8 @@ export function makeLayers(atlas) {
       id: 'overview', theme: 'overview', label: 'Overview, strongest to weakest', ready: true, ramp: BANDS, asOf: `${day(dates[0])} to ${day(dates.at(-1))}`,
       unsure: (c) => Boolean(c.overview?.provisional),
       bin: (c) => c.overview?.band ?? -1, order: (c) => (c.overview?.band ?? -1) + 1, text: (c) => (bands[c.overview?.band] ? `${bands[c.overview.band]}${doubt(c.overview)}` : 'Not enough evidence'),
-      legend: [...[4, 3, 2, 1, 0].map((b) => [b, `${bands[b]}${unsure(b)}`]), ['unsure', 'Striped: provisional'], [-1, 'Not enough evidence']],
-      note: 'A provisional band rests on extra searching or on few open trials. A borderline band sits close to a cut-off, so a small change could move it; it has no stripes. Broad bands from evidence on R&amp;D, manufacturing, regulator and health services. Not a ranking: countries in one band are not placed in order. Open a country to see why it is there.',
+      legend: [...[4, 3, 2, 1, 0].map((b) => [b, `${bands[b]} (${inBand(b).length})`]), ['unsure', 'Striped: provisional'], [-1, 'Not enough evidence']],
+      note: `${unsure() ? `Bands in doubt: ${unsure()}. ` : ''}A provisional band rests on extra searching or on few open trials. A borderline band sits close to a cut-off, so a small change could move it; it has no stripes. Broad bands from evidence on R&amp;D, manufacturing, regulator and health services. Not a ranking: countries in one band are not placed in order. Open a country to see why it is there.`,
     } : { ...standing, id: 'overview', theme: 'overview', label: 'Overview, coloured by regulatory standing' },
     standing,
     {

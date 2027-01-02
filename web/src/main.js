@@ -152,9 +152,19 @@ function showTopic({ id: item, label, kind }) {
   else choose('trials', item);
   $('miss').textContent = `Showing ${best ? `${made ? 'manufacturing' : 'treatment'} evidence` : 'trials'}: ${label}.`;
 }
+// A region opens the table of its countries. From there they can go on the globe.
+function area(name) {
+  for (const id of Object.keys(FILTERS)) $(id).value = '';
+  $('region').value = name;
+  narrowed = false;
+  if (selected) close();
+  go('table');
+  fillTable();
+  share();
+}
 attach($('search'), { search,
-  onPick: (e) => { $('miss').textContent = ''; if (e.kind === 'country') select(e.id); else if (KINDS[e.kind]) company(e.id, !$('table').hidden, false, e.kind); else showTopic(e); },
-  onMiss: (typed) => { $('miss').textContent = `Nothing matches “${typed}”. Try a country, a medicine, a type of product such as mAbs, a disease or a company.`; },
+  onPick: (e) => { $('miss').textContent = ''; if (e.kind === 'country') select(e.id); else if (e.kind === 'region') area(e.id); else if (KINDS[e.kind]) company(e.id, !$('table').hidden, false, e.kind); else showTopic(e); },
+  onMiss: (typed) => { $('miss').textContent = search.note(typed) || `Nothing matches “${typed}”. Try a country, a region, a medicine, a type of product such as mAbs, a disease or a company.`; },
 });
 $('search').addEventListener('input', () => { $('miss').textContent = ''; });
 $('asof').textContent = `Each layer and source shows its own date. Site built ${day(atlas.built_at.slice(0, 10))}.`;
@@ -195,7 +205,7 @@ function address() {
   return `${location.pathname}${location.search}${p.size ? `#${p}` : ''}`;
 }
 
-const NAMES = { table: 'Table', compare: 'Compare countries', modality: 'Modalities', charts: 'Charts', grid: 'Evidence grid', methods: 'Methods and sources' };
+const NAMES = { table: 'Table', compare: 'Compare countries', modality: 'Modalities', charts: 'Charts', grid: 'Manufacturing grid', methods: 'Methods and sources' };
 const view = () => page || (asking?.asPage ? asking.kind : '') || ($('table').hidden ? '' : 'table');
 let shown = null; // the country and view last written to the address
 let depth = 0; // steps taken since arriving
@@ -210,7 +220,7 @@ function write() {
   const about = [view() === 'modality' && modality ? atlas.taxonomy.modalities[modality].label : null, KINDS[view()] || (firm && !view() && !selected) ? (asking ?? firm)?.name : null, selected && ['', 'profile', 'table'].includes(view()) ? atlas.countries[selected].name : null, NAMES[view()]].filter(Boolean);
   document.title = [...about, 'BioCapability Atlas'].join(' · ');
   for (const x of document.querySelectorAll('nav [data-view]')) {
-    if (x.dataset.view === view()) x.setAttribute('aria-current', 'page');
+    if (x.dataset.view === (view() === 'grid' ? 'table' : view())) x.setAttribute('aria-current', 'page');
     else x.removeAttribute('aria-current');
   }
   document.body.classList.toggle('reading', Boolean(page));
@@ -375,7 +385,7 @@ function showPage(kind) {
   if (kind === 'grid') {
     const open = (k) => { page = ''; $('page').hidden = true; select(k); };
     renderGrid($('page'), atlas, { region: $('region').value, regions }, {
-      onBack: back, onCountry: open, onModality: (m) => { modality = m; showPage('modality'); },
+      onBack: back, onTable: () => { go('table'); $('to-headlines').focus(); }, onCountry: open, onModality: (m) => { modality = m; showPage('modality'); },
       onRegion: (r) => { $('region').value = r; if (!$('table').hidden) fillTable(); showPage('grid'); $('gridregion').focus(); },
       onCell: (k, m) => { choose('manufacturing', `modality/${m}`, 'any'); open(k); },
     });
@@ -435,10 +445,22 @@ const SORT = {
   trend: (c) => (started(c, 0) >= atlas.taxonomy.coverage_min_trials ? started(c, -3) / started(c, 0) : -1),
   manufacturing: (c) => items(c, 'modality'), certainty: (c) => c.profile?.certainty.well ?? 0, // treatment has three answers, so it sorts by its words
 };
+// The table says each headline in a few words. The full headline shows on pointing and on the country's card.
+const pill = (text, b, ramp) => { const c = colour(b, ramp), [r, g, l] = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)); return `<span class="pill" style="background:${c};color:${r * 0.3 + g * 0.59 + l * 0.11 < 125 ? '#fff' : '#1c1a18'}">${text}</span>`; };
+const SHORT = {
+  regulator: (c, s) => { const l = layers.find((x) => x.id === 'regulatory'), b = l.bin(c); return b < 0 ? 'Not listed' : pill(['Transitional list', 'Maturity level 3', 'Maturity level 4', 'WHO-Listed'][b] ?? esc(s.headline), b, l.ramp); },
+  research: (c) => (c.trials?.total ? pill(c.trials.total.toLocaleString('en-GB'), layers.find((x) => x.id === 'trials').bin(c)) : 'None listed'),
+  trend: (c, s) => esc({ 'Too few trials': 'Too few', 'No trials to compare': 'No trials', 'No clear change': 'Unclear' }[s.headline] ?? s.headline.replace(' trial starts', '')),
+  manufacturing: (c, s) => { const n = Number(/for (\d+) of/.exec(s.headline)?.[1]); return n ? pill(`${n} of ${Object.keys(atlas.taxonomy.modalities).length}`, n > 10 ? 2 : n > 5 ? 1 : 0) : esc(s.headline.replace(', no modality', '')); },
+  // Three separate questions, so three separate answers. One that nobody has collected is left out, as the heading says.
+  treatment: (c, s) => s.headline.split('; ').map((x) => x.split(': ')).filter(([, v]) => v && v !== 'not collected').map(([k, v]) => `<span class="bit">${esc(k[0].toUpperCase() + k.slice(1))} <b>${esc(v.replace(/ of \d+ areas/, '').replace(' list', '').replace(' records', ''))}</b></span>`).join('') || esc(s.headline),
+  certainty: (c, s) => esc(s.headline.replace(' headings well supported', '')),
+};
 const OLD = { regulatory: 'regulator', trials: 'research', made: 'manufacturing', treated: 'treatment' }; // sort names in older links
 const headings = Object.entries(atlas.taxonomy.profile_headings ?? {}).map(([q, label]) => ({
   id: q, label, order: SORT[q], profile: true, words: (c) => c.profile?.[q].headline ?? '', quiet: (c) => c.profile?.[q].status !== 'ok',
-  sub: `as of ${asOf(atlas, ['manufacturing', 'treatment', 'certainty'].includes(q) ? [] : atlas.heading_sources?.[q] ?? [])}`,
+  cell: SHORT[q],
+  sub: `${{ treatment: `of ${Object.keys(atlas.taxonomy.areas).length} areas, where collected, `, manufacturing: 'modalities, ', research: 'open trials, ', certainty: 'of 6 headings, ' }[q] ?? ''}as of ${asOf(atlas, ['manufacturing', 'treatment', 'certainty'].includes(q) ? [] : atlas.heading_sources?.[q] ?? [])}`,
 }));
 
 // Cells with at least one record of the country's own.
@@ -506,7 +528,7 @@ function fillTable() {
   const state = (x) => (x !== by ? 'none' : sort.down ? 'descending' : 'ascending');
   const off = (x) => (x.id === 'name' || x.id === only ? '' : 'off');
   const head = (x) => `<th scope="col" class="${off(x)}" aria-sort="${state(x)}"><button data-sort="${esc(x.id)}">${esc(x.label)}<i aria-hidden="true">${arrow(x)}</i></button>${x.sub ? `<span>${esc(x.sub)}</span>` : ''}</th>`;
-  const value = (x, c) => `<td class="${off(x)} ${x.quiet?.(c) ? 'quiet' : ''}">${x.profile ? esc(x.words(c)) : x.words(c)}</td>`;
+  const value = (x, c) => `<td class="${off(x)} ${x.quiet?.(c) ? 'quiet' : ''}" ${x.cell ? `title="${esc(x.words(c))}"` : ''}>${x.cell && c.profile ? x.cell(c, c.profile[x.id]) : x.profile ? esc(x.words(c)) : x.id === 'overview' && layer.bin(c) >= 0 ? pill(x.words(c), layer.bin(c), layer.ramp) : x.words(c)}</td>`;
   $('rows').innerHTML = `${layer.theme === 'trade' ? '<p>Choose a country to list its trade partners.</p>' : ''}<table><thead><tr>${cols.map(head).join('')}</tr></thead><tbody>${rows.map(([k, c]) => `<tr><td><button data-iso="${k}">${esc(c.name)}</button></td>${cols.slice(1).map((x) => value(x, c)).join('')}</tr>`).join('')}</tbody></table>`;
   renderUse($('use'), { count: filtered ? rows.length : 0, most: MOST, byRegulator: Boolean($('reg').value), globe: Boolean(map) && layer.theme !== 'trade' }, {
     onGlobe: () => { narrowed = true; if (firm) dropCompany(); showTable(false); draw(); $('to-globe').focus(); },
@@ -617,7 +639,7 @@ $('rows').onclick = (e) => {
 };
 for (const id of ['col', 'known', ...Object.keys(FILTERS)]) $(id).onchange = () => { fillTable(); share(); };
 $('download').href = DOWNLOAD;
-$('to-grid').onclick = () => showPage('grid');
+$('to-grid').onclick = () => { showPage('grid'); $('page').querySelector('.tabs [aria-pressed=true]').focus({ preventScroll: true }); };
 $('fold').onclick = () => $('fold').setAttribute('aria-expanded', String($('filters').classList.toggle('unfolded')));
 $('unfilter').onclick = () => { for (const id of Object.keys(FILTERS)) $(id).value = ''; fillTable(); share(); $('region').focus(); };
 // A company's name opens its page, wherever it is listed.
