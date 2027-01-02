@@ -1,0 +1,5 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+HKG,modality,plasma,commercial_ds,2027-01-02,"Web search: Australian regulator notices show Hong Kong's donated plasma is processed in Australia, no local output"
+HKG,modality,plasma,commercial_dp,2027-01-02,"Web search: Australian regulator notices show Hong Kong's donated plasma is processed in Australia, no local output"
+HKG,modality,vaccine,clinical_ds,2027-01-02,Paper and web searches for vaccines made in Hong Kong for trials: no local batch found
+HKG,modality,vaccine,clinical_dp,2027-01-02,Paper and web searches for vaccines made in Hong Kong for trials: no local batch found
