@@ -1,0 +1,5 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+VEN,modality,vaccine,clinical_ds,2027-01-02,"Web searches in Spanish: vaccines are imported and local production is a stated aim, no batch found"
+VEN,modality,vaccine,commercial_ds,2027-01-02,"Web searches in Spanish: vaccines are imported and local production is a stated aim, no batch found"
+VEN,modality,vaccine,clinical_dp,2027-01-02,"Web searches in Spanish: vaccines are imported and local production is a stated aim, no batch found"
+VEN,modality,vaccine,commercial_dp,2027-01-02,"Web searches in Spanish: vaccines are imported and local production is a stated aim, no batch found"
