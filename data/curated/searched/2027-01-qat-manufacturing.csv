@@ -1,0 +1,9 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+QAT,modality,cell_auto,clinical_ds,2027-01-02,"Web searches for CAR-T or other patient-cell therapies made in Qatar; treatment is offered, no local production found"
+QAT,modality,cell_auto,commercial_ds,2027-01-02,"Web searches for CAR-T or other patient-cell therapies made in Qatar; treatment is offered, no local production found"
+QAT,modality,cell_auto,clinical_dp,2027-01-02,"Web searches for CAR-T or other patient-cell therapies made in Qatar; treatment is offered, no local production found"
+QAT,modality,cell_auto,commercial_dp,2027-01-02,"Web searches for CAR-T or other patient-cell therapies made in Qatar; treatment is offered, no local production found"
+QAT,modality,mab_mamm,clinical_ds,2027-01-02,"Web searches: agreements for a biologics centre are signed, no antibody batch made in Qatar found"
+QAT,modality,mab_mamm,commercial_ds,2027-01-02,"Web searches: agreements for a biologics centre are signed, no antibody batch made in Qatar found"
+QAT,modality,mab_mamm,clinical_dp,2027-01-02,"Web searches: agreements for a biologics centre are signed, no antibody batch made in Qatar found"
+QAT,modality,mab_mamm,commercial_dp,2027-01-02,"Web searches: agreements for a biologics centre are signed, no antibody batch made in Qatar found"
