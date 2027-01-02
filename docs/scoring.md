@@ -243,7 +243,7 @@ A country's short conclusion also names the modality whose trials rose most ther
 
 ## Maps that combine or animate
 
-- **Provisional bands** are striped on the Overview map, so the doubt shows without reading the legend. Borderline bands have no stripes; the legend, pointer, table and sidebar say so in words. Dots, not stripes, now mark "searched, nothing found".
+- **Provisional bands** are striped on the Overview map, so the doubt shows without reading the legend. Borderline bands have no stripes; the pointer, table and sidebar say so in words, and "About this map" counts both kinds for each band. The key itself gives only the band and its number of countries. Dots, not stripes, now mark "searched, nothing found".
 - **Trials started, year by year** uses the same four steps every year (1, 10, 100 and 1,000), so colours can be compared as the slider moves.
 - **Tested against made** sets at least 10 open trials (`standout_trials`) beside any manufacturing record, for one modality. The two stay separate facts: trials feed no grade. "No evidence held" covers both "Not assessed" and "No public evidence", so the pointer, sidebar and table always say which.
 
@@ -286,7 +286,7 @@ The manufacturing and treatment maps open on the entry where the most countries 
 
 ## Table
 
-The table has the country card's seven headings and shows each headline. On Overview the band is the first column. The chosen map joins as a first column unless a heading already shows it. Filters combine: a country must meet every one chosen, and filtering by a modality adds its evidence as a column. A missing country may only lack evidence here, and the table says so. Sorting uses the number in the headline. "Research focus" has no number, so it sorts by name.
+The table has the country card's seven headings and shows each headline in a few words, with the full headline on pointing. Coloured cells always carry their words or number. For treatment, "approved", "available" and "deliverable" stay three answers, and one that nobody has collected is left out. Manufacturing shades at 1 to 5, 6 to 10 and 11 or more modalities. The manufacturing grid is the table's second tab. On Overview the band is the first column. The chosen map joins as a first column unless a heading already shows it. Filters combine: a country must meet every one chosen, and filtering by a modality adds its evidence as a column. A missing country may only lack evidence here, and the table says so. Sorting uses the number in the headline. "Research focus" has no number, so it sorts by name.
 
 ## Methods page
 

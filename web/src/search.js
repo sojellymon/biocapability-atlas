@@ -59,11 +59,28 @@ const TOPICS = {
   'treatment/maternal': 'pregnancy', 'treatment/gastro': 'liver disease',
 };
 
+// Regions by the names people use. World Bank regions, so some names fit two.
+const REGIONS = {
+  'Europe and Central Asia': 'europe|european union|eea|central asia|asia', 'Sub-Saharan Africa': 'africa', 'Latin America and Caribbean': 'latam|south america|central america|caribbean',
+  'East Asia and Pacific': 'apac|asia|asia pacific|oceania|pacific|south east asia|southeast asia', 'Middle East, North Africa, Afghanistan and Pakistan': 'mena|middle east|north africa|africa|gulf|gcc', 'South Asia': 'asia',
+};
+// What people look for that the atlas leaves out, said plainly instead of offering a near name.
+const NOT_HERE = [
+  ['cdmo|cdmos|cmo|cmos|contract manufacturer|contract manufacturers|contract manufacturing|outsourcing', 'The atlas does not mark which companies are contract manufacturers. Modalities shows who is named as a maker of each.'],
+  ['price|prices|pricing|cost|costs|reimbursement', 'The atlas does not cover prices or reimbursement.'],
+  ['sales|revenue|market|market size|market share', 'The atlas does not cover sales or market size.'],
+  ['city|cities|site|sites|plant|plants|factory|factories|address', 'The atlas works at country level, so it does not show cities or sites.'],
+  ['device|devices|medical devices|diagnostics|medtech', 'The atlas covers medicines, not devices or diagnostics.'],
+  ['capacity|volume|litres', 'Capacity shows only where a company has published the figure itself. Look under Manufacturing in a country’s profile.'],
+].flatMap(([names, text]) => names.split('|').map((n) => [n, text]));
+const notHere = new Map(NOT_HERE);
+
 // Everything that can be searched. `suggest` gives what matches, in groups. `slow` loads the product rules, and the company and medicine names.
 export function makeSearch({ countries, taxonomy: tax }, { rules, companies, medicines }) {
   const places = Object.entries(countries).map(([id, c]) => ({ kind: 'country', id, label: c.name, names: [c.name, id, ...(ALIASES[id]?.split('|') ?? [])].map(plain) }));
   const topics = [['modality', tax.modalities, 'product'], ['treatment', tax.areas, 'disease']].flatMap(([dim, items, kind]) => Object.entries(items)
     .map(([k, v]) => ({ kind, id: `${dim}/${k}`, label: v.label, names: [v.label, ...(TOPICS[`${dim}/${k}`]?.split('|') ?? [])].map(plain) })));
+  const regions = [...new Set(Object.values(countries).map((c) => c.region).filter(Boolean))].map((r) => ({ kind: 'region', id: r, label: r, where: Object.values(countries).filter((c) => c.region === r).length, names: [r, ...(REGIONS[r]?.split('|') ?? [])].map(plain) }));
   let tests = {}, firms = [], drugs = [], started = null;
   const slow = () => (started ??= Promise.all([rules(), companies(), medicines()]).then(([r, c, m]) => {
     tests = r;
@@ -74,7 +91,7 @@ export function makeSearch({ countries, taxonomy: tax }, { rules, companies, med
   function suggest(typed, kinds = Object.keys(GROUPS)) {
     const q = plain(typed);
     if (!q) return [];
-    const all = [...places, ...topics, ...drugs, ...firms].filter((e) => kinds.includes(e.kind));
+    const all = [...places, ...regions, ...topics, ...drugs, ...firms].filter((e) => kinds.includes(e.kind));
     let hits = rank(q, all);
     // The pipeline's own tag rules know many medicines and conditions by name.
     if (q.length > 3) hits.push(...topics.filter((t) => kinds.includes(t.kind) && tests[t.id] && !hits.some((h) => h.id === t.id) && new RegExp(tests[t.id], 'i').test(typed)).map((t) => ({ ...t, fit: 1 })));
@@ -82,6 +99,7 @@ export function makeSearch({ countries, taxonomy: tax }, { rules, companies, med
     if (guess) hits = near(q, all);
     // Says why a result is there when its own name does not.
     const why = (e) => {
+      if (e.kind === 'region') return `${e.where} countries and territories`;
       if (e.kind === 'company') return `named in ${e.where.length === 1 ? countries[e.where[0]].name : `${e.where.length} countries`}`;
       if (e.kind === 'medicine' && (guess || fit(q, e.names.slice(0, 1)) < 3)) return `makers in ${e.where} countr${e.where === 1 ? 'y' : 'ies'} on record`;
       return guess || fit(q, e.names.slice(0, e.kind === 'country' ? 2 : 1)) < 3 ? '' : `for “${typed.trim()}”`;
@@ -91,10 +109,10 @@ export function makeSearch({ countries, taxonomy: tax }, { rules, companies, med
       return { kind, guess, items: mine.slice(0, SHOWN).map((e) => ({ ...e, why: why(e) })), more: Math.max(0, mine.length - SHOWN) };
     }).filter((g) => g.items.length);
   }
-  return { suggest, slow };
+  return { suggest, slow, note: (typed) => notHere.get(plain(typed)) ?? '' };
 }
 
-const GROUPS = { country: 'Countries', medicine: 'Medicines', product: 'Products', disease: 'Diseases', company: 'Companies' };
+const GROUPS = { country: 'Countries', region: 'Regions', medicine: 'Medicines', product: 'Products', disease: 'Diseases', company: 'Companies' };
 // A text box with a grouped list under it. Arrow keys move, Enter takes the marked or only result, Escape shuts the list.
 export function attach(input, { search, kinds, onPick, onMiss }) {
   const id = `${input.id}-hits`, box = Object.assign(document.createElement('div'), { id, className: 'hits', hidden: true });
@@ -113,12 +131,13 @@ export function attach(input, { search, kinds, onPick, onMiss }) {
     o.scrollIntoView({ block: 'nearest' });
   };
   function show() {
-    const groups = search.suggest(input.value, kinds);
+    const note = kinds ? '' : search.note(input.value);
+    const groups = search.suggest(input.value, kinds).filter((g) => !(note && g.guess)); // a plain answer beats a near name
     flat = groups.flatMap((g) => g.items);
     let i = 0;
     const option = (e) => `<div role="option" id="${id}-${i}" data-i="${i++}" aria-selected="false">${esc(e.label)}${e.why ? ` <span>${esc(e.why)}</span>` : ''}</div>`;
-    box.innerHTML = `${groups[0]?.guess ? '<p>Did you mean:</p>' : ''}${groups.map((g) => `<div role="group" aria-label="${GROUPS[g.kind]}"><h3 aria-hidden="true">${GROUPS[g.kind]}</h3>${g.items.map(option).join('')}${g.more ? `<p>${g.more} more. Type more of the name.</p>` : ''}</div>`).join('')}`;
-    box.hidden = !flat.length;
+    box.innerHTML = `${note ? `<p class="nothere">${esc(note)}</p>` : ''}${groups[0]?.guess ? '<p>Did you mean:</p>' : ''}${groups.map((g) => `<div role="group" aria-label="${GROUPS[g.kind]}"><h3 aria-hidden="true">${GROUPS[g.kind]}</h3>${g.items.map(option).join('')}${g.more ? `<p>${g.more} more. Type more of the name.</p>` : ''}</div>`).join('')}`;
+    box.hidden = !flat.length && !note;
     input.setAttribute('aria-expanded', String(!box.hidden));
     mark(-1);
   }
