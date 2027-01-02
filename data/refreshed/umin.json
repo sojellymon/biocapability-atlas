@@ -1,0 +1,63 @@
+{
+ "countries": {
+  "JPN": {
+   "area": {
+    "cardio": 252,
+    "gastro": 144,
+    "haem_onc": 92,
+    "immuno": 159,
+    "infect": 133,
+    "maternal": 33,
+    "mental": 62,
+    "metabolic": 362,
+    "neuro": 114,
+    "ophth": 111,
+    "rare": 17,
+    "renal": 111,
+    "resp": 75,
+    "solid_onc": 751
+   },
+   "modality": {
+    "adc": 6,
+    "cell_allo": 16,
+    "cell_auto": 5,
+    "gene": 1,
+    "mab_mamm": 280,
+    "oligo": 1,
+    "peptide": 116,
+    "plasma": 16,
+    "radio": 55,
+    "vaccine": 57,
+    "vector": 3
+   },
+   "started": [
+    996,
+    836,
+    592,
+    244,
+    203,
+    169,
+    120,
+    94,
+    87,
+    95
+   ],
+   "total": 3436
+  }
+ },
+ "data_as_of": "2027-01-02",
+ "retrieved_at": "2027-01-02T11:02:54Z",
+ "source_id": "umin",
+ "years": [
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ]
+}

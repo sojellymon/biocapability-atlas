@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+umin,UMIN Clinical Trials Registry (UMIN-CTR),https://www.umin.ac.jp/ctr/csvdata.html,daily,monthly automated,live,"Free public file. Non-commercial use with credit, kept current, showing the processing date and any changes made. Passing the data set on is not allowed, so only counts are shown and it stays out of the download. The owner chose to use the file although the host's robots file bars Claude's crawlers",

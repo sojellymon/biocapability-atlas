@@ -273,6 +273,14 @@ def research(c: dict, typ: dict | None, rules: dict) -> dict:
 
 
 def direction(c: dict, typ: dict | None, rules: dict, years: list[int]) -> dict:
+    out = registry_direction(c, typ, rules, years)
+    if u := c.get("umin"):
+        out["lines"] = [*out["lines"], (f"Japan's own UMIN register lists {u['total']:,} more medicine trials started in ten years that we did not find on ClinicalTrials.gov: {sum(u['started'][:3]):,} in the first three years and "
+                                        f"{sum(u['started'][-3:]):,} in the last three. Since 2018 many trials must use another register, which is not counted here, so this fall is partly a move. They are not in the figures above.", ["umin"])]
+    return out
+
+
+def registry_direction(c: dict, typ: dict | None, rules: dict, years: list[int]) -> dict:
     lines, started = trend_line(c, typ, years, rules), c.get("trends", {}).get("started") or []
     if not lines:
         return {"status": "none", "headline": "No trials to compare", "note": "None started in the years covered.", "lines": [
