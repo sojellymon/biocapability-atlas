@@ -79,8 +79,11 @@ class HandRecords(unittest.TestCase):
     def test_a_record_names_its_maker(self):
         self.assertEqual(self.read(), [("NLD", "Alpha", "vaccine", "clinical_ds", "proxy", "s", ("Polio vaccine", "https://a.org"))])
 
+    def test_an_undated_record_may_be_indirect_evidence_only(self):
+        self.assertEqual(len(self.read(record_date="")), 1)
+
     def test_a_faulty_line_stops_the_build(self):
-        for changes in ({"iso3": "XXX"}, {"item": "x"}, {"evidence_class": "x"}, {"source_id": "t"}, {"record_url": "http://a.org"}, {"record_date": "2026"}, {"covers": ""}, {"company": " "}):
+        for changes in ({"iso3": "XXX"}, {"item": "x"}, {"evidence_class": "x"}, {"source_id": "t"}, {"record_url": "http://a.org"}, {"record_date": "2026"}, {"record_date": "", "evidence_class": "official"}, {"covers": ""}, {"company": " "}):
             with self.subTest(changes), self.assertRaises(SystemExit):
                 self.read(**changes)
 
