@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "TWN": {
+   "band": [
+    4,
+    4
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 7,
+      "sites": 56,
+      "step": 4
+     },
+     {
+      "modalities": 8,
+      "sites": 56,
+      "step": 4
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
