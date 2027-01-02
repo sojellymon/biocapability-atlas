@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "MUS": {
+   "band": [
+    0,
+    0
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 1,
+      "sites": 0,
+      "step": 1
+     },
+     {
+      "modalities": 2,
+      "sites": 0,
+      "step": 1
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
