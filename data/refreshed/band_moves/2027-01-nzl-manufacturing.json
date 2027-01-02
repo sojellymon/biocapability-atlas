@@ -1,0 +1,36 @@
+{
+ "countries": {
+  "NZL": {
+   "band": [
+    2,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 3,
+      "sites": 11,
+      "step": 2
+     },
+     {
+      "modalities": 4,
+      "sites": 11,
+      "step": 3
+     }
+    ]
+   }
+  }
+ },
+ "moves": [
+  {
+   "date": "2027-01-02",
+   "figures": [
+    "modalities with a manufacturing record: 3 to 4"
+   ],
+   "from": 2,
+   "iso3": "NZL",
+   "kind": "evidence",
+   "to": 3
+  }
+ ]
+}
