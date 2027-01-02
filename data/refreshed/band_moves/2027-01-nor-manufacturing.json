@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "NOR": {
+   "band": [
+    3,
+    3
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 4,
+      "sites": 8,
+      "step": 3
+     },
+     {
+      "modalities": 5,
+      "sites": 8,
+      "step": 3
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
