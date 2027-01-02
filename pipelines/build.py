@@ -624,6 +624,7 @@ def maker_records() -> Iterator[tuple]:
 
 # Snapshots the build reads by name. One per line, in alphabetical order, so that two new sources rarely touch the same line.
 SNAPSHOTS = (
+    "anzctr",
     "anvisa_gmp",
     "ctis",
     "decrs",
@@ -822,6 +823,7 @@ def build(today: date) -> dict:
         "trend_years": years,
         "trial_registers": (refreshed["published_trials"] or {}).get("registers", {}),
         "umin_years": (refreshed["umin"] or {}).get("years", []),
+        "anzctr_years": (refreshed["anzctr"] or {}).get("years", []),
         "patent_years": (refreshed["patents"] or {}).get("years", []),
         "band_moves": moves,
         "trade": trade and {k: trade[k] for k in ("years", "released", "other_places")},

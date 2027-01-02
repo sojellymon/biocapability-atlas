@@ -58,15 +58,21 @@ function byYear(atlas, c) {
     <p class="muted">${home ? 'The darker part of each bar is trials with sites only here. The lighter part also runs in other countries. ' : ''}All trials with a site here except withdrawn ones, whether or not still open. Late registration can still raise the latest years, and changes in registration habits can look like changes in research.</p></details>`;
 }
 
-// Japan's UMIN register: trials that ClinicalTrials.gov misses, by start year.
-function umin(atlas, c) {
-  const u = atlas.sources.umin && c.umin, years = atlas.umin_years, tax = atlas.taxonomy;
-  if (!u || !years?.length) return '';
-  const top = Math.max(...u.started);
-  return `<details><summary>Trials on Japan’s UMIN register, not found on ClinicalTrials.gov</summary>${years.map((y, i) => `<div class="bar years"><span>${y}</span><b style="width:${(100 * u.started[i]) / top}%"></b><span>${u.started[i].toLocaleString('en-GB')}</span></div>`).join('')}
+// Trials on a country's own register that ClinicalTrials.gov misses, by start year.
+const OWN_REGISTERS = {
+  umin: ['Japan’s UMIN register', 'Trials of a medicine or vaccine in Japan, by planned start,', 'The type of trial is what the sponsor chose, and area and modality are keyword matches. The fall does not by itself mean less research: since 2018 many trials must go on another register, jRCT, which is not counted here. We picked out, matched and counted these trials; UMIN did not.'],
+  anzctr: ['the Australian New Zealand register', 'Trials of a medicine or vaccine with a site here, by start,', 'The type of trial is what the sponsor chose, and some test supplements or devices. Area and modality are keyword matches. A trial in both countries counts on both pages. We picked out, matched and counted these trials; ANZCTR did not.'],
+};
+function ownRegister(atlas, c) {
+  return Object.entries(OWN_REGISTERS).map(([id, [name, which, limits]]) => {
+    const u = atlas.sources[id] && c[id], years = atlas[`${id}_years`], tax = atlas.taxonomy;
+    if (!u || !years?.length) return '';
+    const top = Math.max(...u.started);
+    return `<details><summary>Trials on ${name}, not found on ClinicalTrials.gov</summary>${years.map((y, i) => `<div class="bar years"><span>${y}</span><b style="width:${(100 * u.started[i]) / top}%"></b><span>${u.started[i].toLocaleString('en-GB')}</span></div>`).join('')}
     <h4>Area</h4>${bars(u.area, (k) => tax.areas[k].label, u.total)}<h4>Modality</h4>${bars(u.modality, (k) => tax.modalities[k].label, u.total)}
-    <p class="muted">Trials of a medicine or vaccine in Japan, by planned start, that we could not find on ClinicalTrials.gov. The type of trial is what the sponsor chose, and area and modality are keyword matches. The fall does not by itself mean less research: since 2018 many trials must go on another register, jRCT, which is not counted here. We picked out, matched and counted these trials; UMIN did not. Some are also among the published trials under Clinical research, so do not add the two. They count towards no grade, band or trend.</p>
-    <p class="cite">${cite(atlas, ['umin'])}</p></details>`;
+    <p class="muted">${which} that we could not find on ClinicalTrials.gov. ${limits} Some are also among the published trials under Clinical research, so do not add the two. They count towards no grade, band or trend.</p>
+    <p class="cite">${cite(atlas, [id])}</p></details>`;
+  }).join('');
 }
 
 // Trials South Korea's regulator approved: its own total beside ClinicalTrials.gov's, not an addition to it.
@@ -144,7 +150,7 @@ function behind(atlas, c, q) {
       <p class="muted">Area and modality are keyword matches: a trial can fall in several or none.${missed(tax.tag_check)}${t.other ? ` Not counted: ${t.other.toLocaleString('en-GB')} open trials of devices, surgery, behaviour and other non-drug interventions.` : ''}</p>`) + otherRegisters(atlas, c, fold) + patents(atlas, c, fold);
   }
   if (q === 'focus') return shares(atlas, c) + causes(atlas, c);
-  if (q === 'trend') return byYear(atlas, c) + umin(atlas, c) + koreaTrials(atlas, c);
+  if (q === 'trend') return byYear(atlas, c) + ownRegister(atlas, c) + koreaTrials(atlas, c);
   const key = `<div class="key">${['T1', 'T2', 'T3', 'T0', 'NA'].map((k) => chip(tax, k)).join('')}</div>`;
   const note = '<p class="muted">Press a tier to read its records. Research activity counts open trials and shows neither manufacturing nor access to treatment.</p>';
   if (q === 'manufacturing') {

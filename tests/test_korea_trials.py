@@ -1,13 +1,13 @@
 import sys
 import tempfile
 import unittest
-import zipfile
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pipelines"))
+sys.path[:0] = [str(Path(__file__).resolve().parents[1] / "pipelines"), str(Path(__file__).resolve().parent)]
 
 import insight  # noqa: E402
 import korea_trials as kt  # noqa: E402
+from books import sample_book  # noqa: E402
 from common import taxonomy  # noqa: E402
 
 
@@ -17,11 +17,7 @@ def trial(date, phase="3상", developed="국외개발", title="a"):
 
 class KoreaTrials(unittest.TestCase):
     def sheet(self, *table):
-        body = "".join("<row>" + "".join(f'<c r="{"ABC"[i]}{n}" t="inlineStr"><is><t>{v}</t></is></c>' for i, v in enumerate(row) if v) + "</row>" for n, row in enumerate(table, 1))
-        path = Path(self.enterContext(tempfile.TemporaryDirectory())) / "x.xlsx"
-        with zipfile.ZipFile(path, "w") as z:
-            z.writestr("xl/worksheets/sheet1.xml", f'<worksheet xmlns="{kt.XML[1:-1]}"><sheetData>{body}</sheetData></worksheet>')
-        return str(path)
+        return sample_book(Path(self.enterContext(tempfile.TemporaryDirectory())) / "x.xlsx", {"first": table})
 
     def test_reads_a_sheet_with_an_empty_cell(self):
         got = list(kt.rows(self.sheet((kt.PHASE, kt.DEVELOPED, kt.APPROVED), ("1상", "", "2024-01-02"))))
@@ -29,7 +25,7 @@ class KoreaTrials(unittest.TestCase):
 
     def test_stops_if_a_column_is_gone(self):
         with self.assertRaises(SystemExit):
-            list(kt.rows(self.sheet((kt.PHASE, kt.APPROVED))))
+            list(kt.rows(self.sheet((kt.PHASE, kt.APPROVED), ("1상", "2024-01-02"))))
 
     def test_phases(self):
         self.assertEqual([kt.phase(x) for x in ("1b상", "1/2a상", "2b/3상", "연구자 임상시험", "연장", "0상", "?")], ["1", "1/2", "2/3", "investigator", "extension", "0", "other"])

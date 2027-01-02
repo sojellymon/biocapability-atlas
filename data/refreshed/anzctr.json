@@ -1,0 +1,102 @@
+{
+ "countries": {
+  "AUS": {
+   "area": {
+    "cardio": 190,
+    "gastro": 51,
+    "haem_onc": 77,
+    "immuno": 84,
+    "infect": 193,
+    "maternal": 49,
+    "mental": 153,
+    "metabolic": 170,
+    "neuro": 131,
+    "ophth": 35,
+    "rare": 42,
+    "renal": 39,
+    "resp": 56,
+    "solid_onc": 248
+   },
+   "modality": {
+    "adc": 3,
+    "cell_allo": 5,
+    "cell_auto": 6,
+    "mab_mamm": 162,
+    "mrna": 3,
+    "oligo": 2,
+    "peptide": 73,
+    "plasma": 17,
+    "radio": 14,
+    "vaccine": 59,
+    "vector": 1
+   },
+   "started": [
+    223,
+    197,
+    235,
+    258,
+    192,
+    219,
+    183,
+    188,
+    183,
+    175
+   ],
+   "total": 2053
+  },
+  "NZL": {
+   "area": {
+    "cardio": 28,
+    "gastro": 6,
+    "haem_onc": 43,
+    "immuno": 31,
+    "infect": 41,
+    "maternal": 10,
+    "mental": 43,
+    "metabolic": 39,
+    "neuro": 25,
+    "ophth": 16,
+    "rare": 5,
+    "renal": 12,
+    "resp": 33,
+    "solid_onc": 31
+   },
+   "modality": {
+    "mab_mamm": 34,
+    "mrna": 2,
+    "peptide": 4,
+    "plasma": 2,
+    "vaccine": 5
+   },
+   "started": [
+    55,
+    51,
+    55,
+    60,
+    50,
+    40,
+    45,
+    46,
+    42,
+    34
+   ],
+   "total": 478
+  }
+ },
+ "data_as_of": "2027-01-02",
+ "page": "https://www.anzctr.org.au/TrialSearch.aspx",
+ "retrieved_at": "2027-01-02T12:25:31Z",
+ "source_id": "anzctr",
+ "years": [
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ]
+}

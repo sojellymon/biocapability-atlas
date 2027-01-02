@@ -16,39 +16,23 @@ from __future__ import annotations
 import json
 import re
 import sys
-import zipfile
 from collections import Counter, defaultdict
 from collections.abc import Iterable, Iterator
-from xml.etree import ElementTree
 
 from common import REFRESHED, now, save_refreshed
+from sheets import workbook
 
 PAGE = "https://nedrug.mfds.go.kr/searchClinic"
 NAME = "korea_trials.json"
 PHASE, DEVELOPED, APPROVED = "임상시험 단계", "개발지역", "승인일"
 BIOEQUIVALENCE, INVESTIGATOR, EXTENSION, HERE = "생동", "연구자 임상시험", "연장", "국내개발"
-XML = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
 
 
 def rows(path: str) -> Iterator[dict]:
-    """Rows of the first sheet, by column name."""
-    with zipfile.ZipFile(path) as z:
-        shared = []
-        if "xl/sharedStrings.xml" in z.namelist():
-            shared = ["".join(t.text or "" for t in s.iter(f"{XML}t")) for s in ElementTree.fromstring(z.read("xl/sharedStrings.xml"))]
-        sheet = ElementTree.fromstring(z.read("xl/worksheets/sheet1.xml"))
-    head = None
-    for row in sheet.iter(f"{XML}row"):
-        cells = {}
-        for i, c in enumerate(row.iter(f"{XML}c")):
-            text = "".join(t.text or "" for t in c.iter(f"{XML}t")) or c.findtext(f"{XML}v") or ""
-            cells[re.sub(r"\d", "", c.get("r", "")) or i] = (shared[int(text)] if c.get("t") == "s" and text else text).strip()
-        if head is None:
-            head = cells
-            if missing := {PHASE, DEVELOPED, APPROVED} - set(head.values()):
-                raise SystemExit(f"{path}: columns missing: {sorted(missing)}")
-        else:
-            yield {name: cells.get(k, "") for k, name in head.items()}
+    for r in workbook(path)():
+        if missing := {PHASE, DEVELOPED, APPROVED} - r.keys():
+            raise SystemExit(f"{path}: columns missing: {sorted(missing)}")
+        yield r
 
 
 def phase(text: str) -> str:

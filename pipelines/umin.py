@@ -55,7 +55,7 @@ def medicine_trial_in_japan(r: dict) -> bool:
 def missed(trials: Iterable[dict], known: Known, cited: set[str]) -> list[dict]:
     """Those that no number or title links to ClinicalTrials.gov."""
     return [r for r in trials if r["id"] not in cited and not NCT.search(f"{r['a']} {r['b']} {r['note']}")
-            and not any(t and (known.linked("", t) or known.similar(t)) for t in (r["title"], r["formal"]))]
+            and not any(t and (known.linked("", t) or known.similar(t, r["start"])) for t in (r["title"], r["formal"]))]
 
 
 def tally(trials: Iterable[dict], years: list[int], tax: dict) -> dict:
