@@ -1,0 +1,25 @@
+{
+ "countries": {
+  "PRI": {
+   "band": [
+    null,
+    null
+   ],
+   "themes": {
+    "manufacturing": [
+     {
+      "modalities": 5,
+      "sites": 0,
+      "step": 4
+     },
+     {
+      "modalities": 6,
+      "sites": 0,
+      "step": 4
+     }
+    ]
+   }
+  }
+ },
+ "moves": []
+}
