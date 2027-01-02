@@ -4,6 +4,7 @@ import { PAPER, SPOT } from './layers.js';
 
 const MIDDLE = 11; // the meridian at the centre, so the map's edge falls in the Bering Strait and splits no large country
 const rad = Math.PI / 180, W = 1000, SCALE = W / 5.42, H = 455, TOP = 1.3; // cut off below South America: Antarctica carries no data
+const TINY = 6; // square pixels
 const EMPTY = '#e2d3c0', EDGE = '#fbf6ef';
 function project([lon, lat]) {
   const t = Math.asin((Math.sqrt(3) / 2) * Math.sin(lat * rad)), a = t * t, b = a * a * a;
@@ -12,9 +13,14 @@ function project([lon, lat]) {
 }
 
 let land = null; // one path for each country, worked out once, when the first flat map is drawn
-const trace = (shapes) => shapes.features.filter((f) => f.properties.iso3 && f.properties.iso3 !== 'ATA').map((f) => {
-  const path = new Path2D(), g = f.geometry;
-  let main = null;
+function trace(shapes) {
+  const found = new Map(); // a few countries have outlying islands as a shape of their own
+  for (const f of shapes.features) if (f.properties.iso3 && f.properties.iso3 !== 'ATA') found.set(f.properties.iso3, outline(f, found.get(f.properties.iso3)));
+  return [...found.values()];
+}
+function outline(f, before) {
+  const path = before?.path ?? new Path2D(), g = f.geometry;
+  let main = before ?? null;
   for (const [ring] of g.type === 'Polygon' ? [g.coordinates] : g.coordinates) {
     // A piece wholly past the map's edge moves to the other side.
     const mean = ring.reduce((s, p) => s + p[0], 0) / ring.length, turn = mean < MIDDLE - 180 ? 360 : mean > MIDDLE + 180 ? -360 : 0;
@@ -23,10 +29,10 @@ const trace = (shapes) => shapes.features.filter((f) => f.properties.iso3 && f.p
     path.closePath();
     const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]), box = [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
     const area = (box[2] - box[0]) * (box[3] - box[1]);
-    if (!main || area > main.area) main = { area, x: (box[0] + box[2]) / 2, y: (box[1] + box[3]) / 2 };
+    if (!main || area > main.area) main = { area, name: f.properties.name, x: (box[0] + box[2]) / 2, y: (box[1] + box[3]) / 2 };
   }
-  return { iso3: f.properties.iso3, name: f.properties.name, path, ...main };
-});
+  return { ...main, iso3: f.properties.iso3, path };
+}
 
 // Dots for "searched, nothing found" and stripes for a provisional band, as on the globe.
 function pattern(c, kind, ratio) {
@@ -60,7 +66,7 @@ export function flatMap(canvas, shapes, { fill, over = () => null, say, mark, on
     }
     // A country too small to see at this size gets a dot, or Singapore and Malta would vanish.
     for (const x of land) {
-      if (!fill(x.iso3) || x.area > 14 * px * px) continue;
+      if (!fill(x.iso3) || x.area > TINY * px * px) continue;
       c.beginPath(); c.arc(x.x, x.y, 2.4 * px, 0, 7); c.fillStyle = fill(x.iso3); c.fill(); c.stroke();
     }
     const here = mark && land.find((x) => x.iso3 === mark);
@@ -74,7 +80,7 @@ export function flatMap(canvas, shapes, { fill, over = () => null, say, mark, on
   const at = (e) => {
     const r = canvas.getBoundingClientRect(), x = ((e.clientX - r.left) * W) / r.width, y = ((e.clientY - r.top) * W) / r.width, px = W / r.width;
     const c = canvas.getContext('2d');
-    const small = land.find((k) => k.area <= 14 * px * px && fill(k.iso3) && Math.hypot(k.x - x, k.y - y) < 5 * px);
+    const small = land.find((k) => k.area <= TINY * px * px && fill(k.iso3) && Math.hypot(k.x - x, k.y - y) < 5 * px);
     c.save(); c.setTransform(1, 0, 0, 1, 0, 0);
     const found = small ?? land.find((k) => c.isPointInPath(k.path, x, y));
     c.restore();
