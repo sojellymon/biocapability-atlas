@@ -95,16 +95,28 @@ function patents(atlas, c, fold) {
     <p class="cite">${cite(atlas, ['oecd_patents'])}</p>`);
 }
 
+// Trials reported in papers under a number from another register.
+function otherRegisters(atlas, c, fold) {
+  const p = atlas.sources.epmc_trials && c.published_trials, tax = atlas.taxonomy;
+  if (!p) return '';
+  const top = Object.entries(p.register).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${esc(atlas.trial_registers[k])}: ${n.toLocaleString('en-GB')}`).join('. ');
+  return fold('Published trials from other registers', `<p>${top}.</p>
+    ${Object.keys(p.area).length ? `<h4>Area</h4>${bars(p.area, (k) => tax.areas[k].label, p.total)}` : ''}${Object.keys(p.modality).length ? `<h4>Modality</h4>${bars(p.modality, (k) => tax.modalities[k].label, p.total)}` : ''}
+    <h4>${p.total > p.latest.length ? `The ${p.latest.length} newest papers` : 'The papers'}</h4><ul>${p.latest.map((x) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a> <span class="muted">${esc(x.id)}, ${esc(day(x.date))}</span></li>`).join('')}</ul>
+    <p class="muted">Found by rule in paper titles and abstracts, which makes a few mistakes. A trial can fall in several areas and modalities, or none. Trials not yet published, and papers that do not print the number in the abstract, are missing. These trials count towards no grade or band.</p>
+    <p class="cite">${cite(atlas, ['epmc_trials'])}</p>`);
+}
+
 // The counts and records behind each answer, folded away.
 function behind(atlas, c, q) {
   const { taxonomy: tax } = atlas;
   const t = c.trials;
   const fold = (title, inner) => `<details><summary>${title}</summary>${inner}</details>`;
-  if (q === 'research' && !t?.total) return patents(atlas, c, fold);
+  if (q === 'research' && !t?.total) return otherRegisters(atlas, c, fold) + patents(atlas, c, fold);
   if (q === 'research') {
     return allTrials(c) + fold('Trials by phase, area and modality', `<h4>Phase</h4>${bars(t.phase, (k) => PHASES[k] ?? k, t.total, Object.keys(PHASES))}
       <h4>Area</h4>${bars(t.area, (k) => tax.areas[k].label, t.total)}<h4>Modality</h4>${bars(t.modality, (k) => tax.modalities[k].label, t.total)}
-      <p class="muted">Area and modality are keyword matches: a trial can fall in several or none.${missed(tax.tag_check)}${t.other ? ` Not counted: ${t.other.toLocaleString('en-GB')} open trials of devices, surgery, behaviour and other non-drug interventions.` : ''}</p>`) + patents(atlas, c, fold);
+      <p class="muted">Area and modality are keyword matches: a trial can fall in several or none.${missed(tax.tag_check)}${t.other ? ` Not counted: ${t.other.toLocaleString('en-GB')} open trials of devices, surgery, behaviour and other non-drug interventions.` : ''}</p>`) + otherRegisters(atlas, c, fold) + patents(atlas, c, fold);
   }
   if (q === 'focus') return shares(atlas, c) + causes(atlas, c);
   if (q === 'trend') return byYear(atlas, c);

@@ -1,0 +1,2 @@
+source_id,name,url,cadence,refresh_mode,status,terms_note,terms_checked
+epmc_trials,Europe PMC (trial numbers in paper abstracts),https://europepmc.org/,daily,monthly automated,live,"EMBL-EBI's terms place no restrictions on reuse beyond those of the data's owners and ask for credit. Only counts, trial numbers, titles and links are used, never abstracts",

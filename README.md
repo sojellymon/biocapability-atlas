@@ -45,6 +45,7 @@ python pipelines/ema.py         # optional: EMA approvals
 python pipelines/fda_approvals.py  # optional: US approvals, about 2 minutes
 python pipelines/fda_biologics.py  # optional: US vaccines, cell and gene therapies; 12 minutes the first time
 python pipelines/openalex.py    # optional: research articles
+python pipelines/published_trials.py  # optional: published trials from other registers
 python pipelines/who_pq.py      # optional: WHO prequalification; slow the first time
 python pipelines/trade.py       # optional: imports and exports; 300 MB when there is a new release
 python pipelines/build.py

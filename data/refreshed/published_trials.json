@@ -1,0 +1,1809 @@
+{
+ "countries": {
+  "ARG": {
+   "area": {},
+   "latest": [
+    {
+     "date": "2026-06-03",
+     "id": "ISRCTN72088243",
+     "title": "Use of tocilizumab for severe hantavirus pulmonary syndrome: a MEURI case series with contextual comparisons",
+     "url": "https://doi.org/10.1016/s1473-3099(26)00285-9"
+    }
+   ],
+   "modality": {
+    "mab_mamm": 1
+   },
+   "register": {
+    "isrctn": 1
+   },
+   "total": 1
+  },
+  "AUS": {
+   "area": {
+    "cardio": 7,
+    "haem_onc": 1,
+    "immuno": 1,
+    "infect": 6,
+    "maternal": 1,
+    "mental": 5,
+    "metabolic": 8,
+    "neuro": 1,
+    "renal": 2,
+    "solid_onc": 7
+   },
+   "latest": [
+    {
+     "date": "2026-12-14",
+     "id": "ACTRN12617001286336",
+     "title": "A pilot feasibility study comparing topical acetic acid versus mupirocin for exit site infection prevention in peritoneal dialysis patients - ACES trial",
+     "url": "https://doi.org/10.1177/08968608261516168"
+    },
+    {
+     "date": "2026-11-23",
+     "id": "ACTRN12621001238864",
+     "title": "Intramuscular Olanzapine or Droperidol for Acute Behavioral Disturbance in Children and Adolescents: The PEAChY-M Randomized Clinical Trial",
+     "url": "https://doi.org/10.1001/jama.2026.25561"
+    },
+    {
+     "date": "2026-11-19",
+     "id": "ACTRN12624000342516",
+     "title": "Oral midodrine or atomoxetine to prevent hypotension after major noncardiac surgery: a randomised pilot feasibility study",
+     "url": "https://doi.org/10.1016/j.bjao.2026.100901"
+    },
+    {
+     "date": "2026-10-01",
+     "id": "ACTRN12618001672246",
+     "title": "Three Months of Weekly Rifapentine and Isoniazid Versus Four Months of Daily Rifampicin for Tuberculosis Infection: A Randomized Controlled Trial",
+     "url": "https://doi.org/10.1093/cid/ciag306"
+    },
+    {
+     "date": "2026-08-17",
+     "id": "ACTRN12619000268145",
+     "title": "A multi-centre study of belatacept and sirolimus for islet transplantation",
+     "url": "https://doi.org/10.1007/s00125-026-06813-3"
+    },
+    {
+     "date": "2026-08-14",
+     "id": "ACTRN12612000287831",
+     "title": "Effect of Testosterone Treatment on Leucocyte Telomere Length in Men: Results From a Randomised Placebo-Controlled Trial",
+     "url": "https://doi.org/10.1111/andr.70348"
+    },
+    {
+     "date": "2026-08-03",
+     "id": "ACTRN12619001683123",
+     "title": "Serum Copeptin Rises After Tolvaptan for Hyponatraemia, but Does Not Predict Risk of Rapid Sodium Rise: Pre-Specified Secondary Analysis of the TVFR Trial",
+     "url": "https://doi.org/10.1111/cen.70184"
+    },
+    {
+     "date": "2026-07-24",
+     "id": "ACTRN12620000767909",
+     "title": "Tucatinib and trastuzumab in advanced cancers with HER2 mutations or amplifications: a molecular screening and therapeutics (MoST) program substudy",
+     "url": "https://doi.org/10.1038/s41698-026-01590-z"
+    },
+    {
+     "date": "2026-07-22",
+     "id": "ACTRN12613000243718",
+     "title": "Tenecteplase Efficacy in Patients With Distal Occlusions: Secondary Analysis of the TASTE Randomized Clinical Trial",
+     "url": "https://doi.org/10.1161/strokeaha.126.056290"
+    },
+    {
+     "date": "2026-07-21",
+     "id": "ACTRN12618000928213",
+     "title": "The WinPro trial: window-of-opportunity study of endocrine therapy with micronised progesterone in ER-positive breast cancer",
+     "url": "https://doi.org/10.1038/s41523-026-01008-w"
+    }
+   ],
+   "modality": {
+    "cell_allo": 1,
+    "mab_mamm": 7,
+    "mrna": 1,
+    "peptide": 2,
+    "plasma": 2,
+    "vaccine": 3
+   },
+   "register": {
+    "anzctr": 60
+   },
+   "total": 60
+  },
+  "AUT": {
+   "area": {},
+   "latest": [
+    {
+     "date": "2026-03-02",
+     "id": "ISRCTN11335622",
+     "title": "Effect of Intramuscular Adrenaline on Histamine-Induced Hypotension: A Randomised Placebo-Controlled Pilot Trial",
+     "url": "https://doi.org/10.1111/all.70277"
+    },
+    {
+     "date": "2025-05-01",
+     "id": "ISRCTN36126862",
+     "title": "Repetitive intraarterial therapy with Milrinone and Nimodipine for severe refractory Vasospasm: own series and narrative literature review",
+     "url": "https://doi.org/10.1016/j.bas.2025.104260"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "isrctn": 2
+   },
+   "total": 2
+  },
+  "BRA": {
+   "area": {
+    "cardio": 3,
+    "immuno": 1,
+    "infect": 5,
+    "maternal": 2,
+    "mental": 2,
+    "metabolic": 2,
+    "neuro": 2,
+    "ophth": 2,
+    "solid_onc": 1
+   },
+   "latest": [
+    {
+     "date": "2026-12-08",
+     "id": "RBR-4MRRHH",
+     "title": "Effect of N-acetylcysteine Intracanal Medication on Lipoxin A4 Levels in Apical Periodontitis: A Randomised Clinical Trial",
+     "url": "https://doi.org/10.65717/eej.2026.26160"
+    },
+    {
+     "date": "2026-12-07",
+     "id": "RBR-7JZ7HM",
+     "title": "Topical 5% tetracycline accelerates healing of dermonecrotic lesions in cutaneous loxoscelism: A multicentre randomised placebo‑controlled trial",
+     "url": "https://doi.org/10.1371/journal.pntd.0014909"
+    },
+    {
+     "date": "2026-10-30",
+     "id": "RBR-7NKF8TN",
+     "title": "Clinical treatment of tubal pregnancy with methotrexate: a comparison of intramuscular and intravenous routes in a randomized clinical trial",
+     "url": "https://doi.org/10.61622/rbgo/2026rbgo78"
+    },
+    {
+     "date": "2026-09-14",
+     "id": "RBR-3Q9ZB73",
+     "title": "Short-term safety of dual versus single antiplatelet therapy in flow diversion for distal intracranial aneurysms: results from the DART trial",
+     "url": "https://doi.org/10.1136/jnis-2025-024144"
+    },
+    {
+     "date": "2026-08-08",
+     "id": "RBR-23PFCG5",
+     "title": "Sublingual Zolpidem for MRI in Claustrophobic Patients: A Prospective, Non-Randomized Noninferiority Study",
+     "url": "https://doi.org/10.1002/jmri.70495"
+    },
+    {
+     "date": "2026-07-17",
+     "id": "RBR-973PT5N",
+     "title": "A multicentre randomised, double-blind, double-dummy phase II clinical trial of benznidazole versus nifurtimox in adults with chronic Chagas disease in Brazil, alongside a prospective cohort: the BENBRASIL trial protocol",
+     "url": "https://doi.org/10.1136/bmjopen-2026-121008"
+    },
+    {
+     "date": "2026-06-02",
+     "id": "RBR-1072M6NV",
+     "title": "Preliminary Non-Randomized Clinical Trial of Subcutaneous Esketamine in Treatment-Resistant Depression: Exploring Adjunctive Effects of Ketamine-Assisted Psychotherapy",
+     "url": "https://doi.org/10.64898/2026.05.31.26354555"
+    },
+    {
+     "date": "2026-05-28",
+     "id": "RBR-7G5S66",
+     "title": "Comparison between three single-dose cardioplegic solutions in myocardial protection: Cardioplegia Trial - a double-blind randomised clinical trial",
+     "url": "https://doi.org/10.1136/heartjnl-2025-327683"
+    },
+    {
+     "date": "2026-05-08",
+     "id": "RBR-4XRX2G3",
+     "title": "Comparison of Different Neostigmine Doses for Reversal of Cisatracurium-Induced Neuromuscular Block in Children Under Total Intravenous Anesthesia: A Randomized Controlled Trial",
+     "url": "https://doi.org/10.1002/pan.70216"
+    },
+    {
+     "date": "2026-05-01",
+     "id": "RBR-5X7CCXP",
+     "title": "Dolutegravir Reduces Human T-Cell Lymphotropic Virus Type 1 Proviral Load and Improves Neurological Outcomes in a Phase 2 Controlled Trial",
+     "url": "https://doi.org/10.1093/cid/ciag163"
+    }
+   ],
+   "modality": {
+    "mab_mamm": 1,
+    "vaccine": 1
+   },
+   "register": {
+    "rebec": 27
+   },
+   "total": 27
+  },
+  "CHE": {
+   "area": {},
+   "latest": [
+    {
+     "date": "2025-03-29",
+     "id": "ISRCTN10122130",
+     "title": "Circulatory lipid signature in response to short-term testosterone gel treatment of healthy young females",
+     "url": "https://doi.org/10.1038/s41598-025-92690-6"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "isrctn": 1
+   },
+   "total": 1
+  },
+  "CHN": {
+   "area": {
+    "cardio": 118,
+    "gastro": 27,
+    "haem_onc": 21,
+    "immuno": 24,
+    "infect": 82,
+    "maternal": 56,
+    "mental": 45,
+    "metabolic": 45,
+    "neuro": 22,
+    "ophth": 25,
+    "rare": 7,
+    "renal": 24,
+    "resp": 20,
+    "solid_onc": 220
+   },
+   "latest": [
+    {
+     "date": "2026-12-30",
+     "id": "CHICTR2300074017",
+     "title": "Enhancing Radioiodine Incorporation in RET -Altered, Radioiodine-Refractory Metastatic Thyroid Cancers with Pralsetinib",
+     "url": "https://doi.org/10.1177/10507256261520876"
+    },
+    {
+     "date": "2026-12-30",
+     "id": "CHICTR-IPR-15007396",
+     "title": "Long-Term Outcomes After Adjunctive Yiqi Fumai for Acute Decompensated Ischemic Heart Failure: Extended Follow-Up of ACT-ADIHF",
+     "url": "https://doi.org/10.64898/2026.12.28.26371649"
+    },
+    {
+     "date": "2026-12-26",
+     "id": "CHICTR2100043765",
+     "title": "Yishenqutong granules for moderate-to-severe cancer-induced bone pain: A randomized double-blind trial with exploratory gut microbiome analysis",
+     "url": "https://doi.org/10.1016/j.jep.2026.122840"
+    },
+    {
+     "date": "2026-12-24",
+     "id": "ITMCTR2025001159",
+     "title": "Protocol for a Multicenter, Randomized, Double-Blind, Placebo-Controlled Trial of Jian Gu Tong Luo Formula for Aromatase Inhibitor-Associated Bone and Joint Symptom Clusters in Breast Cancer",
+     "url": "https://doi.org/10.2147/ijwh.s650825"
+    },
+    {
+     "date": "2026-12-23",
+     "id": "ITMCTR2025001750",
+     "title": "Shenque (CV8) acupoint herbal patching versus lactulose for opioid-induced constipation in detoxified women: a randomized controlled trial with microbiome and metabolomic analysis",
+     "url": "https://doi.org/10.1016/j.jep.2026.122814"
+    },
+    {
+     "date": "2026-12-23",
+     "id": "CHICTR2200055254",
+     "title": "Utidelone combined with capecitabine and bevacizumab for HER2-negative breast cancer brain metastases: Efficacy, safety, and exploratory biomarker analysis",
+     "url": "https://doi.org/10.21203/rs.3.rs-11787432/v1"
+    },
+    {
+     "date": "2026-12-23",
+     "id": "CHICTR1900022886",
+     "title": "Effects of Intrapleural Dexmedetomidine on the Pharmacokinetics and Analgesic Profile of Ropivacaine After Video-Assisted Thoracoscopic Lung Resection: A Randomized Double-Blind Trial",
+     "url": "https://doi.org/10.1007/s40122-026-00914-y"
+    },
+    {
+     "date": "2026-12-22",
+     "id": "CHICTR2100049304",
+     "title": "Effects of acetazolamide on respiratory events and sleep in highlanders with obstructive sleep apnoea: a randomised controlled trial",
+     "url": "https://doi.org/10.1136/thorax-2026-225331"
+    },
+    {
+     "date": "2026-12-21",
+     "id": "CHICTR2500109893",
+     "title": "Effectiveness of early indomethacin for preventing organ failure in acute pancreatitis: protocol for a multicentre target trial emulation",
+     "url": "https://doi.org/10.1136/bmjopen-2026-118328"
+    },
+    {
+     "date": "2026-12-21",
+     "id": "CHICTR1900020665",
+     "title": "Long-Term Antibody Persistence 5 Years after Vaccination with Live Attenuated Varicella Vaccine: Follow-Up of a Supplemental Randomised Phase 3 Trial",
+     "url": "https://doi.org/10.21203/rs.3.rs-11647181/v1"
+    }
+   ],
+   "modality": {
+    "adc": 3,
+    "cell_allo": 11,
+    "cell_auto": 9,
+    "mab_mamm": 118,
+    "mrna": 2,
+    "peptide": 13,
+    "plasma": 1,
+    "radio": 2,
+    "vaccine": 20,
+    "vector": 2
+   },
+   "register": {
+    "chictr": 1236,
+    "isrctn": 6,
+    "itmctr": 37,
+    "tctr": 1,
+    "umin": 1
+   },
+   "total": 1281
+  },
+  "CMR": {
+   "area": {
+    "infect": 1
+   },
+   "latest": [
+    {
+     "date": "2026-04-21",
+     "id": "PACTR202102660004195",
+     "title": "Serological responses to killed oral cholera vaccine (OCV) when given 4 years after initial receipt of OCV in Cameroon: A randomized controlled trial",
+     "url": "https://doi.org/10.1371/journal.pgph.0004913"
+    }
+   ],
+   "modality": {
+    "vaccine": 1
+   },
+   "register": {
+    "pactr": 1
+   },
+   "total": 1
+  },
+  "DEU": {
+   "area": {
+    "haem_onc": 1,
+    "infect": 2,
+    "mental": 4,
+    "neuro": 2,
+    "ophth": 2,
+    "rare": 1,
+    "solid_onc": 1
+   },
+   "latest": [
+    {
+     "date": "2026-12-01",
+     "id": "DRKS00039828",
+     "title": "Arthroscopy-assisted treatment of painful knee bone marrow lesions with a resorbable hydroxyapatite/calcium sulfate bone void filler yields favorable clinical and radiographic outcomes",
+     "url": "https://doi.org/10.1016/j.jisako.2026.101258"
+    },
+    {
+     "date": "2026-11-17",
+     "id": "DRKS00040575",
+     "title": "Mitomycin C/5-Fluorouracil Versus Cisplatin/5-Fluorouracil With Hyperfractionated-Accelerated Radiation Therapy in Locally Advanced Head and Neck Cancer: The ARO 04-01/AHMO Trial",
+     "url": "https://doi.org/10.1016/j.ijrobp.2026.10.060"
+    },
+    {
+     "date": "2026-10-20",
+     "id": "DRKS00030948",
+     "title": "ABCD-Trial: study protocol for a randomized, double-blind, placebo-controlled study in patients with Amyotrophic lateral sclerosis for the evaluation of efficacy and safety of B-Cell Depletion with rituximab (ABCD)",
+     "url": "https://doi.org/10.1186/s13063-026-10022-z"
+    },
+    {
+     "date": "2026-10-14",
+     "id": "DRKS00030766",
+     "title": "Voice features in paediatric ADHD: baseline group differences and longitudinal change under methylphenidate",
+     "url": "https://doi.org/10.1007/s00787-026-03213-1"
+    },
+    {
+     "date": "2026-08-05",
+     "id": "DRKS00023646",
+     "title": "DECIDER-2: Prospective randomized multicenter phase III trial of decitabine and venetoclax administered in combination with all-trans retinoic acid or placebo in patients with acute myeloid leukemia who are ineligible for induction chemotherapy",
+     "url": "https://doi.org/10.1186/s12885-026-16617-8"
+    },
+    {
+     "date": "2026-06-30",
+     "id": "DRKS00032425",
+     "title": "Association of AQP5 gene variants and mRNA expression with caries severity in a dental practice cohort: a randomized trial",
+     "url": "https://doi.org/10.1038/s41598-026-59514-7"
+    },
+    {
+     "date": "2026-04-11",
+     "id": "DRKS00025280",
+     "title": "Pre-existing statin use and recurrence in relation to hematoma architecture of chronic subdural hematomas - A propensity score-matched analysis",
+     "url": "https://doi.org/10.1016/j.bas.2026.106048"
+    },
+    {
+     "date": "2026-03-22",
+     "id": "DRKS00026775",
+     "title": "A randomized controlled clinical trial of intranasal versus subcutaneous midazolam for agitation in terminal illness (MinTU study)",
+     "url": "https://doi.org/10.1177/02692163261428947"
+    },
+    {
+     "date": "2026-02-16",
+     "id": "DRKS00033341",
+     "title": "Oxytocin receptor antagonism in migraine: a randomized, double-blind, placebo-controlled provocation study",
+     "url": "https://doi.org/10.1186/s10194-026-02297-z"
+    },
+    {
+     "date": "2026-02-01",
+     "id": "DRKS00020569",
+     "title": "Dihydrotestosterone and Finasteride Effects on Alcohol Cue-Elicited Brain Activity in Males With Heavy Episodic Drinking",
+     "url": "https://doi.org/10.1111/adb.70123"
+    }
+   ],
+   "modality": {
+    "mab_mamm": 1,
+    "mrna": 1,
+    "peptide": 3,
+    "vaccine": 1
+   },
+   "register": {
+    "drks": 22
+   },
+   "total": 22
+  },
+  "EGY": {
+   "area": {
+    "cardio": 1,
+    "gastro": 1,
+    "infect": 1,
+    "metabolic": 2
+   },
+   "latest": [
+    {
+     "date": "2026-11-20",
+     "id": "PACTR202506917694681",
+     "title": "Biomarker-guided comparison of tadalafil and platelet-rich plasma therapy in vasculogenic erectile dysfunction",
+     "url": "https://doi.org/10.1186/s12610-025-00279-w"
+    },
+    {
+     "date": "2026-03-27",
+     "id": "PACTR202511832264697",
+     "title": "Evaluation of safety and affection of variable duration of dual antiplatelet therapy using aspirin plus ticagrelor after successful percutaneous coronary intervention for diabetic patients with acute coronary syndrome",
+     "url": "https://doi.org/10.1186/s12872-026-05708-w"
+    },
+    {
+     "date": "2025-03-14",
+     "id": "ISRCTN85961860",
+     "title": "The effect of SGLT2 inhibitors on hepatic steatosis detected by MRI-PDFF in patients with type 2 Diabetes mellitus and metabolic-associated steatotic liver disease",
+     "url": "https://doi.org/10.1007/s11739-025-03902-w"
+    },
+    {
+     "date": "2025-02-11",
+     "id": "PACTR202410744344899",
+     "title": "Synergistic combination of ceftazidime and avibactam with Aztreonam against MDR Klebsiella pneumoniae in ICU patients",
+     "url": "https://doi.org/10.1038/s41598-025-88965-7"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "isrctn": 1,
+    "pactr": 3
+   },
+   "total": 4
+  },
+  "ERI": {
+   "area": {},
+   "latest": [
+    {
+     "date": "2026-09-03",
+     "id": "PACTR202509579633417",
+     "title": "The effect of intravenous dexamethasone in supraclavicular brachial plexus block at Halibet National Referral Hospital, Eritrea 2024-2025: A randomized clinical trial",
+     "url": "https://doi.org/10.1371/journal.pone.0338067"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "pactr": 1
+   },
+   "total": 1
+  },
+  "ETH": {
+   "area": {
+    "infect": 5,
+    "maternal": 1
+   },
+   "latest": [
+    {
+     "date": "2026-09-19",
+     "id": "PACTR202205775486864",
+     "title": "Thermotherapy compared with intralesional sodium stibogluconate for Leishmania aethiopica cutaneous Leishmaniasis in Ethiopia: A phase II randomized controlled trial",
+     "url": "https://doi.org/10.1186/s12916-026-05244-6"
+    },
+    {
+     "date": "2026-07-17",
+     "id": "PACTR202509595696440",
+     "title": "Therapeutic efficacy of artemether-lumefantrine plus single low dose primaquine for the treatment of uncomplicated Plasmodium falciparum malaria in a high transmission setting, Western Ethiopia",
+     "url": "https://doi.org/10.1371/journal.pone.0335833"
+    },
+    {
+     "date": "2026-06-08",
+     "id": "PACTR202110520435408",
+     "title": "Evaluation of the effectiveness of artemether-lumefantrine and artesunate-pyronaridine each combined with single low-dose primaquine in adults with Plasmodium falciparum infection in Ethiopia: a phase 2/3, observer-masked, randomised, parallel-group trial",
+     "url": "https://doi.org/10.1016/j.lanmic.2025.101344"
+    },
+    {
+     "date": "2026-03-24",
+     "id": "ISRCTN40760473",
+     "title": "Double-dose azithromycin mass drug administration, facial cleanliness, and fly control measures for trachoma control in Oromia, Ethiopia (Stronger SAFE): a cluster-randomised controlled trial",
+     "url": "https://doi.org/10.1016/s1473-3099(26)00024-1"
+    },
+    {
+     "date": "2026-01-30",
+     "id": "PACTR202407793260730",
+     "title": "Thereaputic efficacy of single dose Albendazole against Ascaris lumbricoides, prevalence of re-infection, and its associated factors among school children at Northwest Ethiopia: an open-label trial study",
+     "url": "https://doi.org/10.1186/s12879-026-12644-9"
+    },
+    {
+     "date": "2025-11-12",
+     "id": "PACTR202310525672884",
+     "title": "Analgesic effectiveness of wound infiltration with bupivacaine versus a mixture of bupivacaine and tramadol for postoperative pain management among parturients undergoing elective cesarean section under spinal anesthesia: A randomized controlled trial",
+     "url": "https://doi.org/10.1371/journal.pone.0336372"
+    },
+    {
+     "date": "2025-08-21",
+     "id": "PACTR202502642820967",
+     "title": "Efficacy and gametocyte carriage in Plasmodium falciparum cases treated with artemether-lumefantrine alone versus with single-dose primaquine in Ethiopia: A randomized controlled study",
+     "url": "https://doi.org/10.1016/j.actatropica.2025.107800"
+    },
+    {
+     "date": "2025-08-18",
+     "id": "PACTR202503808932606",
+     "title": "Efficacy of two brands of Mebendazole (500 mg) in the treatment of Ascaris lumbricoides and hookworm infection among school-aged children in South Gondar zone, Northwest Ethiopia: a randomized open label trial",
+     "url": "https://doi.org/10.1186/s12879-025-11462-9"
+    },
+    {
+     "date": "2025-03-28",
+     "id": "PACTR202208887378021",
+     "title": "Evaluation of the effectiveness of \"Shega\" natural and self-made solution as compared to permethrin lotion in eliminating head lice in infested Schoolchildren in Gondar area, Ethiopia: a randomized non-inferiority trial",
+     "url": "https://doi.org/10.3389/fped.2025.1507760"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "isrctn": 1,
+    "pactr": 8
+   },
+   "total": 9
+  },
+  "GAB": {
+   "area": {
+    "infect": 1
+   },
+   "latest": [
+    {
+     "date": "2026-10-03",
+     "id": "PACTR201707002361207",
+     "title": "Gut resilience and clinical homeostasis following administration of neomycin and albendazole in soil-transmitted helminth-infected adults living in Lambaréné, Gabon",
+     "url": "https://doi.org/10.1007/s15010-026-02906-8"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "pactr": 1
+   },
+   "total": 1
+  },
+  "GBR": {
+   "area": {
+    "cardio": 3,
+    "gastro": 4,
+    "immuno": 3,
+    "infect": 5,
+    "maternal": 2,
+    "mental": 1,
+    "metabolic": 3,
+    "neuro": 1,
+    "ophth": 1,
+    "renal": 3,
+    "resp": 1,
+    "solid_onc": 9
+   },
+   "latest": [
+    {
+     "date": "2026-12-16",
+     "id": "ISRCTN12358813",
+     "title": "Effect of aspirin on reducing cancer and improving outcomes in primary sclerosing cholangitis (Asp PSC): protocol for a phase 3, multicentre, double-blind, randomised, placebo-controlled trial",
+     "url": "https://doi.org/10.1136/bmjgast-2026-002538"
+    },
+    {
+     "date": "2026-12-14",
+     "id": "ISRCTN16877626",
+     "title": "TITAN-TBI: mechanistic effects of tocilizumab in adults with moderate-severe traumatic brain injury-protocol for a randomised, placebo-controlled experimental medicine trial",
+     "url": "https://doi.org/10.1136/bmjopen-2026-123957"
+    },
+    {
+     "date": "2026-11-05",
+     "id": "ISRCTN48075063",
+     "title": "Latent Class Analysis May Predict Patients With Irritable Bowel Syndrome Who Respond to Amitriptyline: Post Hoc Analyses From AmitripTyline at Low-Dose ANd Titrated for Irritable Bowel Syndrome as Second-Line Treatment",
+     "url": "https://doi.org/10.1016/j.cgh.2026.10.027"
+    },
+    {
+     "date": "2026-11-01",
+     "id": "ISRCTN17152353",
+     "title": "Home CHF feasibility trial protocol: impact of at-home subcutaneous furosemide in patients with chronic kidney disease and heart failure",
+     "url": "https://doi.org/10.1093/eschf/xvag267"
+    },
+    {
+     "date": "2026-10-27",
+     "id": "ISRCTN67173532",
+     "title": "Buccal and sublingual lyophilised naloxone for opioid overdose reversal: A Phase 1 open-label, random-sequence crossover pharmacokinetic study protocol in healthy volunteers (NalBuc)",
+     "url": "https://doi.org/10.1371/journal.pone.0347370"
+    },
+    {
+     "date": "2026-10-08",
+     "id": "ISRCTN31474800",
+     "title": "Adalimumab versus placebo as add-on to standard therapy for non-infectious uveitis in the United Kingdom: the ASTUTE randomised controlled trial with treatment run-in",
+     "url": "https://doi.org/10.1016/j.eclinm.2026.104240"
+    },
+    {
+     "date": "2026-10-01",
+     "id": "ISRCTN23947730",
+     "title": "A double-blind multi-centre randomised placebo-controlled trial of doxycycline in women with recurrent miscarriage and chronic endometritis defined by CD138 positive stromal cells",
+     "url": "https://doi.org/10.1093/humrep/deag133"
+    },
+    {
+     "date": "2026-09-22",
+     "id": "ISRCTN17673117",
+     "title": "Open-label, randomised controlled, multicentre study evaluating higher valency pneumococcal vaccines (PCV15/PCV20) compared with PCV13 given in homologous schedules at 3 months and 12 months ('1+1' schedule) and 2 months, 4 months and 12 months ('2+1' schedule) in infants: protocol",
+     "url": "https://doi.org/10.1136/bmjopen-2025-116062"
+    },
+    {
+     "date": "2026-09-11",
+     "id": "ISRCTN13727659",
+     "title": "Tranexamic acid to prevent anastomotic leak after rectal cancer surgery: protocol for a feasibility trial with embedded mechanistic analysis of the microbiome",
+     "url": "https://doi.org/10.1136/bmjopen-2025-114040"
+    },
+    {
+     "date": "2026-09-03",
+     "id": "ISRCTN16993990",
+     "title": "PrEgabalin for Treatment Resistant generalised Anxiety disorder (PETRA): study protocol for a double-blind randomised controlled trial set in the UK",
+     "url": "https://doi.org/10.1186/s13063-026-09949-0"
+    }
+   ],
+   "modality": {
+    "adc": 1,
+    "cell_allo": 1,
+    "cell_auto": 1,
+    "mab_mamm": 7,
+    "peptide": 1,
+    "vaccine": 4
+   },
+   "register": {
+    "anzctr": 1,
+    "isrctn": 40
+   },
+   "total": 41
+  },
+  "GHA": {
+   "area": {
+    "infect": 2
+   },
+   "latest": [
+    {
+     "date": "2026-09-29",
+     "id": "PACTR202011867644311",
+     "title": "High-dose rifampicin and clarithromycin for 4 weeks versus standard-dose rifampicin and clarithromycin for 8 weeks to treat Buruli ulcer: An open-label, individually randomized, controlled trial in Ghana",
+     "url": "https://doi.org/10.1371/journal.pntd.0014783"
+    },
+    {
+     "date": "2026-07-03",
+     "id": "PACTR202502791855505",
+     "title": "Efficacy of artemether-lumefantrine combination for the treatment of uncomplicated Plasmodium falciparum malaria after 16 years of its introduction into Ghana's antimalarial medicines policy",
+     "url": "https://doi.org/10.1186/s12936-026-06003-x"
+    },
+    {
+     "date": "2025-03-13",
+     "id": "ISRCTN14042737",
+     "title": "Robust COVID-19 Vaccine Responses Despite Filarial Co-Infection: Insights from a Lymphatic Filariasis Cohort in Ghana",
+     "url": "https://doi.org/10.3390/vaccines13030312"
+    }
+   ],
+   "modality": {
+    "vaccine": 1
+   },
+   "register": {
+    "isrctn": 1,
+    "pactr": 2
+   },
+   "total": 3
+  },
+  "HRV": {
+   "area": {
+    "metabolic": 1
+   },
+   "latest": [
+    {
+     "date": "2026-06-18",
+     "id": "ISRCTN11022820",
+     "title": "Acute vascular redox modulation by SGLT2 inhibition in non-diabetic patients",
+     "url": "https://doi.org/10.1186/s40842-026-00304-5"
+    },
+    {
+     "date": "2025-03-04",
+     "id": "ISRCTN17622685",
+     "title": "Evaluating amitriptyline's role in chronic TMD management: a placebo-controlled trial",
+     "url": "https://doi.org/10.1186/s12903-025-05670-7"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "isrctn": 2
+   },
+   "total": 2
+  },
+  "IDN": {
+   "area": {
+    "cardio": 1
+   },
+   "latest": [
+    {
+     "date": "2025-03-19",
+     "id": "ISRCTN71891829",
+     "title": "The efficacy of atorvastatin on inflammation and coagulation markers in high-risk thrombotic cancer patients undergoing chemotherapy: a randomized controlled trial",
+     "url": "https://doi.org/10.1186/s12959-025-00705-z"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "isrctn": 1
+   },
+   "total": 1
+  },
+  "IND": {
+   "area": {
+    "cardio": 11,
+    "gastro": 12,
+    "haem_onc": 3,
+    "immuno": 13,
+    "infect": 29,
+    "maternal": 11,
+    "mental": 4,
+    "metabolic": 26,
+    "neuro": 6,
+    "ophth": 3,
+    "rare": 2,
+    "renal": 5,
+    "resp": 5,
+    "solid_onc": 15
+   },
+   "latest": [
+    {
+     "date": "2026-12-29",
+     "id": "CTRI/2025/03/083424",
+     "title": "Multicentre phase 2b randomised trial assessing safety and feasibility of enteral beta-blocker (propranolol) therapy in moderate-to-severe traumatic brain injury",
+     "url": "https://doi.org/10.1136/bmjopen-2026-127074"
+    },
+    {
+     "date": "2026-12-28",
+     "id": "CTRI/2020/04/024456",
+     "title": "Efficacy, safety, and immunogenicity of trastuzumab biosimilar BP02 versus reference trastuzumab across induction and maintenance phases in HER2-positive metastatic breast cancer: a randomized phase III study",
+     "url": "https://doi.org/10.1080/14712598.2026.2780988"
+    },
+    {
+     "date": "2026-12-15",
+     "id": "CTRI/2025/10/095698",
+     "title": "Efficacy, safety, and immunogenicity of semaglutide tablets in Indian adults with type 2 diabetes mellitus: a randomized, double-blind, active-controlled, phase 3 non-inferiority study",
+     "url": "https://doi.org/10.3389/fendo.2026.2017233"
+    },
+    {
+     "date": "2026-12-11",
+     "id": "CTRI/2022/09/045302",
+     "title": "Efficacy and safety of probiotic supplementation on serum testosterone levels, inflammatory biomarkers and oxidative stress in women with polycystic ovarian syndrome: a randomized double-blind placebo-controlled trial",
+     "url": "https://doi.org/10.1007/s00394-026-04185-3"
+    },
+    {
+     "date": "2026-12-03",
+     "id": "CTRI/2024/06/068665",
+     "title": "Immunogenicity of Two-visit, Two-site Subcutaneous Anti-rabies Vaccine as Pre-Exposure Prophylaxis in Children: An Exploratory Study",
+     "url": "https://doi.org/10.1007/s13312-026-00455-9"
+    },
+    {
+     "date": "2026-12-01",
+     "id": "CTRI/2025/02/080133",
+     "title": "Effectiveness, safety and tolerability of ozenoxacin 2% lotion vs. clindamycin 1% lotion in mild-to-moderate truncal acne: an open-label randomized controlled clinical trial",
+     "url": "https://doi.org/10.1093/ced/llag372"
+    },
+    {
+     "date": "2026-11-26",
+     "id": "CTRI/2025/01/079301",
+     "title": "Effect of short-course oral dexamethasone on acute phase response following intravenous zoledronate infusion: a randomized controlled trial",
+     "url": "https://doi.org/10.1007/s00198-026-08330-w"
+    },
+    {
+     "date": "2026-11-19",
+     "id": "CTRI/2023/09/058018",
+     "title": "Apixaban reduces hepatic decompensation in patients with cirrhosis (ApiHep): A randomized controlled trial",
+     "url": "https://doi.org/10.1097/hc9.0000000000001088"
+    },
+    {
+     "date": "2026-11-14",
+     "id": "CTRI/2021/07/034531",
+     "title": "Efficacy, Safety, and Immunogenicity of Biosimilar versus Reference Adalimumab in Methotrexate-Refractory Rheumatoid Arthritis: A Phase III Comparative Study",
+     "url": "https://doi.org/10.2147/dddt.s630996"
+    },
+    {
+     "date": "2026-11-11",
+     "id": "CTRI/2022/09/045579",
+     "title": "Celecoxib in Reducing Cognitive Impairment with Neoadjuvant Chemotherapy or Definitive Chemoradiation for Head and Neck Carcinoma (CELCI-HN): A Phase II Randomized Trial",
+     "url": "https://doi.org/10.21203/rs.3.rs-10641489/v1"
+    }
+   ],
+   "modality": {
+    "cell_allo": 1,
+    "mab_mamm": 14,
+    "mrna": 1,
+    "peptide": 8,
+    "radio": 2,
+    "vaccine": 16
+   },
+   "register": {
+    "ctri": 203,
+    "tctr": 1
+   },
+   "total": 204
+  },
+  "IRN": {
+   "area": {
+    "cardio": 13,
+    "gastro": 6,
+    "haem_onc": 1,
+    "immuno": 7,
+    "infect": 10,
+    "maternal": 9,
+    "mental": 18,
+    "metabolic": 16,
+    "neuro": 9,
+    "ophth": 3,
+    "renal": 4,
+    "resp": 4,
+    "solid_onc": 10
+   },
+   "latest": [
+    {
+     "date": "2026-12-09",
+     "id": "IRCT20180520039739N6",
+     "title": "Targeted magnesium sulfate supplementation in severe trauma-associated acute respiratory distress syndrome: A randomized controlled trial",
+     "url": "https://doi.org/10.4103/jrms.jrms_622_26"
+    },
+    {
+     "date": "2026-12-08",
+     "id": "IRCT20241010063320N1",
+     "title": "Comparison of Clinical Outcomes and Quality of Life of Transcutaneous Tibial Nerve Stimulation and Anticholinergic Therapy in Patients With Multiple Sclerosis and Neurogenic Overactive Bladder: A Randomized Clinical Trial",
+     "url": "https://doi.org/10.1002/nau.70562"
+    },
+    {
+     "date": "2026-12-07",
+     "id": "IRCT20230212057393N3",
+     "title": "Sublingual Melatonin Supplementation for Diabetic Nephropathy in Adults With Type 2 Diabetes: A Double-Blind, Placebo-Controlled Pilot Randomized Trial",
+     "url": "https://doi.org/10.1007/s11255-026-05516-3"
+    },
+    {
+     "date": "2026-12-05",
+     "id": "IRCT20090613002027N24",
+     "title": "Black seed oil versus duloxetine for oxaliplatin-induced peripheral neuropathy: a randomized double-blind active-controlled trial",
+     "url": "https://doi.org/10.1007/s00520-026-11556-3"
+    },
+    {
+     "date": "2026-12-02",
+     "id": "IRCT20220406054440N1",
+     "title": "Mirtazapine versus citalopram for quality of life and general health in women with breast cancer and major depressive disorder: an exploratory double-blind randomised active- comparator trial",
+     "url": "https://doi.org/10.21203/rs.3.rs-11429288/v1"
+    },
+    {
+     "date": "2026-12-01",
+     "id": "IRCT20230131057294N1",
+     "title": "A Double-Blind Randomized Controlled Trial of Intramuscular Olanzapine Versus Haloperidol for Acute Agitation in Hospitalized Adult Women With Bipolar I Disorder",
+     "url": "https://doi.org/10.1111/bdi.70204"
+    },
+    {
+     "date": "2026-11-20",
+     "id": "IRCT20250121064471N2",
+     "title": "Comparison of Ketamine-Paracetamol and Fentanyl-Paracetamol Combinations versus Paracetamol Monotherapy for Postoperative Pain Control via Patient-Controlled Analgesia in Femoral Fracture Surgery: A Randomized Controlled Trial",
+     "url": "https://doi.org/10.21203/rs.3.rs-10891612/v1"
+    },
+    {
+     "date": "2026-11-20",
+     "id": "IRCT20230518058225N8",
+     "title": "Perioperative Dexmedetomidine and Ketamine Infusions for Multimodal Analgesia Following Bariatric Surgery: A Randomized Double-Blind Placebo-Controlled Trial",
+     "url": "https://doi.org/10.21203/rs.3.rs-10089376/v1"
+    },
+    {
+     "date": "2026-11-14",
+     "id": "IRCT20160307026950N70",
+     "title": "Comparing the Effects of Premedication With Low-Dose Midazolam, Low-Dose Etomidate, and Transcutaneous Acupoint Electrical Stimulation on Reducing Etomidate-Induced Myoclonic Movements and Pain: A Single-Blind Randomized Clinical Trial",
+     "url": "https://doi.org/10.1155/anrp/5199717"
+    },
+    {
+     "date": "2026-11-11",
+     "id": "IRCT20220117060982N1",
+     "title": "Efficacy and safety of terazosin versus tamsulosin monotherapy for ureteral stent–related lower urinary tract symptoms: a double-blind randomized controlled trial",
+     "url": "https://doi.org/10.21203/rs.3.rs-10769091/v1"
+    }
+   ],
+   "modality": {
+    "cell_allo": 8,
+    "mab_mamm": 2
+   },
+   "register": {
+    "irct": 174
+   },
+   "total": 174
+  },
+  "ISR": {
+   "area": {},
+   "latest": [
+    {
+     "date": "2025-04-01",
+     "id": "ISRCTN15726488",
+     "title": "Early body composition changes in trans women on low-dose estradiol: comparing oral vs sublingual administration using dual energy absorptiometry and bioelectrical impedance analysis",
+     "url": "https://doi.org/10.1093/jsxmed/qdaf005"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "isrctn": 1
+   },
+   "total": 1
+  },
+  "JPN": {
+   "area": {
+    "cardio": 16,
+    "gastro": 6,
+    "haem_onc": 20,
+    "immuno": 16,
+    "infect": 22,
+    "maternal": 7,
+    "mental": 11,
+    "metabolic": 15,
+    "neuro": 14,
+    "ophth": 9,
+    "rare": 4,
+    "renal": 7,
+    "resp": 11,
+    "solid_onc": 90
+   },
+   "latest": [
+    {
+     "date": "2026-12-21",
+     "id": "JRCT2021260008",
+     "title": "A multicentre, open-label, single-arm, investigator-initiated Phase II trial of TM5614 in combination with gemcitabine and nab-paclitaxel for metastatic or recurrent pancreatic cancer: a study protocol",
+     "url": "https://doi.org/10.21203/rs.3.rs-11108885/v1"
+    },
+    {
+     "date": "2026-12-03",
+     "id": "UMIN000049016",
+     "title": "Cefmetazole versus meropenem for treatment of bloodstream infections caused by extended-spectrum β-lactamase-producing Escherichia coli (CEFMEC): a multicentre, open-label, randomised, non-inferiority trial",
+     "url": "https://doi.org/10.1016/s1473-3099(26)00532-3"
+    },
+    {
+     "date": "2026-12-03",
+     "id": "JRCTS071250038",
+     "title": "Safety Lead-In Results of the ZELDA Trial (WJOG10517G/KSCC1903): Zolbetuximab, Nab-Paclitaxel, and Ramucirumab as Second-Line Therapy for CLDN18.2-Positive Gastric or Gastroesophageal Junction Cancer",
+     "url": "https://doi.org/10.21203/rs.3.rs-11758030/v1"
+    },
+    {
+     "date": "2026-12-02",
+     "id": "JRCTS051200142",
+     "title": "Erlotinib plus ramucirumab versus osimertinib in untreated patients with EGFR L858R-mutated advanced non-small-cell lung cancer (REVOL858R): a multicentre, open-label, randomised phase 3 trial",
+     "url": "https://doi.org/10.1016/s2213-2600(26)00321-8"
+    },
+    {
+     "date": "2026-12-02",
+     "id": "JRCTS041210030",
+     "title": "Phase II Study of Atezolizumab Plus Carboplatin and Nab-Paclitaxel in Patients With Advanced Non-Squamous Non-Small-Cell Lung Cancer and ECOG Performance Status 2",
+     "url": "https://doi.org/10.1016/j.cllc.2026.11.020"
+    },
+    {
+     "date": "2026-12-01",
+     "id": "JRCTS071260007",
+     "title": "Rationale and design of a phase II study of symptomatic brain metastases treated with osimertinib and platinum-based chemotherapy in advanced EGFR-mutant non-small cell lung cancer (spiral-symbol study)",
+     "url": "https://doi.org/10.1177/17588359261506281"
+    },
+    {
+     "date": "2026-12-01",
+     "id": "JRCTS031230610",
+     "title": "Evaluation of buccal midazolam as premedication for pediatric general anesthesia: a single-arm study",
+     "url": "https://doi.org/10.1007/s00540-026-03963-x"
+    },
+    {
+     "date": "2026-11-30",
+     "id": "JRCTS031210124",
+     "title": "Repeated intravenous ketamine treatment and paired associative stimulation-related changes in TMS-evoked activity of the dorsolateral prefrontal cortex in treatment-resistant depression: A TMS-EEG study",
+     "url": "https://doi.org/10.1016/j.psychres.2026.117663"
+    },
+    {
+     "date": "2026-11-24",
+     "id": "JRCTS031180399",
+     "title": "Single-agent GVHD prophylaxis with post-transplant cyclophosphamide in pediatric hematopoietic cell transplantation for hematological malignancies",
+     "url": "https://doi.org/10.1038/s41409-026-03085-8"
+    },
+    {
+     "date": "2026-11-23",
+     "id": "JRCT2031230082",
+     "title": "A phase 1 study of secutrelvir with single and multiple oral doses evaluating the safety, tolerability, pharmacokinetics, and drug-drug interaction with midazolam",
+     "url": "https://doi.org/10.1128/aac.00952-26"
+    }
+   ],
+   "modality": {
+    "adc": 5,
+    "cell_allo": 5,
+    "cell_auto": 1,
+    "mab_mamm": 78,
+    "mrna": 3,
+    "oligo": 1,
+    "peptide": 10,
+    "plasma": 2,
+    "radio": 1,
+    "vaccine": 14
+   },
+   "register": {
+    "anzctr": 1,
+    "jrct": 216,
+    "umin": 91
+   },
+   "total": 308
+  },
+  "KEN": {
+   "area": {
+    "infect": 1
+   },
+   "latest": [
+    {
+     "date": "2026-09-28",
+     "id": "PACTR202501835187008",
+     "title": "A phase IV parallel-group, open-label, randomized non-inferiority trial evaluating immunogenicity of extended dosing intervals for Euvichol-S oral cholera vaccine in Nairobi, Kenya: study protocol for a randomized non-inferiority trial",
+     "url": "https://doi.org/10.12688/wellcomeopenres.27519.1"
+    }
+   ],
+   "modality": {
+    "vaccine": 1
+   },
+   "register": {
+    "pactr": 1
+   },
+   "total": 1
+  },
+  "KOR": {
+   "area": {
+    "cardio": 4,
+    "gastro": 1,
+    "haem_onc": 2,
+    "immuno": 2,
+    "infect": 4,
+    "mental": 2,
+    "metabolic": 5,
+    "neuro": 3,
+    "ophth": 2,
+    "solid_onc": 4
+   },
+   "latest": [
+    {
+     "date": "2026-11-30",
+     "id": "KCT0003949",
+     "title": "Infusion-aligned oral cryotherapy during split-dose melphalan conditioning for myeloma autologous transplantation: the CAREMM-1801 randomized trial",
+     "url": "https://doi.org/10.1007/s00520-026-11546-5"
+    },
+    {
+     "date": "2026-11-18",
+     "id": "KCT0007619",
+     "title": "Glycemia, dietary intake, and food craving during SGLT2 inhibitor treatment in type 2 diabetes: a single-arm interventional study",
+     "url": "https://doi.org/10.3389/fendo.2026.2001283"
+    },
+    {
+     "date": "2026-11-17",
+     "id": "KCT0012351",
+     "title": "Effect of Adjunctive Topical Cyclosporine A on Ocular Surface Recovery after Pars Plana Vitrectomy: A Prospective Randomized Trial",
+     "url": "https://doi.org/10.1007/s40123-026-01533-8"
+    },
+    {
+     "date": "2026-10-25",
+     "id": "KCT0011685",
+     "title": "Intravenous Lidocaine Attenuates the Pressor Response to Tracheal Intubation During Remimazolam Induction with Remifentanil Target-Controlled Infusion: A Randomized Placebo-Controlled Trial",
+     "url": "https://doi.org/10.3390/medicina62112062"
+    },
+    {
+     "date": "2026-10-12",
+     "id": "KCT0008314",
+     "title": "Comparison of recovery profiles after anesthesia with remimazolam and flumazenil versus propofol for short-duration gynecological surgery: A prospective, randomized, single-blind trial",
+     "url": "https://doi.org/10.1177/03000605261495755"
+    },
+    {
+     "date": "2026-10-08",
+     "id": "KCT0011457",
+     "title": "Effect of nefopam on postoperative catheter-related bladder discomfort after transurethral resection of the bladder under general anesthesia: A randomized controlled trial",
+     "url": "https://doi.org/10.1177/03000605261495728"
+    },
+    {
+     "date": "2026-10-01",
+     "id": "KCT0007669",
+     "title": "Fosfomycin as Oral Transition Therapy Versus Continued Intravenous β-Lactams for Complicated Urinary Tract Infections Caused by Extended-Spectrum β-Lactamase-Producing Enterobacterales: A Multicenter, Open-Label, Randomized Controlled Trial",
+     "url": "https://doi.org/10.1093/cid/ciag345"
+    },
+    {
+     "date": "2026-09-01",
+     "id": "KCT0012265",
+     "title": "Fourteen-Day Amoxicillin- or Tetracycline-Containing Bismuth Quadruple Therapy versus 14-Day Metronidazole-Based Triple Therapy as the Treatment for Clarithromycin-Resistant Helicobacter pylori Infection: A Multicenter Randomized Controlled Trial",
+     "url": "https://doi.org/10.5009/gnl250435"
+    },
+    {
+     "date": "2026-08-28",
+     "id": "KCT0007239",
+     "title": "Comparison of the Risk of Acute Anterior Uveitis Flare Between Adalimumab and Subcutaneous Infliximab in Patients with Radiographic Axial Spondyloarthritis and Prior Acute Anterior Uveitis: A Randomized Controlled Trial",
+     "url": "https://doi.org/10.1007/s40259-026-00805-w"
+    },
+    {
+     "date": "2026-07-30",
+     "id": "KCT0008458",
+     "title": "Optimal strategy for treatment of atherosclerotic cardiovascular disease-comparison of clopidogrel-based antiplatelet agent treatment versus aspirin plus low dose rivaroxaban therapy (OACART study): a study protocol for a multicenter, open-label, randomized, non-inferiority trial",
+     "url": "https://doi.org/10.1186/s13063-026-09899-7"
+    }
+   ],
+   "modality": {
+    "mab_mamm": 3,
+    "peptide": 1
+   },
+   "register": {
+    "cris": 47,
+    "umin": 1
+   },
+   "total": 48
+  },
+  "LBN": {
+   "area": {
+    "infect": 1
+   },
+   "latest": [
+    {
+     "date": "2026-07-22",
+     "id": "LBCTR2025075754",
+     "title": "Efficacy of Levocetirizine in Reducing Double-J Stent-Related Symptoms: A Double-Blind Pilot Randomized Controlled Trial",
+     "url": "https://doi.org/10.1155/aiu/9326991"
+    },
+    {
+     "date": "2026-05-01",
+     "id": "CHICTR2000033627",
+     "title": "Ivermectin therapy is associated with changes in SARS-CoV-2 RNA load in asymptomatic patients: a randomized controlled trial",
+     "url": "https://doi.org/10.1186/s13063-026-09736-x"
+    },
+    {
+     "date": "2025-04-14",
+     "id": "LBCTR2024095653",
+     "title": "A Randomized, Prospective and Crossover Study, Comparing the Eradication Rate After 10 Days of Concomitant Therapy to Bismuth Quadruple Therapy Among a Sample of the Lebanese Population",
+     "url": "https://doi.org/10.1016/j.curtheres.2025.100791"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "chictr": 1,
+    "lbctr": 2
+   },
+   "total": 3
+  },
+  "LKA": {
+   "area": {},
+   "latest": [
+    {
+     "date": "2026-08-03",
+     "id": "SLCTR/2024/037",
+     "title": "Multicentre open-label randomised controlled trial to evaluate the efficacy and safety of moderate-dose and high-dose intravenous methylprednisolone combined with plasmapheresis versus plasmapheresis alone in leptospirosis pulmonary haemorrhage syndrome: a protocol",
+     "url": "https://doi.org/10.1136/bmjopen-2026-119234"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "slctr": 1
+   },
+   "total": 1
+  },
+  "MWI": {
+   "area": {
+    "infect": 3,
+    "maternal": 1
+   },
+   "latest": [
+    {
+     "date": "2026-08-26",
+     "id": "PACTR202403820001276",
+     "title": "Whole cell inactivated poly-bacterial preparation MV130 effect on nasal mucosal immunity and experimental human pneumococcal carriage: double-blind randomised controlled trial with controlled human infection model",
+     "url": "https://doi.org/10.1016/j.ebiom.2026.106443"
+    },
+    {
+     "date": "2026-05-11",
+     "id": "PACTR202008503507113",
+     "title": "Effect of 13-valent pneumococcal conjugate vaccine on experimental carriage at 1-year post-vaccination on rechallenge with Streptococcus pneumoniae serotype 6B in Blantyre, Malawi: a controlled human infection study and longitudinal follow-up of a randomised controlled trial",
+     "url": "https://doi.org/10.1016/j.lanmic.2025.101323"
+    },
+    {
+     "date": "2026-02-26",
+     "id": "ISRCTN45340436",
+     "title": "Pooled analysis of PCV13 efficacy from controlled human infection trials in Malawi and the UK",
+     "url": "https://doi.org/10.1038/s41541-026-01381-4"
+    },
+    {
+     "date": "2025-05-12",
+     "id": "ACTRN12618001268235",
+     "title": "Effects of Ferric Carboxymaltose on Pica among Pregnant Women in Malawi: A Substudy to a Randomized Controlled Trial",
+     "url": "https://doi.org/10.1016/j.tjnut.2025.05.010"
+    }
+   ],
+   "modality": {
+    "vaccine": 1
+   },
+   "register": {
+    "anzctr": 1,
+    "isrctn": 1,
+    "pactr": 2
+   },
+   "total": 4
+  },
+  "MYS": {
+   "area": {
+    "infect": 1
+   },
+   "latest": [
+    {
+     "date": "2026-07-06",
+     "id": "TCTR20260331002",
+     "title": "How painful is Implanon NXT ® insertion?: A multicenter randomized trial on the use of Acetaminophen, Mefenamic Acid and Diclofenac Sodium for pain management post Implanon NXT ® insertion",
+     "url": "https://doi.org/10.1186/s12905-026-04661-2"
+    },
+    {
+     "date": "2025-04-12",
+     "id": "ISRCTN12774704",
+     "title": "Community-based intervention to improve measles vaccination completion in marginalised community settlements in Kota Kinabalu, Sabah: a cluster randomised control trial",
+     "url": "https://doi.org/10.1186/s12879-025-10902-w"
+    }
+   ],
+   "modality": {
+    "vaccine": 1
+   },
+   "register": {
+    "isrctn": 1,
+    "tctr": 1
+   },
+   "total": 2
+  },
+  "NER": {
+   "area": {
+    "infect": 1
+   },
+   "latest": [
+    {
+     "date": "2025-11-05",
+     "id": "PACTR202105706263530",
+     "title": "Efficacy and tolerability of artemether–lumefantrine and pyronaridine-artesunate for uncomplicated Plasmodium falciparum malaria in Niger",
+     "url": "https://doi.org/10.21203/rs.3.rs-7835970/v1"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "pactr": 1
+   },
+   "total": 1
+  },
+  "NGA": {
+   "area": {
+    "infect": 6,
+    "maternal": 3,
+    "ophth": 1
+   },
+   "latest": [
+    {
+     "date": "2026-07-10",
+     "id": "PACTR202406478822577",
+     "title": "Optimizing intermittent preventive treatment for malaria in pregnancy: protocol for phase IV randomized controlled trial of sulphadoxine-pyrimethamine, dihydroartemisinin-piperaquine, and combination therapy in Northern Nigeria",
+     "url": "https://doi.org/10.1186/s12884-026-09535-x"
+    },
+    {
+     "date": "2026-06-06",
+     "id": "ISRCTN39213655",
+     "title": "Uncovering and investigating reasons for inaccuracies in vaccine card records in Kiyawa LGA Jigawa, Nigeria: a mixed method study",
+     "url": "https://doi.org/10.1186/s12913-026-14826-2"
+    },
+    {
+     "date": "2026-05-06",
+     "id": "PACTR202509780471457",
+     "title": "Comparison of preoperative 5% povidone-iodine plus moxifloxacin versus 5% povidone-iodine alone on ocular surface bacterial flora: protocol for a randomized controlled trial",
+     "url": "https://doi.org/10.1186/s12886-026-04881-y"
+    },
+    {
+     "date": "2026-02-06",
+     "id": "ISRCTN16415327",
+     "title": "Azithromycin use in labour to prevent sepsis among pregnant women undergoing vaginal delivery in Nigeria (AZIN-V): a study protocol for a hybrid type 2 effectiveness-implementation trial",
+     "url": "https://doi.org/10.1136/bmjopen-2025-110719"
+    },
+    {
+     "date": "2025-12-16",
+     "id": "PACTR202206754734018",
+     "title": "A triple-blinded randomized control trial to evaluate the safety and immunogenicity of fractional doses of COVID-19 vaccines (ChAd0x1, AD26.COV2. S, and BNT162B2) among Nigeria adults: the SIFCoVAN trial",
+     "url": "https://doi.org/10.1186/s13063-025-09317-4"
+    },
+    {
+     "date": "2025-10-27",
+     "id": "PACTR202009483150226",
+     "title": "Comparison of Single versus Multiple Doses of Amoxicillin/Clavulanic Acid for Antimicrobial Prophylaxis in Caesarean Section: A Randomised Controlled Trial at Federal Teaching Hospital, Gombe, Nigeria",
+     "url": "https://doi.org/10.4103/npmj.npmj_14_25"
+    },
+    {
+     "date": "2025-09-29",
+     "id": "PACTR202305878745601",
+     "title": "Arterolane and piperaquine Vs. artemether and lumefantrine in uncomplicated malaria: A randomized study in Nigeria",
+     "url": "https://doi.org/10.1016/j.ijid.2025.108084"
+    },
+    {
+     "date": "2025-04-22",
+     "id": "ISRCTN37847119",
+     "title": "Building HPV vaccine confidence through codesigned interventions with and for healthcare workers in Nigeria: protocol for a pilot cluster randomised controlled trial",
+     "url": "https://doi.org/10.1136/bmjopen-2024-098308"
+    }
+   ],
+   "modality": {
+    "vaccine": 3
+   },
+   "register": {
+    "isrctn": 3,
+    "pactr": 5
+   },
+   "total": 8
+  },
+  "NLD": {
+   "area": {
+    "gastro": 1,
+    "haem_onc": 1,
+    "mental": 1
+   },
+   "latest": [
+    {
+     "date": "2026-10-23",
+     "id": "ACTRN12624001214527",
+     "title": "A novel CD123xVδ2 bispecific T cell engager induces potent and tumor selective Vγ9Vδ2-T cell activity against CD123 expressing acute myeloid leukemia and myelodysplastic syndrome",
+     "url": "https://doi.org/10.1016/j.clim.2026.110786"
+    },
+    {
+     "date": "2025-07-24",
+     "id": "ISRCTN11236443",
+     "title": "Sodium Oxybate as a Potential New Treatment for Catatonia in Patients With Depression, Bipolar Disorder, or a Psychotic Disorder: Protocol for a Randomized Controlled Trial",
+     "url": "https://doi.org/10.2196/68356"
+    },
+    {
+     "date": "2025-02-26",
+     "id": "ISRCTN11225608",
+     "title": "Clonazepam repurposing in ARID1B patients through conventional RCT and N-of-1 trials: an experimental strategy for orphan disease development",
+     "url": "https://doi.org/10.1136/jmg-2024-109951"
+    },
+    {
+     "date": "2025-02-07",
+     "id": "ISRCTN40976937",
+     "title": "Pravastatin reduces all-cause mortality in elderly individuals at risk of liver fibrosis: Post hoc analysis of the PROSPER trial",
+     "url": "https://doi.org/10.1016/j.jhepr.2025.101337"
+    }
+   ],
+   "modality": {
+    "mab_mamm": 1
+   },
+   "register": {
+    "anzctr": 1,
+    "isrctn": 3
+   },
+   "total": 4
+  },
+  "NZL": {
+   "area": {
+    "infect": 1,
+    "maternal": 2,
+    "mental": 2,
+    "resp": 1
+   },
+   "latest": [
+    {
+     "date": "2026-03-06",
+     "id": "ACTRN12622000881730",
+     "title": "Low-dose naltrexone as an adjunctive treatment for major depressive disorder: findings from a randomized, double-blind, placebo-controlled hybrid parallel-arm study",
+     "url": "https://doi.org/10.3389/fphar.2026.1767654"
+    },
+    {
+     "date": "2026-01-08",
+     "id": "ACTRN12622001304729",
+     "title": "Budesonide-formoterol versus terbutaline reliever in adults with asthma using maintenance inhaled corticosteroids in New Zealand (INFORM ASTHMA): an open-label, parallel-group, randomised, controlled, phase 4 trial",
+     "url": "https://doi.org/10.1016/s2213-2600(25)00327-3"
+    },
+    {
+     "date": "2025-12-17",
+     "id": "ACTRN12624000103561",
+     "title": "Mifepristone versus placebo to increase the rate of spontaneous labour in people with a prior caesarean: a double-blind randomised controlled trial (Mi-labourTrial)",
+     "url": "https://doi.org/10.1186/s13063-025-09275-x"
+    },
+    {
+     "date": "2025-12-04",
+     "id": "ACTRN12623000486628",
+     "title": "What is it like to microdose LSD for depression? a thematic analysis of participant interviews from an open-label trial",
+     "url": "https://doi.org/10.1177/20451253251396253"
+    },
+    {
+     "date": "2025-05-28",
+     "id": "ISRCTN48656428",
+     "title": "Twenty-year outcomes after repeat doses of antenatal corticosteroids prior to 32 weeks' gestation: Follow-up of a randomised clinical trial",
+     "url": "https://doi.org/10.1371/journal.pmed.1004618"
+    },
+    {
+     "date": "2025-02-05",
+     "id": "ACTRN12619000456156",
+     "title": "Azithromycin to prevent acute lower respiratory infections among Australian and New Zealand First Nations and Timorese children (PETAL trial): study protocol for a multicentre, international, double-blind, randomised controlled trial",
+     "url": "https://doi.org/10.1136/bmjopen-2024-097455"
+    },
+    {
+     "date": "2025-01-22",
+     "id": "ACTRN12621000405819",
+     "title": "Impact of early versus late artificial rupture of membranes during oxytocin induction of labour on the incidence of chorioamnionitis: a randomised controlled trial (ARM trial)",
+     "url": "https://doi.org/10.1186/s13063-025-08722-z"
+    }
+   ],
+   "modality": {
+    "peptide": 1
+   },
+   "register": {
+    "anzctr": 6,
+    "isrctn": 1
+   },
+   "total": 7
+  },
+  "OMN": {
+   "area": {},
+   "latest": [
+    {
+     "date": "2026-04-27",
+     "id": "ACTRN12619000073101",
+     "title": "Efficacy of oral azithromycin versus oral doxycycline in treating moderate acne vulgaris and their effects on patients' quality of life",
+     "url": "https://doi.org/10.1038/s41598-026-50567-2"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "anzctr": 1
+   },
+   "total": 1
+  },
+  "PAK": {
+   "area": {
+    "cardio": 1,
+    "infect": 2,
+    "renal": 1
+   },
+   "latest": [
+    {
+     "date": "2026-11-01",
+     "id": "ISRCTN17334530",
+     "title": "How do two all-oral regimens compare for rifampicin resistant/multidrug-resistant tuberculosis? A stepped wedge non inferiority cluster randomized trial in Pakistan",
+     "url": "https://doi.org/10.21203/rs.3.rs-11140629/v1"
+    },
+    {
+     "date": "2026-10-01",
+     "id": "IRCT20230331057788N1",
+     "title": "Dapagliflozin's impact on health- related quality of life and mortality in patients of chronic heart failure with reduced ejection fraction: A randomized controlled trial",
+     "url": "https://doi.org/10.47391/jpma.32752"
+    },
+    {
+     "date": "2026-07-03",
+     "id": "IRCT20241220064105N2",
+     "title": "Synergistic pain relief in cervical radiculopathy: A randomized trial of topical methylcobalamin gel with phonophoresis and Mulligan mobilization",
+     "url": "https://doi.org/10.1007/s13760-026-03128-3"
+    },
+    {
+     "date": "2026-03-21",
+     "id": "IRCT20240215061017N2",
+     "title": "Haemostatic effectiveness of intranasal desmopressin for tunnelled dialysis catheter placement: a pilot randomised controlled trial",
+     "url": "https://doi.org/10.1007/s11255-026-05106-3"
+    },
+    {
+     "date": "2026-02-01",
+     "id": "IRCT20210823052264N4",
+     "title": "Comparison of efficacy of intravenous versus intramuscular injection meglumine antimoniate in patients of cutaneous leishmaniasis",
+     "url": "https://doi.org/10.12669/pjms.42.2.12520"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "irct": 4,
+    "isrctn": 1
+   },
+   "total": 5
+  },
+  "SRB": {
+   "area": {},
+   "latest": [
+    {
+     "date": "2026-04-15",
+     "id": "ISRCTN83633282",
+     "title": "Sequence-Dependent Analgesic Efficacy of Ketamine and Magnesium Sulfate After Radical Nephrectomy",
+     "url": "https://doi.org/10.3390/medicina62040754"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "isrctn": 1
+   },
+   "total": 1
+  },
+  "SVN": {
+   "area": {
+    "metabolic": 1
+   },
+   "latest": [
+    {
+     "date": "2025-07-07",
+     "id": "DRKS00034478",
+     "title": "Genetic variability in sodium-glucose cotransporter 2 and glucagon-like peptide 1 receptor effect on glycemic and pressure control in type 2 diabetes patients treated with SGLT2 inhibitors and GLP-1RA in the everyday clinical practice",
+     "url": "https://doi.org/10.3389/fendo.2025.1547920"
+    }
+   ],
+   "modality": {
+    "peptide": 1
+   },
+   "register": {
+    "drks": 1
+   },
+   "total": 1
+  },
+  "SWE": {
+   "area": {
+    "cardio": 1
+   },
+   "latest": [
+    {
+     "date": "2026-10-24",
+     "id": "ISRCTN12656966",
+     "title": "Pharmacokinetics of a Calcium Sulfate-Based Extended-Release Buccal Buprenorphine Tablet",
+     "url": "https://doi.org/10.3390/pharmaceutics18111362"
+    },
+    {
+     "date": "2026-01-01",
+     "id": "ISRCTN15862521",
+     "title": "Levosimendan in Cardiac Arrest (LeiCA): Protocol for a Randomized, Double-Blind, Phase II Clinical Trial",
+     "url": "https://doi.org/10.1111/aas.70159"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "isrctn": 2
+   },
+   "total": 2
+  },
+  "THA": {
+   "area": {
+    "cardio": 1,
+    "gastro": 3,
+    "haem_onc": 1,
+    "infect": 15,
+    "maternal": 4,
+    "mental": 1,
+    "metabolic": 3,
+    "neuro": 2,
+    "ophth": 1,
+    "rare": 1,
+    "renal": 3,
+    "resp": 1,
+    "solid_onc": 2
+   },
+   "latest": [
+    {
+     "date": "2026-12-24",
+     "id": "TCTR20240315002",
+     "title": "Comparison between the Different Dose of Preoperative Calcitriol After Parathyroidectomy in End-Stage Kidney Disease: A Randomized, Controlled Clinical Trial",
+     "url": "https://doi.org/10.21203/rs.3.rs-11934409/v1"
+    },
+    {
+     "date": "2026-12-17",
+     "id": "TCTR20220112004",
+     "title": "Immunogenicity and Long-Term Clinical Outcomes of Heterologous COVID-19 mRNA Booster in ChAdOx1-S-Primed Solid Cancer Patients",
+     "url": "https://doi.org/10.3390/vaccines14121092"
+    },
+    {
+     "date": "2026-12-01",
+     "id": "TCTR20240610005",
+     "title": "Nebulized Fentanyl for Acute Musculoskeletal Pain in Older Emergency Department Patients: A Randomized, Triple-Blind, Three-Dose Comparison Trial",
+     "url": "https://doi.org/10.1111/acem.70453"
+    },
+    {
+     "date": "2026-11-23",
+     "id": "TCTR20230705001",
+     "title": "A randomized controlled study of daily aspirin to reduce liver stiffness and noninvasive fibrosis markers in metabolic dysfunction-associated steatotic liver disease (MASLD)",
+     "url": "https://doi.org/10.1371/journal.pone.0362556"
+    },
+    {
+     "date": "2026-11-23",
+     "id": "TCTR20221107006",
+     "title": "Efficacy of novel compression gloves and stockings for prevention oxaliplatin induced peripheral neuropathy, the randomized controlled trial",
+     "url": "https://doi.org/10.1186/s43046-026-00425-z"
+    },
+    {
+     "date": "2026-11-18",
+     "id": "TCTR20240330005",
+     "title": "Megestrol Acetate for Prevention of Weight Loss During Modern Radiotherapy in Patients With Head and Neck Cancer: A Multicenter Randomized Controlled Trial",
+     "url": "https://doi.org/10.1002/hed.70558"
+    },
+    {
+     "date": "2026-11-10",
+     "id": "TCTR20210209004",
+     "title": "Intravenous Paracetamol for Perioperative Shivering Prophylaxis in Patients Undergoing Spinal Anesthesia: A Prospective, Randomized, Double-Blind Controlled Trial",
+     "url": "https://doi.org/10.1155/anrp/6133770"
+    },
+    {
+     "date": "2026-11-06",
+     "id": "ISRCTN73258526",
+     "title": "Adjunctive Resveratrol or Omeprazole in Patients with Non-Transfusion-Dependent Thalassemia with Iron Overload: A Randomized, Double-Blind, Placebo-Controlled Trial",
+     "url": "https://doi.org/10.3390/ijms27219939"
+    },
+    {
+     "date": "2026-11-02",
+     "id": "TCTR20250901001",
+     "title": "High-flow versus standard nasal cannula oxygenation during prone-position ERCP under nurse-administered propofol sedation: a randomized controlled trial",
+     "url": "https://doi.org/10.1007/s00464-026-13536-4"
+    },
+    {
+     "date": "2026-10-26",
+     "id": "TCTR20240606004",
+     "title": "The combination of simethicone and N-acetylcysteine in lidocaine ice popsicle compared with lidocaine ice popsicle alone in patients undergoing unsedated esophagogastroduodenoscopy: A prospective double-blind randomized controlled trial",
+     "url": "https://doi.org/10.1371/journal.pone.0361495"
+    }
+   ],
+   "modality": {
+    "mab_mamm": 2,
+    "mrna": 5,
+    "plasma": 1,
+    "vaccine": 7
+   },
+   "register": {
+    "anzctr": 1,
+    "isrctn": 2,
+    "tctr": 60
+   },
+   "total": 63
+  },
+  "TUR": {
+   "area": {},
+   "latest": [
+    {
+     "date": "2025-12-27",
+     "id": "ISRCTN11906298",
+     "title": "The effect of intraoperative dexmedetomidine versus ketamine on postoperative pain in patients receiving a femoral nerve block for total knee arthroplasty: a randomized trial",
+     "url": "https://doi.org/10.1186/s12871-025-03572-3"
+    },
+    {
+     "date": "2025-05-14",
+     "id": "TCTR20231003006",
+     "title": "Diclofenac sodium vs. dexketoprofen trometamol: selecting NSAIDs for managing postoperative inflammatory complications after third molar surgery-a randomized clinical trial",
+     "url": "https://doi.org/10.1186/s13005-025-00501-0"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "isrctn": 1,
+    "tctr": 1
+   },
+   "total": 2
+  },
+  "TWN": {
+   "area": {
+    "mental": 1
+   },
+   "latest": [
+    {
+     "date": "2025-01-26",
+     "id": "UMIN000033916",
+     "title": "Low-dose ketamine improved brain network integrity among patients with treatment-resistant depression and suicidal ideation",
+     "url": "https://doi.org/10.1016/j.psychres.2025.116377"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "umin": 1
+   },
+   "total": 1
+  },
+  "UGA": {
+   "area": {
+    "infect": 3,
+    "rare": 2,
+    "renal": 1
+   },
+   "latest": [
+    {
+     "date": "2026-12-13",
+     "id": "PACTR202401802272880",
+     "title": "Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial",
+     "url": "https://doi.org/10.1016/s0140-6736(26)02410-4"
+    },
+    {
+     "date": "2026-12-13",
+     "id": "ISRCTN15724013",
+     "title": "Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial",
+     "url": "https://doi.org/10.1016/s0140-6736(26)02410-4"
+    },
+    {
+     "date": "2026-01-09",
+     "id": "ISRCTN84974248",
+     "title": "A phase I/II randomized controlled clinical trial to assess the feasibility, safety, and preliminary effectiveness of paracetamol in resolving acute kidney injury in children with severe malaria",
+     "url": "https://doi.org/10.1186/s13063-026-09432-w"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "isrctn": 2,
+    "pactr": 1
+   },
+   "total": 3
+  },
+  "USA": {
+   "area": {
+    "ophth": 1,
+    "renal": 1
+   },
+   "latest": [
+    {
+     "date": "2026-11-24",
+     "id": "ISRCTN27514808",
+     "title": "[Effectiveness of faricimab in previously treated neovascular age-related macular degeneration : First interim analysis from the noninterventional PASSENGER study 12 weeks after switching to faricimab]",
+     "url": "https://doi.org/10.1007/s00347-026-02568-9"
+    },
+    {
+     "date": "2025-07-30",
+     "id": "ACTRN12622000405718",
+     "title": "Effect of Severe Renal Impairment on Dordaviprone (ONC201) Pharmacokinetics",
+     "url": "https://doi.org/10.1007/s40268-025-00520-x"
+    }
+   ],
+   "modality": {
+    "mab_mamm": 1
+   },
+   "register": {
+    "anzctr": 1,
+    "isrctn": 1
+   },
+   "total": 2
+  },
+  "VNM": {
+   "area": {},
+   "latest": [
+    {
+     "date": "2026-04-29",
+     "id": "TCTR20260408001",
+     "title": "Scheduled Bronchoscopy with Nebulized Heparin and N-Acetylcysteine in Burn Patients with Inhalation Injury: A Randomized Trial",
+     "url": "https://doi.org/10.3390/ebj7020022"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "tctr": 1
+   },
+   "total": 1
+  },
+  "ZAF": {
+   "area": {
+    "infect": 1
+   },
+   "latest": [
+    {
+     "date": "2026-08-01",
+     "id": "PACTR202001785886049",
+     "title": "Brief Report: Association Between Pharmacologic Tenofovir Adherence Measures and Subsequent 24-Week Viral Load Outcomes for People With HIV in South Africa",
+     "url": "https://doi.org/10.1097/qai.0000000000003866"
+    }
+   ],
+   "modality": {},
+   "register": {
+    "pactr": 1
+   },
+   "total": 1
+  }
+ },
+ "data_as_of": "2026-12-31",
+ "from": "2025-01-01",
+ "registers": {
+  "anzctr": "Australian New Zealand Clinical Trials Registry",
+  "chictr": "Chinese Clinical Trial Registry",
+  "cris": "Clinical Research Information Service (South Korea)",
+  "ctri": "Clinical Trials Registry - India",
+  "drks": "German Clinical Trials Register",
+  "irct": "Iranian Registry of Clinical Trials",
+  "isrctn": "ISRCTN registry",
+  "itmctr": "International Traditional Medicine Clinical Trial Registry",
+  "jrct": "Japan Registry of Clinical Trials",
+  "lbctr": "Lebanon Clinical Trials Registry",
+  "pactr": "Pan African Clinical Trials Registry",
+  "rebec": "Brazilian Clinical Trials Registry",
+  "slctr": "Sri Lanka Clinical Trials Registry",
+  "tctr": "Thai Clinical Trials Registry",
+  "umin": "UMIN Clinical Trials Registry"
+ },
+ "retrieved_at": "2027-01-02T01:54:48Z",
+ "source_id": "epmc_trials"
+}
