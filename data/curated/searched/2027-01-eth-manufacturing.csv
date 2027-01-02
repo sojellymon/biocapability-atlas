@@ -1,0 +1,4 @@
+iso3,dimension,item,axis,searched_on,sources_checked
+ETH,modality,vaccine,clinical_ds,2027-01-02,"Web searches: a vaccine filling plant was due by 2026, no batch reported"
+ETH,modality,vaccine,commercial_ds,2027-01-02,"Web searches: a vaccine filling plant was due by 2026, no batch reported"
+ETH,modality,vaccine,clinical_dp,2027-01-02,"Web searches: a vaccine filling plant was due by 2026, no batch reported"
