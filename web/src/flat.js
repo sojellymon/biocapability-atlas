@@ -1,9 +1,9 @@
 // Small flat maps of the whole world, for pages where the globe would hide half of it. Equal Earth projection, so areas compare fairly.
 // The colours and words come from the caller, which also says the same in text beside the map.
-import { PAPER, SPOT } from './layers.js';
+import { colour, PAPER, SPOT } from './layers.js';
 
 const MIDDLE = 11; // the meridian at the centre, so the map's edge falls in the Bering Strait and splits no large country
-const rad = Math.PI / 180, W = 1000, SCALE = W / 5.42, H = 455, TOP = 1.3; // cut off below South America: Antarctica carries no data
+const rad = Math.PI / 180, W = 1000, SCALE = W / 4.99, H = 494, TOP = 1.3; // cut off below South America: Antarctica carries no data
 const TINY = 6; // square pixels
 const EMPTY = '#e2d3c0', EDGE = '#fbf6ef';
 function project([lon, lat]) {
@@ -90,4 +90,14 @@ export function flatMap(canvas, shapes, { fill, over = () => null, say, mark, on
   if (say) canvas.onpointermove = canvas.onpointerdown = (e) => { const k = at(e); if (k) canvas.dataset.t = `${k.name}: ${say(k.iso3)}`; else delete canvas.dataset.t; canvas.style.cursor = k && onPick ? 'pointer' : ''; };
   if (onPick) canvas.onclick = (e) => { const k = at(e); if (k) onPick(k.iso3); };
   new ResizeObserver(draw).observe(canvas);
+}
+
+// The key under a flat map: a colour and a word for each step.
+export const flatKey = (steps) => `<ul class="flatkey">${steps.map(([fill, label, cls = '']) => `<li><i class="${cls}" style="background-color:${fill ?? EMPTY}"></i>${label}</li>`).join('')}</ul>`;
+
+// A company's or medicine's countries, from the same layer as the globe.
+export const placesMap = (layer) => `<canvas class="flat" role="img" aria-label="World map of the countries named below"></canvas>${flatKey(layer.legend.map(([b, label]) => [b < 0 ? null : colour(b, layer.ramp), label]))}`;
+export function drawPlaces(el, atlas, shapes, layer, onPick) {
+  const at = (k) => (atlas.countries[k] ? layer.bin(atlas.countries[k]) : -1);
+  flatMap(el.querySelector('.flat'), shapes, { fill: (k) => (at(k) < 0 ? null : colour(at(k), layer.ramp)), say: (k) => (atlas.countries[k] ? layer.text(atlas.countries[k]) : 'Not reported separately'), onPick: (k) => atlas.countries[k] && onPick(k) });
 }

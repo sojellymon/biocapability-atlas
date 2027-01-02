@@ -67,7 +67,7 @@ let layer = layers[0];
 let map = null;
 let selected = null;
 let page = ''; // the reading page on show: profile, compare, modality, methods or none
-let modality = Object.keys(atlas.taxonomy.modalities)[0]; // the one on the modality page
+let modality = ''; // the one on the modality page, or none for the maps of all of them
 let charts = { off: '', line: '' }; // the countries picked on the charts page
 let others = []; // countries compared with the selected one
 if (matchMedia('(max-width: 720px)').matches) $('search').placeholder = 'Search the atlas'; // the full prompt does not fit
@@ -183,7 +183,7 @@ function address() {
   if (named) p.set(named.kind, named.name);
   if (layer !== layers[0]) p.set('layer', layer.id);
   if (view() && (map || view() !== 'table')) p.set('view', view());
-  if (page === 'modality') p.set('modality', modality);
+  if (page === 'modality' && modality) p.set('modality', modality);
   if (page === 'compare' && selected && others.length) p.set('with', others.join());
   if (page === 'charts') for (const [k, v] of Object.entries(charts)) if (v) p.set(k, v);
   if (table || narrowed || page === 'grid') for (const id of Object.keys(FILTERS)) if ($(id).value && (id !== 'least' || $('makes').value)) p.set(id, $(id).value);
@@ -200,14 +200,14 @@ const view = () => page || (asking?.asPage ? asking.kind : '') || ($('table').hi
 let shown = null; // the country and view last written to the address
 let depth = 0; // steps taken since arriving
 function write() {
-  const now = `${selected ?? ''}|${view()}|${(asking ?? firm)?.kind ?? ''}${(asking ?? firm)?.name ?? ''}`;
+  const now = `${selected ?? ''}|${view()}|${(asking ?? firm)?.kind ?? ''}${(asking ?? firm)?.name ?? ''}|${page === 'modality' ? modality : ''}`;
   const at = history.state?.depth ?? 0;
   // A new country or view is a step to go back from. Menus, filters and sorting only update the address.
   const step = shown !== null && now !== shown;
   depth = step ? at + 1 : at;
   history[step ? 'pushState' : 'replaceState']({ depth }, '', address());
   shown = now;
-  const about = [view() === 'modality' ? atlas.taxonomy.modalities[modality].label : null, KINDS[view()] || (firm && !view() && !selected) ? (asking ?? firm)?.name : null, selected && ['', 'profile', 'table'].includes(view()) ? atlas.countries[selected].name : null, NAMES[view()]].filter(Boolean);
+  const about = [view() === 'modality' && modality ? atlas.taxonomy.modalities[modality].label : null, KINDS[view()] || (firm && !view() && !selected) ? (asking ?? firm)?.name : null, selected && ['', 'profile', 'table'].includes(view()) ? atlas.countries[selected].name : null, NAMES[view()]].filter(Boolean);
   document.title = [...about, 'BioCapability Atlas'].join(' · ');
   for (const x of document.querySelectorAll('nav [data-view]')) {
     if (x.dataset.view === view()) x.setAttribute('aria-current', 'page');
@@ -361,15 +361,16 @@ function showPage(kind) {
   if (['modality', 'charts', 'grid', 'methods', ...Object.keys(KINDS)].includes(kind) || !kind) latest.delete($('page'));
   if (kind === 'modality') {
     renderModality($('page'), atlas, modality, {
+      shapes,
       analysis: () => load('index/modalities.json'),
       onBack: back,
-      onPick: (m) => { modality = m; showPage('modality'); $('pick').focus(); },
+      onPick: (m) => { modality = m; showPage('modality'); $('pick')?.focus({ preventScroll: true }); },
       onCountry: (k) => { page = ''; $('page').hidden = true; select(k); },
       onGrid: () => showPage('grid'),
     });
   }
   if (KINDS[kind]) {
-    (kind === 'medicine' ? renderMedicine : renderFirm)($('page'), atlas, firm, { onBack: back, onMap: map && (() => company(firm.name, false, false, kind)), onCountry: (k) => { page = ''; $('page').hidden = true; select(k); } });
+    (kind === 'medicine' ? renderMedicine : renderFirm)($('page'), atlas, firm, { shapes, onBack: back, onMap: map && (() => company(firm.name, false, false, kind)), onCountry: (k) => { page = ''; $('page').hidden = true; select(k); } });
   }
   if (kind === 'grid') {
     const open = (k) => { page = ''; $('page').hidden = true; select(k); };
@@ -387,7 +388,7 @@ function showPage(kind) {
   }
   if (kind === 'methods') renderMethods($('page'), atlas, back);
   if ([...Object.keys(KINDS), 'methods'].includes(kind)) contents($('page'));
-  if (KINDS[kind] || ['modality', 'charts', 'grid', 'methods'].includes(kind)) addCite($('page'), atlas, KINDS[kind] ? `${firm.name}: makers on record` : kind === 'modality' ? `${atlas.taxonomy.modalities[modality].label}: modality` : NAMES[kind]);
+  if (KINDS[kind] || ['modality', 'charts', 'grid', 'methods'].includes(kind)) addCite($('page'), atlas, KINDS[kind] ? `${firm.name}: makers on record` : kind === 'modality' ? modality ? `${atlas.taxonomy.modalities[modality].label}: modality` : 'Where each modality is made' : NAMES[kind]);
   $('page').hidden = !kind;
   if (kind) { $('page').scrollTop = 0; $('page').focus({ preventScroll: true }); } else map?.resize();
   if (closing) refocus(from.page);
@@ -589,7 +590,7 @@ function welcome(on) {
 
 function go(to) {
   welcome(false);
-  if (to === 'modality' && !page) modality = topic() ?? modality; // opens on the modality already on the map
+  if (to === 'modality') modality = ''; // the maps of all of them
   if (['compare', 'modality', 'charts', 'grid', 'methods'].includes(to)) return showPage(to);
   if (page) showPage('');
   if (map) showTable(to === 'table');
@@ -623,7 +624,7 @@ function settings(asked) {
   const by = (asked.get('sort') ?? 'name').replace(/^-/, '');
   sort = { by: OLD[by] ?? by, down: (asked.get('sort') ?? '').startsWith('-') };
   for (const k of Object.keys(charts)) charts[k] = atlas.countries[asked.get(k)] ? asked.get(k) : '';
-  if (atlas.taxonomy.modalities[asked.get('modality')]) modality = asked.get('modality');
+  modality = atlas.taxonomy.modalities[asked.get('modality')] ? asked.get('modality') : '';
   others = [...new Set((asked.get('with') ?? '').toUpperCase().split(','))].filter((k) => atlas.countries[k]).slice(0, MOST - 1);
   const kind = Object.keys(KINDS).find((k) => asked.get(k)), name = asked.get(kind);
   if (!kind) firm = asking = null;

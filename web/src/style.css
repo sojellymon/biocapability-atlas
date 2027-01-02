@@ -369,7 +369,7 @@ button.link { border-radius: 0; padding: 0; border: 0; background: none; color: 
 .cite + p { margin-top: 14px; }
 details.cite summary { padding: 2px 0; width: fit-content; }
 /* A country at a glance: the first screen of its profile. The sections below keep a reading width, with the list of them alongside. */
-.country > :not(.glance, .contents) { max-width: 720px; }
+.spread > :not(.glance, .contents) { max-width: 720px; }
 .glance .top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 430px); gap: 12px 36px; align-items: center; }
 #page .glance h2 { margin-top: 10px; }
 .glance canvas { display: block; width: 100%; }
@@ -394,8 +394,8 @@ details.cite summary { padding: 2px 0; width: fit-content; }
 .sides :is(b, span) { display: block; }
 .glance .sure { padding-top: 12px; border-top: 1px solid var(--line); font-size: var(--s15); }
 @media (min-width: 1080px) {
-  .country > .contents { float: right; position: sticky; top: 0; width: 250px; max-height: calc(100dvh - 160px); overflow-y: auto; margin-top: 32px; font-size: var(--s15); }
-  #page .country > .contents ul { columns: auto; }
+  .spread > .contents { float: right; position: sticky; top: 0; width: 250px; max-height: calc(100dvh - 160px); overflow-y: auto; margin-top: 32px; font-size: var(--s15); }
+  #page .spread > .contents ul { columns: auto; }
 }
 @media (max-width: 720px) {
   .glance .top, .glance .parts2 { grid-template-columns: minmax(0, 1fr); }
@@ -403,3 +403,20 @@ details.cite summary { padding: 2px 0; width: fit-content; }
   .tested th:first-child { width: 36%; }
   .tested td span { white-space: normal; }
 }
+/* Flat maps with their key, and the sixteen on the Modalities page. */
+.flat { display: block; width: 100%; }
+#page .flatkey { list-style: none; display: flex; flex-wrap: wrap; gap: 2px 18px; margin: 8px 0; padding: 0; font-size: var(--s13); }
+.flatkey li { display: flex; align-items: center; gap: 7px; }
+#page .flatkey li { margin: 0; }
+.flatkey i { width: 13px; height: 13px; flex: none; border-radius: 3px; box-shadow: 0 0 0 1px #8f8478; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+.flatkey .spotted { background-image: radial-gradient(#8a7f74 1.2px, transparent 1.4px); background-size: 5px 5px; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 8px 32px; margin: 14px 0 0; }
+#page .pair h3, #page .plate h3 { border: 0; margin: 0; padding: 0; font-size: var(--s16); font-style: normal; color: var(--text); }
+#page .pair h3 { margin-bottom: 6px; }
+.plate { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 26px 24px; margin: 18px 0 26px; }
+.plate section { display: grid; grid-template-rows: auto auto 1fr; }
+#page .plate h3 { min-height: 2.5em; display: flex; align-items: flex-end; line-height: 1.25; margin-bottom: 4px; }
+#page .plate h3 button { font-weight: 700; }
+#page .plate p { margin: 4px 0 0; font-size: var(--s13); line-height: 1.4; }
+.plate canvas { cursor: pointer; }
+@media (max-width: 900px) { .plate { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 14px; } }
